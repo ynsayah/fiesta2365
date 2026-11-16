@@ -1,0 +1,77 @@
+{
+  "slug": "zumbi-serra-da-barriga",
+  "continent": "ameriques",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": -9.17,
+    "lng": -36.03
+  },
+  "place": "Serra da Barriga, União dos Palmares, Alagoas",
+  "country": {
+    "fr": "Brésil",
+    "en": "Brazil"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-20",
+      "end": "2026-11-20"
+    }
+  ],
+  "rule": "Chaque 20 novembre (anniversaire de la mort de Zumbi en 1695) ; programme sur la serra à confirmer",
+  "name": {
+    "fr": "20 novembre à la Serra da Barriga, jour de Zumbi",
+    "en": "20 November on Serra da Barriga, Zumbi Day"
+  },
+  "description": {
+    "fr": "Sur la montagne où se dressait le quilombo des Palmares, refuge d'esclaves en fuite pendant près d'un siècle, on monte à pied honorer Zumbi et Dandara : rodas de capoeira, maracatu, cultes afro-brésiliens et concerts au coucher du soleil.",
+    "en": "On the mountain that held the Palmares quilombo, a refuge for escaped slaves for almost a century, people climb on foot to honour Zumbi and Dandara: capoeira rodas, maracatu, Afro-Brazilian rites and sunset concerts."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Quilombo_dos_Palmares_é_palco_de_reflexão_e_festa_no_20_de_novembro_(31061753521).jpg",
+      "caption": {
+        "fr": "Le 20 novembre au Quilombo dos Palmares"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Estátua_de_Zumbi_dos_Palmares.jpg",
+      "caption": {
+        "fr": "Statue de Zumbi dos Palmares"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Serra_da_Barriga_-_AL.jpg",
+      "caption": {
+        "fr": "La Serra da Barriga"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "lxc79U8VO1U"
+    },
+    {
+      "id": "M5UZGYkIEeE"
+    },
+    {
+      "id": "AtWUKCsQHqQ"
+    }
+  ],
+  "sources": [
+    "https://www.gov.br/palmares/pt-br/departamentos/protecao-preservacao-e-articulacao/serra-da-barriga-1/20-de-novembro",
+    "https://agenciagov.ebc.com.br/noticias/202611/fundacao-cultural-palmares-realiza-o-maior-novembro-negro-de-sua-historia-com-programacao-em-cinco-estados"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

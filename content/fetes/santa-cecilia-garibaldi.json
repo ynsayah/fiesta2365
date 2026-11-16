@@ -1,0 +1,71 @@
+{
+  "slug": "santa-cecilia-garibaldi",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 19.4405,
+    "lng": -99.1393
+  },
+  "place": "Plaza Garibaldi, Mexico",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-22",
+      "end": "2026-11-22"
+    }
+  ],
+  "rule": "Chaque 22 novembre (Sainte-Cécile, patronne des musiciens)",
+  "name": {
+    "fr": "Sainte-Cécile des mariachis à Garibaldi",
+    "en": "Saint Cecilia's Day of the mariachis at Garibaldi"
+  },
+  "description": {
+    "fr": "Dès l'aube, des centaines de mariachis en costume de charro chantent les mañanitas à leur patronne sur la place Garibaldi, avant de partir en pèlerinage vers la basilique de Guadalupe. Le reste de la journée, verbena, stands et sérénades sans fin.",
+    "en": "From dawn, hundreds of mariachis in charro suits sing mañanitas to their patron saint in Plaza Garibaldi, before setting off on pilgrimage to the Basilica of Guadalupe. The rest of the day: street fair, stalls and endless serenades."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Mañanitas_Plaza_Garibaldi.jpeg",
+      "caption": {
+        "fr": "Mañanitas sur la place Garibaldi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "MONUMENTO_AL_MARIACHI_EN_LA_PLAZA_GARIBALDI.jpg",
+      "caption": {
+        "fr": "Monument au mariachi"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "2wFWOh8w6e8"
+    },
+    {
+      "id": "leJH9nW7bHk"
+    },
+    {
+      "id": "Q1jq2P2pkrw"
+    },
+    {
+      "id": "6SVhgb7ZLf8"
+    }
+  ],
+  "sources": [
+    "https://www.eluniversal.com.mx/metropoli/con-trompetas-y-guitarras-celebran-a-santa-cecilia-patrona-de-los-mariachis-en-plaza-garibaldi-festejo-es-cada-22-noviembre/"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

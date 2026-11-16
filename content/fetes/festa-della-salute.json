@@ -1,0 +1,63 @@
+{
+  "slug": "festa-della-salute",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 45.4307,
+    "lng": 12.3346
+  },
+  "place": "Basilique Santa Maria della Salute, Venise",
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-21",
+      "end": "2026-11-21"
+    }
+  ],
+  "rule": "Chaque 21 novembre (vœu de la peste de 1630-1631)",
+  "name": {
+    "fr": "Fête de la Madonna della Salute",
+    "en": "Festa della Madonna della Salute"
+  },
+  "description": {
+    "fr": "Un pont votif de bateaux est jeté sur le Grand Canal pour que les Vénitiens rejoignent à pied la basilique et y allument un cierge, comme depuis la peste de 1630. Ce jour-là, on mange la castradina, mouton fumé apporté jadis par les bergers dalmates.",
+    "en": "A votive pontoon bridge is laid across the Grand Canal so Venetians can walk to the basilica and light a candle, as they have since the 1630 plague. On this day they eat castradina, smoked mutton once brought by Dalmatian shepherds."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Canal_Grande_Chiesa_della_Salute_e_Dogana_dal_ponte_dell_Accademia.jpg",
+      "caption": {
+        "fr": "La Salute sur le Grand Canal"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "EOmcLFhjM4c"
+    },
+    {
+      "id": "dFyvJ1ANsmU"
+    },
+    {
+      "id": "Bc02vlKrVSc"
+    },
+    {
+      "id": "ahZwzU7hHSY"
+    }
+  ],
+  "sources": [
+    "https://www.venicewelcome.com/info/events_of_venice/festa-madonna-della-salute.htm"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

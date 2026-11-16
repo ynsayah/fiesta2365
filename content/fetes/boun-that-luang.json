@@ -1,0 +1,96 @@
+{
+  "slug": "boun-that-luang",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 17.9764,
+    "lng": 102.6336
+  },
+  "place": "Pha That Luang, Vientiane",
+  "country": {
+    "fr": "Laos",
+    "en": "Laos"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-20",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Pleine lune du 12e mois lunaire lao",
+  "name": {
+    "fr": "Boun That Luang",
+    "en": "That Luang Festival",
+    "es": "Festival de That Luang",
+    "pt": "Festival de That Luang",
+    "de": "That-Luang-Fest",
+    "ru": "Праздник Тхат Луанг",
+    "zh": "塔銮节",
+    "hi": "थाट लुआंग उत्सव",
+    "ar": "مهرجان ذات لوانغ",
+    "bn": "থাট লুয়াং উৎসব"
+  },
+  "description": {
+    "fr": "Le grand stupa doré, symbole du Laos, devient le centre d'une foire de cinq jours : procession des châteaux de cire (Phasat Pheung) le 23, tour du stupa aux chandelles, puis à l'aube du 24 des milliers de fidèles offrent le riz gluant aux moines.",
+    "en": "The great golden stupa, symbol of Laos, becomes the heart of a five-day fair: the wax-castle procession (Phasat Pheung) on the 23rd, candlelit circling of the stupa, then at dawn on the 24th thousands offer sticky rice to the monks.",
+    "es": "La gran estupa dorada, símbolo de Laos, acoge una feria de cinco días: procesión de castillos de cera el 23, vuelta a la estupa con velas y, al alba del 24, ofrenda de arroz glutinoso a los monjes.",
+    "pt": "A grande estupa dourada, símbolo do Laos, acolhe uma feira de cinco dias: procissão de castelos de cera no dia 23, voltas à estupa com velas e, ao amanhecer do dia 24, oferta de arroz glutinoso aos monges.",
+    "de": "Der goldene Stupa, Symbol von Laos, wird zum Mittelpunkt eines fünftägigen Festes: Prozession der Wachsburgen am 23., Kerzenumrundung des Stupas und am Morgen des 24. Klebreis-Gaben an die Mönche.",
+    "ru": "Золотая ступа — символ Лаоса — становится центром пятидневной ярмарки: шествие восковых замков 23-го, обход ступы со свечами и на рассвете 24-го подношение клейкого риса монахам.",
+    "zh": "老挝象征金色大塔成为五天庙会的中心：23日举行蜡制城堡游行，夜晚持烛绕塔，24日黎明数千信众向僧侣布施糯米饭。",
+    "hi": "लाओस का प्रतीक स्वर्ण स्तूप पाँच दिन के मेले का केंद्र बनता है: 23 को मोम के महलों की शोभायात्रा, दीपों के साथ परिक्रमा और 24 की भोर में भिक्षुओं को चिपचिपे चावल का दान।",
+    "ar": "تتحول الستوبا الذهبية الكبرى، رمز لاوس، إلى قلب سوق يستمر خمسة أيام: موكب قصور الشمع في 23، والطواف بالشموع، وفجر 24 يقدم الآلاف الأرز اللزج للرهبان.",
+    "bn": "লাওসের প্রতীক সোনালি স্তূপ পাঁচ দিনের মেলার কেন্দ্র হয়ে ওঠে: ২৩ তারিখে মোমের প্রাসাদের শোভাযাত্রা, মোমবাতি হাতে প্রদক্ষিণ আর ২৪ তারিখ ভোরে ভিক্ষুদের আঠালো ভাত দান।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "That_Luang_Festival_Vientiane_Laos.jpg",
+      "caption": {
+        "fr": "Fête du That Luang à Vientiane"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Pha_That_Luang_Vientiane_Laos.jpg",
+      "caption": {
+        "fr": "Le stupa Pha That Luang"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "akbQoepe7r4"
+    },
+    {
+      "id": "3HiBQ9GWapM"
+    },
+    {
+      "id": "lVaryY43QXI"
+    },
+    {
+      "id": "_YGxTp8XSOc"
+    }
+  ],
+  "sources": [
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/11/laos-gears-up-for-annual-that-luang-festival"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "kaisika-natakam-thirukkurungudi",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 8.437,
+    "lng": 77.567
+  },
+  "place": "Temple de Nambi, Thirukkurungudi, Tamil Nadu",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-20",
+      "end": "2026-11-21"
+    }
+  ],
+  "rule": "Nuit de Kaisika Ekadashi (Kartik, quinzaine claire) ; date fixée par le panchangam du temple, à confirmer",
+  "name": {
+    "fr": "Kaisika Natakam, le théâtre nocturne de Thirukkurungudi",
+    "en": "Kaisika Natakam, the night temple play of Thirukkurungudi",
+    "es": "Kaisika Natakam, el teatro nocturno de Thirukkurungudi",
+    "pt": "Kaisika Natakam, o teatro noturno de Thirukkurungudi",
+    "de": "Kaisika Natakam, das nächtliche Tempeltheater von Thirukkurungudi",
+    "ru": "Кайсика-натакам — ночной храмовый театр Тируккурунгуди",
+    "zh": "蒂鲁库伦古迪的凯西卡夜戏",
+    "hi": "तिरुक्कुरुंगुडी का कैशिक नाटकम",
+    "ar": "كايسيكا ناتاكام، مسرح المعبد الليلي في تيروكورونغودي",
+    "bn": "তিরুক্কুরুঙ্গুডির কৈশিক নাটকম"
+  },
+  "description": {
+    "fr": "Dans un village au pied des Ghâts, le temple joue toute la nuit la légende du chanteur intouchable Nampaduvan, qui tint parole face à un démon. Rareté : presque tous les rôles sont tenus par des femmes, et les maisons du village s'ouvrent aux pèlerins.",
+    "en": "In a village at the foot of the Ghats, the temple stages all night the legend of Nampaduvan, an outcaste singer who kept his word to a demon. A rarity: almost every role is played by women, and village homes open to pilgrims.",
+    "es": "En una aldea al pie de los Ghats, el templo representa toda la noche la leyenda de Nampaduvan, un cantor intocable que cumplió su palabra ante un demonio. Casi todos los papeles los interpretan mujeres.",
+    "pt": "Numa aldeia ao pé dos Gates, o templo encena a noite inteira a lenda de Nampaduvan, um cantor intocável que cumpriu a palavra diante de um demónio. Quase todos os papéis são de mulheres.",
+    "de": "In einem Dorf am Fuß der Ghats spielt der Tempel die ganze Nacht die Legende des unberührbaren Sängers Nampaduvan, der einem Dämon sein Wort hielt. Fast alle Rollen spielen Frauen.",
+    "ru": "В деревне у подножия Гат храм всю ночь разыгрывает легенду о певце-неприкасаемом Нампадуване, сдержавшем слово перед демоном. Почти все роли исполняют женщины.",
+    "zh": "在西高止山脚下的村庄，神庙通宵上演贱民歌者南帕杜万向恶魔信守诺言的传说。几乎所有角色都由女性扮演。",
+    "hi": "घाटों की तलहटी के एक गाँव में मंदिर पूरी रात गायक नम्पाडुवन की कथा का मंचन करता है, जिसने राक्षस को दिया वचन निभाया। लगभग सभी भूमिकाएँ महिलाएँ निभाती हैं।",
+    "ar": "في قرية عند سفح جبال الغات، يعرض المعبد طوال الليل أسطورة المغني المنبوذ نامبادوفان الذي وفى بوعده لشيطان. تؤدي النساء جميع الأدوار تقريباً.",
+    "bn": "ঘাট পর্বতের পাদদেশের এক গ্রামে মন্দির সারা রাত গায়ক নম্পাডুবনের কাহিনি মঞ্চস্থ করে, যিনি এক রাক্ষসকে দেওয়া কথা রেখেছিলেন। প্রায় সব চরিত্রে অভিনয় করেন নারীরা।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Thirukarungudi_temple.jpg",
+      "caption": {
+        "fr": "Le temple de Thirukkurungudi"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Thirukkurungudi_Mala_Nambi_Temple.JPG",
+      "caption": {
+        "fr": "Le temple de Malai Nambi sur la colline"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "7W-fQc-4O88"
+    },
+    {
+      "id": "5iyyjLwNUtU"
+    },
+    {
+      "id": "-GDqRrZJJsM"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/kaisika-ekadashi-2026-thirukkurungudi-nampaduvan/",
+    "https://thesouthfirst.com/tamilnadu/thirukkurungudi-kaisika-ekadasi-play-tn-temple-theatre-and-a-tale-from-a-puranam/"
+  ],
+  "featured": true,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

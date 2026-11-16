@@ -1,0 +1,54 @@
+{
+  "slug": "ino-daikoku-aki-taisai",
+  "continent": "asie",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 33.548,
+    "lng": 133.425
+  },
+  "place": "Sanctuaire Sugimoto, Inō, préfecture de Kōchi",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-23",
+      "end": "2026-11-23"
+    }
+  ],
+  "rule": "Chaque 23 novembre",
+  "name": {
+    "fr": "Grande fête d'automne du Daikoku d'Inō",
+    "en": "Inō Daikoku Autumn Festival"
+  },
+  "description": {
+    "fr": "Dans la ville du papier washi, la procession « onabare » porte un mikoshi laqué octogonal jusqu'au reposoir sur la rive de la Niyodo, précédée d'enfants et de tambours de lion. Les danses du lion y font hurler de peur — et de joie — les tout-petits.",
+    "en": "In this washi-paper town, the 'onabare' procession carries an octagonal lacquered mikoshi to the resting place by the Niyodo river, led by children and lion drums. The lion dances there make toddlers shriek with fear — and delight."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "fS7d6bVM6bY"
+    },
+    {
+      "id": "PuLlLn0P30g"
+    },
+    {
+      "id": "F2muQBlpQGQ"
+    },
+    {
+      "id": "v2oOgWmEbMs"
+    }
+  ],
+  "sources": [
+    "https://rurubu.jp/andmore/spot/20000601"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

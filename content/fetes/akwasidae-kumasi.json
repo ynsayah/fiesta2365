@@ -1,0 +1,96 @@
+{
+  "slug": "akwasidae-kumasi",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 6.7044,
+    "lng": -1.6131
+  },
+  "place": "Palais de Manhyia, Kumasi",
+  "country": {
+    "fr": "Ghana",
+    "en": "Ghana"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-22",
+      "end": "2026-11-22"
+    }
+  ],
+  "rule": "Un dimanche tous les 42 jours (calendrier akan) ; date calculée depuis l'Akwasidae du 15 mars 2026, à confirmer",
+  "name": {
+    "fr": "Akwasidae, la cour de l'Asantehene",
+    "en": "Akwasidae, the Asantehene's durbar",
+    "es": "Akwasidae, la corte del Asantehene",
+    "pt": "Akwasidae, a corte do Asantehene",
+    "de": "Akwasidae, der Hof des Asantehene",
+    "ru": "Аквасидае — двор Асантехене",
+    "zh": "阿夸西达节：阿散蒂王的朝会",
+    "hi": "अक्वासिदाए, असांतेहेने का दरबार",
+    "ar": "أكواسيداي، بلاط الأسانتيهيني",
+    "bn": "আকওয়াসিদায়ে, আসান্তেহেনের দরবার"
+  },
+  "description": {
+    "fr": "Tous les quarante-deux jours, le roi des Ashanti reçoit ses chefs au palais de Manhyia : parasols géants, porteurs d'or, cornes d'ivoire et tambours parleurs saluent les ancêtres. Une cour royale vivante, ouverte au public, en kente et en or.",
+    "en": "Every forty-two days the Ashanti king receives his chiefs at Manhyia Palace: giant umbrellas, gold bearers, ivory horns and talking drums salute the ancestors. A living royal court, open to the public, in kente and gold.",
+    "es": "Cada cuarenta y dos días el rey ashanti recibe a sus jefes en el palacio de Manhyia: sombrillas gigantes, portadores de oro, cuernos de marfil y tambores parlantes saludan a los ancestros.",
+    "pt": "A cada quarenta e dois dias o rei ashanti recebe os seus chefes no palácio de Manhyia: guarda-sóis gigantes, portadores de ouro, trompas de marfim e tambores falantes saúdam os antepassados.",
+    "de": "Alle 42 Tage empfängt der Aschanti-König seine Häuptlinge im Manhyia-Palast: Riesenschirme, Goldträger, Elfenbeinhörner und sprechende Trommeln grüßen die Ahnen.",
+    "ru": "Каждые сорок два дня король ашанти принимает вождей во дворце Манхиа: гигантские зонты, носители золота, рога из слоновой кости и говорящие барабаны приветствуют предков.",
+    "zh": "每隔四十二天，阿散蒂国王在曼希亚宫接见各酋长：巨伞、捧金者、象牙号角和会说话的鼓向祖先致敬。",
+    "hi": "हर बयालीस दिन पर अशांति राजा मान्हिया महल में अपने सरदारों से मिलते हैं: विशाल छत्र, सोना उठाए सेवक, हाथीदाँत के सींग और बोलते ढोल पूर्वजों को नमन करते हैं।",
+    "ar": "كل اثنين وأربعين يوماً يستقبل ملك الأشانتي زعماءه في قصر مانهيا: مظلات عملاقة وحاملو ذهب وأبواق عاجية وطبول ناطقة تحيي الأسلاف.",
+    "bn": "প্রতি বিয়াল্লিশ দিনে আশান্তি রাজা মানহিয়া প্রাসাদে সর্দারদের গ্রহণ করেন: বিশাল ছাতা, সোনা বহনকারী, হাতির দাঁতের শিঙা আর কথা-বলা ঢোল পূর্বপুরুষদের অভিবাদন জানায়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Akwasidae_Celebration_in_Manhyia_Palace.jpg",
+      "caption": {
+        "fr": "Akwasidae au palais de Manhyia"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Manhyia_Palace_Museum.jpg",
+      "caption": {
+        "fr": "Le palais de Manhyia"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "mSBEsjl4C4o"
+    },
+    {
+      "id": "JyZLQeWGtcA"
+    },
+    {
+      "id": "_HiWSDv8ZHc"
+    },
+    {
+      "id": "R4AiX0M2RuU"
+    }
+  ],
+  "sources": [
+    "https://visitghana.com/event/akwasidae-festival/"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

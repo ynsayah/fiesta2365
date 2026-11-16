@@ -1,0 +1,86 @@
+{
+  "slug": "hidar-mikael",
+  "continent": "afrique",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 9.03,
+    "lng": 38.74
+  },
+  "place": "Églises Saint-Michel d'Addis-Abeba et de toute l'Éthiopie",
+  "country": {
+    "fr": "Éthiopie",
+    "en": "Ethiopia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-21",
+      "end": "2026-11-21"
+    }
+  ],
+  "rule": "12 Hidar du calendrier éthiopien",
+  "name": {
+    "fr": "Hidar Mikael, fête de l'archange Michel",
+    "en": "Hidar Mikael, feast of Archangel Michael",
+    "es": "Hidar Mikael, fiesta del arcángel Miguel",
+    "pt": "Hidar Mikael, festa do arcanjo Miguel",
+    "de": "Hidar Mikael, Fest des Erzengels Michael",
+    "ru": "Хидар Микаэль — праздник архангела Михаила",
+    "zh": "希达尔米迦勒节",
+    "hi": "हिदार मिकाएल, महादूत माइकल का पर्व",
+    "ar": "هيدار ميكائيل، عيد رئيس الملائكة ميخائيل",
+    "bn": "হিদার মিকায়েল, প্রধান দেবদূত মাইকেলের পর্ব"
+  },
+  "description": {
+    "fr": "L'une des deux grandes fêtes annuelles de saint Michel pour l'Église orthodoxe éthiopienne : veillée de chants (mahlet), fidèles en châles blancs autour des églises, tabot porté en procession, et partage du « pain de l'ange » avec voisins et pauvres.",
+    "en": "One of the Ethiopian Orthodox Church's two great annual feasts of St Michael: an all-night chant vigil (mahlet), worshippers in white shawls around the churches, the tabot carried in procession, and 'angel's bread' shared with neighbours and the poor.",
+    "es": "Una de las dos grandes fiestas anuales de san Miguel en la Iglesia ortodoxa etíope: vigilia de cantos, fieles con chales blancos alrededor de las iglesias, procesión del tabot y reparto del «pan del ángel» con vecinos y pobres.",
+    "pt": "Uma das duas grandes festas anuais de são Miguel na Igreja ortodoxa etíope: vigília de cânticos, fiéis com xales brancos em torno das igrejas, procissão do tabot e partilha do «pão do anjo» com vizinhos e pobres.",
+    "de": "Eines der beiden großen Michaelsfeste der äthiopisch-orthodoxen Kirche: Gesangsnacht, Gläubige in weißen Tüchern rund um die Kirchen, Tabot-Prozession und das „Engelsbrot“, das mit Nachbarn und Armen geteilt wird.",
+    "ru": "Один из двух главных ежегодных праздников святого Михаила в Эфиопской церкви: ночное песнопение, верующие в белых шалях у храмов, крестный ход с табо и раздача «хлеба ангела» соседям и бедным.",
+    "zh": "埃塞俄比亚正教会一年两次的大天使米迦勒节之一：通宵颂唱，信众披白纱围绕教堂，抬约柜游行，并与邻里和穷人分享“天使面包”。",
+    "hi": "इथियोपियाई ऑर्थोडॉक्स चर्च के संत माइकल के दो बड़े वार्षिक पर्वों में से एक: रात भर भजन, चर्चों के चारों ओर सफ़ेद शॉल में श्रद्धालु, ताबोत की शोभायात्रा और पड़ोसियों व ग़रीबों में 'देवदूत की रोटी' बाँटना।",
+    "ar": "أحد العيدين السنويين الكبيرين للقديس ميخائيل في الكنيسة الأرثوذكسية الإثيوبية: سهرة تراتيل، ومؤمنون بأوشحة بيضاء حول الكنائس، وموكب التابوت، وتقاسم «خبز الملاك» مع الجيران والفقراء.",
+    "bn": "ইথিওপীয় অর্থোডক্স চার্চের সেন্ট মাইকেলের দুটি বড় বার্ষিক পর্বের একটি: সারা রাত স্তোত্রগান, গির্জা ঘিরে সাদা শালে ভক্তরা, তাবোতের শোভাযাত্রা আর প্রতিবেশী ও দরিদ্রদের সঙ্গে 'দেবদূতের রুটি' ভাগ করা।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Ethio-orthodox-priests.jpg",
+      "caption": {
+        "fr": "Prêtres orthodoxes éthiopiens"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "kz_keYPBMss"
+    },
+    {
+      "id": "pu_XcMxe1wg"
+    },
+    {
+      "id": "ftTw6kE6A_M"
+    }
+  ],
+  "sources": [
+    "https://eotcmk.org/e/?p=7001",
+    "https://boundlessethiopia.com/about-ethiopia/festivals-and-celebrations/other-christian-celebrations/"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

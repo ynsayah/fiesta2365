@@ -1,0 +1,89 @@
+{
+  "slug": "zibelemarit-berne",
+  "continent": "europe",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 46.9466,
+    "lng": 7.444
+  },
+  "place": "Vieille ville de Berne",
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-23",
+      "end": "2026-11-23"
+    }
+  ],
+  "rule": "Quatrième lundi de novembre",
+  "name": {
+    "fr": "Zibelemärit, le marché aux oignons de Berne",
+    "en": "Zibelemärit, Bern's onion market",
+    "es": "Zibelemärit, el mercado de cebollas de Berna",
+    "pt": "Zibelemärit, o mercado das cebolas de Berna",
+    "de": "Zibelemärit, der Berner Zwiebelmarkt",
+    "ru": "Цибелемерит — луковый рынок Берна",
+    "zh": "伯尔尼洋葱节",
+    "hi": "ज़िबेलेमेरिट, बर्न का प्याज़ बाज़ार",
+    "ar": "زيبيليماريت، سوق البصل في برن",
+    "bn": "জিবেলেমেরিট, বার্নের পেঁয়াজ বাজার"
+  },
+  "description": {
+    "fr": "Dès 4 heures du matin, la vieille ville se couvre de tresses d'oignons et d'aulx savamment montées, de tartes aux oignons et de vin chaud. Tradition bernoise depuis le XIXe siècle, la journée finit en bataille de confettis et de petits marteaux en plastique.",
+    "en": "From 4 a.m. the old town fills with artfully plaited strings of onions and garlic, onion tarts and mulled wine. A Bernese tradition since the 19th century, the day ends in a battle of confetti and squeaky plastic hammers.",
+    "es": "Desde las 4 de la mañana el casco antiguo se llena de trenzas de cebollas y ajos, tartas de cebolla y vino caliente. La jornada termina con una batalla de confeti y martillos de plástico.",
+    "pt": "Desde as 4 da manhã o centro histórico enche-se de tranças de cebolas e alhos, tartes de cebola e vinho quente. O dia acaba numa batalha de confetes e martelinhos de plástico.",
+    "de": "Ab 4 Uhr früh füllt sich die Altstadt mit kunstvollen Zwiebel- und Knoblauchzöpfen, Zwiebelkuchen und Glühwein. Der Tag endet in einer Konfettischlacht mit quietschenden Plastikhämmerchen.",
+    "ru": "С 4 утра старый город заполняется косами из лука и чеснока, луковыми пирогами и глинтвейном. День заканчивается битвой конфетти и пищащих пластиковых молоточков.",
+    "zh": "清晨四点起，老城摆满精心编织的洋葱和大蒜辫、洋葱派和热红酒。当天以五彩纸屑和吱吱作响的塑料小锤大战收尾。",
+    "hi": "सुबह 4 बजे से पुराना शहर प्याज़ और लहसुन की सजी चोटियों, प्याज़ टार्ट और गर्म वाइन से भर जाता है। दिन रंगीन कागज़ और प्लास्टिक के हथौड़ों की लड़ाई में ख़त्म होता है।",
+    "ar": "منذ الرابعة فجراً تمتلئ المدينة القديمة بضفائر البصل والثوم المنسوجة بعناية وفطائر البصل والنبيذ الساخن. ينتهي اليوم بمعركة قصاصات ملونة ومطارق بلاستيكية صغيرة.",
+    "bn": "ভোর ৪টা থেকে পুরনো শহর ভরে ওঠে সাজানো পেঁয়াজ-রসুনের বেণি, পেঁয়াজের টার্ট আর গরম ওয়াইনে। দিন শেষ হয় রঙিন কাগজকুচি আর প্লাস্টিকের ছোট হাতুড়ির লড়াইয়ে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Zibelezopf-Zibelemaerit-Bern-2013-11-25.jpg",
+      "caption": {
+        "fr": "Tresse d'oignons au Zibelemärit"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "0syZEAdCdQY"
+    },
+    {
+      "id": "QcHpZZzSD2k"
+    },
+    {
+      "id": "-mRM7S7_q6M"
+    },
+    {
+      "id": "oAgbnoSfAsg"
+    }
+  ],
+  "sources": [
+    "https://www.nume.ch/zibelemaerit-2026-bern/",
+    "https://www.myswitzerland.com/en/experiences/events/onion-market-zibelemaerit/"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

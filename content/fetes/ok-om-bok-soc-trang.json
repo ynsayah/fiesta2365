@@ -1,0 +1,54 @@
+{
+  "slug": "ok-om-bok-soc-trang",
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "regional",
+  "geo": {
+    "lat": 9.6025,
+    "lng": 105.9739
+  },
+  "place": "Rivière Maspero, Sóc Trăng (ville de Cần Thơ)",
+  "country": {
+    "fr": "Viêt Nam",
+    "en": "Vietnam"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-23",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Pleine lune du 10e mois lunaire ; programme officiel de Cần Thơ à confirmer",
+  "name": {
+    "fr": "Ok Om Bok, fête de la Lune des Khmers du Mékong",
+    "en": "Ok Om Bok, Khmer moon festival of the Mekong delta"
+  },
+  "description": {
+    "fr": "Les Khmers du delta remercient la Lune pour la récolte : on lui offre du riz gluant aplati (om bok), on lâche des lanternes sur l'eau, et sur la rivière Maspero s'affrontent des pirogues ghe ngo à plus de cinquante rameurs.",
+    "en": "The delta's Khmer community thanks the Moon for the harvest: flattened sticky rice (om bok) is offered, lanterns float on the water, and on the Maspero river ghe ngo longboats with over fifty rowers race each other."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "YVcDmsrQ_EA"
+    },
+    {
+      "id": "ggQ7rEorUuU"
+    },
+    {
+      "id": "qNcgMZWGJ7w"
+    },
+    {
+      "id": "CRdgAAg7Mo0"
+    }
+  ],
+  "sources": [
+    "https://vietnamnews.vn/life-style/1785754/can-tho-issues-cultural-programme-for-second-half-of-2026.html"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

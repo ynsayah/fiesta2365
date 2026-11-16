@@ -1,0 +1,104 @@
+{
+  "slug": "pushkar-mela",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "celebre",
+  "geo": {
+    "lat": 26.4897,
+    "lng": 74.5511
+  },
+  "place": "Pushkar, Rajasthan",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-17",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Annuel : de Kartik Shukla Ashtami à Kartik Purnima (pleine lune de Kartik)",
+  "name": {
+    "fr": "Foire aux chameaux de Pushkar",
+    "en": "Pushkar Camel Fair",
+    "es": "Feria de camellos de Pushkar",
+    "pt": "Feira de camelos de Pushkar",
+    "de": "Kamelmarkt von Pushkar",
+    "ru": "Верблюжья ярмарка в Пушкаре",
+    "zh": "普什卡骆驼节",
+    "hi": "पुष्कर ऊँट मेला",
+    "ar": "سوق الجمال في بوشكار",
+    "bn": "পুষ্কর উটের মেলা"
+  },
+  "description": {
+    "fr": "Des milliers de chameaux et de chevaux convergent vers la petite ville sainte au bord du désert du Thar : marchandage à l'aube, concours de moustaches, courses et danses rajasthanies. La foire culmine à la pleine lune de Kartik, quand les pèlerins se baignent dans le lac sacré de Brahma.",
+    "en": "Thousands of camels and horses converge on the small holy town at the edge of the Thar desert: dawn haggling, moustache contests, races and Rajasthani dances. The fair peaks at the Kartik full moon, when pilgrims bathe in Brahma's sacred lake.",
+    "es": "Miles de camellos y caballos llegan a la pequeña ciudad santa al borde del desierto de Thar: regateos al alba, concursos de bigotes, carreras y danzas. La feria culmina con la luna llena de Kartik y el baño ritual en el lago sagrado.",
+    "pt": "Milhares de camelos e cavalos chegam à pequena cidade santa à beira do deserto de Thar: negócios ao amanhecer, concursos de bigodes, corridas e danças. A feira culmina na lua cheia de Kartik com o banho ritual no lago sagrado.",
+    "de": "Tausende Kamele und Pferde kommen in die kleine heilige Stadt am Rand der Thar-Wüste: Handel im Morgengrauen, Schnurrbart-Wettbewerbe, Rennen und Tänze. Höhepunkt ist der Vollmond des Kartik mit dem rituellen Bad im heiligen See.",
+    "ru": "Тысячи верблюдов и лошадей собираются в маленьком священном городе на краю пустыни Тар: торг на рассвете, конкурсы усов, скачки и танцы. Кульминация — полнолуние Картик и омовение в священном озере.",
+    "zh": "数以千计的骆驼和马匹汇聚到塔尔沙漠边缘的小圣城：黎明时分讨价还价，还有胡子比赛、赛驼和拉贾斯坦舞蹈。集市在迦提月满月达到高潮，朝圣者在圣湖中沐浴。",
+    "hi": "थार मरुस्थल के किनारे बसे छोटे तीर्थनगर में हज़ारों ऊँट और घोड़े जुटते हैं: भोर में मोलभाव, मूँछ प्रतियोगिता, दौड़ और राजस्थानी नृत्य। मेला कार्तिक पूर्णिमा पर पवित्र सरोवर में स्नान के साथ चरम पर पहुँचता है।",
+    "ar": "تتوافد آلاف الجمال والخيول إلى البلدة المقدسة الصغيرة على حافة صحراء ثار: مساومات عند الفجر ومسابقات للشوارب وسباقات ورقصات. يبلغ السوق ذروته مع بدر شهر كارتيك والاغتسال في البحيرة المقدسة.",
+    "bn": "থর মরুভূমির প্রান্তে ছোট তীর্থনগরে হাজার হাজার উট ও ঘোড়া জড়ো হয়: ভোরে দরদাম, গোঁফ প্রতিযোগিতা, দৌড় ও নাচ। কার্তিক পূর্ণিমায় পবিত্র সরোবরে স্নানের মধ্য দিয়ে মেলা চরমে ওঠে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Camels_of_Pushkar_Camel_Fair_(2015).jpg",
+      "caption": {
+        "fr": "Chameaux sur le champ de foire"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Tug_of_war,_at_Pushkar_Fair,_Rajasthan.jpg",
+      "caption": {
+        "fr": "Tir à la corde pendant la foire"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Pushkar_Mela.jpg",
+      "caption": {
+        "fr": "La foire de Pushkar"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "qXdTlOYDxjQ"
+    },
+    {
+      "id": "k-to2NdtTF8"
+    },
+    {
+      "id": "vYXr9nDJtDE"
+    },
+    {
+      "id": "v4mqjJWza-A"
+    }
+  ],
+  "sources": [
+    "https://www.esquireindia.co.in/lifestyle/travel/pushkar-camel-fair-2026-dates-how-to-reach-where-to-stay-and-what-to-expect"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

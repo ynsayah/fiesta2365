@@ -1,0 +1,79 @@
+{
+  "slug": "surin-fete-des-elephants",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 14.8818,
+    "lng": 103.4936
+  },
+  "place": "Surin, Isan",
+  "country": {
+    "fr": "Thaïlande",
+    "en": "Thailand"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-14",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Annuel en novembre ; banquet des éléphants le 20, grand spectacle les 21-22 nov. 2026",
+  "name": {
+    "fr": "Rassemblement des éléphants de Surin",
+    "en": "Surin Elephant Round-up",
+    "es": "Fiesta de los elefantes de Surin",
+    "pt": "Festa dos elefantes de Surin",
+    "de": "Elefantenfest von Surin",
+    "ru": "Праздник слонов в Сурине",
+    "zh": "素林大象节",
+    "hi": "सुरिन हाथी उत्सव",
+    "ar": "مهرجان فيلة سورين",
+    "bn": "সুরিন হাতি উৎসব"
+  },
+  "description": {
+    "fr": "La « ville des éléphants » célèbre le lien ancestral entre les Kouy et leurs pachydermes : le 20, un banquet de fruits long de plusieurs centaines de mètres est servi aux éléphants en pleine rue, puis viennent reconstitutions de batailles et parades.",
+    "en": "The 'city of elephants' celebrates the ancestral bond between the Kuy people and their elephants: on the 20th a fruit banquet hundreds of metres long is laid out for the elephants in the street, followed by battle re-enactments and parades.",
+    "es": "La «ciudad de los elefantes» celebra el vínculo ancestral entre el pueblo kuy y sus elefantes: el día 20 se sirve en plena calle un banquete de frutas de cientos de metros, seguido de batallas recreadas y desfiles.",
+    "pt": "A «cidade dos elefantes» celebra o laço ancestral entre o povo kuy e os seus elefantes: no dia 20 serve-se na rua um banquete de frutas com centenas de metros, seguido de batalhas recriadas e desfiles.",
+    "de": "Die „Stadt der Elefanten“ feiert die uralte Bindung der Kuy an ihre Elefanten: Am 20. wird auf der Straße ein hunderte Meter langes Obstbankett serviert, danach folgen Schlachtszenen und Paraden.",
+    "ru": "«Город слонов» чествует древнюю связь народа куй со слонами: 20-го на улице накрывают фруктовый банкет длиной в сотни метров, затем — реконструкции битв и парады.",
+    "zh": "“大象之城”庆祝桂族人与大象的古老情谊：20日在街头为大象摆出数百米长的水果宴，随后是古代战役重现和巡游。",
+    "hi": "'हाथियों का शहर' कुई लोगों और उनके हाथियों के पुराने रिश्ते का उत्सव मनाता है: 20 तारीख़ को सड़क पर सैकड़ों मीटर लंबी फलों की दावत, फिर युद्ध-प्रदर्शन और परेड।",
+    "ar": "تحتفل «مدينة الفيلة» بالرابط العريق بين شعب الكوي وفيلتهم: في يوم 20 تُمد مأدبة فواكه بطول مئات الأمتار في الشارع، تليها إعادة تمثيل المعارك والاستعراضات.",
+    "bn": "'হাতির শহর' কুই জনগোষ্ঠী ও তাদের হাতির প্রাচীন বন্ধন উদ্‌যাপন করে: ২০ তারিখে রাস্তায় শত শত মিটার লম্বা ফলের ভোজ, তারপর যুদ্ধের পুনর্নির্মাণ ও কুচকাওয়াজ।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "PRIh-JPhPas"
+    },
+    {
+      "id": "B-bsvxkl8-M"
+    },
+    {
+      "id": "Bi8jXGWK0sE"
+    },
+    {
+      "id": "A27HytpYRXA"
+    }
+  ],
+  "sources": [
+    "https://www.thailandexhibition.com/thai-event-details/amazing-surin-elephant-festival-2026/30180"
+  ],
+  "featured": true,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

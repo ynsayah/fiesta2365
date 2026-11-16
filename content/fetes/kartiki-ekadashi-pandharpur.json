@@ -1,0 +1,72 @@
+{
+  "slug": "kartiki-ekadashi-pandharpur",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 17.6747,
+    "lng": 75.3283
+  },
+  "place": "Temple de Vitthal-Rukmini, Pandharpur, Maharashtra",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-20",
+      "end": "2026-11-21"
+    }
+  ],
+  "rule": "Prabodhini (Kartiki) Ekadashi, 11e jour de la quinzaine claire de Kartik ; date exacte fixée par le temple (20 ou 21 nov. 2026, à confirmer)",
+  "name": {
+    "fr": "Kartiki Ekadashi à Pandharpur",
+    "en": "Kartiki Ekadashi in Pandharpur"
+  },
+  "description": {
+    "fr": "Seconde grande « wari » de l'année : des centaines de milliers de varkaris, drapeaux safran et cymbales à la main, viennent chanter les abhangs devant Vitthal et se baigner dans la Chandrabhaga. Le jour marque le réveil de Vishnou après les quatre mois de Chaturmas.",
+    "en": "The year's second great 'wari': hundreds of thousands of varkari pilgrims, saffron flags and cymbals in hand, sing abhangs before Vitthal and bathe in the Chandrabhaga river. The day marks Vishnu's awakening after the four months of Chaturmas."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Pandharpur_Vithoba_temple.jpg",
+      "caption": {
+        "fr": "Le temple de Vithoba à Pandharpur"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Vithoba,_pandharpur_(6145665793).jpg",
+      "caption": {
+        "fr": "Vithoba, divinité de Pandharpur"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "DxbpPtgDAGs"
+    },
+    {
+      "id": "UjomB9iWBvg"
+    },
+    {
+      "id": "wTQCSb6gaac"
+    },
+    {
+      "id": "ntlqg7kh3KE"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/kartiki-ekadashi-2026-pandharpur-wari/",
+    "https://www.hindu-blog.com/2026/09/upcoming-hindu-festivals-in-november-2026.html"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

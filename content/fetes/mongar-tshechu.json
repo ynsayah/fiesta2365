@@ -1,0 +1,69 @@
+{
+  "slug": "mongar-tshechu",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 27.2747,
+    "lng": 91.2396
+  },
+  "place": "Dzong de Mongar, est du Bhoutan",
+  "country": {
+    "fr": "Bhoutan",
+    "en": "Bhutan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-17",
+      "end": "2026-11-19"
+    }
+  ],
+  "rule": "Calendrier lunaire bhoutanais (dates provisoires de l'association des tour-opérateurs, à confirmer)",
+  "name": {
+    "fr": "Tshechu de Mongar",
+    "en": "Mongar Tshechu"
+  },
+  "description": {
+    "fr": "Dans l'est du Bhoutan, loin des circuits touristiques, la cour du dzong accueille trois jours de danses masquées (cham) en l'honneur de Guru Rinpoché. Les villageois des vallées voisines viennent en kira et gho pour recevoir les bénédictions.",
+    "en": "In eastern Bhutan, far from the tourist trail, the dzong courtyard hosts three days of masked cham dances honouring Guru Rinpoche. Villagers from the surrounding valleys come in kira and gho to receive blessings."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Yagang_Lhakhang,_Mongar.jpg",
+      "caption": {
+        "fr": "Le temple de Yagang à Mongar"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Jakar_tshechu,_Guru_Tshengye,_dance_by_the_eight_manifestations_of_Guru_Rinpoche_(15224637423).jpg",
+      "caption": {
+        "fr": "Danse des huit manifestations de Guru Rinpoché (tshechu de Jakar)"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "6rIo53u6hEA"
+    },
+    {
+      "id": "IFJAsDyixXQ"
+    },
+    {
+      "id": "Wp3ynrmEy_g"
+    }
+  ],
+  "sources": [
+    "https://littlebhutan.com/travel-guide/festival-calendar/",
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026.pdf"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

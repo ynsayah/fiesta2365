@@ -1,0 +1,89 @@
+{
+  "slug": "taunggyi-montgolfieres-de-feu",
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 20.7833,
+    "lng": 97.0333
+  },
+  "place": "Taunggyi, État Shan",
+  "country": {
+    "fr": "Myanmar",
+    "en": "Myanmar"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-17",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Semaine précédant la pleine lune de Tazaungmon (23 nov. 2026) ; dates exactes à confirmer",
+  "name": {
+    "fr": "Montgolfières de feu de Taunggyi (Tazaungdaing)",
+    "en": "Taunggyi Fire Balloon Festival (Tazaungdaing)",
+    "es": "Globos de fuego de Taunggyi",
+    "pt": "Balões de fogo de Taunggyi",
+    "de": "Feuerballonfest von Taunggyi",
+    "ru": "Фестиваль огненных шаров в Таунджи",
+    "zh": "东枝火气球节",
+    "hi": "तौंग्गी अग्नि-गुब्बारा उत्सव",
+    "ar": "مهرجان مناطيد النار في تاونغي",
+    "bn": "তাউঙ্গি আগুন-বেলুন উৎসব"
+  },
+  "description": {
+    "fr": "Sur les hauteurs de l'État Shan, des quartiers rivalisent en lâchant d'immenses ballons de papier : le jour des formes animales, la nuit des ballons ornés de lanternes ou chargés de feux d'artifice qui explosent au-dessus d'une foule au coude-à-coude. Spectacle aussi beau que dangereux.",
+    "en": "In the Shan highlands, neighbourhoods compete by launching huge paper balloons: animal shapes by day, and by night balloons hung with lanterns or loaded with fireworks that burst above a packed crowd. As beautiful as it is dangerous.",
+    "es": "En las tierras altas shan, los barrios compiten lanzando enormes globos de papel: de día con formas de animales, de noche con farolillos o cargados de fuegos artificiales que estallan sobre la multitud.",
+    "pt": "Nas terras altas shan, os bairros competem lançando enormes balões de papel: de dia com formas de animais, à noite com lanternas ou carregados de fogos de artifício que explodem sobre a multidão.",
+    "de": "Im Shan-Hochland wetteifern Stadtviertel mit riesigen Papierballons: tagsüber in Tiergestalt, nachts mit Laternen oder Feuerwerk beladen, das über der dichten Menge explodiert.",
+    "ru": "В горах Шан кварталы соревнуются, запуская огромные бумажные шары: днём — в форме животных, ночью — с фонариками или фейерверками, взрывающимися над толпой.",
+    "zh": "在掸邦高原，各街区放飞巨大的纸气球比拼：白天是动物造型，夜晚挂满灯笼或装满烟花，在密集人群上空炸开。",
+    "hi": "शान पहाड़ियों में मोहल्ले विशाल कागज़ी गुब्बारे उड़ाकर होड़ करते हैं: दिन में पशु आकृतियाँ, रात में लालटेनों या आतिशबाज़ी से लदे गुब्बारे जो भीड़ के ऊपर फूटते हैं।",
+    "ar": "في مرتفعات شان تتنافس الأحياء بإطلاق مناطيد ورقية ضخمة: نهاراً بأشكال حيوانات، وليلاً مزينة بالفوانيس أو محملة بالألعاب النارية التي تنفجر فوق الحشود.",
+    "bn": "শান পাহাড়ে পাড়াগুলো বিশাল কাগজের বেলুন উড়িয়ে প্রতিযোগিতা করে: দিনে পশুর আকৃতি, রাতে লণ্ঠন বা আতশবাজি বোঝাই বেলুন যা ভিড়ের মাথার ওপর ফেটে পড়ে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "မီးပုံးပျံလွှတ်တင်ပုံ.jpg",
+      "caption": {
+        "fr": "Lancement d'une montgolfière de feu"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "3ChpGHVQmYQ"
+    },
+    {
+      "id": "XAbDFGZe83w"
+    },
+    {
+      "id": "Rk9j2xxAio4"
+    },
+    {
+      "id": "GBSS1RBAPvc"
+    }
+  ],
+  "sources": [
+    "https://www.officeholidays.com/holidays/myanmar/full-moon-of-tazaungmone",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/11/05/myanmar039s-hot-air-balloon-festival-in-taunggyi-to-be-extended-by-three-days"
+  ],
+  "featured": true,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

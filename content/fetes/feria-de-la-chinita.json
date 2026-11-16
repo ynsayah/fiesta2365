@@ -1,0 +1,96 @@
+{
+  "slug": "feria-de-la-chinita",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 10.6448,
+    "lng": -71.6155
+  },
+  "place": "Basilique de Chiquinquirá, Maracaibo, Zulia",
+  "country": {
+    "fr": "Venezuela",
+    "en": "Venezuela"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-18",
+      "end": "2026-11-18"
+    }
+  ],
+  "rule": "Feria de fin octobre (bajada de la Virgen) à novembre ; jour de la Virgen le 18 novembre",
+  "name": {
+    "fr": "Feria de la Chinita",
+    "en": "Feria de la Chinita",
+    "es": "Feria de la Chinita",
+    "pt": "Feira da Chinita",
+    "de": "Feria de la Chinita",
+    "ru": "Ферия-де-ла-Чинита",
+    "zh": "小中国圣母节",
+    "hi": "फ़ेरिया दे ला चिनिता",
+    "ar": "معرض لا تشينيتا",
+    "bn": "ফেরিয়া দে লা চিনিতা"
+  },
+  "description": {
+    "fr": "Le Zulia fête sa patronne, la Vierge de Chiquinquirá apparue en 1709 sur une planche de bois flottée : messes, files de fidèles à la basilique, offrandes, et surtout la gaita zuliana, musique de Noël locale jouée au furro et au cuatro dans toute la ville.",
+    "en": "Zulia honours its patroness, the Virgin of Chiquinquirá who appeared in 1709 on a piece of driftwood: masses, queues of devotees at the basilica, offerings and above all the gaita zuliana, the local Christmas music played on furro and cuatro across the city.",
+    "es": "El Zulia honra a su patrona, la Virgen de Chiquinquirá aparecida en 1709 en una tablita flotante: misas, filas de fieles en la basílica, ofrendas y, sobre todo, la gaita zuliana que suena en toda la ciudad.",
+    "pt": "O Zulia honra a sua padroeira, a Virgem de Chiquinquirá aparecida em 1709 numa tábua flutuante: missas, filas de fiéis na basílica, oferendas e sobretudo a gaita zuliana que ecoa por toda a cidade.",
+    "de": "Zulia ehrt seine Schutzpatronin, die Jungfrau von Chiquinquirá, die 1709 auf einem Treibholzbrett erschien: Messen, Schlangen an der Basilika, Gaben und vor allem die Gaita Zuliana, die in der ganzen Stadt erklingt.",
+    "ru": "Сулия чтит свою покровительницу — Деву Чикинкиры, явившуюся в 1709 году на плавучей доске: мессы, очереди к базилике, подношения и прежде всего гайта сульяна, звучащая по всему городу.",
+    "zh": "苏利亚州纪念1709年显现于漂流木板上的奇金基拉圣母：弥撒、圣殿前排长队的信众、献礼，以及全城回荡的苏利亚风笛乐。",
+    "hi": "ज़ूलिया अपनी संरक्षिका, 1709 में बहती लकड़ी की तख़्ती पर प्रकट चिकिनकिरा की कुँवारी मरियम का उत्सव मनाता है: प्रार्थनाएँ, बेसिलिका पर कतारें, भेंटें और पूरे शहर में गूँजता गाइता संगीत।",
+    "ar": "تكرم ولاية زوليا شفيعتها عذراء تشيكينكيرا التي ظهرت عام 1709 على لوح خشبي طافٍ: قداديس وطوابير مؤمنين أمام البازيليكا وقرابين، وفوق كل ذلك موسيقى الغايتا الزوليانية في أرجاء المدينة.",
+    "bn": "জুলিয়া তার রক্ষাকর্ত্রী, ১৭০৯ সালে ভাসমান কাঠের তক্তায় আবির্ভূত চিকিনকিরার কুমারী মাতার উৎসব পালন করে: প্রার্থনা, ব্যাসিলিকায় লাইন, নৈবেদ্য আর গোটা শহরে গাইতা সংগীত।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Basílica_de_la_Chinita.jpg",
+      "caption": {
+        "fr": "La basilique de la Chinita"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Fachada_Basílica_de_Nuestra_Señora_de_Chiquinquirá_(Maracaibo).jpg",
+      "caption": {
+        "fr": "Façade de la basilique"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "9nzP63i9b2s"
+    },
+    {
+      "id": "imyvXcWnOcs"
+    },
+    {
+      "id": "1avzNPJCG3s"
+    },
+    {
+      "id": "JB6Uce-QTG8"
+    }
+  ],
+  "sources": [
+    "https://eldiario.com/2024/11/18/virgen-de-la-chinita-curiosidades-sobre-esta-advocacion-mariana/"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "jagaddhatri-puja-chandannagar",
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 22.8671,
+    "lng": 88.3674
+  },
+  "place": "Chandannagar, Bengale-Occidental",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-17",
+      "end": "2026-11-19"
+    }
+  ],
+  "rule": "Autour de Kartika Shukla Navami (18 nov. 2026) ; programme des comités de quartier à confirmer",
+  "name": {
+    "fr": "Jagaddhatri Puja de Chandannagar",
+    "en": "Jagaddhatri Puja in Chandannagar"
+  },
+  "description": {
+    "fr": "L'ancien comptoir français sur l'Hooghly vénère la déesse Jagaddhatri montée sur un lion, dans des pandals géants. La ville est réputée pour ses artisans électriciens dont les tableaux lumineux animés illuminent les rues, jusqu'aux grandes processions d'immersion.",
+    "en": "The former French trading post on the Hooghly worships the lion-riding goddess Jagaddhatri in giant pandals. The town is famed for its light artisans whose animated light tableaux fill the streets, up to the great immersion processions."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Jagadhatri_Puja_of_Chandannagar.jpg",
+      "caption": {
+        "fr": "Jagaddhatri Puja à Chandannagar"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "425p6oLQ6rc"
+    },
+    {
+      "id": "N6xTZ7i5ODo"
+    },
+    {
+      "id": "6PZhF59PYMs"
+    },
+    {
+      "id": "Revq75hcITU"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/jagaddhatri-puja-2026-date-chandannagar/"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

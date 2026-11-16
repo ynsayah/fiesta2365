@@ -1,0 +1,64 @@
+{
+  "slug": "trashigang-tshechu",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 27.3333,
+    "lng": 91.5536
+  },
+  "place": "Dzong de Trashigang, est du Bhoutan",
+  "country": {
+    "fr": "Bhoutan",
+    "en": "Bhutan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-18",
+      "end": "2026-11-20"
+    }
+  ],
+  "rule": "Calendrier lunaire bhoutanais (dates provisoires, à confirmer)",
+  "name": {
+    "fr": "Tshechu de Trashigang",
+    "en": "Trashigang Tshechu"
+  },
+  "description": {
+    "fr": "Le plus grand rassemblement de l'Est bhoutanais : sur la place du dzong perché au-dessus de la Drangme Chhu, moines et laïcs dansent masqués, et les semi-nomades Brokpa de Merak et Sakteng descendent parfois avec leurs coiffes en poils de yak.",
+    "en": "Eastern Bhutan's largest gathering: in the courtyard of the dzong perched above the Drangme Chhu, monks and laymen dance in masks, and Brokpa semi-nomads from Merak and Sakteng sometimes come down in their yak-hair hats."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Jakar_tshechu,_Guru_Tshengye,_Guru_Rinpoche_with_two_helpers_and_six_manifestations_(15222639594).jpg",
+      "caption": {
+        "fr": "Danse masquée lors d'un tshechu (Jakar)"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "2Ubh0daFjTc"
+    },
+    {
+      "id": "2Ye-FWAEyaI"
+    },
+    {
+      "id": "IbKM9GrwUbQ"
+    },
+    {
+      "id": "cJpG25QBltc"
+    }
+  ],
+  "sources": [
+    "https://littlebhutan.com/travel-guide/festival-calendar/",
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026.pdf"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

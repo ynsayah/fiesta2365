@@ -1,0 +1,97 @@
+{
+  "slug": "garifuna-settlement-day",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 16.9697,
+    "lng": -88.2316
+  },
+  "place": "Dangriga et Hopkins, district de Stann Creek",
+  "country": {
+    "fr": "Belize",
+    "en": "Belize"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-19",
+      "end": "2026-11-19"
+    }
+  ],
+  "rule": "Chaque 19 novembre",
+  "name": {
+    "fr": "Jour de l'arrivée des Garifunas (Yurumein)",
+    "en": "Garifuna Settlement Day (Yurumein)",
+    "es": "Día del Asentamiento Garífuna",
+    "pt": "Dia da Chegada Garífuna",
+    "de": "Tag der Garifuna-Ankunft",
+    "ru": "День поселения гарифуна",
+    "zh": "加里富纳定居日",
+    "hi": "गारिफ़ुना बसावट दिवस",
+    "ar": "يوم استيطان الغاريفونا",
+    "bn": "গারিফুনা বসতি দিবস"
+  },
+  "description": {
+    "fr": "À l'aube, des pirogues chargées de manioc, de plants et de tambours accostent sur la plage de Dangriga pour rejouer l'arrivée des Garifunas déportés de Saint-Vincent. Suivent messe en langue garifuna, tambours, punta et danses jusqu'à la nuit.",
+    "en": "At dawn, dugouts loaded with cassava, seedlings and drums land on Dangriga beach to re-enact the arrival of the Garifuna exiled from St Vincent. Then comes Mass in the Garifuna language, drumming, punta and dancing into the night.",
+    "es": "Al alba, cayucos cargados de yuca, plantas y tambores desembarcan en la playa de Dangriga para recrear la llegada de los garífunas deportados de San Vicente. Siguen misa en garífuna, tambores y punta hasta la noche.",
+    "pt": "Ao amanhecer, canoas carregadas de mandioca, mudas e tambores desembarcam na praia de Dangriga para recriar a chegada dos garífunas deportados de São Vicente. Seguem-se missa em garífuna, tambores e punta até à noite.",
+    "de": "Im Morgengrauen landen Einbäume mit Maniok, Setzlingen und Trommeln am Strand von Dangriga und spielen die Ankunft der aus St. Vincent vertriebenen Garifuna nach. Danach Messe auf Garifuna, Trommeln und Punta bis in die Nacht.",
+    "ru": "На рассвете долблёные лодки с маниокой, саженцами и барабанами причаливают к пляжу Дангриги, воспроизводя прибытие гарифуна, изгнанных с Сент-Винсента. Затем — месса на языке гарифуна, барабаны и пунта до ночи.",
+    "zh": "黎明时分，载满木薯、秧苗和鼓的独木舟靠上丹格里加海滩，重现被逐出圣文森特的加里富纳人登岸。随后是加里富纳语弥撒、鼓乐和蓬塔舞，直到深夜。",
+    "hi": "भोर में कसावा, पौधों और ढोलों से लदी डोंगियाँ डांग्रिगा तट पर उतरती हैं और सेंट विंसेंट से निर्वासित गारिफ़ुना लोगों के आगमन को दोहराती हैं। फिर गारिफ़ुना भाषा में प्रार्थना, ढोल और पुंटा नृत्य रात तक।",
+    "ar": "عند الفجر ترسو قوارب محملة بالكسافا والشتلات والطبول على شاطئ دانغريغا لإعادة تمثيل وصول الغاريفونا المنفيين من سانت فنسنت. ثم قداس بلغة الغاريفونا وطبول ورقص البونتا حتى الليل.",
+    "bn": "ভোরে কাসাভা, চারা ও ঢোল বোঝাই ডিঙি ডাংরিগা সৈকতে ভিড়ে, সেন্ট ভিনসেন্ট থেকে নির্বাসিত গারিফুনাদের আগমনের পুনরাভিনয় করে। তারপর গারিফুনা ভাষায় প্রার্থনা, ঢোল আর পুন্তা নাচ রাত পর্যন্ত।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Garifuna_dancers_in_Dangriga,_Belize.jpg",
+      "caption": {
+        "fr": "Danseurs garifunas à Dangriga"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Dangriga,_Belize_-_2009_-_towards_the_Sea.jpg",
+      "caption": {
+        "fr": "Dangriga face à la mer"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "l8KV99Ryj8E"
+    },
+    {
+      "id": "xT_WOwIVy1w"
+    },
+    {
+      "id": "qgGjA6uKTz8"
+    },
+    {
+      "id": "pBwkaJuncJE"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Garifuna_Settlement_Day",
+    "https://www.officeholidays.com/holidays/belize/garifuna-settlement-day"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}

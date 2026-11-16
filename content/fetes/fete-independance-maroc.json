@@ -1,0 +1,69 @@
+{
+  "slug": "fete-independance-maroc",
+  "continent": "afrique",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 34.0209,
+    "lng": -6.8416
+  },
+  "place": "Rabat et tout le Maroc",
+  "country": {
+    "fr": "Maroc",
+    "en": "Morocco"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-18",
+      "end": "2026-11-18"
+    }
+  ],
+  "rule": "Chaque 18 novembre",
+  "name": {
+    "fr": "Fête de l'Indépendance (Aïd al-Istiqlal)",
+    "en": "Independence Day (Eid al-Istiqlal)"
+  },
+  "description": {
+    "fr": "Le Maroc commémore le retour d'exil du sultan Mohammed V et le discours de 1955 annonçant la fin du protectorat. Drapeaux rouges à étoile verte sur les façades, cérémonies au mausolée Mohammed V, spectacles scolaires et chants patriotiques.",
+    "en": "Morocco commemorates Sultan Mohammed V's return from exile and the 1955 speech announcing the end of the protectorate. Red flags with green stars on every façade, ceremonies at the Mohammed V mausoleum, school shows and patriotic songs."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Morocco_-_Mausoleum_of_Mohammed_V.jpg",
+      "caption": {
+        "fr": "Le mausolée Mohammed V à Rabat"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "A_pair_of_the_Royal_Moroccan_Guards_at_the_Mausoleum_of_Mohammed_V_in_Rabat.jpg",
+      "caption": {
+        "fr": "Gardes royaux au mausolée"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "S1VKf2Nljds"
+    },
+    {
+      "id": "u0Ym4urEpk4"
+    },
+    {
+      "id": "hZDVZwcuAMU"
+    }
+  ],
+  "sources": [
+    "https://www.fnh.ma/article/actualite-politique/fete-independance-maroc",
+    "https://publicholidays.africa/?p=18705"
+  ],
+  "featured": false,
+  "added": "2026-11-16",
+  "updated": "2026-11-16",
+  "by": "agent"
+}
