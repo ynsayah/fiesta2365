@@ -54,7 +54,32 @@
     "ar",
     "bn"
   ],
-  "photos": [],
+  "photos": [
+    {
+      "file": "Surin_Elephant_Show_2009_DSC06213c.jpg",
+      "caption": {
+        "fr": "Surin Elephant Show 2009 DSC06213c"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Surin_round_up.jpg",
+      "caption": {
+        "fr": "Surin round up"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Surin_elephants_41.jpg",
+      "caption": {
+        "fr": "Surin elephants 41"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
   "videos": [
     {
       "id": "PRIh-JPhPas"
@@ -70,10 +95,14 @@
     }
   ],
   "sources": [
-    "https://www.thailandexhibition.com/thai-event-details/amazing-surin-elephant-festival-2026/30180"
+    "https://www.thailandexhibition.com/thai-event-details/amazing-surin-elephant-festival-2026/30180",
+    "https://www.lostinsurin.com/urin-elephant-festival-2026-guide/",
+    "https://www.talknewsonline.com/News/54429/",
+    "https://www.suringuide.com/en/blog/17336/surin-elephant-festival-2026",
+    "https://www.thaiholidayguide.com/events/surin-elephant-round-up/"
   ],
-  "featured": true,
+  "featured": false,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-11-20",
   "by": "agent"
 }

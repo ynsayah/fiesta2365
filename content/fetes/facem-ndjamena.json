@@ -1,0 +1,58 @@
+{
+  "slug": "facem-ndjamena",
+  "name": {
+    "fr": "Festival des arts et de la culture de l'espace Mouroum (FACEM)",
+    "en": "Mouroum Arts and Culture Festival (FACEM)"
+  },
+  "description": {
+    "fr": "Les communautés de l'espace Mouroum, dans le sud du Tchad, présentent à N'Djamena leurs danses, tenues, cuisines et savoir-faire artisanaux. Un rendez-vous pensé pour transmettre ce patrimoine aux jeunes de la capitale.",
+    "en": "The Mouroum people of southern Chad show their dances, dress, cooking and crafts in the capital — a rare window on a little-documented culture."
+  },
+  "country": {
+    "fr": "Tchad",
+    "en": "Chad"
+  },
+  "place": "Espace Talino Manu, N'Djamena",
+  "geo": {
+    "lat": 12.134,
+    "lng": 15.055
+  },
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-18",
+      "end": "2026-11-22"
+    }
+  ],
+  "rule": "Édition 2026, 18–22 nov.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Danse_folklorique_Batha_(Tchad).jpg",
+      "caption": {
+        "fr": "Danse traditionnelle tchadienne"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Danse_traditionnelle_soudano_sahélienne_de_la_frontière_Cameroun-Tchad.jpg",
+      "caption": {
+        "fr": "Danse soudano-sahélienne, frontière Cameroun-Tchad"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://tchadinfos.com/2026/11/06/culture-le-patrimoine-mouroum-a-lhonneur-du-18-au-22-novembre-a-ndjamena/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

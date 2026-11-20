@@ -1,0 +1,60 @@
+{
+  "slug": "odwira-breman",
+  "name": {
+    "fr": "Odwira de Breman",
+    "en": "Odwira of Breman"
+  },
+  "description": {
+    "fr": "Fête de purification annuelle des Akan de Breman : les tombes royales sont nettoyées, puis le chef suprême siège en grand apparat sous les parasols pour recevoir l'hommage des chefs et des reines mères. La fête se clôt par un culte interconfessionnel.",
+    "en": "Annual purification festival of the Akan of Breman: royal tombs are cleaned, then the paramount chief sits in state under great umbrellas to receive his people."
+  },
+  "country": {
+    "fr": "Ghana",
+    "en": "Ghana"
+  },
+  "place": "Breman Asikuma (Centre)",
+  "geo": {
+    "lat": 5.583,
+    "lng": -1.0
+  },
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-04",
+      "end": "2026-11-22"
+    }
+  ],
+  "rule": "Festival du 4 au 22 nov. ; grand durbar des chefs vraisemblablement le 21, à confirmer",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Queen_Mothers_with_their_regalia_at_a_durbar.jpg",
+      "caption": {
+        "fr": "Reines mères en regalia lors d'un durbar"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "mNLGKslhQ1I"
+    },
+    {
+      "id": "3OS6gUwiJM4"
+    },
+    {
+      "id": "_YGNvNXKcxA"
+    }
+  ],
+  "sources": [
+    "https://gna.org.gh/2026/11/breman-marks-odwira-festival/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

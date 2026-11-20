@@ -1,0 +1,45 @@
+{
+  "slug": "ebisu-taisai-hiroshima",
+  "name": {
+    "fr": "Ebisu Taisai (Ebessan) de Hiroshima",
+    "en": "Ebisu Taisai of Hiroshima"
+  },
+  "description": {
+    "fr": "Commerçants et artisans viennent acheter des komazarae, râteaux de bambou couverts de porte-bonheur bénis au sanctuaire pour « ratisser » la prospérité. On jette des pièces dans un grand tonneau, les rues se couvrent d'échoppes et un soir la rue Chuo-dori est fermée pour le kagura et les tambours taiko.",
+    "en": "Merchants and craftsmen buy komazarae, bamboo rakes covered with lucky charms blessed at the shrine, to \"rake in\" prosperity for the coming year."
+  },
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "place": "Sanctuaire Ebisu, Ebisu-dori, Hiroshima",
+  "geo": {
+    "lat": 34.393,
+    "lng": 132.462
+  },
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-18",
+      "end": "2026-11-20"
+    }
+  ],
+  "rule": "Chaque année du 18 au 20 novembre",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "d6yNHd7CCWk"
+    }
+  ],
+  "sources": [
+    "https://gethiroshima.com/features/ebisu-taisai-festival/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

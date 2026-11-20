@@ -1,0 +1,54 @@
+{
+  "slug": "bekudo-bono",
+  "name": {
+    "fr": "Festival Bekudo Bono",
+    "en": "Bekudo Bono Festival"
+  },
+  "description": {
+    "fr": "Surf sur le mascaret « Sept Fantômes », une vague de fleuve qui court des kilomètres, précédé de la cérémonie malaise du semah.",
+    "en": "Surfers and local boatmen ride the Bono, a tidal bore that rolls for kilometres up the Kampar river; the locals once believed it was seven ghost horses."
+  },
+  "country": {
+    "fr": "Indonésie",
+    "en": "Indonesia"
+  },
+  "place": "Teluk Meranti, rivière Kampar, Pelalawan (Riau)",
+  "geo": {
+    "lat": 0.303,
+    "lng": 102.75
+  },
+  "continent": "asie",
+  "category": "nature",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-11",
+      "end": "2026-11-14"
+    }
+  ],
+  "rule": "Selon les grandes marées ; dates 2026 annoncées 11–14 nov.",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "B4IjUTY3Spg"
+    },
+    {
+      "id": "cmEaTbMztD4"
+    },
+    {
+      "id": "z8bBr2FtDzo"
+    },
+    {
+      "id": "3TYiX266MPU"
+    }
+  ],
+  "sources": [
+    "https://www.indonesia.travel/id-id/events/event-detail/festival-bekudo-bono-2026/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "loy-krathong-sai-tak",
+  "name": {
+    "fr": "Loy Krathong Sai, les mille lumières de Tak",
+    "en": "Loy Krathong Sai, the thousand lights of Tak"
+  },
+  "description": {
+    "fr": "Plutôt que des krathong de feuilles de bananier, Tak lâche sur la Ping des chapelets de coques de noix de coco garnies de mèches allumées. Le courant les étire en longues guirlandes de feu qui dérivent dans la nuit, une version du Loy Krathong propre à cette ville du nord-ouest.",
+    "en": "Teams float lines of thousands of small coconut-shell lamps down the Ping river, forming long trails of light."
+  },
+  "country": {
+    "fr": "Thaïlande",
+    "en": "Thailand"
+  },
+  "place": "Rive de la Ping, Mueang Tak",
+  "geo": {
+    "lat": 16.868,
+    "lng": 99.125
+  },
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-21",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Autour de la pleine lune du 12e mois thaï (24 nov.)",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Tak_of_Ping_river.JPG",
+      "caption": {
+        "fr": "La Ping à Tak"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "SSVF9T-Hw9k"
+    },
+    {
+      "id": "b8zEfee_yfU"
+    }
+  ],
+  "sources": [
+    "https://www.thailand-business-news.com/entertainment/339099-loi-krathong-2026-thailands-rivers-and-heritage-sites-come-alive"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

@@ -45,6 +45,14 @@
       },
       "role": "lieu",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "San_Martín_Sacatepéquez_12.JPG",
+      "caption": {
+        "fr": "Le village"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -62,10 +70,11 @@
     }
   ],
   "sources": [
-    "https://livinginguatemala.com/ferias/november/"
+    "https://livinginguatemala.com/ferias/november/",
+    "https://livinginguatemala.com/es/ferias/noviembre/"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-20",
   "by": "import Fêtes du monde"
 }

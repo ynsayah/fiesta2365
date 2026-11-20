@@ -1,0 +1,54 @@
+{
+  "slug": "loy-krathong-sukhothai",
+  "name": {
+    "fr": "Loy Krathong et fête des bougies de Sukhothai",
+    "en": "Loy Krathong and Candle Festival of Sukhothai"
+  },
+  "description": {
+    "fr": "Dans l'ancienne capitale du royaume, les ruines des temples s'illuminent de milliers de bougies et de lampions. Spectacles son et lumière, feux d'artifice et petits radeaux de feuilles de bananier déposés sur les bassins.",
+    "en": "In the first Thai capital, thousands of candles and lanterns light up the temple ruins, with sound-and-light shows and krathongs floated on the ponds."
+  },
+  "country": {
+    "fr": "Thaïlande",
+    "en": "Thailand"
+  },
+  "place": "Parc historique de Sukhothai",
+  "geo": {
+    "lat": 17.017,
+    "lng": 99.704
+  },
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "celebre",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-15",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Nuit de Loy Krathong à la pleine lune du 12e mois (24 nov.)",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "7TCPKLq6pd4"
+    },
+    {
+      "id": "66zCtxUqwoc"
+    },
+    {
+      "id": "lh0_R5sX8xM"
+    },
+    {
+      "id": "l6jJnBCQCBk"
+    }
+  ],
+  "sources": [
+    "https://www.tagthai.com/explore/events/p/sukhothai-loy-krathong-festival"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

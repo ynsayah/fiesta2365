@@ -29,13 +29,41 @@
     "en": "Pilgrimage to the Virgin of Sorrows in a small town of the Altos de Jalisco, with processions, dances, music and fireworks."
   },
   "translations_machine": [],
-  "photos": [],
+  "photos": [
+    {
+      "file": "Parroquia_de_Nuestra_Señora_de_los_Dolores,_Teocaltiche,_Jalisco_03.JPG",
+      "caption": {
+        "fr": "Parroquia de Nuestra Señora de los Dolores, Teocaltiche, Jalisco 03"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Plaza_principal_de_Teocaltiche,_Jalisco_2.JPG",
+      "caption": {
+        "fr": "Plaza principal de Teocaltiche, Jalisco 2"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Teocaltiche.jpg",
+      "caption": {
+        "fr": "Teocaltiche"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
   "videos": [
     {
       "id": "Dh7sc1NZP_I"
     },
     {
       "id": "Yz2eWhOTbDU"
+    },
+    {
+      "id": "hKm-yTveXns"
     }
   ],
   "sources": [
@@ -43,6 +71,6 @@
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-20",
   "by": "import Fêtes du monde"
 }

@@ -1,0 +1,71 @@
+{
+  "slug": "pelerinage-el-quinche",
+  "name": {
+    "fr": "Pèlerinage d'El Quinche",
+    "en": "El Quinche pilgrimage"
+  },
+  "description": {
+    "fr": "Des centaines de milliers de fidèles marchent toute la nuit depuis Quito jusqu'au sanctuaire de la Vierge de la Présentation, patronne de l'Équateur.",
+    "en": "Tens of thousands of pilgrims walk through the night from Quito to the shrine of the Virgin of El Quinche."
+  },
+  "country": {
+    "fr": "Équateur",
+    "en": "Ecuador"
+  },
+  "place": "Sanctuaire d'El Quinche, près de Quito",
+  "geo": {
+    "lat": -0.112,
+    "lng": -78.297
+  },
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-20",
+      "end": "2026-11-21"
+    }
+  ],
+  "rule": "Fête de la Vierge le 21 nov. ; grandes marches nocturnes depuis Quito, dates à confirmer",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Santuario_del_Quinche.JPG",
+      "caption": {
+        "fr": "Santuario del Quinche"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Santuario_de_El_Quinche_(2015)_-_Altar_Mayor_06.jpg",
+      "caption": {
+        "fr": "Santuario de El Quinche (2015) - Altar Mayor 06"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "XxgnmDCDMtA"
+    },
+    {
+      "id": "6_WywxJ2mXk"
+    },
+    {
+      "id": "LHOFuTcRLoM"
+    },
+    {
+      "id": "g2eNGgd5gZc"
+    }
+  ],
+  "sources": [
+    "https://www.eldiario.ec/quito/la-peregrinacion-a-el-quinche-sera-el-21-y-22-de-noviembre-19112025/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

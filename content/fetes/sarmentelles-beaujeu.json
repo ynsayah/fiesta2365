@@ -1,0 +1,72 @@
+{
+  "slug": "sarmentelles-beaujeu",
+  "name": {
+    "fr": "Les Sarmentelles de Beaujeu",
+    "en": "Les Sarmentelles of Beaujeu"
+  },
+  "description": {
+    "fr": "Dans la capitale historique du Beaujolais, un défilé aux flambeaux de sarments de vigne mène à la mise en perce du beaujolais nouveau à minuit. Cinq jours de bals, de dégustations et de repas de vignerons.",
+    "en": "In the historic capital of Beaujolais, the new wine is released at midnight around a bonfire of vine cuttings (sarments), with a torchlight parade."
+  },
+  "country": {
+    "fr": "France",
+    "en": "France"
+  },
+  "place": "Beaujeu (Rhône)",
+  "geo": {
+    "lat": 46.155,
+    "lng": 4.586
+  },
+  "continent": "europe",
+  "category": "recolte",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-18",
+      "end": "2026-11-22"
+    }
+  ],
+  "rule": "Autour du 3e jeudi de novembre ; percée du Beaujolais nouveau dans la nuit du 18 au 19",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Beaujolais_Wine_country.jpg",
+      "caption": {
+        "fr": "Vignes du Beaujolais"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Beaujolais_nouveau.JPG",
+      "caption": {
+        "fr": "Beaujolais nouveau"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Uo7el0k59o0"
+    },
+    {
+      "id": "qmQEep-n_E4"
+    },
+    {
+      "id": "k9wtNWb1Syk"
+    },
+    {
+      "id": "hnQqF264qOo"
+    }
+  ],
+  "sources": [
+    "https://onivapp.com/blog/les-sarmentelles-beaujeu-2026",
+    "https://www.beaujolais-tourisme.com/en/a-ne-pas-manquer/les-sarmentelles-de-beaujeu-192260.html"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

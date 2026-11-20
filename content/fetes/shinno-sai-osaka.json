@@ -1,0 +1,71 @@
+{
+  "slug": "shinno-sai-osaka",
+  "name": {
+    "fr": "Shinnō-sai",
+    "en": "Shinno Festival"
+  },
+  "description": {
+    "fr": "La dernière fête de l'année à Osaka, dans le quartier historique des pharmaciens. On y reçoit un petit tigre en papier mâché contre la maladie, une tradition née de l'épidémie de choléra du début du XIXe siècle.",
+    "en": "The last festival of the year in Osaka's historic pharmacy district: visitors receive a papier-mâché tiger charm against disease, a custom born of the 1822 cholera epidemic."
+  },
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "place": "Sanctuaire Sukunahikona, Dōshōmachi (Osaka)",
+  "geo": {
+    "lat": 34.688,
+    "lng": 135.505
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-22",
+      "end": "2026-11-23"
+    }
+  ],
+  "rule": "Chaque année les 22 et 23 novembre.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Sukunahikona-Shrine-Osaka.jpg",
+      "caption": {
+        "fr": "Sanctuaire Sukunahikona"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Sukunahikona-Shrine-Prayer-tablet.jpg",
+      "caption": {
+        "fr": "Tablette votive du sanctuaire"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "pTzdD7cpMfo"
+    },
+    {
+      "id": "ay9hZT1tJ0U"
+    },
+    {
+      "id": "WHOCaQNY8aM"
+    },
+    {
+      "id": "bVONWMe5xgs"
+    }
+  ],
+  "sources": [
+    "https://zhtw.jal.japantravel.com/osaka/shinno-sai-festival-2026/439"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

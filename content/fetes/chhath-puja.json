@@ -45,6 +45,14 @@
       },
       "role": "fete",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Chhath_Puja_Koshi_Bihar_India.jpg",
+      "caption": {
+        "fr": "Chhath Puja Koshi Bihar India"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -62,10 +70,11 @@
     }
   ],
   "sources": [
-    "https://www.smartpuja.com/blog/chhath-puja-2026-date-arghya-timings-vidhi/"
+    "https://www.smartpuja.com/blog/chhath-puja-2026-date-arghya-timings-vidhi/",
+    "https://www.hindu-blog.com/2008/10/chhat-puja-important-pooja-and-vrat.html"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-20",
   "by": "import Fêtes du monde"
 }

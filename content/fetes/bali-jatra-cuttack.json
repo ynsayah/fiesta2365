@@ -1,0 +1,81 @@
+{
+  "slug": "bali-jatra-cuttack",
+  "name": {
+    "fr": "Bali Jatra et Boita Bandana",
+    "en": "Bali Jatra and Boita Bandana"
+  },
+  "description": {
+    "fr": "Elle rappelle les marins du Kalinga qui partaient vers Bali, Java et Sumatra. À l'aube de Kartik Purnima, les familles font flotter de petits bateaux éclairés (boita bandana), puis une immense foire occupe les berges de la Mahanadi pendant huit jours.",
+    "en": "It recalls the Kalinga sailors who sailed to Bali, Java and Sumatra: at dawn families float small lit boats, then a huge fair fills the Mahanadi banks for eight days."
+  },
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "place": "Gadagadia Ghat, Cuttack (Odisha)",
+  "geo": {
+    "lat": 20.48,
+    "lng": 85.87
+  },
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-12-01"
+    }
+  ],
+  "rule": "Du 24 nov. au 1er déc. 2026 selon le préfet de Cuttack.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Bali_Jatra_of_Cuttack,_Odisha.jpg",
+      "caption": {
+        "fr": "Bali Jatra à Cuttack"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Cuttack_Bali_Yatra_Gate.jpg",
+      "caption": {
+        "fr": "Porte de la Bali Yatra"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Traditional_small_boat_used_during_for_the_celebration_on_the_auspicious_occasion_of_Kartik_Purnima.jpg",
+      "caption": {
+        "fr": "Petit bateau rituel de Kartik Purnima"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "41kQTns4UM8"
+    },
+    {
+      "id": "bfa_SCWHn6w"
+    },
+    {
+      "id": "mk0SdUKLrgc"
+    },
+    {
+      "id": "ZB2tk18Ahkg"
+    }
+  ],
+  "sources": [
+    "https://odishabytes.com/kataka-bali-jatra-2026-dates-announced-check-plans-for-venue/",
+    "https://hindutone.com/festivals/bali-jatra-2026-cuttack-boita-bandana/",
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/odisha/bali-jatra"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

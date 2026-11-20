@@ -1,0 +1,62 @@
+{
+  "slug": "palden-lhamo-lhassa",
+  "name": {
+    "fr": "Fête de Palden Lhamo (Pelha Rizhi)",
+    "en": "Palden Lhamo Festival"
+  },
+  "description": {
+    "fr": "Avant l'aube, la statue de la déesse protectrice Palden Lhamo sort du Jokhang et fait le tour du Barkhor en procession. Les femmes la saluent par des offrandes et de l'argent : c'est aussi la « fête des fées », une sorte de journée des femmes tibétaine.",
+    "en": "The statue of the protector goddess Palden Lhamo is carried around the Barkhor at dawn, followed by women praying to her."
+  },
+  "country": {
+    "fr": "Chine",
+    "en": "China"
+  },
+  "place": "Jokhang et Barkhor, Lhassa (Tibet)",
+  "geo": {
+    "lat": 29.653,
+    "lng": 91.132
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "15e jour du 10e mois tibétain",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Palden_Lhamo.jpg",
+      "caption": {
+        "fr": "Palden Lhamo"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Barkhor_in_Lhasa_(Tibet)_2007_Dieter_Schuh.JPG",
+      "caption": {
+        "fr": "Le Barkhor à Lhassa"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "JdPfEAbWUxI"
+    }
+  ],
+  "sources": [
+    "https://www.traveltibetchina.com/tibet-travel-guide/tibetan-festival-calendar.html"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

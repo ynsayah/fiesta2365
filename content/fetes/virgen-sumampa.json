@@ -1,0 +1,48 @@
+{
+  "slug": "virgen-sumampa",
+  "name": {
+    "fr": "Fête de la Vierge de Sumampa",
+    "en": "Virgin of Sumampa festival"
+  },
+  "description": {
+    "fr": "Dans le plus vieux sanctuaire marial d'Argentine, perdu dans le chaco santiagueño, les pèlerins marchent de nuit à la lueur des torches. Après les messes, sérénades de chacarera jusqu'à deux heures du matin et asado à la braise.",
+    "en": "At Argentina's oldest Marian shrine, deep in the Santiago del Estero chaco, pilgrims walk through the night by torchlight before masses and the feast."
+  },
+  "country": {
+    "fr": "Argentine",
+    "en": "Argentina"
+  },
+  "place": "Sumampa Viejo (Santiago del Estero)",
+  "geo": {
+    "lat": -29.38,
+    "lng": -63.47
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-11",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Neuvaine et fête du 11 au 24 nov.",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "LPZ5CNzDAlw"
+    },
+    {
+      "id": "3At9vuXKE3U"
+    }
+  ],
+  "sources": [
+    "https://diariopanorama.com/noticia/572562/sumampa-se-prepara-para-celebrar-virgen-cronograma-completo-fiestas-patronales-2026"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

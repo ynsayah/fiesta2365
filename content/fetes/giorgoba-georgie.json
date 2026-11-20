@@ -1,0 +1,63 @@
+{
+  "slug": "giorgoba-georgie",
+  "name": {
+    "fr": "Giorgoba, la Saint-Georges d'hiver",
+    "en": "Giorgoba, winter St George's Day"
+  },
+  "description": {
+    "fr": "La Saint-Georges d'hiver, jour férié dans un pays qui porte le nom de son patron. Messes dans les nombreuses églises Saint-Georges, pèlerinages et grands repas (supra) en famille.",
+    "en": "A public holiday in a country named after its patron saint: masses in St George's churches, pilgrimages and family feasts (supra)."
+  },
+  "country": {
+    "fr": "Géorgie",
+    "en": "Georgia"
+  },
+  "place": "Églises Saint-Georges, Tbilissi et villages",
+  "geo": {
+    "lat": 41.716,
+    "lng": 44.783
+  },
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-23",
+      "end": "2026-11-23"
+    }
+  ],
+  "rule": "Chaque 23 novembre.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "St_George_spearing_Diocletian_(11th_c.,_Georgia).JPG",
+      "caption": {
+        "fr": "Saint Georges, relief géorgien du XIe s."
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "KtVMDuAI8Wo"
+    },
+    {
+      "id": "SFaud_4LEXs"
+    },
+    {
+      "id": "GZ2zi_v-SO8"
+    },
+    {
+      "id": "2qz7m5SqERk"
+    }
+  ],
+  "sources": [
+    "https://www.interpressnews.ge/en/article/99291-georgian-orthodox-church-celebrated-saint-georges-day-on-november-23"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

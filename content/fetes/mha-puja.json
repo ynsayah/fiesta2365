@@ -37,6 +37,22 @@
       },
       "role": "fete",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Sapta_Rangi_Tika_for_Bhai_Tika.jpg",
+      "caption": {
+        "fr": "Sapta Rangi Tika for Bhai Tika"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Bhai_tika_Tihar.jpg",
+      "caption": {
+        "fr": "Bhai tika Tihar"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -54,10 +70,12 @@
     }
   ],
   "sources": [
-    "https://blog.orbitremit.com/tihar-2026-nepals-festival-of-lights-animals-and-family/"
+    "https://blog.orbitremit.com/tihar-2026-nepals-festival-of-lights-animals-and-family/",
+    "https://www.spotlightnepal.com/2026/11/03/best-auspicious-time-bhai-tika-1107-am-kartik-25/",
+    "https://risingnepaldaily.com/news/88347"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-20",
   "by": "import Fêtes du monde"
 }

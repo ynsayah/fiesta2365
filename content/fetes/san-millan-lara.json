@@ -1,0 +1,50 @@
+{
+  "slug": "san-millan-lara",
+  "name": {
+    "fr": "Fiestas de San Millán",
+    "en": "San Millán festivities"
+  },
+  "description": {
+    "fr": "Messe solennelle et procession du saint patron dans un village de 61 habitants, au cœur des hêtraies dorées de la sierra burgalesa.",
+    "en": "A small Castilian village honours its patron saint with mass, procession and a shared meal in the Sierra de la Demanda."
+  },
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "place": "San Millán de Lara, Sierra de la Demanda (Burgos)",
+  "geo": {
+    "lat": 42.13,
+    "lng": -3.367
+  },
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-12",
+      "end": "2026-11-12"
+    }
+  ],
+  "rule": "Chaque 12 novembre",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "San_Millán_de_Lara_-_Iglesia_de_San_Millán_6.JPG",
+      "caption": {
+        "fr": "San Millán de Lara - Iglesia de San Millán 6"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/fiestas-san-millan-san-millan-de-lara"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

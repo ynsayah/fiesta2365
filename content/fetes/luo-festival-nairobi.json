@@ -1,0 +1,51 @@
+{
+  "slug": "luo-festival-nairobi",
+  "name": {
+    "fr": "Luo Festival",
+    "en": "Luo Festival"
+  },
+  "description": {
+    "fr": "Ohangla, benga et cuisine luo (poisson du lac Victoria, kuon) pour la grande journée culturelle luo.",
+    "en": "A cultural day of the Luo people: ohangla and benga music, Lake Victoria fish and kuon, elders' blessings and traditional dress."
+  },
+  "country": {
+    "fr": "Kenya",
+    "en": "Kenya"
+  },
+  "place": "Uhuru Gardens, Nairobi",
+  "geo": {
+    "lat": -1.323,
+    "lng": 36.806
+  },
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-14",
+      "end": "2026-11-14"
+    }
+  ],
+  "rule": "Édition 2026 le 14 nov.",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "OQK_t3H_yzE"
+    },
+    {
+      "id": "Xe0t68HjfzU"
+    },
+    {
+      "id": "pmLOMxhEipo"
+    }
+  ],
+  "sources": [
+    "https://ticketyetu.com/events/luo-festival-tEPw3w"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "santa-cecilia-quiche",
+  "name": {
+    "fr": "Santa Cecilia de Santa Cruz del Quiché",
+    "en": "St Cecilia in Santa Cruz del Quiché"
+  },
+  "description": {
+    "fr": "Fête de cofradía k'iche' : salves de pétards à l'aube, messe, danse des « Mexicanos » au son de la marimba, puis la statue de la sainte est portée jusqu'à la maison du chef de la confrérie au son du tun et de la chirimía.",
+    "en": "A K'iche' cofradía feast: dawn firecrackers, mass, the dance of the \"Mexicanos\" to marimba, then the saint's statue is carried to the cofradía head's house to tun drum and chirimía."
+  },
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "place": "Santa Cruz del Quiché",
+  "geo": {
+    "lat": 15.03,
+    "lng": -91.149
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-22",
+      "end": "2026-11-22"
+    }
+  ],
+  "rule": "Chaque 22 novembre.",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.prensalibre.com/ciudades/quiche/celebran-a-santa-cecilia/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

@@ -29,7 +29,16 @@
     "en": "The delta's Khmer community thanks the Moon for the harvest: flattened sticky rice (om bok) is offered, lanterns float on the water, and on the Maspero river ghe ngo longboats with over fifty rowers race each other."
   },
   "translations_machine": [],
-  "photos": [],
+  "photos": [
+    {
+      "file": "Hồ_Nước_Ngọt_-_TP_Sóc_Trăng.jpg",
+      "caption": {
+        "fr": "Sóc Trăng, ville des courses"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
   "videos": [
     {
       "id": "YVcDmsrQ_EA"
@@ -45,10 +54,11 @@
     }
   ],
   "sources": [
-    "https://vietnamnews.vn/life-style/1785754/can-tho-issues-cultural-programme-for-second-half-of-2026.html"
+    "https://vietnamnews.vn/life-style/1785754/can-tho-issues-cultural-programme-for-second-half-of-2026.html",
+    "https://baovanhoa.vn/soi-noi-nhung-nhip-cheo-truoc-mua-le-hoi-ok-om-bok-dua-ghe-ngo-2026.html"
   ],
-  "featured": false,
+  "featured": true,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-11-20",
   "by": "agent"
 }

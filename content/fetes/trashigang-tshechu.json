@@ -37,6 +37,14 @@
       },
       "role": "contexte",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Tashigang_Dzong_111120.jpg",
+      "caption": {
+        "fr": "Le dzong de Trashigang"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -55,10 +63,11 @@
   ],
   "sources": [
     "https://littlebhutan.com/travel-guide/festival-calendar/",
-    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026.pdf"
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026.pdf",
+    "https://littlebhutan.com/tours/bhutan-trashigang-festival/"
   ],
   "featured": false,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-11-20",
   "by": "agent"
 }

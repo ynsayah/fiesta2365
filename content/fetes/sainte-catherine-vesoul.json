@@ -1,0 +1,63 @@
+{
+  "slug": "sainte-catherine-vesoul",
+  "name": {
+    "fr": "Foire de la Sainte-Catherine",
+    "en": "St Catherine's Fair"
+  },
+  "description": {
+    "fr": "Grande foire agricole et populaire de Franche-Comté : on y achète le petit cochon en pain d'épices, des arbres à planter (« à la Sainte-Catherine, tout bois prend racine ») et on assiste au concours de tressage de crinières.",
+    "en": "The great agricultural fair of Franche-Comté: gingerbread piglets, trees to plant (\"on St Catherine's, all wood takes root\") and a horse-mane braiding contest."
+  },
+  "country": {
+    "fr": "France",
+    "en": "France"
+  },
+  "place": "Vesoul (Haute-Saône)",
+  "geo": {
+    "lat": 47.622,
+    "lng": 6.155
+  },
+  "continent": "europe",
+  "category": "foire",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-25",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Chaque 25 novembre.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Cochon_pain_d'épice_Sainte_Catherine_Vesoul.jpg",
+      "caption": {
+        "fr": "Cochon en pain d'épices de la Sainte-Catherine"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "MwbjHjG_zNk"
+    },
+    {
+      "id": "4TSeckRg9Fk"
+    },
+    {
+      "id": "arPNNLHexD0"
+    },
+    {
+      "id": "0gmAjWzFMfY"
+    }
+  ],
+  "sources": [
+    "https://www.macommune.info/ce-lundi-vesoul-fete-la-sainte-catherine"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

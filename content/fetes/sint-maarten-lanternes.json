@@ -1,0 +1,71 @@
+{
+  "slug": "sint-maarten-lanternes",
+  "name": {
+    "fr": "Sint-Maarten, défilés aux lanternes",
+    "en": "Sint-Maarten lantern walks"
+  },
+  "description": {
+    "fr": "À la nuit tombée, les enfants passent de porte en porte avec des lampions faits main (parfois en betterave évidée) et chantent pour des bonbons ; Utrecht, dont saint Martin est le patron, organise une parade lumineuse.",
+    "en": "Children go door to door with paper lanterns singing Sint-Maarten songs for sweets; Utrecht holds a large lantern parade."
+  },
+  "country": {
+    "fr": "Pays-Bas",
+    "en": "Netherlands"
+  },
+  "place": "Utrecht, Amsterdam et tout le pays",
+  "geo": {
+    "lat": 52.09,
+    "lng": 5.121
+  },
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-11",
+      "end": "2026-11-11"
+    }
+  ],
+  "rule": "Chaque 11 novembre au soir",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Kinderen_in_Amsterdam-Noord_vieren_Sint_Maarten_,_kinderen_met_lampionnen_voor_e,_Bestanddeelnr_931-1418.jpg",
+      "caption": {
+        "fr": "Kinderen in Amsterdam-Noord vieren Sint Maarten , kinderen met lampionnen voor e, Bestanddeelnr 931-1418"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Sint_Maarten_feestdag._Lampionnen_optocht_Speeltuin_Oud-Zuid_van_de_speeltuinver,_Bestanddeelnr_906-0986.jpg",
+      "caption": {
+        "fr": "Sint Maarten feestdag. Lampionnen optocht Speeltuin Oud-Zuid van de speeltuinver, Bestanddeelnr 906-0986"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "wfM_DyXdXLw"
+    },
+    {
+      "id": "TuXIPaf8fXk"
+    },
+    {
+      "id": "F5sHTAVeFAk"
+    },
+    {
+      "id": "JpjxRtzPC4o"
+    }
+  ],
+  "sources": [
+    "https://www.nhnieuws.nl/nieuws/354097/op-deze-plekken-in-noord-holland-vier-je-sint-maarten-extra-feestelijk"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

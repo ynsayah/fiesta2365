@@ -45,6 +45,14 @@
       },
       "role": "lieu",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Acta_de_independencia_de_la_provincia_de_Cartagena_en_la_Nueva_Granada.jpg",
+      "caption": {
+        "fr": "Acta de independencia de la provincia de Cartagena en la Nueva Granada"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -62,10 +70,13 @@
     }
   ],
   "sources": [
-    "https://www.eluniversal.com.co/farandula/2026/09/16/fiestas-de-la-independencia-2026-la-agenda-oficial-y-artistas-confirmados/"
+    "https://www.eluniversal.com.co/farandula/2026/09/16/fiestas-de-la-independencia-2026-la-agenda-oficial-y-artistas-confirmados/",
+    "https://www.eluniversal.com.co/cartagena/2026/11/08/agenda-de-las-fiestas-de-independencia-de-cartagena-del-8-al-15-de-noviembre/",
+    "https://www.eluniversal.com.co/farandula/2026/09/16/cartagena-presenta-oficialmente-la-agenda-de-las-fiestas-2026/",
+    "https://724noticias.com.co/2026/11/08/fiestas-independencia-cartagena-2026-programacion-desfiles-eventos/"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-20",
   "by": "import Fêtes du monde"
 }

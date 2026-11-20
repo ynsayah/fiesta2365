@@ -1,0 +1,51 @@
+{
+  "slug": "baba-village-ouagadougou",
+  "name": {
+    "fr": "Festival Baba Village",
+    "en": "Baba Village Festival"
+  },
+  "description": {
+    "fr": "« Ramener le village en ville » : cours royale reconstituée, Peulhs et Yarcé invités d'honneur, plus de 70 artistes, cuisine et artisanat burkinabè.",
+    "en": "\"Bringing the village to the city\": a reconstructed royal court, Fulani and Yarsé communities as guests of honour, over 70 artists, Burkinabè food and crafts."
+  },
+  "country": {
+    "fr": "Burkina Faso",
+    "en": "Burkina Faso"
+  },
+  "place": "Quartier Dagnoën, Ouagadougou",
+  "geo": {
+    "lat": 12.371,
+    "lng": -1.505
+  },
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-12",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "9e édition, 12–15 nov. 2026",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "WGntnOKyhsU"
+    },
+    {
+      "id": "N17Nbx1XoJI"
+    },
+    {
+      "id": "stx6FbegdAA"
+    }
+  ],
+  "sources": [
+    "https://burkina24.com/2026/11/06/baba-village-2026-quatre-jours-pour-faire-revivre-les-traditions-a-ouagadougou/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

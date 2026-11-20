@@ -70,6 +70,14 @@
       },
       "role": "lieu",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Pha_That_Luang_-_Vientiane_(Laos)_I.jpg",
+      "caption": {
+        "fr": "Le stoupa Pha That Luang"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -87,10 +95,11 @@
     }
   ],
   "sources": [
-    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/11/laos-gears-up-for-annual-that-luang-festival"
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/11/laos-gears-up-for-annual-that-luang-festival",
+    "https://www.ad-hoc-news.de/unterhaltung/reisen/that-luang-hosts-its-festival-from-21-to-24-november/70402837"
   ],
   "featured": false,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-11-20",
   "by": "agent"
 }

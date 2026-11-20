@@ -45,6 +45,14 @@
       },
       "role": "contexte",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Pandharpur_Wari_01.jpg",
+      "caption": {
+        "fr": "Pèlerins varkaris (wari)"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -67,6 +75,6 @@
   ],
   "featured": false,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-11-20",
   "by": "agent"
 }

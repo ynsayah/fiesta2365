@@ -1,0 +1,65 @@
+{
+  "slug": "santa-catarina-palopo",
+  "name": {
+    "fr": "Feria de Santa Catarina Palopó",
+    "en": "Santa Catarina Palopó Fair"
+  },
+  "description": {
+    "fr": "Le village kaqchikel aux façades peintes de motifs de huipil fête sa patronne au bord du lac Atitlán : messe, procession de la sainte, marimba et pétards.",
+    "en": "The Kaqchikel village with houses painted in huipil patterns honours its patron saint on Lake Atitlán: mass, procession, marimba and firecrackers."
+  },
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "place": "Santa Catarina Palopó, lac Atitlán (Sololá)",
+  "geo": {
+    "lat": 14.721,
+    "lng": -91.135
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-25",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Fête titulaire le 25 nov. ; programme à vérifier auprès de la municipalité.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Santa_Catarina_Palopo_banner.jpg",
+      "caption": {
+        "fr": "Santa Catarina Palopó"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Atitlan_Lake.jpg",
+      "caption": {
+        "fr": "Le lac Atitlán"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "67BLds3EBrI"
+    },
+    {
+      "id": "FCH386I9HVg"
+    }
+  ],
+  "sources": [
+    "https://livinginguatemala.com/ferias/november/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

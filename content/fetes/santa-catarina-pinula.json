@@ -1,0 +1,54 @@
+{
+  "slug": "santa-catarina-pinula",
+  "name": {
+    "fr": "Fête de sainte Catherine et 13 albas",
+    "en": "St Catherine and the 13 albas"
+  },
+  "description": {
+    "fr": "Treize aubes de pétards et de musique, une par jour du martyre de la sainte, mènent à la fête patronale du 25 avec procession et foire.",
+    "en": "For thirteen dawns before the feast, neighbourhoods wake the town with bands and firecrackers, ending in the procession of St Catherine."
+  },
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "place": "Santa Catarina Pinula",
+  "geo": {
+    "lat": 14.57,
+    "lng": -90.495
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-13",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Treize aubes de neuvaine jusqu'à la fête du 25 nov.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Santa_Catarina_Pinula,_Guatemala.jpg",
+      "caption": {
+        "fr": "Santa Catarina Pinula"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "6dlrRddj7m0"
+    }
+  ],
+  "sources": [
+    "https://livinginguatemala.com/es/eventos/feria-de-santa-catarina-pinula/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

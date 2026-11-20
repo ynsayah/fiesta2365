@@ -1,0 +1,71 @@
+{
+  "slug": "bon-om-touk",
+  "name": {
+    "fr": "Bon Om Touk, fête des Eaux",
+    "en": "Bon Om Touk Water Festival"
+  },
+  "description": {
+    "fr": "Pirogues de course et barques illuminées saluent l'inversion du courant du Tonlé Sap. À Phnom Penh les courses sont suspendues en 2026, mais des provinces maintiennent les leurs.",
+    "en": "At the turn of the Tonle Sap current, Cambodia races long pirogues, floats illuminated boats and eats ambok flattened rice at the full moon."
+  },
+  "country": {
+    "fr": "Cambodge",
+    "en": "Cambodia"
+  },
+  "place": "Cambodge (provinces)",
+  "geo": {
+    "lat": 11.556,
+    "lng": 104.928
+  },
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "celebre",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-23",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Les festivités de Phnom Penh sont suspendues en 2026 ; célébrations provinciales à confirmer localement",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Water_festival_Cambodia_1935.jpg",
+      "caption": {
+        "fr": "Fête des Eaux en 1935"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Cambodian_Illuminated_Boat_1945.jpg",
+      "caption": {
+        "fr": "Bateau illuminé, 1945"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "wfo7pQrP6Io"
+    },
+    {
+      "id": "s5ik8IT4tlE"
+    },
+    {
+      "id": "Jv0TKvsnkd4"
+    },
+    {
+      "id": "wNmnPSZ0QY8"
+    }
+  ],
+  "sources": [
+    "https://goasia.cc/en/news/cambodia-phnom-penh-water-festival-suspended-2026"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

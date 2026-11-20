@@ -1,0 +1,63 @@
+{
+  "slug": "rash-mela-dublar-char",
+  "name": {
+    "fr": "Rash Purnima de Dublar Char",
+    "en": "Rash Purnima at Dublar Char"
+  },
+  "description": {
+    "fr": "Sur une île de pêcheurs au bout des Sundarbans, des pèlerins hindous arrivent en convois de bateaux pour la pleine lune de Rash : puja à Krishna, puis bain sacré à la marée de l'aube face au golfe du Bengale, au milieu des séchoirs à poisson et de la mangrove des tigres.",
+    "en": "On a fishing island at the edge of the Sundarbans, Hindu pilgrims arrive in boat convoys for the Rash full moon: puja to Krishna, then a sacred bath at the dawn tide."
+  },
+  "country": {
+    "fr": "Bangladesh",
+    "en": "Bangladesh"
+  },
+  "place": "Dublar Char, Sundarbans",
+  "geo": {
+    "lat": 21.77,
+    "lng": 89.58
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-22",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Annoncé du 22 au 24 nov. : départs groupés de jour par cinq routes fluviales, pass du service des forêts obligatoire. La grande foire est suspendue depuis 2021, seuls la puja et le bain sacré ont lieu.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Sundarbans_and_Bay_of_Bengal_at_Dubla.jpg",
+      "caption": {
+        "fr": "Les Sundarbans et le golfe du Bengale à Dubla"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "9T_3RluMe4M"
+    },
+    {
+      "id": "DQPs9BLsdYM"
+    },
+    {
+      "id": "y1KJHj_kUaY"
+    },
+    {
+      "id": "9VohVJUpBB8"
+    }
+  ],
+  "sources": [
+    "https://www.dhakatribune.com/bangladesh/nation/423660/no-rash-mela-at-dublar-char-3-day-religious-event"
+  ],
+  "featured": true,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

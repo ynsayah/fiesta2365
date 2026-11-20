@@ -1,0 +1,51 @@
+{
+  "slug": "fete-nationale-oman",
+  "name": {
+    "fr": "Fête nationale d'Oman",
+    "en": "Oman National Day"
+  },
+  "description": {
+    "fr": "Corniches illuminées, drapeaux sur les voitures, danses razha au sabre et feux d'artifice sur la baie de Mascate.",
+    "en": "Illuminated streets, sword dances and traditional music across the sultanate."
+  },
+  "country": {
+    "fr": "Oman",
+    "en": "Oman"
+  },
+  "place": "Mascate et tout le sultanat",
+  "geo": {
+    "lat": 23.588,
+    "lng": 58.383
+  },
+  "continent": "moyen-orient",
+  "category": "nationale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-18",
+      "end": "2026-11-18"
+    }
+  ],
+  "rule": "Chaque 18 novembre (congé de plusieurs jours)",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "HAi6UN544e4"
+    },
+    {
+      "id": "rLUsU1yFHOc"
+    },
+    {
+      "id": "OEyChZdR5_M"
+    }
+  ],
+  "sources": [
+    "https://www.officeholidays.com/holidays/oman/oman-national-day"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

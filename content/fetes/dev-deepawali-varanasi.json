@@ -1,0 +1,81 @@
+{
+  "slug": "dev-deepawali-varanasi",
+  "name": {
+    "fr": "Dev Deepawali",
+    "en": "Dev Deepawali"
+  },
+  "description": {
+    "fr": "Le « Diwali des dieux » : à la pleine lune de Kartik, plus d'un million de lampes à huile couvrent les marches des ghats sur des kilomètres, avec aartis géants face au Gange et feux d'artifice.",
+    "en": "The \"Diwali of the gods\": over a million oil lamps cover the steps of the ghats for kilometres, with giant aartis facing the Ganges."
+  },
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "place": "Ghats du Gange, Varanasi",
+  "geo": {
+    "lat": 25.307,
+    "lng": 83.01
+  },
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "celebre",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Kartik Purnima, 24 nov. 2026.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Dev_Deepavali_at_Varanasi_DSC04305_10.jpg",
+      "caption": {
+        "fr": "Lampes de Dev Deepawali"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Dev_Depawali_Aarti_at_Lali_Ghat_Varanasi_160.jpg",
+      "caption": {
+        "fr": "Aarti au ghat Lali"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Ganga_Aarti_at_Varanasi_ghats.jpg",
+      "caption": {
+        "fr": "Ganga aarti"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "J1SbSj70SW8"
+    },
+    {
+      "id": "7NznNWgohmk"
+    },
+    {
+      "id": "qpCSq1HBHok"
+    },
+    {
+      "id": "HE7MGSNqmsc"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/dev-deepawali-2026-date-time-significance-celebration/",
+    "https://hindutone.com/festivals/kartika-purnima-2026-tripurari-purnima-dev-deepawali-date-significance-varanasi/",
+    "https://www.freepressjournal.in/lifestyle/dev-deepavali-2026-varanasi-to-glow-with-lakhs-of-diyas-on-november-24-all-you-need-to-know"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

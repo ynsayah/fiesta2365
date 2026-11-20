@@ -1,0 +1,80 @@
+{
+  "slug": "raas-mahotsav-majuli",
+  "name": {
+    "fr": "Raas Mahotsav de Majuli",
+    "en": "Raas Mahotsav of Majuli"
+  },
+  "description": {
+    "fr": "Sur la plus grande île fluviale du monde, les monastères vishnouites (satras) et les villages jouent la vie de Krishna en théâtre dansé, nuit après nuit, avec des masques géants fabriqués sur l'île. Les rôles sont tenus par les villageois.",
+    "en": "On the world's largest river island, Vaishnava monasteries and villages perform the life of Krishna as masked dance-drama, night after night."
+  },
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "place": "Satras de Majuli (Assam)",
+  "geo": {
+    "lat": 26.95,
+    "lng": 94.167
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Autour de la pleine lune de Kartik (24 nov.) ; les satras jouent plusieurs nuits, programme à confirmer.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Sky_lamps_at_Sri_Sri_Auniati_Satra,_Majuli.jpg",
+      "caption": {
+        "fr": "Lampes au satra d'Auniati"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Sri_Sri_Uttar_Kamalabari_Satra,Majuli.jpg",
+      "caption": {
+        "fr": "Satra d'Uttar Kamalabari"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "A_mask_of_Jatayu,_the_king_of_birds,_at_amaguri_Satra,_Majuli.jpg",
+      "caption": {
+        "fr": "Masque de Jatayu"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "DRgcgGQQ5Sc"
+    },
+    {
+      "id": "n01pyhvGlC8"
+    },
+    {
+      "id": "D1f9XhXyx9E"
+    },
+    {
+      "id": "cyqgHQ3zx84"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/raas-purnima-2026-assam-majuli-raas-mahotsav/",
+    "https://assamtourism.gov.in/blog-2.php"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

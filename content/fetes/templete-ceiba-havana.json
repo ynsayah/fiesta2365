@@ -1,0 +1,81 @@
+{
+  "slug": "templete-ceiba-havana",
+  "name": {
+    "fr": "Les trois tours de la ceiba du Templete",
+    "en": "Three turns around the Templete ceiba"
+  },
+  "description": {
+    "fr": "Pour l'anniversaire de la ville, les Havanais font la queue toute la nuit pour tourner trois fois en silence autour de la ceiba du Templete, jeter une pièce et faire un vœu. Un rite où se mêlent mémoire coloniale et croyances afro-cubaines liées à l'arbre sacré.",
+    "en": "On the night of Havana's founding anniversary, residents walk three times around the ceiba tree by El Templete in silence, making a wish and leaving a coin."
+  },
+  "country": {
+    "fr": "Cuba",
+    "en": "Cuba"
+  },
+  "place": "Plaza de Armas, La Havane",
+  "geo": {
+    "lat": 23.141,
+    "lng": -82.349
+  },
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-15",
+      "end": "2026-11-16"
+    }
+  ],
+  "rule": "Nuit du 15 au 16 nov., anniversaire de la fondation de La Havane (1519)",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "El_Templete.jpg",
+      "caption": {
+        "fr": "El Templete"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Habana_-_El_Templete.jpg",
+      "caption": {
+        "fr": "El Templete, La Havane"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "El_Templete_with_dramatic_clouds_Havana,_Cuba.jpg",
+      "caption": {
+        "fr": "El Templete sous les nuages"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "-QsmlbU7njc"
+    },
+    {
+      "id": "RVGbj8giyWI"
+    },
+    {
+      "id": "MG6nG24dHtI"
+    },
+    {
+      "id": "7cE6_23kALI"
+    }
+  ],
+  "sources": [
+    "https://oncubanews.com/cuba/deseos-del-16n-en-la-vieja-habana",
+    "https://oncubanews.com/cuba/la-habana-cumple-504-anos-con-una-tradicion-postergada-por-lluvias",
+    "https://oncubanews.com/hecho-en-cuba/tres-vueltas-a-la-ceiba"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

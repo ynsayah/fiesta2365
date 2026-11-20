@@ -1,0 +1,55 @@
+{
+  "slug": "sonepur-mela",
+  "name": {
+    "fr": "Sonepur Mela",
+    "en": "Sonepur Mela"
+  },
+  "description": {
+    "fr": "L'une des plus grandes foires au bétail d'Asie s'ouvre par un bain sacré au confluent du Gange et de la Gandak. On y vend vaches, buffles et chevaux. La foire, liée au temple de Harihar Nath, dure plusieurs semaines.",
+    "en": "One of Asia's largest livestock fairs opens with a sacred bath at the confluence of the Ganges and the Gandak."
+  },
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "place": "Harihar Kshetra, Sonpur (Bihar)",
+  "geo": {
+    "lat": 25.7,
+    "lng": 85.18
+  },
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Ouverture à Kartik Purnima (24 nov.) ; dates officielles d'ouverture et de clôture à confirmer auprès du Bihar.",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "oBLFZX7_Vxw"
+    },
+    {
+      "id": "3gKqxZL1m0A"
+    },
+    {
+      "id": "J8ef9K26lyk"
+    },
+    {
+      "id": "t94LqNqC--U"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/sonepur-mela-2026-kartik-purnima-bihar/",
+    "https://hindutone.com/festivals/sonepur-mela-2026-bihar/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

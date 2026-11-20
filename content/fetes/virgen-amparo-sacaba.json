@@ -1,0 +1,63 @@
+{
+  "slug": "virgen-amparo-sacaba",
+  "name": {
+    "fr": "Fête de la Vierge del Amparo",
+    "en": "Virgen del Amparo festival"
+  },
+  "description": {
+    "fr": "Plus grande fête de Sacaba : une « Gran Entrada » de plus de 80 fraternités de morenada, caporales, tinkus et llamerada défile pour la « mamita del Amparo ». Messe, procession et danses andines toute la journée.",
+    "en": "Folk dance troupes — morenadas, caporales, tinkus — parade for the Virgin of Amparo in the Cochabamba valley."
+  },
+  "country": {
+    "fr": "Bolivie",
+    "en": "Bolivia"
+  },
+  "place": "Sacaba (Cochabamba)",
+  "geo": {
+    "lat": -17.397,
+    "lng": -66.04
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-14",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "Mi-novembre, week-end à confirmer",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Virgen_del_Amparo.jpg",
+      "caption": {
+        "fr": "Vierge del Amparo"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Z8FO-Z0uPFk"
+    },
+    {
+      "id": "l0ZrAdnB_RQ"
+    },
+    {
+      "id": "vSFu1dHnL78"
+    },
+    {
+      "id": "0HtXB7416E0"
+    }
+  ],
+  "sources": [
+    "https://www.lostiempos.com/actualidad/cochabamba/20251116/patrona-sacaba-virgen-del-amparo"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

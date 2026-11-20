@@ -1,0 +1,51 @@
+{
+  "slug": "duan-shui-sandu",
+  "name": {
+    "fr": "Fête Duan des Shui",
+    "en": "Duan Festival of the Shui"
+  },
+  "description": {
+    "fr": "Le Nouvel An du peuple shui, l'une des plus longues fêtes du monde : villages en fête par vagues successives, banquets et courses de chevaux à cru dans les rizières, avec près d'un millier de chevaux cette année.",
+    "en": "The Shui New Year, one of the world's longest festivals: villages celebrate in successive waves, with banquets and bareback horse races."
+  },
+  "country": {
+    "fr": "Chine",
+    "en": "China"
+  },
+  "place": "Comté autonome shui de Sandu (Guizhou)",
+  "geo": {
+    "lat": 25.983,
+    "lng": 107.87
+  },
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-10-01",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "Saison du 1er oct. au 15 nov., par villages successifs",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "GYkpxUo-20I"
+    },
+    {
+      "id": "ezF5jgLXBuI"
+    },
+    {
+      "id": "Ku_EwBM7Y28"
+    }
+  ],
+  "sources": [
+    "https://news.cgtn.com/news/2026-11-09/1-000-horses-race-for-Shui-Festival-in-SW-China-s-Guizhou-1RW2RnfX9vy/share_amp.html"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

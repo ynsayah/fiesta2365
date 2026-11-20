@@ -62,6 +62,22 @@
       },
       "role": "contexte",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Temkat_Celebration.jpg",
+      "caption": {
+        "fr": "Procession de tabot (Timkat), Éthiopie"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Washa_Mikael_112017_-_6.jpg",
+      "caption": {
+        "fr": "Washa Mikael 112017 - 6"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -73,14 +89,20 @@
     },
     {
       "id": "ftTw6kE6A_M"
+    },
+    {
+      "id": "Ry2dZDWJNYE"
     }
   ],
   "sources": [
     "https://eotcmk.org/e/?p=7001",
-    "https://boundlessethiopia.com/about-ethiopia/festivals-and-celebrations/other-christian-celebrations/"
+    "https://boundlessethiopia.com/about-ethiopia/festivals-and-celebrations/other-christian-celebrations/",
+    "https://eotcmk.org/e/?p=4041",
+    "https://www.riotimesonline.com/ethiopia-holidays-and-events-2026-to-2027-guide-2026/",
+    "https://eotcmk.org/e/feast-of-archangel-saint-michael/"
   ],
   "featured": false,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-11-20",
   "by": "agent"
 }

@@ -1,0 +1,62 @@
+{
+  "slug": "san-diego-betancuria",
+  "name": {
+    "fr": "Fiestas de San Diego de Alcalá",
+    "en": "San Diego de Alcalá festivities"
+  },
+  "description": {
+    "fr": "L'ancienne capitale de Fuerteventura honore le frère franciscain de son couvent : procession, romería avec offrandes de fromage, pain et vin, et parrandas canariennes sur la place.",
+    "en": "Fuerteventura's old capital honours the Franciscan friar of its convent: procession, a romería with offerings of cheese, bread and wine, and a fair."
+  },
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "place": "Betancuria (Fuerteventura, Canaries)",
+  "geo": {
+    "lat": 28.425,
+    "lng": -14.057
+  },
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-10",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "Jour principal le 13 novembre",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Betancuria_(Fuerteventura,_Spain),_Iglesia_de_Santa_María_--_2025_--_7197.jpg",
+      "caption": {
+        "fr": "Église Santa María de Betancuria"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Betancuria_-_Iglesia_-_01.JPG",
+      "caption": {
+        "fr": "Église de Betancuria"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "YTHrX5H9r_A"
+    }
+  ],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/fiestas-de-san-diego-de-alcala-betancuria/2026"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

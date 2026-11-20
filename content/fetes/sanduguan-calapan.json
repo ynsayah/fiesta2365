@@ -1,0 +1,41 @@
+{
+  "slug": "sanduguan-calapan",
+  "name": {
+    "fr": "Festival Sanduguan",
+    "en": "Sanduguan Festival"
+  },
+  "description": {
+    "fr": "Reconstitution du premier troc entre les Mangyan et les marchands chinois venus par la mer.",
+    "en": "Street theatre re-enacting the first barter between the Mangyan people and Chinese traders, with dancers in indigenous costume."
+  },
+  "country": {
+    "fr": "Philippines",
+    "en": "Philippines"
+  },
+  "place": "Calapan, Mindoro oriental",
+  "geo": {
+    "lat": 13.411,
+    "lng": 121.18
+  },
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-15",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "Mi-novembre, anniversaire de la ville",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.tpb.gov.ph/?p=4770"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

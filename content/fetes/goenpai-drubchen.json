@@ -37,6 +37,22 @@
       },
       "role": "lieu",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Trongsa_Dzong_-_Oct_2006.JPG",
+      "caption": {
+        "fr": "Trongsa Dzong, vue générale"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "The_wheel_of_life,_Trongsa_dzong.jpg",
+      "caption": {
+        "fr": "Roue de la vie peinte au dzong"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -54,10 +70,12 @@
     }
   ],
   "sources": [
-    "https://www.windhorsetours.com/festival/goenpai-drubchen/"
+    "https://www.windhorsetours.com/festival/goenpai-drubchen/",
+    "https://littlebhutan.com/travel-guide/festival-calendar/",
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-20",
   "by": "import Fêtes du monde"
 }

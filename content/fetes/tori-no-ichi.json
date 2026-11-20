@@ -17,6 +17,11 @@
       "year": 2026,
       "start": "2026-11-07",
       "end": "2026-11-19"
+    },
+    {
+      "year": 2026,
+      "start": "2026-11-19",
+      "end": "2026-11-19"
     }
   ],
   "rule": "Jours du Coq de novembre (cycle de 12 jours)",
@@ -45,6 +50,14 @@
       },
       "role": "fete",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Hanazono_shrine_tori_no_ichi_fair20251124.jpg",
+      "caption": {
+        "fr": "Tori-no-Ichi au sanctuaire Hanazono"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -62,10 +75,12 @@
     }
   ],
   "sources": [
-    "https://bestcalendar.jp/koyomi/tori-no-ichi"
+    "https://bestcalendar.jp/koyomi/tori-no-ichi",
+    "https://livejapan.com/ko/in-tokyo/in-pref-tokyo/in-asakusa/article-a0000687/",
+    "https://fiesta365.org/fr/festivals/tori-no-ichi/"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-20",
   "by": "import Fêtes du monde"
 }

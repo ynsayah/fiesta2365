@@ -1,0 +1,41 @@
+{
+  "slug": "nalakhar-tshechu",
+  "name": {
+    "fr": "Nalakhar Tshechu",
+    "en": "Nalakhar Tshechu"
+  },
+  "description": {
+    "fr": "Danses masquées (cham) dans un petit temple de village de la vallée de Choekhor, devant les familles du coin, loin des grands tshechus des dzongs.",
+    "en": "Masked cham dances in a small village temple of the Choekhor valley, watched by local families far from the great dzong festivals."
+  },
+  "country": {
+    "fr": "Bhoutan",
+    "en": "Bhutan"
+  },
+  "place": "Ngaa Lhakhang, Choekhor (Bumthang)",
+  "geo": {
+    "lat": 27.6,
+    "lng": 90.75
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-26"
+    }
+  ],
+  "rule": "Dates provisoires de l'association des tour-opérateurs du Bhoutan (ABTO).",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

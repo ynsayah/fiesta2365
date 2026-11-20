@@ -1,0 +1,79 @@
+{
+  "slug": "rabechilbi-richterswil",
+  "name": {
+    "fr": "Räbechilbi",
+    "en": "Räbechilbi turnip lantern parade"
+  },
+  "description": {
+    "fr": "Le plus grand défilé de lanternes en navets du monde : des tonnes de raves sculptées à la main, éclairées à la bougie, et la ville éteint son éclairage public pour l'occasion.",
+    "en": "Tens of tonnes of carved turnips light up Richterswil: houses, children and floats glow with carved turnip lanterns."
+  },
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "place": "Richterswil, lac de Zurich",
+  "geo": {
+    "lat": 47.206,
+    "lng": 8.705
+  },
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-14",
+      "end": "2026-11-14"
+    }
+  ],
+  "rule": "2e samedi de novembre",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Räbechilbi_2014_Richterswil_Bild_1.JPG",
+      "caption": {
+        "fr": "Räbechilbi 2014"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Räbechilbi_2014_Richterswil_Bild_4.JPG",
+      "caption": {
+        "fr": "Räbechilbi 2014, char sculpté"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Räbeliechtli-1.jpg",
+      "caption": {
+        "fr": "Räbeliechtli, lanterne en rave"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "WmWQM606hkM"
+    },
+    {
+      "id": "BrJhV8U1fFA"
+    },
+    {
+      "id": "8umEp6EHH7E"
+    },
+    {
+      "id": "oOgRAf1R9v8"
+    }
+  ],
+  "sources": [
+    "https://www.zvv.ch/de/freizeit-und-events/freizeittipps/events/raebechilbi.html"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "gurpurab-nankana-sahib",
+  "name": {
+    "fr": "Gurpurab de Guru Nanak",
+    "en": "Guru Nanak Gurpurab"
+  },
+  "description": {
+    "fr": "Dans la ville natale du fondateur du sikhisme, des milliers de sikhs, dont des pèlerins venus d'Inde par la frontière de Wagah, se rassemblent au gurdwara Janam Asthan illuminé : lecture continue du Guru Granth Sahib, procession et langar.",
+    "en": "In the birthplace of the founder of Sikhism, thousands of Sikhs, including pilgrims from India via Wagah, gather at the illuminated Janam Asthan gurdwara."
+  },
+  "country": {
+    "fr": "Pakistan",
+    "en": "Pakistan"
+  },
+  "place": "Gurdwara Janam Asthan, Nankana Sahib (Pendjab)",
+  "geo": {
+    "lat": 31.45,
+    "lng": 73.707
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Gurpurab le 24 nov. 2026 ; les pèlerins arrivent quelques jours avant.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Gurdwara_Janam_Asthan._01.jpg",
+      "caption": {
+        "fr": "Gurdwara Janam Asthan"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Nankana_Sahib_Punjab_Pakistan.jpg",
+      "caption": {
+        "fr": "Nankana Sahib"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Nankana_Sahib.JPG",
+      "caption": {
+        "fr": "Nankana Sahib"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "lbjyXUSRVL8"
+    },
+    {
+      "id": "OXUQAk-oi8I"
+    },
+    {
+      "id": "WeGoqokpIfc"
+    },
+    {
+      "id": "OfRdUCfNS8o"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/guru-nanak-jayanti-2026-gurpurab-date-significance/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

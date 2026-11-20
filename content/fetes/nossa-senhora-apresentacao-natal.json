@@ -1,0 +1,52 @@
+{
+  "slug": "nossa-senhora-apresentacao-natal",
+  "name": {
+    "fr": "Fête de Nossa Senhora da Apresentação",
+    "en": "Our Lady of the Presentation, Natal"
+  },
+  "description": {
+    "fr": "Natal célèbre sa patronne, dont l'image aurait été trouvée en 1753 dans une caisse échouée sur le fleuve Potengi. Grande procession dans le centre historique jusqu'à l'ancienne cathédrale et messes en plein air.",
+    "en": "Natal's patron feast recalls the image of the Virgin found in a box washed up on the river bank in 1753, with a large procession."
+  },
+  "country": {
+    "fr": "Brésil",
+    "en": "Brazil"
+  },
+  "place": "Natal (Rio Grande do Norte)",
+  "geo": {
+    "lat": -5.795,
+    "lng": -35.209
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-21",
+      "end": "2026-11-21"
+    }
+  ],
+  "rule": "Jour de la patronne le 21 nov., précédé d'une neuvaine",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "PI16ixmufPk"
+    },
+    {
+      "id": "AOi45B96bqo"
+    },
+    {
+      "id": "zmlNlqutbuA"
+    }
+  ],
+  "sources": [
+    "https://sopacultural.com/festa-da-padroeira-de-natal-5-razoes-para-conhecer-a-cidade-durante-a-celebracao/",
+    "https://tribunadonorte.com.br/?p=232993"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

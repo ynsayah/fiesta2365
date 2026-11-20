@@ -1,0 +1,41 @@
+{
+  "slug": "feria-ganadera-jutiapa",
+  "name": {
+    "fr": "Feria Ganadera de Jutiapa",
+    "en": "Jutiapa Livestock Fair"
+  },
+  "description": {
+    "fr": "La « plus grande foire de l'Orient » guatémaltèque, fixée au 15 novembre depuis 1870 : bétail, jaripeos et manèges.",
+    "en": "Eastern Guatemala's great cattle fair, with cowboys, horse parades, rodeos and a fairground."
+  },
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "place": "Jutiapa",
+  "geo": {
+    "lat": 14.291,
+    "lng": -89.895
+  },
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-15",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "Autour du 15 nov. ; dates 2026 à confirmer",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://livinginguatemala.com/es/eventos/feria-ganadera-jutiapa/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

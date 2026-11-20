@@ -1,0 +1,62 @@
+{
+  "slug": "singye-cham-jambay-lhakhang",
+  "name": {
+    "fr": "Singye Cham de Jambay Lhakhang",
+    "en": "Singye Cham of Jambay Lhakhang"
+  },
+  "description": {
+    "fr": "Au temple du VIIe siècle attribué au roi tibétain Songtsen Gampo, on danse le lion des neiges (singye) le jour de pleine lune. C'est une cérémonie distincte du célèbre Jambay Lhakhang Drup et de sa danse du feu.",
+    "en": "At the 7th-century temple attributed to Songtsen Gampo, the snow lion dance (singye cham) is performed at the full moon, separate from the famous Jambay Lhakhang Drup."
+  },
+  "country": {
+    "fr": "Bhoutan",
+    "en": "Bhutan"
+  },
+  "place": "Jambay Lhakhang (Bumthang)",
+  "geo": {
+    "lat": 27.585,
+    "lng": 90.746
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Date provisoire ABTO.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Bumthang-Jambay_Lhakhang-06-2015-gje.jpg",
+      "caption": {
+        "fr": "Jambay Lhakhang"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "DSC_4293_Jambe_lakhang.jpg",
+      "caption": {
+        "fr": "Jambay Lhakhang"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "ZpSy2k0iwZ0"
+    }
+  ],
+  "sources": [
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

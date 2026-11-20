@@ -1,0 +1,41 @@
+{
+  "slug": "ferias-del-pulque",
+  "name": {
+    "fr": "Ferias del Pulque",
+    "en": "Pulque fairs"
+  },
+  "description": {
+    "fr": "Fêtes de quartier autour de la boisson fermentée d'agave : curados aux fruits servis en jícara, barbacoa et tacos de maciza, entrée libre.",
+    "en": "Fairs celebrating pulque, the fermented agave sap of pre-Hispanic Mexico, with curados of every flavour, tlachiqueros and music."
+  },
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "place": "La Magdalena Contreras (Mexico) et Atizapán de Zaragoza",
+  "geo": {
+    "lat": 19.304,
+    "lng": -99.24
+  },
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-13",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "13–15 nov. (Magdalena Contreras), 14–15 nov. (Atizapán)",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.chilango.com/que-hacer/ferias/feria-del-pulque-y-la-barbacoa-cdmx-entrada-libre/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "perang-topat-lingsar",
+  "name": {
+    "fr": "Perang Topat, la bataille de riz de Lingsar",
+    "en": "Perang Topat, the rice battle of Lingsar"
+  },
+  "description": {
+    "fr": "Dans le temple de Lingsar, Sasak musulmans et Balinais hindous se bombardent de topat, petits ballotins de riz cuit dans des feuilles de cocotier, après une prière commune. La bataille scelle la bonne entente entre les deux communautés et les grains ramassés sont ensuite enfouis dans les rizières pour la fertilité.",
+    "en": "In the Lingsar temple, Sasak Muslims and Balinese Hindus pelt each other with topat, rice parcels cooked in coconut leaves, in a shared harvest rite."
+  },
+  "country": {
+    "fr": "Indonésie",
+    "en": "Indonesia"
+  },
+  "place": "Pura Lingsar, Lombok-Ouest",
+  "geo": {
+    "lat": -8.586,
+    "lng": 116.18
+  },
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-19",
+      "end": "2026-11-30"
+    }
+  ],
+  "rule": "Festival du 19 au 30 nov. ; la bataille a lieu un seul après-midi, jour exact à confirmer",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Peresean_ritual_of_Sasak_people_of_Lombok.jpg",
+      "caption": {
+        "fr": "Rituel peresean des Sasak"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "UmV1uR4Cifo"
+    },
+    {
+      "id": "baT2K03ZNOU"
+    },
+    {
+      "id": "i4qP6HGtROI"
+    },
+    {
+      "id": "Ts3GTPKrAqo"
+    }
+  ],
+  "sources": [
+    "https://www.indonesia.travel/id/en/events/event-detail/perang-topat-2026"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

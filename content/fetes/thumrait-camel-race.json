@@ -1,0 +1,54 @@
+{
+  "slug": "thumrait-camel-race",
+  "name": {
+    "fr": "Course de chameaux de Thumrait",
+    "en": "Thumrait Camel Race"
+  },
+  "description": {
+    "fr": "Ouverture de la saison des courses de dromadaires dans le désert du Dhofar, avec jockeys-robots et tribus bédouines.",
+    "en": "Camel racing on the Dhofar plateau, where Bedouin breeders compete with their best mounts in front of a crowd of families."
+  },
+  "country": {
+    "fr": "Oman",
+    "en": "Oman"
+  },
+  "place": "Thumrait, Dhofar",
+  "geo": {
+    "lat": 17.666,
+    "lng": 54.03
+  },
+  "continent": "moyen-orient",
+  "category": "foire",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-13",
+      "end": "2026-11-19"
+    }
+  ],
+  "rule": "Saison des courses de la fédération ; dates 2026 annoncées",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "7M53Waygf8o"
+    },
+    {
+      "id": "SyNwhmyoa7I"
+    },
+    {
+      "id": "IpjH2w1HxxU"
+    },
+    {
+      "id": "Evt9ydBZogA"
+    }
+  ],
+  "sources": [
+    "https://timesofoman.com/article/176329-oman-camel-racing-federation-launches-annual-programme-for-20262027-season"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "san-martin-oscos",
+  "name": {
+    "fr": "Feria de San Martín de Oscos",
+    "en": "San Martín de Oscos fair"
+  },
+  "description": {
+    "fr": "Foire au bétail de montagne dans un coin reculé de l'ouest des Asturies, avec vente aux enchères de la xata (génisse) à 16 h.",
+    "en": "A mountain livestock and produce fair in a remote corner of western Asturias, with cattle, honey, cheese and slate-roofed villages."
+  },
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "place": "San Martín de Oscos (Asturies)",
+  "geo": {
+    "lat": 43.233,
+    "lng": -6.945
+  },
+  "continent": "europe",
+  "category": "foire",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-11",
+      "end": "2026-11-11"
+    }
+  ],
+  "rule": "Chaque 11 novembre",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/feria-de-san-mart-in-de-oscos-san-mart-in-de-oscos"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

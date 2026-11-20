@@ -1,0 +1,41 @@
+{
+  "slug": "san-roman-puebla-castro",
+  "name": {
+    "fr": "Fiestas de San Román",
+    "en": "San Román festivities"
+  },
+  "description": {
+    "fr": "Deux villages fêtent le même saint : à La Puebla de Castro (Ribagorza), messe solennelle et retour des émigrés ; à San Román de Hornija, messe dans l'église aux tombeaux wisigoths et matanza traditionnelle.",
+    "en": "Patronal day of San Román in an Aragonese village, with mass, procession and a shared meal."
+  },
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "place": "La Puebla de Castro (Huesca)",
+  "geo": {
+    "lat": 42.143,
+    "lng": 0.281
+  },
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-18",
+      "end": "2026-11-18"
+    }
+  ],
+  "rule": "Chaque 18 novembre",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/san-roman-la-puebla-de-castro"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

@@ -45,6 +45,14 @@
       },
       "role": "contexte",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Jakar_tshechu,_Ging_Tsholing_Cham,_Ging_(15659183839).jpg",
+      "caption": {
+        "fr": "Danse Ging Tsholing, tshechu de Jakar"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -60,10 +68,11 @@
   ],
   "sources": [
     "https://littlebhutan.com/travel-guide/festival-calendar/",
-    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026.pdf"
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026.pdf",
+    "https://littlebhutan.com/tours/mongar-tshechu-festival/"
   ],
   "featured": false,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-11-20",
   "by": "agent"
 }

@@ -1,0 +1,57 @@
+{
+  "slug": "festa-dajuda-cachoeira",
+  "name": {
+    "fr": "Festa d'Ajuda",
+    "en": "Festa d'Ajuda"
+  },
+  "description": {
+    "fr": "Fête patronale du XIXe siècle où la dévotion catholique croise les traditions afro-bahianaises : mandus et cabeçorras défilent jusqu'au Terno da Saudade du 17.",
+    "en": "A 19th-century patronal feast where Catholic devotion meets Afro-Bahian traditions: masked mandus and big-headed cabeçorras parade through the colonial town."
+  },
+  "country": {
+    "fr": "Brésil",
+    "en": "Brazil"
+  },
+  "place": "Cachoeira, Recôncavo bahianais",
+  "geo": {
+    "lat": -12.618,
+    "lng": -38.956
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-11",
+      "end": "2026-11-17"
+    }
+  ],
+  "rule": "11–17 nov. 2026",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Capela_da_Ajuda_Cachoeira_8152.jpg",
+      "caption": {
+        "fr": "Capela da Ajuda Cachoeira 8152"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "1tn_96slgBc"
+    },
+    {
+      "id": "CwF0A1K0DmM"
+    }
+  ],
+  "sources": [
+    "https://muitainformacao.com.br/cultura/festa-dajuda-comeca-nesta-quarta-em-cachoeira-e-fortalece-mobilizacao-por-reconhecimento-nacional/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

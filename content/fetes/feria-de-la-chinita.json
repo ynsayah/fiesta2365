@@ -70,6 +70,14 @@
       },
       "role": "lieu",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Feria_de_la_Chinita,_amanecer_gaitero.jpg",
+      "caption": {
+        "fr": "Amanecer gaitero de la Feria de la Chinita"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -87,10 +95,14 @@
     }
   ],
   "sources": [
-    "https://eldiario.com/2024/11/18/virgen-de-la-chinita-curiosidades-sobre-esta-advocacion-mariana/"
+    "https://eldiario.com/2024/11/18/virgen-de-la-chinita-curiosidades-sobre-esta-advocacion-mariana/",
+    "https://www.aciprensa.com/noticias/102036/venezuela-en-maracaibo-se-celebro-el-dia-de-la-virgen-de-chiquinquira",
+    "https://lapatilla.com/2022/11/18/este-18nov-es-el-dia-de-la-virgen-de-la-chiquinquira/",
+    "https://www.aciprensa.com/noticias/119239/venezuela-todo-listo-para-la-feria-de-la-virgen-de-chiquinquira-2025",
+    "https://www.aciprensa.com/noticias/118159/venezuela-fiesta-de-nuestra-senora-de-chiquinquira-2025-en-maracaibo"
   ],
   "featured": false,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-11-20",
   "by": "agent"
 }

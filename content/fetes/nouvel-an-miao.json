@@ -37,6 +37,22 @@
       },
       "role": "fete",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Miao_folkdance_-_Guizhou,_China.jpg",
+      "caption": {
+        "fr": "Miao folkdance - Guizhou, China"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Leishan,_Guizhou,_China.JPG",
+      "caption": {
+        "fr": "Leishan, Guizhou, China"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -54,10 +70,11 @@
     }
   ],
   "sources": [
-    "https://news.cri.cn/20251107/e07e9aa7-2887-47f9-9164-3e6626cd5f38.html"
+    "https://news.cri.cn/20251107/e07e9aa7-2887-47f9-9164-3e6626cd5f38.html",
+    "https://i.ifeng.com/c/8xHLTMmakDz"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-20",
   "by": "import Fêtes du monde"
 }

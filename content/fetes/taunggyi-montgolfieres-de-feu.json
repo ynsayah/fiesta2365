@@ -80,10 +80,13 @@
   ],
   "sources": [
     "https://www.officeholidays.com/holidays/myanmar/full-moon-of-tazaungmone",
-    "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/11/05/myanmar039s-hot-air-balloon-festival-in-taunggyi-to-be-extended-by-three-days"
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/11/05/myanmar039s-hot-air-balloon-festival-in-taunggyi-to-be-extended-by-three-days",
+    "https://elevenmyanmar.com/news/taunggyi-tazaungdaing-hot-air-balloon-festival-to-begin-on-november-18",
+    "https://www.officeholidays.com/amp/holidays/myanmar/full-moon-of-tazaungmone",
+    "https://tourism.gov.mm/en/festivals/hot-air-balloon-festival"
   ],
-  "featured": true,
+  "featured": false,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-11-20",
   "by": "agent"
 }

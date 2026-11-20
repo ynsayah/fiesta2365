@@ -1,0 +1,41 @@
+{
+  "slug": "virgen-de-arriba-hoyales",
+  "name": {
+    "fr": "Fiestas de la Virgen de Arriba",
+    "en": "Virgen de Arriba festivities"
+  },
+  "description": {
+    "fr": "Seconde fête patronale d'un village de 200 habitants : messe, procession de l'ermitage de la Virgen de Arriba et repas entre voisins parmi les caves de la Ribera.",
+    "en": "A wine village of the Ribera del Duero honours its Virgin with procession, dances and tastings in the old bodegas dug into the hillside."
+  },
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "place": "Hoyales de Roa, Ribera del Duero (Burgos)",
+  "geo": {
+    "lat": 41.655,
+    "lng": -3.95
+  },
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-14",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "Mi-novembre ; 14–15 nov. en 2026",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/virgen-de-arriba-hoyales-de-roa"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

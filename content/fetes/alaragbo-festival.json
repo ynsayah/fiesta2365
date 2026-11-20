@@ -1,0 +1,71 @@
+{
+  "slug": "alaragbo-festival",
+  "name": {
+    "fr": "Festival international Alaragbo",
+    "en": "Alaragbo International Festival"
+  },
+  "description": {
+    "fr": "Trois semaines de rites Isese : « nourrissage » des orisha (Ogun, Oya, Sango, Ifa…), puis procession vers le bosquet sacré le 13, nuit Amala & Omidan le 14 et clôture le 15. Un rare festival dédié à la religion traditionnelle yoruba, loin des circuits touristiques.",
+    "en": "Three weeks of Isese rites: \"feeding\" of the orishas (Ogun, Oya, Sango, Ifa…), a procession to the sacred grove and night celebrations, in Yoruba country."
+  },
+  "country": {
+    "fr": "Nigeria",
+    "en": "Nigeria"
+  },
+  "place": "Pays yoruba (Ile-Ife, État d'Osun)",
+  "geo": {
+    "lat": 7.483,
+    "lng": 4.56
+  },
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-12",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "Phase finale 12–15 nov. ; lieu 2026 à confirmer",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Arugba_Osun-Osogbo_worshipper_11.jpg",
+      "caption": {
+        "fr": "Arugba Osun-Osogbo worshipper 11"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Osun_Osogbo_Sacred_Groove_-_The_First_Palace.jpg",
+      "caption": {
+        "fr": "Osun Osogbo Sacred Groove - The First Palace"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "yukI_Ew3pR4"
+    },
+    {
+      "id": "IwkWZkyVj2w"
+    },
+    {
+      "id": "Lw6hz_zVNdg"
+    },
+    {
+      "id": "BnQky2w0b54"
+    }
+  ],
+  "sources": [
+    "http://www.trendscopenews.com.ng/2026/10/alaragbo-festival-2026-21-day-cultural.html"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

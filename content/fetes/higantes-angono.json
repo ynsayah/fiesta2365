@@ -1,0 +1,65 @@
+{
+  "slug": "higantes-angono",
+  "name": {
+    "fr": "Higantes d'Angono",
+    "en": "Higantes Festival of Angono"
+  },
+  "description": {
+    "fr": "Des géants de papier mâché de trois mètres, nés d'une satire des propriétaires terriens de l'époque coloniale, défilent dans la « capitale des arts » des Philippines. La procession de saint Clément finit en pagoda fluviale sur le lac Laguna, et les spectateurs se font copieusement arroser.",
+    "en": "Giant papier-mâché puppets — the higantes — parade through the art town of Angono, followed by a boat procession and water splashing."
+  },
+  "country": {
+    "fr": "Philippines",
+    "en": "Philippines"
+  },
+  "place": "Angono (Rizal)",
+  "geo": {
+    "lat": 14.527,
+    "lng": 121.153
+  },
+  "continent": "asie",
+  "category": "patronale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-22",
+      "end": "2026-11-23"
+    }
+  ],
+  "rule": "Fête de saint Clément le 23 nov. ; dates 2026 à confirmer",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Higantes_Angono_Municipal_Hall.jpg",
+      "caption": {
+        "fr": "Higantes devant la mairie d'Angono"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "DNkr7oXBy4U"
+    },
+    {
+      "id": "hcxiksL7RgY"
+    },
+    {
+      "id": "ugVCA2Bg-zk"
+    },
+    {
+      "id": "vY62fPM1QRg"
+    }
+  ],
+  "sources": [
+    "https://rove.me/to/philippines/higantes-festival",
+    "https://mb.com.ph/2025/11/23/angonos-rich-culture-history-showcased-in-higantes-festival-2025",
+    "https://angono.gov.ph/?p=2692"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

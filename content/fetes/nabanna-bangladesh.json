@@ -1,0 +1,55 @@
+{
+  "slug": "nabanna-bangladesh",
+  "name": {
+    "fr": "Nabanna, fête du riz nouveau",
+    "en": "Nabanna, festival of new rice"
+  },
+  "description": {
+    "fr": "Avec la première moisson d'aman, les familles préparent des pitha (gâteaux de riz) et du payesh, et les villages chantent la récolte. À Dhaka, l'esplanade des Beaux-Arts accueille danses, chants baul et étals de pitha.",
+    "en": "The Bengali harvest festival of new aman rice: pitha rice cakes, payesh, folk songs and village fairs."
+  },
+  "country": {
+    "fr": "Bangladesh",
+    "en": "Bangladesh"
+  },
+  "place": "Villages du Bangladesh et Faculté des beaux-arts de Dhaka",
+  "geo": {
+    "lat": 23.729,
+    "lng": 90.395
+  },
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-16",
+      "end": "2026-11-16"
+    }
+  ],
+  "rule": "1er Agrahayan du calendrier bengali, soit le 16 nov.",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "J1X21SW6Sl8"
+    },
+    {
+      "id": "UZmMs6Op3wo"
+    },
+    {
+      "id": "QywsmYSZwhg"
+    },
+    {
+      "id": "RvljShzLlKM"
+    }
+  ],
+  "sources": [
+    "https://en.ittefaq.com.bd/3058/Agrahayan-starts-with-Nabanna-Festival",
+    "https://unb.com.bd/category/bangladesh/nabanna-utsab-being-celebrated/34691"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

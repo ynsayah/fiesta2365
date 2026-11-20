@@ -37,6 +37,22 @@
       },
       "role": "contexte",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Cofradia_huipil,_Kaqchikel_Maya,_San_Martin_Jilotepeque,_late_20th_century,_cotton_-_Textile_Museum_of_Canada_-_DSC01148.JPG",
+      "caption": {
+        "fr": "Cofradia huipil, Kaqchikel Maya, San Martin Jilotepeque, late 20th century, cotton - Textile Museum of Canada - DSC01148"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Guatemala_2011_228_-_San_Martín_Jilotepeque_Coffee_Harvest.jpg",
+      "caption": {
+        "fr": "Guatemala 2011 228 - San Martín Jilotepeque Coffee Harvest"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -54,10 +70,11 @@
     }
   ],
   "sources": [
-    "https://www.prensalibre.com/hemeroteca/san-martin-jilotepeque-mezcla-de-costumbres/"
+    "https://www.prensalibre.com/hemeroteca/san-martin-jilotepeque-mezcla-de-costumbres/",
+    "https://livinginguatemala.com/ferias/chimaltenango/"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-20",
   "by": "import Fêtes du monde"
 }

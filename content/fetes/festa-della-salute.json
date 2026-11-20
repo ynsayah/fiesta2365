@@ -37,6 +37,14 @@
       },
       "role": "lieu",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Rio_della_Salute_(Venice).jpg",
+      "caption": {
+        "fr": "Rio della Salute"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -58,6 +66,6 @@
   ],
   "featured": false,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-11-20",
   "by": "agent"
 }

@@ -1,0 +1,65 @@
+{
+  "slug": "kamiari-sai-izumo",
+  "name": {
+    "fr": "Kamiari-sai, le conseil des dieux",
+    "en": "Kamiari-sai, the gathering of the gods"
+  },
+  "description": {
+    "fr": "Selon la tradition, les huit millions de kami du Japon arrivent par la mer sur la plage d'Inasa, guidés par un serpent de mer, puis tiennent conseil à Izumo pendant une semaine pour nouer les destins et les mariages. Procession aux flambeaux depuis la plage le soir du 18.",
+    "en": "In the 10th lunar month all of Japan's gods are said to meet at Izumo: priests welcome them by torchlight on Inasa beach and escort them to the shrine."
+  },
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "place": "Plage d'Inasa et sanctuaire Izumo Taisha (Shimane)",
+  "geo": {
+    "lat": 35.402,
+    "lng": 132.685
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-18",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Accueil des dieux le 18 à 19 h ; rites les 19, 23 et 25 nov.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Inasa_Beach_at_low_tide.jpg",
+      "caption": {
+        "fr": "Plage d'Inasa"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Izumo-Taisha_Haiden.jpg",
+      "caption": {
+        "fr": "Haiden d'Izumo Taisha"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "aMOjfyworM0"
+    },
+    {
+      "id": "QdAo-OSf75o"
+    }
+  ],
+  "sources": [
+    "https://watabi.org/articles/izumo-kamiarizuki-guide"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

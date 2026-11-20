@@ -1,0 +1,51 @@
+{
+  "slug": "panwang-yao-youling",
+  "name": {
+    "fr": "Fête de Panwang des Yao",
+    "en": "Panwang Festival of the Yao"
+  },
+  "description": {
+    "fr": "La grande fête du roi Pan, ancêtre mythique des Yao. À Youling, des centaines de villageois défilent en S derrière neuf drapeaux portant les noms des préfectures quittées par leurs ancêtres, puis chantent et dansent la danse du long tambour (Shuage Tang).",
+    "en": "Festival of King Pan, mythical ancestor of the Yao: villagers parade in an S-shape behind nine banners of their ancestral prefectures, then sing and perform the long-drum dance."
+  },
+  "country": {
+    "fr": "Chine",
+    "en": "China"
+  },
+  "place": "Youling, Liannan (Guangdong)",
+  "geo": {
+    "lat": 24.72,
+    "lng": 112.29
+  },
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "16e jour du 10e mois lunaire, vers le 24 nov. 2026 ; la date du programme villageois reste à confirmer.",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "dnG8dZi7Jqs"
+    },
+    {
+      "id": "zUE5uYrh9nw"
+    },
+    {
+      "id": "iUa7CoW3h3c"
+    }
+  ],
+  "sources": [
+    "https://www.news.cn/20251208/43d0c4778a3145768d253ee44bd6dfec/c.html"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "shichi-go-san",
+  "name": {
+    "fr": "Shichi-Go-San",
+    "en": "Shichi-Go-San"
+  },
+  "description": {
+    "fr": "Les enfants de 3, 5 et 7 ans, en kimono et hakama, sont présentés au sanctuaire pour remercier les kami. Ils repartent avec des chitose-ame, longs bonbons rouges et blancs de « mille ans ».",
+    "en": "Children aged three, five and seven are taken to Shinto shrines in their finest kimono to pray for a healthy life, and leave with long red-and-white chitose-ame candy."
+  },
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "place": "Sanctuaires shinto de tout le Japon (Meiji Jingu, Tokyo)",
+  "geo": {
+    "lat": 35.676,
+    "lng": 139.699
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "celebre",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-15",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "Chaque 15 novembre (et week-ends voisins)",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Shichigosan_at_Ikuta_Jinja_Shrine.JPG",
+      "caption": {
+        "fr": "Shichi-Go-San au sanctuaire Ikuta"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "A_Japanese_girl_wearing_kimono_for_Shichi-go-san;_September_2015.jpg",
+      "caption": {
+        "fr": "Fillette en kimono de Shichi-Go-San"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Festival_day_for_the_children_aged_seven,_five_and_three,shitigosan,katori-city,japan.JPG",
+      "caption": {
+        "fr": "Festival day for the children aged seven, five and three,shitigosan,katori-city,japan"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "oNnnAOsgns8"
+    },
+    {
+      "id": "kvB9DXEiOYc"
+    },
+    {
+      "id": "_5qjNMsXXGY"
+    },
+    {
+      "id": "UT6dspA7yZo"
+    }
+  ],
+  "sources": [
+    "https://top.his-usa.com/destination-japan/blog/shichi-go-san_festival_in_japan.html",
+    "https://www.nippon.com/en/features/jg00043/",
+    "https://en.wikipedia.org/wiki/Shichi-Go-San",
+    "https://japanactivity.com/shichi-go-san-guide"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

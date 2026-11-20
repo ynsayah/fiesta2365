@@ -1,0 +1,41 @@
+{
+  "slug": "cinema-sahara-kebili",
+  "name": {
+    "fr": "Festival international du cinéma au Sahara",
+    "en": "International Sahara Film Festival"
+  },
+  "description": {
+    "fr": "Projections en plein air au bord du désert et des palmeraies de Nefzaoua, avec cinéma indépendant tunisien et étranger.",
+    "en": "Open-air screenings in the oases and dunes of the Nefzaoua, mixed with Saharan music and storytelling."
+  },
+  "country": {
+    "fr": "Tunisie",
+    "en": "Tunisia"
+  },
+  "place": "Kébili, El-Jadida et El-Mansoura (Nefzaoua)",
+  "geo": {
+    "lat": 33.705,
+    "lng": 8.97
+  },
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-12",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "Édition 2026, 12–15 nov.",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://kapitalis.com/tunisie/?p=19877644"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

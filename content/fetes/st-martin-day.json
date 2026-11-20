@@ -37,6 +37,14 @@
       },
       "role": "lieu",
       "license": "voir la page Commons"
+    },
+    {
+      "file": "Philipsburg_and_the_Great_Bay,_Sint_Maarten,_Caribbean.jpg",
+      "caption": {
+        "fr": "Philipsburg and the Great Bay, Sint Maarten, Caribbean"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
     }
   ],
   "videos": [
@@ -48,10 +56,11 @@
     }
   ],
   "sources": [
-    "https://calendarific.com/holiday/saint-martin/saint-martins-day"
+    "https://calendarific.com/holiday/saint-martin/saint-martins-day",
+    "https://calendarific.com/holidays/2026/MF"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-11-20",
   "by": "import Fêtes du monde"
 }

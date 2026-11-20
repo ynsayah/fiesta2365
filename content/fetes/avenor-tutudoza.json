@@ -1,0 +1,55 @@
+{
+  "slug": "avenor-tutudoza",
+  "name": {
+    "fr": "Avenortutodoza",
+    "en": "Avenortutodoza Festival"
+  },
+  "description": {
+    "fr": "La fête annuelle des Ewe d'Avenor : deux semaines de rites coutumiers et de concours, dont l'élection de « Mama Avenor », pendant lesquelles les funérailles sont suspendues. Elle se termine par le grand durbar où chefs et notables reçoivent la population.",
+    "en": "The annual festival of the Ewe of Avenor: prayer vigil, students' durbar, pilgrimage to Datsutagba and a grand durbar of chiefs; funerals are suspended during the festival."
+  },
+  "country": {
+    "fr": "Ghana",
+    "en": "Ghana"
+  },
+  "place": "Akatsi et villages d'Avenor (Volta)",
+  "geo": {
+    "lat": 6.13,
+    "lng": 0.8
+  },
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-13",
+      "end": "2026-11-29"
+    }
+  ],
+  "rule": "Activités du 13 au 29 nov. 2026 ; grand durbar le 28 nov. à la gare routière du marché.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Adewu_–_Traditional_Eʋe_garment_from_Volta_Region,_Ghana.jpg",
+      "caption": {
+        "fr": "Tenue traditionnelle éwé de la Volta"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "osYnCQ301MU"
+    }
+  ],
+  "sources": [
+    "https://gna.org.gh/2026/11/avenortutodoza-2026-traditional-council-announces-activities/",
+    "https://www.myjoyonline.com/avenor-tutudoza-traditional-council-announces-ban-on-all-funerals/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

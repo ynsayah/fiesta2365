@@ -1,0 +1,51 @@
+{
+  "slug": "sabarimala-mandala",
+  "name": {
+    "fr": "Ouverture du pèlerinage de Sabarimala",
+    "en": "Opening of the Sabarimala pilgrimage"
+  },
+  "description": {
+    "fr": "Vêtus de noir, pieds nus et après 41 jours d'abstinence, des millions de pèlerins gravissent la forêt des Ghâts jusqu'au sanctuaire d'Ayyappan, l'irumudi (baluchon d'offrandes) sur la tête. Ils saluent au passage la mosquée de Vavar, compagnon musulman du dieu.",
+    "en": "Millions of black-clad pilgrims, after 41 days of fasting, climb barefoot through the forest to the hill shrine of Ayyappan."
+  },
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "place": "Sabarimala (Kerala)",
+  "geo": {
+    "lat": 9.434,
+    "lng": 77.081
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "celebre",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-16",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "Temple ouvert le 16 nov. ; saison Mandala du 17 nov. au 27 déc.",
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "2M5VTa29FcY"
+    },
+    {
+      "id": "BRpSmh_rn1E"
+    },
+    {
+      "id": "BEFj5kCEOOE"
+    }
+  ],
+  "sources": [
+    "https://www.hindu-blog.com/2008/11/sabarimala-ayyappa-temple-mandalam.html"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

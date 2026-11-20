@@ -1,0 +1,80 @@
+{
+  "slug": "yi-peng-chiang-mai",
+  "name": {
+    "fr": "Yi Peng et Loy Krathong",
+    "en": "Yi Peng and Loy Krathong"
+  },
+  "description": {
+    "fr": "À la pleine lune du 12e mois lanna, Chiang Mai lâche des lanternes célestes (khom loi) et fait flotter des krathongs de feuilles de bananier sur la rivière Ping. Lanternes suspendues dans les temples de la vieille ville, grande procession le 25.",
+    "en": "Chiang Mai releases sky lanterns and floats banana-leaf krathongs on the Ping river at the full moon of the 12th Lanna month."
+  },
+  "country": {
+    "fr": "Thaïlande",
+    "en": "Thailand"
+  },
+  "place": "Chiang Mai",
+  "geo": {
+    "lat": 18.788,
+    "lng": 98.986
+  },
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "celebre",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-23",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Loy Krathong le 24 nov. ; lâchers de lanternes autorisés seulement les nuits du 24 et du 25 (19 h–1 h).",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Yi_Peng_lanterns_in_Chiang_Mai_(11067469754).jpg",
+      "caption": {
+        "fr": "Lanternes de Yi Peng"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Chiang_Mai,_Lantern_Festival,_Thailand.jpg",
+      "caption": {
+        "fr": "Lanternes à Chiang Mai"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "LK_loy_krathong_yi_peng_san_sai.jpg",
+      "caption": {
+        "fr": "Yi Peng à San Sai"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "-Mq1KdN2dVQ"
+    },
+    {
+      "id": "y_Ulm0fqL_0"
+    },
+    {
+      "id": "ajH94hDVf0g"
+    },
+    {
+      "id": "uonGywqwwg8"
+    }
+  ],
+  "sources": [
+    "https://www.thaiholidayguide.com/events/yi-peng-lantern-festival/",
+    "https://www.umetravel.com/thailand/guide/history-culture_loy-krathong-festival/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

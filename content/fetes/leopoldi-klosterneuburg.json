@@ -1,0 +1,71 @@
+{
+  "slug": "leopoldi-klosterneuburg",
+  "name": {
+    "fr": "Leopoldi et Fasslrutschen",
+    "en": "Leopoldi and barrel sliding"
+  },
+  "description": {
+    "fr": "Pour la Saint-Léopold, patron de la Basse-Autriche, on se laisse glisser sur le dos d'un tonneau géant de 56 000 litres dans la cave de l'abbaye, pour porter chance. Marché, messe et vin nouveau.",
+    "en": "For St Leopold, visitors slide down the abbey's giant 56,000-litre barrel for good luck, amid a fair and wine tastings."
+  },
+  "country": {
+    "fr": "Autriche",
+    "en": "Austria"
+  },
+  "place": "Abbaye de Klosterneuburg (Basse-Autriche)",
+  "geo": {
+    "lat": 48.305,
+    "lng": 16.326
+  },
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-15",
+      "end": "2026-11-15"
+    }
+  ],
+  "rule": "Chaque 15 novembre",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Stift_Klosterneuburg_Leopoldihof.JPG",
+      "caption": {
+        "fr": "Leopoldihof de l'abbaye"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Klosterneuburg_-_Stift_(1).JPG",
+      "caption": {
+        "fr": "Abbaye de Klosterneuburg"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "EKNNHY8c4_k"
+    },
+    {
+      "id": "bo43JUJ8umI"
+    },
+    {
+      "id": "8XAceG9cWdM"
+    },
+    {
+      "id": "NFM2V57ESEE"
+    }
+  ],
+  "sources": [
+    "https://www.news.at/regional/leopoldi-klosterneuburg-fasslrutschen"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

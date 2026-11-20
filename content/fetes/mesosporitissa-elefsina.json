@@ -1,0 +1,58 @@
+{
+  "slug": "mesosporitissa-elefsina",
+  "name": {
+    "fr": "Panagia Mesosporitissa",
+    "en": "Panagia Mesosporitissa"
+  },
+  "description": {
+    "fr": "La Vierge « de mi-semailles » est fêtée dans une chapelle bâtie au cœur du sanctuaire antique de Déméter. On y apporte des polysporia, des bouillies de toutes les graines qu'on vient de semer. Le rite agraire des Mystères d'Éleusis s'est glissé dans le calendrier chrétien.",
+    "en": "The Virgin \"of mid-sowing\" is honoured in a chapel built inside the ancient sanctuary of Demeter, with polysporia — porridge of all the seeds just sown — echoing the agrarian rites of the Eleusinian Mysteries."
+  },
+  "country": {
+    "fr": "Grèce",
+    "en": "Greece"
+  },
+  "place": "Éleusis (Elefsina)",
+  "geo": {
+    "lat": 38.041,
+    "lng": 23.539
+  },
+  "continent": "europe",
+  "category": "recolte",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-20",
+      "end": "2026-11-21"
+    }
+  ],
+  "rule": "Veille de la Présentation de la Vierge : le 20 nov. au soir, fête le 21.",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Eleusis2.jpg",
+      "caption": {
+        "fr": "Grand relief d'Éleusis (copie romaine)"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "R0hMBvdaL90"
+    },
+    {
+      "id": "ojnvSUV3Sqo"
+    }
+  ],
+  "sources": [
+    "https://www.visitgreece.gr/en/experiences/nature/culture/panagia-mesosporitissa",
+    "https://greekcitytimes.com/2022/11/21/greeces-traditional-polysporia/"
+  ],
+  "featured": true,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}

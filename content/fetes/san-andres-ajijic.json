@@ -1,0 +1,64 @@
+{
+  "slug": "san-andres-ajijic",
+  "name": {
+    "fr": "Fiestas de San Andrés",
+    "en": "San Andrés festivities"
+  },
+  "description": {
+    "fr": "Neuf jours pour le patron du village au bord du lac de Chapala : réveils en fanfare avant l'aube, processions des quartiers et des corporations vers la paroisse, et chaque soir un castillo, une tour de feux d'artifice, sur la place.",
+    "en": "Nine days for the patron of a lakeside village: dawn brass bands, processions of neighbourhoods and guilds, and a firework castle every night."
+  },
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "place": "Ajijic, lac de Chapala (Jalisco)",
+  "geo": {
+    "lat": 20.298,
+    "lng": -103.26
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-21",
+      "end": "2026-11-30"
+    }
+  ],
+  "rule": "Du 21 au 30 nov. 2026 (fête de saint André le 30).",
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Parroquia_de_San_Andrés_Apóstol,_Ajijic.jpg",
+      "caption": {
+        "fr": "Paroisse San Andrés d'Ajijic"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "vt6zdWV43-A"
+    },
+    {
+      "id": "c3z0LUbn90Y"
+    },
+    {
+      "id": "7K4TkWUFjpU"
+    },
+    {
+      "id": "LiDhIZ-QQCo"
+    }
+  ],
+  "sources": [
+    "https://www.aztecajalisco.com/arte-y-cultura/de-ameca-a-teocaltiche-estas-son-las-fiestas-patronales-mas-populares-en-jalisco-durante-noviembre-de-2026/",
+    "https://lakesideguide.mx/fiestas-san-andres/"
+  ],
+  "featured": false,
+  "added": "2026-11-20",
+  "updated": "2026-11-20",
+  "by": "agent"
+}
