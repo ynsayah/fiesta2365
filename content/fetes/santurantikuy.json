@@ -1,0 +1,63 @@
+{
+  "slug": "santurantikuy",
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": -13.517,
+    "lng": -71.979
+  },
+  "place": "Plaza de Armas, Cusco",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Santurantikuy, la « vente des saints »",
+    "en": "Santurantikuy, the 'sale of saints'"
+  },
+  "description": {
+    "fr": "Les artisans andins couvrent la grand-place de Cusco de Niños Manuelitos, retables, mousse et figurines pour les crèches, dans une foire de Noël née à l'époque coloniale.",
+    "en": "Andean artisans cover Cusco's main square with Niños Manuelitos, retablos, moss and figurines for nativity scenes, in a Christmas fair born in colonial times."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Plaza_de_Armas_de_Cuzco.jpg",
+      "caption": {
+        "fr": "Santurantikuy, la « vente des saints »"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "dUR_xnbDwgo"
+    },
+    {
+      "id": "S81A7uytaW8"
+    },
+    {
+      "id": "SLMyjA0NdQQ"
+    },
+    {
+      "id": "t7QSYIywgB8"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-santurantikuy-feria-arte-popular-y-costumbrista-cusco-590718.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

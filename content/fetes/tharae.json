@@ -1,0 +1,55 @@
+{
+  "slug": "tharae",
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 17.267,
+    "lng": 104.198
+  },
+  "place": "Tha Rae, Sakon Nakhon",
+  "country": {
+    "fr": "Thaïlande",
+    "en": "Thailand"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-18",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Procession des étoiles de Noël de Tha Rae",
+    "en": "Tha Rae Christmas star procession"
+  },
+  "description": {
+    "fr": "Dans la plus grande communauté catholique de Thaïlande, au bord du lac Nong Han, chaque quartier construit des étoiles géantes en bambou et papier illuminées, promenées sur des chars devant la cathédrale Saint-Michel, puis sur l'eau.",
+    "en": "In Thailand's largest Catholic community, on the shores of Lake Nong Han, each neighbourhood builds giant illuminated stars of bamboo and paper, paraded on floats in front of St Michael's Cathedral, then on the water."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "dk9Aiqh3LRo"
+    },
+    {
+      "id": "1QysIKWosm4"
+    },
+    {
+      "id": "UZs0EGIcNXM"
+    },
+    {
+      "id": "VUrYc_mRHCA"
+    }
+  ],
+  "sources": [
+    "https://www.tatnews.org/2026/12/christmas-in-thailand-is-where-december-wears-a-different-magic/",
+    "https://www.thailand.go.th/event-detail/---689?hl=en"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

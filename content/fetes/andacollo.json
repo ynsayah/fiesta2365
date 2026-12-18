@@ -1,0 +1,79 @@
+{
+  "slug": "andacollo",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": -30.232,
+    "lng": -71.084
+  },
+  "place": "Andacollo, région de Coquimbo",
+  "country": {
+    "fr": "Chili",
+    "en": "Chile"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Fiesta Grande de la Virgen de Andacollo",
+    "en": "Great Feast of the Virgin of Andacollo"
+  },
+  "description": {
+    "fr": "Plus de cent « bailes chinos » — confréries de danseurs-musiciens aux flûtes taillées — rendent hommage jour et nuit à la « Chinita » dans un village minier du Norte Chico ; une tradition inscrite à l'UNESCO.",
+    "en": "More than a hundred 'bailes chinos' — brotherhoods of dancer-musicians with carved flutes — pay homage day and night to the 'Chinita' in a mining village of the Norte Chico; a tradition inscribed by UNESCO."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Devoción_a_la_Virgen_de_Andacollo.jpg",
+      "caption": {
+        "fr": "Fiesta Grande de la Virgen de Andacollo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Virgen_Andacollo.jpg",
+      "caption": {
+        "fr": "Fiesta Grande de la Virgen de Andacollo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "La_fiesta_de_Andacollo_i_sus_danzas_-_MC0071839_(page_9_crop).jpg",
+      "caption": {
+        "fr": "Fiesta Grande de la Virgen de Andacollo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "1gi5MH4Psao"
+    },
+    {
+      "id": "pS6k5auo8dM"
+    },
+    {
+      "id": "p4D5JmceyfA"
+    },
+    {
+      "id": "_QgsBUOwzYM"
+    }
+  ],
+  "sources": [
+    "https://www.meteored.cl/noticias/ocio/fiesta-grande-de-la-virgen-de-andacollo-2025-conoce-la-programacion-y-actividades.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

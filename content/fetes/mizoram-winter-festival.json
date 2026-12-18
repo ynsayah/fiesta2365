@@ -1,0 +1,54 @@
+{
+  "slug": "mizoram-winter-festival",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 23.729,
+    "lng": 92.718
+  },
+  "place": "Lammual, Aizawl, Mizoram",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-15",
+      "end": "2026-12-23"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Festival d'hiver du Mizoram",
+    "en": "Mizoram Winter Festival"
+  },
+  "description": {
+    "fr": "Danse des bambous cheraw, gongs darkhuang et smoked pork vawksa rep à Aizawl, tandis qu'au bord de la Tut Lui le village de Dapchhuah organise la Nghakuai Chiah Runpui, une pêche collective traditionnelle.",
+    "en": "Cheraw bamboo dance, darkhuang gongs and smoked pork vawksa rep in Aizawl, while on the banks of the Tut Lui the village of Dapchhuah holds the Nghakuai Chiah Runpui, a traditional communal fishing event."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Cheraw_Mizoram.jpg",
+      "caption": {
+        "fr": "Festival d'hiver du Mizoram"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "-GHPNxtSxm0"
+    }
+  ],
+  "sources": [
+    "https://www.outlooktraveller.com/destinations/india/mizoram-winter-festival-2026-discover-the-state-through-its-music-food-and-traditions"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

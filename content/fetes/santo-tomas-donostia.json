@@ -1,0 +1,54 @@
+{
+  "slug": "santo-tomas-donostia",
+  "continent": "europe",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 43.321,
+    "lng": -1.985
+  },
+  "place": "Donostia, Bilbao et villages basques",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-21",
+      "end": "2026-12-22"
+    }
+  ],
+  "rule": "21 décembre ; le 22 à Arrasate/Mondragón (Santamasak).",
+  "name": {
+    "fr": "Feria de Santo Tomás",
+    "en": "Santo Tomás Fair"
+  },
+  "description": {
+    "fr": "Jadis jour où les paysans venaient payer le loyer en ville, la Saint-Thomas transforme les places en ferme : truie mise en loterie, talo au txistorra, cidre, bertsolaris et txalaparta. Le 22 à Arrasate.",
+    "en": "Once the day when farmers came to town to pay their rent, Saint Thomas' day turns the squares into a farm: a sow raffled off, talo with txistorra, cider, bertsolaris and txalaparta. On the 22nd in Arrasate."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "Y0R-zV7i1OA"
+    },
+    {
+      "id": "gU1BCS7Is7k"
+    },
+    {
+      "id": "4yqv0H3IZ9E"
+    },
+    {
+      "id": "DP8AVWvTSag"
+    }
+  ],
+  "sources": [
+    "https://turismo.euskadi.eus/es/agenda/feria-de-santo-tomas/webtur00-evento/es/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

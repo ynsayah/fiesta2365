@@ -1,0 +1,51 @@
+{
+  "slug": "aguinaldo",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 5.535,
+    "lng": -73.367
+  },
+  "place": "Tunja, Boyacá",
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-16",
+      "end": "2026-12-22"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Aguinaldo Boyacense",
+    "en": "Aguinaldo Boyacense"
+  },
+  "description": {
+    "fr": "Fête de Noël andine née en 1956 : comparsas déguisées, chars de papier mâché, verbenas sur la Plaza de Bolívar et novenas à 2 800 m d'altitude. Le grand défilé traditionnel revient cette année du Bosque de la República aux Nieves.",
+    "en": "An Andean Christmas festival born in 1956: costumed comparsas, papier-mâché floats, verbenas on Plaza de Bolívar and novenas at 2,800 m altitude. The great traditional parade returns this year from the Bosque de la República to Las Nieves."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "q5eERfzjV4o"
+    },
+    {
+      "id": "YXMcmo36mHA"
+    },
+    {
+      "id": "gjfhI_iwVwU"
+    }
+  ],
+  "sources": [
+    "https://newsroom.rcnradio.com/colombia/aguinaldo-boyacense-2026-fechas-artistas-y-actividades-para-disfrutar-en-tunja"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

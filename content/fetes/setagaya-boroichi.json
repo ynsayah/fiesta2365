@@ -1,0 +1,79 @@
+{
+  "slug": "setagaya-boroichi",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 35.643,
+    "lng": 139.651
+  },
+  "place": "Boroichi-dori, Setagaya, Tokyo",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-15",
+      "end": "2026-12-16"
+    }
+  ],
+  "rule": "Fixe : 15-16 décembre et 15-16 janvier",
+  "name": {
+    "fr": "Setagaya Boroichi, le marché aux chiffons",
+    "en": "Setagaya Boroichi, the rag market"
+  },
+  "description": {
+    "fr": "Né en 1578 comme marché franc d'un seigneur féodal, ce « marché aux chiffons » aligne 700 étals d'antiquités, de kimonos et d'outils sur une rue de quartier. On y fait la queue pour le daikan-mochi, le gâteau de riz du magistrat.",
+    "en": "Born in 1578 as a feudal lord's free market, this 'rag market' lines up 700 stalls of antiques, kimonos and tools along a neighbourhood street. People queue for daikan-mochi, the magistrate's rice cake."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "2012_Setagaya_Boro-Ichi_01.JPG",
+      "caption": {
+        "fr": "Setagaya Boroichi, le marché aux chiffons"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Setagaya_boro_ichi_shop.jpg",
+      "caption": {
+        "fr": "Setagaya Boroichi, le marché aux chiffons"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "2012_Setagaya_Boro-Ichi_02.JPG",
+      "caption": {
+        "fr": "Setagaya Boroichi, le marché aux chiffons"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "CeOyEjpLSSw"
+    },
+    {
+      "id": "vPkAi46Di9Y"
+    },
+    {
+      "id": "MhX9Y01Y36c"
+    },
+    {
+      "id": "S0T4K5rZ3Hc"
+    }
+  ],
+  "sources": [
+    "https://jasumo.com/year-end-markets-in-tokyo-2026-hagoita-ichi-setagaya-boroichi-and-ameyoko/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "margazhi-chennai",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 13.034,
+    "lng": 80.268
+  },
+  "place": "Sabhas de Mylapore et de toute la ville, Chennai (Tamil Nadu)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-16",
+      "end": "2027-01-14"
+    }
+  ],
+  "rule": "Mois tamoul de Margazhi : 16 décembre 2026 – 14 janvier 2027",
+  "name": {
+    "fr": "Margazhi, la saison de musique de Chennai",
+    "en": "Margazhi, the Chennai music season"
+  },
+  "description": {
+    "fr": "Au début du mois sacré de Margazhi, les femmes tracent des kolams géants devant les maisons avant l'aube et chantent la Tiruppavai, tandis que des centaines de sabhas enchaînent concerts carnatiques et récitals de bharatanatyam, souvent gratuits le matin.",
+    "en": "At the start of the sacred month of Margazhi, women draw giant kolams in front of their houses before dawn and sing the Tiruppavai, while hundreds of sabhas host back-to-back Carnatic concerts and bharatanatyam recitals, often free in the morning."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "us8v8tAzKEg"
+    },
+    {
+      "id": "SOcZP1dt284"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/margazhi-2026-tamil-month-festivals/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "montol",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 50.118,
+    "lng": -5.537
+  },
+  "place": "Penzance, Cornouailles",
+  "country": {
+    "fr": "Royaume-Uni",
+    "en": "United Kingdom"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-21",
+      "end": "2026-12-21"
+    }
+  ],
+  "rule": "Programme 2026 détaillé non encore publié.",
+  "name": {
+    "fr": "Montol",
+    "en": "Montol"
+  },
+  "description": {
+    "fr": "Fête du solstice ressuscitée des coutumes cornouaillaises : guise dancers masqués, chevaux-jupons « Osses », procession aux flambeaux et bûche (« Mock ») brûlée puis marquée à la craie.",
+    "en": "A solstice festival revived from Cornish customs: masked guise dancers, 'Osses' hobby horses, a torchlit procession and a log (the 'Mock') burned and then chalked."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "PeHWgxDMU4Q"
+    },
+    {
+      "id": "LElglr4BLHg"
+    },
+    {
+      "id": "8QmojxzQHio"
+    },
+    {
+      "id": "aTqBCIirbW0"
+    }
+  ],
+  "sources": [
+    "https://secretgb.co.uk/2026/11/10/montol-festival-penzance-2026/",
+    "https://montolfestival.co.uk"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "nabji-lhakhang-drup",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 27.15,
+    "lng": 90.57
+  },
+  "place": "Nabji, vallée de Korphu, Trongsa",
+  "country": {
+    "fr": "Bhoutan",
+    "en": "Bhutan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Nabji Lhakhang Drup",
+    "en": "Nabji Lhakhang Drup"
+  },
+  "description": {
+    "fr": "Dans un temple accessible seulement à pied, au cœur du parc de Jigme Singye Wangchuck, des villageois monpa célèbrent le pacte de paix scellé par Guru Rinpoché entre deux rois, avec danses masquées et offrandes.",
+    "en": "In a temple reachable only on foot, in the heart of Jigme Singye Wangchuck National Park, Monpa villagers celebrate the peace pact sealed by Guru Rinpoche between two kings, with masked dances and offerings."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

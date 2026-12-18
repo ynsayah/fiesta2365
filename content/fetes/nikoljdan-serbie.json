@@ -1,0 +1,68 @@
+{
+  "slug": "nikoljdan-serbie",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 44.465,
+    "lng": 22.152
+  },
+  "place": "Foyers de Serbie ; fête des bateliers à Donji Milanovac",
+  "country": {
+    "fr": "Serbie",
+    "en": "Serbia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-19",
+      "end": "2026-12-19"
+    }
+  ],
+  "rule": "Fixe : 19 décembre (6 décembre julien)",
+  "name": {
+    "fr": "Nikoljdan, la slava de saint Nicolas",
+    "en": "Nikoljdan, the slava of Saint Nicholas"
+  },
+  "description": {
+    "fr": "Près de la moitié des familles serbes ont saint Nicolas pour protecteur : ce jour-là, on allume la bougie de slava, on rompt le slavski kolač avec le prêtre et on reçoit toute la journée. Comme il tombe pendant le jeûne, la table est maigre mais chargée de poissons.",
+    "en": "Nearly half of Serbian families have Saint Nicholas as their patron: on this day they light the slava candle, break the slavski kolač with the priest and receive guests all day long. As it falls during the fast, the table is meatless but laden with fish."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Slavski_kolac.jpg",
+      "caption": {
+        "fr": "Nikoljdan, la slava de saint Nicolas"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Slava.JPG",
+      "caption": {
+        "fr": "Nikoljdan, la slava de saint Nicolas"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "nFOvrIFQwd8"
+    },
+    {
+      "id": "jk4ErYqVJIU"
+    },
+    {
+      "id": "aA6J0jSliT8"
+    }
+  ],
+  "sources": [
+    "https://www.danas.rs/vesti/drustvo/donji-milanovac-sveti-nikola-slava-donjomilanovackih-ribara-i-ladjara/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

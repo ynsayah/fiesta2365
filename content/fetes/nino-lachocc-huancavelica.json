@@ -1,0 +1,68 @@
+{
+  "slug": "nino-lachocc-huancavelica",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -12.787,
+    "lng": -74.976
+  },
+  "place": "Huancavelica",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-22",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "Du 22 au 27 décembre (calendrier Andina des fêtes de décembre).",
+  "name": {
+    "fr": "Danza de tijeras du Niño Lachocc",
+    "en": "Scissors dance of the Niño Lachocc"
+  },
+  "description": {
+    "fr": "Pour l'Enfant Jésus miraculeux de Lachocc, les danzaq andins s'affrontent en atipanakuy : joutes acrobatiques de 20 à 30 minutes au son de la harpe et du violon, ciseaux d'acier claquant dans la main. Danse inscrite par l'UNESCO.",
+    "en": "For the miraculous Child Jesus of Lachocc, Andean danzaq face off in atipanakuy: acrobatic contests of 20 to 30 minutes to the sound of harp and violin, steel scissors clacking in hand. A dance inscribed by UNESCO."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "El_«Danzaq»_(El_Danzante_de_tijeras).jpg",
+      "caption": {
+        "fr": "Danza de tijeras du Niño Lachocc"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Danzante_de_tijera.jpg",
+      "caption": {
+        "fr": "Danza de tijeras du Niño Lachocc"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "XurVP28oL0U"
+    },
+    {
+      "id": "TXPjrZNwpfg"
+    },
+    {
+      "id": "uatZtDLAu6Y"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-peru-festeja-conoce-las-principales-festividades-celebradas-diciembre-el-pais-1053633.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

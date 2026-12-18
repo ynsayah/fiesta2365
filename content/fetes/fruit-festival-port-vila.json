@@ -1,0 +1,41 @@
+{
+  "slug": "fruit-festival-port-vila",
+  "continent": "oceanie",
+  "category": "recolte",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -17.703,
+    "lng": 168.317
+  },
+  "place": "Airport Green Park, Port-Vila (Efate)",
+  "country": {
+    "fr": "Vanuatu",
+    "en": "Vanuatu"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-15",
+      "end": "2026-12-18"
+    }
+  ],
+  "rule": "Édition 2026 annoncée du 15 au 18 décembre par l'office du tourisme",
+  "name": {
+    "fr": "Fruit Festival de Port-Vila",
+    "en": "Port Vila Fruit Festival"
+  },
+  "description": {
+    "fr": "Au cœur de la saison des mangues et des fruits à pain, producteurs des îles et transformateurs de jus vanuatais se retrouvent pour quatre jours de marché, dégustations et concours. Un petit festival de récolte qui montre l'agriculture vivrière du Pacifique.",
+    "en": "At the height of the mango and breadfruit season, island growers and Vanuatu juice makers gather for four days of market stalls, tastings and contests. A small harvest festival showcasing the subsistence farming of the Pacific."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.vanuatu.travel/things-to-do/events"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

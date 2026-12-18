@@ -1,0 +1,57 @@
+{
+  "slug": "adiola",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 12.88,
+    "lng": -16.36
+  },
+  "place": "Diégoune-Barafaye, Blouf, Casamance",
+  "country": {
+    "fr": "Sénégal",
+    "en": "Senegal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-18",
+      "end": "2026-12-19"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "ADIOLA Festival (1re édition)",
+    "en": "ADIOLA Festival (1st edition)"
+  },
+  "description": {
+    "fr": "Un tout jeune festival de village qui fait dialoguer les traditions diola (danses, masques, chants des bois sacrés) avec la création contemporaine, au cœur d'une Casamance rurale que les agendas touristiques oublient.",
+    "en": "A brand-new village festival bringing Diola traditions (dances, masks, songs of the sacred woods) into dialogue with contemporary creation, in the heart of a rural Casamance that tourist calendars forget."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Kumpo_Diola_Senegal.jpg",
+      "caption": {
+        "fr": "ADIOLA Festival (1re édition)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "c3KZqTKKWSU"
+    },
+    {
+      "id": "Y2YgLrGyHxg"
+    }
+  ],
+  "sources": [
+    "https://au-senegal.com/festivals-et-evenements-au-senegal-ou-sortir-et-voyager-en-decembre-2026,18631.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

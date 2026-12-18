@@ -1,0 +1,71 @@
+{
+  "slug": "marujada-braganca",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": -1.054,
+    "lng": -46.766
+  },
+  "place": "Bragança, Pará",
+  "country": {
+    "fr": "Brésil",
+    "en": "Brazil"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-18",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Ouverture de la festividade le 18 (alvorada), cortège des tambours le 19, Marujada les 25-26 et procession finale le 26",
+  "name": {
+    "fr": "Marujada de São Benedito",
+    "en": "Marujada of São Benedito"
+  },
+  "description": {
+    "fr": "Depuis plus de deux siècles, les marujas de Bragança, des femmes en robes blanches et chapeaux couverts de rubans, mènent la danse en l'honneur de saint Benoît le Maure, sur le rythme du retumbão. Une confrérie fondée par des esclaves, toujours dirigée par une capitaine.",
+    "en": "For more than two centuries, the marujas of Bragança — women in white dresses and hats covered with ribbons — have led the dance in honour of Saint Benedict the Moor, to the rhythm of the retumbão. A brotherhood founded by enslaved people, still led by a female captain."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Marujada_de_São_Benedito_de_Bragança_(PA).jpg",
+      "caption": {
+        "fr": "Marujada de São Benedito"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Mirante_de_São_Benedito_-_Bragança_-_20230826181032.JPG",
+      "caption": {
+        "fr": "Marujada de São Benedito"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "q8EAhDMhYdg"
+    },
+    {
+      "id": "Ip_3jjEHwlg"
+    },
+    {
+      "id": "B4Eash_NccE"
+    },
+    {
+      "id": "6SqVLXUzL0M"
+    }
+  ],
+  "sources": [
+    "https://www.oliberal.com/para/chegada-do-santo-da-praia-abre-programacao-de-sao-benedito-em-braganca-1.1202385"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

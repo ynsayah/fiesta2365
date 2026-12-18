@@ -1,0 +1,60 @@
+{
+  "slug": "piny-luo-kisumu",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": -0.092,
+    "lng": 34.768
+  },
+  "place": "Kisumu, bord du lac Victoria",
+  "country": {
+    "fr": "Kenya",
+    "en": "Kenya"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-14",
+      "end": "2026-12-16"
+    }
+  ],
+  "rule": "14-16 décembre 2026 (annonce du gouverneur de Kisumu).",
+  "name": {
+    "fr": "Piny Luo Cultural Festival",
+    "en": "Piny Luo Cultural Festival"
+  },
+  "description": {
+    "fr": "Grand rassemblement des Luo : danses dodo et ohangla, lyre nyatiti, pirogues, cuisine du lac et cérémonies des anciens. Sixième édition, cette année à Kisumu ; dernier jour le 16.",
+    "en": "A great gathering of the Luo: dodo and ohangla dances, the nyatiti lyre, canoes, lake cuisine and elders' ceremonies. Sixth edition, held in Kisumu this year; the last day is the 16th."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Musicians_performing_traditional_Luo_songs.jpg",
+      "caption": {
+        "fr": "Piny Luo Cultural Festival"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Uoc6rlWxOSY"
+    },
+    {
+      "id": "oRvq167S8eE"
+    },
+    {
+      "id": "-1bPr606hZo"
+    }
+  ],
+  "sources": [
+    "https://k24.digital/entertainment/events/2026-piny-luo-cultural-festival-when-and-where-will-the-event-be-held"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

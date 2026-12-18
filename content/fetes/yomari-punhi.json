@@ -1,0 +1,79 @@
+{
+  "slug": "yomari-punhi",
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 27.712,
+    "lng": 85.324
+  },
+  "place": "Vallée de Katmandou",
+  "country": {
+    "fr": "Népal",
+    "en": "Nepal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Yomari Punhi",
+    "en": "Yomari Punhi"
+  },
+  "description": {
+    "fr": "À la fin des récoltes de riz, les familles newar façonnent des yomari, gâteaux de farine en forme de figue fourrés de mélasse et de sésame, offerts à Annapurna ; les enfants vont de maison en maison en chantant pour en réclamer.",
+    "en": "At the end of the rice harvest, Newar families shape yomari, fig-shaped flour cakes filled with molasses and sesame, offered to Annapurna; children go from house to house singing to ask for them."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Yomari_1.jpg",
+      "caption": {
+        "fr": "Yomari Punhi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Yamari.jpg",
+      "caption": {
+        "fr": "Yomari Punhi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Yomari_Inside.jpg",
+      "caption": {
+        "fr": "Yomari Punhi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "2X8UmFSKJVA"
+    },
+    {
+      "id": "h_g3z1DEi80"
+    },
+    {
+      "id": "fwnFbcMLCA8"
+    },
+    {
+      "id": "QjHyeeUVJ3Q"
+    }
+  ],
+  "sources": [
+    "https://vedicmarga.com/hindu-calendar/2026/12/24/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

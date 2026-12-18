@@ -1,0 +1,63 @@
+{
+  "slug": "parrandas-remedios",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 22.495,
+    "lng": -79.546
+  },
+  "place": "Remedios, Villa Clara",
+  "country": {
+    "fr": "Cuba",
+    "en": "Cuba"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Parrandas de Remedios",
+    "en": "Parrandas of Remedios"
+  },
+  "description": {
+    "fr": "Les quartiers El Carmen et San Salvador s'affrontent toute la nuit de Noël à coups de chars lumineux géants, de fusées et de polkas : la plus explosive des fêtes cubaines, au patrimoine de l'UNESCO.",
+    "en": "The El Carmen and San Salvador neighbourhoods battle all Christmas night with giant illuminated floats, rockets and polkas: the most explosive of Cuban festivals, on UNESCO's heritage list."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "RemediosPortals.jpg",
+      "caption": {
+        "fr": "Parrandas de Remedios"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "ooDlO_bRgm4"
+    },
+    {
+      "id": "Jj_ZrsNPO6U"
+    },
+    {
+      "id": "5nGD2xnHNTw"
+    },
+    {
+      "id": "B6YVPlhehwk"
+    }
+  ],
+  "sources": [
+    "https://ich.unesco.org/es/RL/las-parrandas-fiesta-de-la-region-central-de-cuba-01405"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

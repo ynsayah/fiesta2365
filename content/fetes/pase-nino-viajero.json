@@ -1,0 +1,71 @@
+{
+  "slug": "pase-nino-viajero",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": -2.897,
+    "lng": -79.005
+  },
+  "place": "Cuenca, Azuay",
+  "country": {
+    "fr": "Équateur",
+    "en": "Ecuador"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Pase del Niño Viajero (40e anniversaire)",
+    "en": "Pase del Niño Viajero (40th anniversary)"
+  },
+  "description": {
+    "fr": "Toute une journée, enfants déguisés en bergers, cholas cuencanas, Indiens cañaris et chevaux chargés de victuailles défilent derrière l'Enfant Jésus voyageur dans le centre colonial de Cuenca.",
+    "en": "All day long, children dressed as shepherds, cholas cuencanas, Cañari Indians and horses laden with food parade behind the travelling Child Jesus through the colonial centre of Cuenca."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Pase_niño_viajero_2013_cuenca_ecuador_cañarejos.png",
+      "caption": {
+        "fr": "Pase del Niño Viajero (40e anniversaire)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Pase_niño_viajero_2013_cuenca_ecuador_mayoral.png",
+      "caption": {
+        "fr": "Pase del Niño Viajero (40e anniversaire)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "ynQ_GYq_1jA"
+    },
+    {
+      "id": "Uo1rwEhi-Bc"
+    },
+    {
+      "id": "L9se32rML1E"
+    },
+    {
+      "id": "i_8b0vBi2lY"
+    }
+  ],
+  "sources": [
+    "https://elmercurio.com.ec/ultimas-noticias/2026/12/09/pase-nino-viajero-cuenca-2026/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

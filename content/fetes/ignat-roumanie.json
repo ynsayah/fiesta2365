@@ -1,0 +1,68 @@
+{
+  "slug": "ignat-roumanie",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 45.124,
+    "lng": 25.418
+  },
+  "place": "Villages de Roumanie (ex. Fieni, Dâmbovița)",
+  "country": {
+    "fr": "Roumanie",
+    "en": "Romania"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-20",
+      "end": "2026-12-20"
+    }
+  ],
+  "rule": "Fixe : 20 décembre (saint Ignace)",
+  "name": {
+    "fr": "Ignat, le jour du cochon de Noël",
+    "en": "Ignat, the day of the Christmas pig"
+  },
+  "description": {
+    "fr": "Le jour de la Saint-Ignace, les familles rurales sacrifient le cochon de Noël à l'aube, le flambent à la paille, tracent une croix sur son front et partagent la pomana porcului, premier plat de viande grillée, avec les voisins venus aider. Superstitions et descântece accompagnent le rituel.",
+    "en": "On Saint Ignatius' day, rural families slaughter the Christmas pig at dawn, singe it with straw, draw a cross on its forehead and share the pomana porcului, the first dish of grilled meat, with the neighbours who came to help. Superstitions and descântece (charms) accompany the ritual."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Taiere_porcului_la_Fieni_4.jpg",
+      "caption": {
+        "fr": "Ignat, le jour du cochon de Noël"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Taiatul_porcului.jpg",
+      "caption": {
+        "fr": "Ignat, le jour du cochon de Noël"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "FTXQgqMVfyQ"
+    },
+    {
+      "id": "T8hmNVILRps"
+    },
+    {
+      "id": "v-HrgfHVJl0"
+    }
+  ],
+  "sources": [
+    "https://agerpres.ro/documentare/2019/11/26/sarbatori-i-tradi-ii-populare-ignatul--423140"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

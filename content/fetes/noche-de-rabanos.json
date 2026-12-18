@@ -1,0 +1,79 @@
+{
+  "slug": "noche-de-rabanos",
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 17.061,
+    "lng": -96.726
+  },
+  "place": "Zócalo d'Oaxaca de Juárez",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-23",
+      "end": "2026-12-23"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Noche de Rábanos",
+    "en": "Night of the Radishes"
+  },
+  "description": {
+    "fr": "Des radis géants cultivés pour l'occasion sont sculptés en crèches, danseurs et scènes villageoises, exposés une seule nuit sur le zócalo avant de faner : un concours unique au monde, né d'un marché de 1897.",
+    "en": "Giant radishes grown for the occasion are carved into nativity scenes, dancers and village scenes, displayed for a single night on the zócalo before they wilt: a contest unique in the world, born of an 1897 market."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Rabanos2014_068.JPG",
+      "caption": {
+        "fr": "Noche de Rábanos"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Day_of_the_Night_of_The_Radishes.jpg",
+      "caption": {
+        "fr": "Noche de Rábanos"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Rabanos2014_028.JPG",
+      "caption": {
+        "fr": "Noche de Rábanos"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "1SWHen2E51c"
+    },
+    {
+      "id": "n2bakozCw4Q"
+    },
+    {
+      "id": "xGgwyLta240"
+    },
+    {
+      "id": "57xUziFUmNc"
+    }
+  ],
+  "sources": [
+    "https://pixidia.com/es/noche-de-rabanos-oaxaca-2026-fechas-horarios/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

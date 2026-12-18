@@ -1,0 +1,68 @@
+{
+  "slug": "vaikunta-ekadasi-srirangam",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 10.863,
+    "lng": 78.69
+  },
+  "place": "Temple Ranganathaswamy, Srirangam (Tamil Nadu)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-20",
+      "end": "2026-12-20"
+    }
+  ],
+  "rule": "Mukkoti Ekadashi, 20 décembre 2026 (calendrier lunaire).",
+  "name": {
+    "fr": "Vaikunta Ekadasi",
+    "en": "Vaikunta Ekadasi"
+  },
+  "description": {
+    "fr": "À l'aube, la « porte du paradis » (Paramapada Vasal) du plus grand temple actif de l'Inde s'ouvre une seule fois par an ; des centaines de milliers de fidèles la franchissent derrière l'image de Ranganatha.",
+    "en": "At dawn, the 'gate of heaven' (Paramapada Vasal) of India's largest functioning temple opens once a year; hundreds of thousands of devotees pass through it behind the image of Ranganatha."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Srirangam-Rajagopuram-1.jpg",
+      "caption": {
+        "fr": "Vaikunta Ekadasi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Sri_Vaikuntha_Ekadashi_ISKCON_Bangalore.jpg",
+      "caption": {
+        "fr": "Vaikunta Ekadasi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "jkDq4LN5p5I"
+    },
+    {
+      "id": "uVODU32_CnU"
+    },
+    {
+      "id": "EpqX7aLMxFk"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/december-2026-festivals-state-wise-india/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

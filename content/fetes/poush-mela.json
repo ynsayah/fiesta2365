@@ -1,0 +1,79 @@
+{
+  "slug": "poush-mela",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 23.68,
+    "lng": 87.685
+  },
+  "place": "Santiniketan, Bengale-Occidental",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-23",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Poush Mela",
+    "en": "Poush Mela"
+  },
+  "description": {
+    "fr": "La foire rurale voulue par la famille Tagore réunit chanteurs bauls errants, artisans du Birbhum et étals de jilipi sous les arbres de Purbapalli, en ouverture du mois de Poush.",
+    "en": "The rural fair founded by the Tagore family brings together wandering Baul singers, Birbhum artisans and jilipi stalls under the trees of Purbapalli, opening the month of Poush."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Night_view_of_Poush_Mela-Santiniketan-West_Bengal.jpg",
+      "caption": {
+        "fr": "Poush Mela"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Poush_Mela_Bazaar.JPG",
+      "caption": {
+        "fr": "Poush Mela"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Baul_Santiniketan.jpg",
+      "caption": {
+        "fr": "Poush Mela"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "yNCHY1umZ8A"
+    },
+    {
+      "id": "U1C1IApbCZY"
+    },
+    {
+      "id": "o1Uc75Hd-GU"
+    },
+    {
+      "id": "9SPtFqkuEj0"
+    }
+  ],
+  "sources": [
+    "https://www.outlooktraveller.com/experiences/heritage/santiniketan-poush-mela-2026-dates-history-how-to-reach-and-where-to-stay"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

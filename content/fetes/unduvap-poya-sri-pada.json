@@ -1,0 +1,68 @@
+{
+  "slug": "unduvap-poya-sri-pada",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 6.809,
+    "lng": 80.499
+  },
+  "place": "Pic d'Adam (Sri Pada)",
+  "country": {
+    "fr": "Sri Lanka",
+    "en": "Sri Lanka"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-23",
+      "end": "2026-12-23"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Unduvap Poya et ouverture du pèlerinage au Sri Pada",
+    "en": "Unduvap Poya and the opening of the Sri Pada pilgrimage"
+  },
+  "description": {
+    "fr": "À la pleine lune de décembre, les reliques sont portées en procession jusqu'au sommet et la saison des pèlerinages nocturnes s'ouvre : bouddhistes, hindous, musulmans et chrétiens gravissent 5 500 marches vers l'empreinte sacrée.",
+    "en": "At the December full moon, relics are carried in procession to the summit and the season of night pilgrimages opens: Buddhists, Hindus, Muslims and Christians climb 5,500 steps to the sacred footprint."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Sri_Pada.JPG",
+      "caption": {
+        "fr": "Unduvap Poya et ouverture du pèlerinage au Sri Pada"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "The_Great_Adam's_peak.jpg",
+      "caption": {
+        "fr": "Unduvap Poya et ouverture du pèlerinage au Sri Pada"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "GepZWGUMHHM"
+    },
+    {
+      "id": "E1PhN5c_GqE"
+    },
+    {
+      "id": "FHgCzrTwQjk"
+    }
+  ],
+  "sources": [
+    "https://www.sundaytimes.lk/261108/news/all-arrangements-made-for-sri-pada-pilgrimage-season-to-begin-on-december-23-663175.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "solstice-newgrange",
+  "continent": "europe",
+  "category": "nature",
+  "fame": "regional",
+  "geo": {
+    "lat": 53.695,
+    "lng": -6.475
+  },
+  "place": "Tombe néolithique de Newgrange, Brú na Bóinne (comté de Meath)",
+  "country": {
+    "fr": "Irlande",
+    "en": "Ireland"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-18",
+      "end": "2026-12-23"
+    }
+  ],
+  "rule": "Illumination quelques matins autour du solstice (accès par tirage au sort) ; retransmission en direct le 21 décembre 2026",
+  "name": {
+    "fr": "Solstice d'hiver à Newgrange",
+    "en": "Winter solstice at Newgrange"
+  },
+  "description": {
+    "fr": "Construit vers 3200 av. J.-C., le tumulus est orienté de sorte qu'au lever du soleil du solstice, un rayon traverse la « boîte à toit » et illumine pendant 17 minutes la chambre funéraire. Quelques dizaines de privilégiés tirés au sort y assistent, si le ciel le permet.",
+    "en": "Built around 3200 BC, the mound is aligned so that at sunrise on the solstice a beam of light passes through the 'roof-box' and lights up the burial chamber for 17 minutes. A few dozen people chosen by lottery witness it, weather permitting."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "2013_Solstice_Newgrange.jpg",
+      "caption": {
+        "fr": "Solstice d'hiver à Newgrange"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "NewgrangeTombEntrance.jpg",
+      "caption": {
+        "fr": "Solstice d'hiver à Newgrange"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "cyMMawctO-s"
+    },
+    {
+      "id": "IU5QHDgMEXU"
+    },
+    {
+      "id": "vTLbEpP-S20"
+    }
+  ],
+  "sources": [
+    "https://www.go-to-ireland.com/newgrange-winter-solstice-2026-live-draw-2027/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

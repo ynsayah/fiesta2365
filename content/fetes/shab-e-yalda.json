@@ -1,0 +1,68 @@
+{
+  "slug": "shab-e-yalda",
+  "continent": "moyen-orient",
+  "category": "ancestrale",
+  "fame": "celebre",
+  "geo": {
+    "lat": 35.689,
+    "lng": 51.389
+  },
+  "place": "Partout en Iran (et diaspora)",
+  "country": {
+    "fr": "Iran",
+    "en": "Iran"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-21",
+      "end": "2026-12-22"
+    }
+  ],
+  "rule": "Nuit du 30 Azar au 1er Dey (solstice d'hiver) : soir du 21 décembre 2026",
+  "name": {
+    "fr": "Shab-e Yalda, la plus longue nuit",
+    "en": "Shab-e Yalda, the longest night"
+  },
+  "description": {
+    "fr": "Pour veiller la nuit la plus longue de l'année, les familles iraniennes se réunissent chez les aînés autour de grenades, pastèques et fruits secs, et ouvrent au hasard le Divan de Hafez pour lire l'avenir. Une fête d'origine zoroastrienne qui salue le retour de la lumière.",
+    "en": "To stay up through the longest night of the year, Iranian families gather at their elders' homes around pomegranates, watermelons and dried fruit, and open the Divan of Hafez at random to read the future. A festival of Zoroastrian origin that greets the return of the light."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "The_Yalda_night_in_my_country,_Iran.jpg",
+      "caption": {
+        "fr": "Shab-e Yalda, la plus longue nuit"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Yalda_Night_Table_Amsterdam_2011_Photo_by_Pejman_Akbarzadeh_Persian_Dutch_Network.jpg",
+      "caption": {
+        "fr": "Shab-e Yalda, la plus longue nuit"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "6sdHVP65Mvw"
+    },
+    {
+      "id": "0rOSKiNxTI4"
+    },
+    {
+      "id": "nrQAVgUm-xQ"
+    }
+  ],
+  "sources": [
+    "https://www.remitly.com/blog/lifestyle-culture/yalda-night-dates-meaning-and-traditions/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

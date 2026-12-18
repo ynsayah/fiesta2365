@@ -1,0 +1,48 @@
+{
+  "slug": "santo-tomas-paraguari",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -25.623,
+    "lng": -57.147
+  },
+  "place": "Paraguarí",
+  "country": {
+    "fr": "Paraguay",
+    "en": "Paraguay"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-19",
+      "end": "2026-12-21"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Santo Tomás Apóstol, fête patronale et anniversaire",
+    "en": "Saint Thomas the Apostle, patronal feast and anniversary"
+  },
+  "description": {
+    "fr": "La « Cuna de toreros », fondée un 21 décembre, fête son saint avec procession à l'aube, toros populares dans les arènes du village et jineteada, la grande joute des cavaliers paraguayens.",
+    "en": "The 'Cradle of bullfighters', founded on a 21 December, celebrates its saint with a dawn procession, popular bull games in the village ring and jineteada, the great Paraguayan horsemen's contest."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "GHoS0-_u4f8"
+    },
+    {
+      "id": "2IEWL7O3t5E"
+    }
+  ],
+  "sources": [
+    "https://www.abc.com.py/nacionales/2024/12/16/paraguari-cuna-de-toreros-celebrara-249-anos-de-fundacion-y-el-dia-de-santo-tomas-apostol/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}
