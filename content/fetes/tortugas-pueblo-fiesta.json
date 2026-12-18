@@ -1,0 +1,48 @@
+{
+  "slug": "tortugas-pueblo-fiesta",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 32.272,
+    "lng": -106.77
+  },
+  "place": "Tortugas, Las Cruces, Nouveau-Mexique",
+  "country": {
+    "fr": "États-Unis",
+    "en": "United States"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-10",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "La fête du Pueblo de Tortugas",
+    "en": "The Tortugas Pueblo Fiesta"
+  },
+  "description": {
+    "fr": "Trois jours de danses, d’offices et de processions, avec un pèlerinage de plus de 6 km jusqu’au sommet du mont Tortugas.",
+    "en": "Three days of dances, services and processions, with a pilgrimage of more than 6 km to the summit of Tortugas Mountain."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "lc9o8f39TeQ"
+    },
+    {
+      "id": "fofwzI1VuLI"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tortugas_Pueblo_Fiesta_of_Our_Lady_of_Guadalupe"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

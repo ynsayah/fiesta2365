@@ -1,0 +1,65 @@
+{
+  "slug": "jour-reconciliation-ncome",
+  "continent": "afrique",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 28.105,
+    "lng": 30.54
+  },
+  "place": "Ncome / Blood River, KwaZulu-Natal",
+  "country": {
+    "fr": "Afrique du Sud",
+    "en": "South Africa"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-16",
+      "end": "2026-12-16"
+    }
+  ],
+  "rule": "Jour férié national chaque 16 décembre ; lieu de la cérémonie officielle 2026 à confirmer.",
+  "name": {
+    "fr": "Jour de la Réconciliation à Ncome",
+    "en": "Day of Reconciliation at Ncome"
+  },
+  "description": {
+    "fr": "Au bord de la rivière Ncome, deux mémoires se font face : le musée zoulou et le cercle de chariots afrikaner. Le 16 décembre, jour férié, l'Afrique du Sud y célèbre la réconciliation.",
+    "en": "On the banks of the Ncome River, two memories face each other: the Zulu museum and the Afrikaner wagon laager. On 16 December, a public holiday, South Africa celebrates reconciliation there."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Bloedrivier monument.jpg",
+      "caption": {
+        "fr": "Jour de la Réconciliation à Ncome"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Blood River BloedRivier.JPG",
+      "caption": {
+        "fr": "Jour de la Réconciliation à Ncome"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "2GUrT9hfnnE"
+    },
+    {
+      "id": "IqNk1zHxE-A"
+    }
+  ],
+  "sources": [
+    "https://www.gov.za/news/media-statements/government-launches-2026-reconciliation-month-under-theme-%E2%80%9Cnational-unity"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

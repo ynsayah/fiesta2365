@@ -1,0 +1,54 @@
+{
+  "slug": "seb-i-arus-konya",
+  "continent": "moyen-orient",
+  "category": "religieuse",
+  "fame": "celebre",
+  "geo": {
+    "lat": 37.871,
+    "lng": 32.505
+  },
+  "place": "Konya",
+  "country": {
+    "fr": "Turquie",
+    "en": "Türkiye"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-17"
+    }
+  ],
+  "rule": "Cérémonie finale le 17 décembre (753e anniversaire).",
+  "name": {
+    "fr": "Şeb-i Arus, la nuit de noces de Rumi",
+    "en": "Şeb-i Arus, Rumi's wedding night"
+  },
+  "description": {
+    "fr": "Les derviches tourneurs célèbrent la mort du poète Rumi comme son union avec Dieu. La cérémonie finale du 17 marque le 753e anniversaire.",
+    "en": "The whirling dervishes celebrate the death of the poet Rumi as his union with God. The final ceremony on the 17th marks the 753rd anniversary."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "7bsShfmjXmU"
+    },
+    {
+      "id": "WdCAcAnl9ag"
+    },
+    {
+      "id": "twL1of0LC_4"
+    },
+    {
+      "id": "rYNXjzynMtc"
+    }
+  ],
+  "sources": [
+    "https://www.turkiyetoday.com/culture/turkiye-to-mark-753rd-anniversary-of-rumis-death-with-dec-717-events-in-konya-3233730"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

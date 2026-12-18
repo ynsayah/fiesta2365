@@ -1,0 +1,65 @@
+{
+  "slug": "trongsa-tshechu",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 27.5,
+    "lng": 90.507
+  },
+  "place": "Trongsa Dzong",
+  "country": {
+    "fr": "Bhoutan",
+    "en": "Bhutan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-17",
+      "end": "2026-12-21"
+    }
+  ],
+  "rule": "17–21 déc. 2026, thongdrel le dernier jour (dates indicatives ABTO).",
+  "name": {
+    "fr": "Trongsa Tshechu",
+    "en": "Trongsa Tshechu"
+  },
+  "description": {
+    "fr": "Cinq jours de danses masquées dans la cour du plus vaste dzong du pays, berceau de la dynastie royale. Le dernier jour à l'aube, un immense thangka (thongdrel) est déroulé sur la façade.",
+    "en": "Five days of masked dances in the courtyard of the country's largest dzong, cradle of the royal dynasty. On the last day at dawn, a huge thangka (thongdrel) is unrolled down the façade."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Trongsa Dzong - Oct 2006.JPG",
+      "caption": {
+        "fr": "Trongsa Dzong"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "The wheel of life, Trongsa dzong.jpg",
+      "caption": {
+        "fr": "Roue de la vie peinte au dzong"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "qxGBn_cMW80"
+    },
+    {
+      "id": "PmL1Wxm4ahI"
+    }
+  ],
+  "sources": [
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

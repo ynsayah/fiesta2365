@@ -1,0 +1,63 @@
+{
+  "slug": "hagoita-ichi-asakusa",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 35.715,
+    "lng": 139.797
+  },
+  "place": "Sensō-ji, Asakusa, Tokyo",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-17",
+      "end": "2026-12-19"
+    }
+  ],
+  "rule": "Chaque année du 17 au 19 déc.",
+  "name": {
+    "fr": "Hagoita-ichi, foire aux raquettes",
+    "en": "Hagoita-ichi, battledore fair"
+  },
+  "description": {
+    "fr": "Dans l'enceinte du Sensō-ji, des stands vendent des hagoita, raquettes porte-bonheur ornées de visages de kabuki en tissu matelassé ; chaque année des modèles caricaturent les vedettes du moment. Les ventes se concluent par des claquements de mains rythmés.",
+    "en": "In the grounds of Sensō-ji, stalls sell hagoita, lucky battledores decorated with kabuki faces in padded fabric; every year some models caricature the stars of the moment. Sales are sealed with rhythmic hand-clapping."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Hagoita fair, Asakusa, Tokyo, Japan.JPG",
+      "caption": {
+        "fr": "Stands de la foire"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "gshWDgzDO7Q"
+    },
+    {
+      "id": "3-eRF_Oqj_U"
+    },
+    {
+      "id": "5krE2UEHopE"
+    },
+    {
+      "id": "9J3_LMqoZRk"
+    }
+  ],
+  "sources": [
+    "https://www.gotokyo.org/en/spot/ev152/index.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

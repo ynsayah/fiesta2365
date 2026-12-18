@@ -1,0 +1,41 @@
+{
+  "slug": "matachines-guachochi",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 26.82,
+    "lng": -107.07
+  },
+  "place": "Guachochi, Sierra Tarahumara, Chihuahua",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-12",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Les matachines rarámuri de Guachochi",
+    "en": "The Rarámuri matachines of Guachochi"
+  },
+  "description": {
+    "fr": "Couronne sur la tête, hochet dans une main et éventail de rubans dans l’autre, des hommes rarámuri dansent pour la Vierge de Guadalupe au son d’un violon et d’une guitare. Le chapeyón qui les mène passe pour un intermédiaire avec le divin.",
+    "en": "Crown on their heads, a rattle in one hand and a fan of ribbons in the other, Rarámuri men dance for the Virgin of Guadalupe to the sound of a violin and a guitar. The chapeyón who leads them is seen as an intermediary with the divine."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://culturaspopulares.chihuahua.gob.mx/fiesta-de-la-virgen-de-guadalupe-en-guachochi/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

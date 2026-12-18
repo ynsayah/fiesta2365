@@ -1,0 +1,76 @@
+{
+  "slug": "nouvel-an-dong-chengyang",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 25.894,
+    "lng": 109.611
+  },
+  "place": "Chengyang, Sanjiang, Guangxi",
+  "country": {
+    "fr": "Chine",
+    "en": "China"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-11",
+      "end": "2026-12-17"
+    }
+  ],
+  "rule": "Fin de saison non annoncée : à confirmer.",
+  "name": {
+    "fr": "Le Nouvel An dong de Chengyang",
+    "en": "The Dong New Year in Chengyang"
+  },
+  "description": {
+    "fr": "Les villages aux tours du tambour barrent la route aux visiteurs avec des chants et de l’alcool de riz, puis les attablent à un banquet de cent familles. Opéra dong, orgues à bouche et danse duoye jusqu’au feu de joie.",
+    "en": "The drum-tower villages block the road to visitors with songs and rice wine, then seat them at a banquet of a hundred families. Dong opera, mouth organs and duoye dancing until the bonfire."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Chengyang drum tower (42353483430).jpg",
+      "caption": {
+        "fr": "Tour du tambour de Chengyang"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Chengyang Yongji wind-and-rain bridge.jpg",
+      "caption": {
+        "fr": "Le pont du vent et de la pluie"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Sanjiang drum tower.jpg",
+      "caption": {
+        "fr": "Tour du tambour de Sanjiang"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "gLGnLo0IPNk"
+    },
+    {
+      "id": "VkmelXMnz1M"
+    },
+    {
+      "id": "PGEoaMMS8E0"
+    }
+  ],
+  "sources": [
+    "https://m.gmw.cn/2026-12/07/content_1304592594.htm"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "ankloepfeln-tirol",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 47.367,
+    "lng": 11.717
+  },
+  "place": "Tyrol (Unterland, Stans)",
+  "country": {
+    "fr": "Autriche",
+    "en": "Austria"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-17",
+      "end": "2026-12-17"
+    }
+  ],
+  "rule": "Soirées de l'Avent, surtout les jeudis ; le 17 décembre est le dernier jeudi avant Noël.",
+  "name": {
+    "fr": "Anklöpfeln",
+    "en": "Anklöpfeln (Tyrolean door-knocking carols)"
+  },
+  "description": {
+    "fr": "Des chanteurs costumés en bergers frappent aux portes des fermes pour annoncer la Nativité en chants polyphoniques, en échange d'un verre et d'une obole. Une coutume inscrite au patrimoine immatériel autrichien.",
+    "en": "Singers dressed as shepherds knock on farmhouse doors to announce the Nativity in polyphonic songs, in exchange for a drink and a small offering. A custom listed as Austrian intangible heritage."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "LTIq3cPn5dk"
+    },
+    {
+      "id": "CKLDOEt5kAU"
+    },
+    {
+      "id": "mGp5KeL6w5Y"
+    },
+    {
+      "id": "74FW1t3UBHs"
+    }
+  ],
+  "sources": [
+    "https://www.uibk.ac.at/de/geschichte-ekw/datenbanken/feste-und-braeuche/ankloepfeln/",
+    "https://www.tirol.at/aktivitaeten/events/alle-events/weihnachtlicher-hoangart-mit-den-ankloepflern"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "urs-ajmer",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "celebre",
+  "geo": {
+    "lat": 26.456,
+    "lng": 74.628
+  },
+  "place": "Dargah de Moinuddin Chishti, Ajmer, Rajasthan",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-11",
+      "end": "2026-12-16"
+    }
+  ],
+  "rule": "Début fixé par la lune de Rajab (10 ou 11 déc.), environ six jours : dates exactes à confirmer.",
+  "name": {
+    "fr": "815e Urs d’Ajmer",
+    "en": "815th Urs of Ajmer"
+  },
+  "description": {
+    "fr": "L’anniversaire de la mort du saint soufi Moinuddin Chishti est fêté comme des noces : qawwalis toute la nuit, cortèges de qalandars et drapeau hissé au son du canon, devant des pèlerins de toutes confessions.",
+    "en": "The anniversary of the death of the Sufi saint Moinuddin Chishti is celebrated like a wedding: qawwalis all night, processions of qalandars and a flag hoisted to cannon fire, before pilgrims of all faiths."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "Wh0FIviEOR4"
+    },
+    {
+      "id": "giudlfNiOOo"
+    },
+    {
+      "id": "x2xJnS--qcM"
+    },
+    {
+      "id": "cndhEmtPXlo"
+    }
+  ],
+  "sources": [
+    "https://www.etvbharat.com/hi/state/815th-urs-of-khwaja-gharib-nawaz-either-on-10th-or-11th-december-flag-hoisting-on-december-6th-rjs26112803865"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

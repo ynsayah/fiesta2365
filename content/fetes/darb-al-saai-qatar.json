@@ -1,0 +1,79 @@
+{
+  "slug": "darb-al-saai-qatar",
+  "continent": "moyen-orient",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 25.405,
+    "lng": 51.404
+  },
+  "place": "Darb Al Saai, Umm Salal",
+  "country": {
+    "fr": "Qatar",
+    "en": "Qatar"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-10",
+      "end": "2026-12-20"
+    }
+  ],
+  "rule": "Darb Al Saai du 10 déc. ; fête nationale le 18 déc.",
+  "name": {
+    "fr": "Fête nationale du Qatar à Darb Al Saai",
+    "en": "Qatar National Day at Darb Al Saai"
+  },
+  "description": {
+    "fr": "Un village éphémère reconstitue la vie bédouine et perlière : tentes, chameaux, fauconnerie, danse de l'ardah aux sabres et tambours. Le 18 décembre, défilé et feux d'artifice sur la corniche de Doha.",
+    "en": "A temporary village recreates Bedouin and pearl-diving life: tents, camels, falconry, the ardah sword-and-drum dance. On 18 December, a parade and fireworks on the Doha Corniche."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "-Qatar national day -doha. Decorated cars, flags and khaliji dance and music (6526807533).jpg",
+      "caption": {
+        "fr": "Voitures décorées et danse khaliji"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Ardah being performed at the Mall of Qatar.png",
+      "caption": {
+        "fr": "Ardah, danse des sabres"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Qatar National Day 2017 Musical Fireworks, Doha.jpg",
+      "caption": {
+        "fr": "Feux d'artifice 2017"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "eN2E5SvtiyM"
+    },
+    {
+      "id": "ADuA7d8SVtc"
+    },
+    {
+      "id": "re7AkUGbL_o"
+    },
+    {
+      "id": "eqy0X2jyC2o"
+    }
+  ],
+  "sources": [
+    "https://qna.org.qa/en/News-Area/News/2026-12/9/national-day-festivities-begin-thursday-at-darb-al-saai"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

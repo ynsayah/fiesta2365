@@ -1,0 +1,54 @@
+{
+  "slug": "festa-santa-luzia-salvador",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": -12.966,
+    "lng": -38.509
+  },
+  "place": "Igreja do Pilar, Salvador de Bahia",
+  "country": {
+    "fr": "Brésil",
+    "en": "Brazil"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-10",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "Tríduo du 10 au 12 ; le 13 décembre, messes dès 6 h, messe solennelle à 10 h suivie de la procession.",
+  "name": {
+    "fr": "Festa de Santa Luzia",
+    "en": "Feast of Saint Lucy (Salvador)"
+  },
+  "description": {
+    "fr": "Dans la ville basse, l'église du Pilar fête la sainte protectrice des yeux. On se lave le visage à sa fontaine, réputée miraculeuse, avant la messe solennelle et la procession.",
+    "en": "In the lower city, the Pilar church celebrates the saint who protects the eyes. People wash their faces at her fountain, said to be miraculous, before the solemn Mass and the procession."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Igreja de Nossa Senhora do Pilar Salvador 2018-0194.jpg",
+      "caption": {
+        "fr": "Festa de Santa Luzia"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "5AkDFCGtv3g"
+    }
+  ],
+  "sources": [
+    "https://www.correio24horas.com.br/salvador/festa-de-santa-luzia-tera-triduo-missas-e-procissao-em-salvador-veja-programacao-1226"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

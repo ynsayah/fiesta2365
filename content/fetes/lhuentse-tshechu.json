@@ -1,0 +1,50 @@
+{
+  "slug": "lhuentse-tshechu",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 27.667,
+    "lng": 91.183
+  },
+  "place": "Lhuentse Dzong, district de Lhuentse",
+  "country": {
+    "fr": "Bhoutan",
+    "en": "Bhutan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-17",
+      "end": "2026-12-21"
+    }
+  ],
+  "rule": "17–21 déc. 2026, thongdrel le dernier jour (dates indicatives ABTO).",
+  "name": {
+    "fr": "Lhuentse Tshechu",
+    "en": "Lhuentse Tshechu"
+  },
+  "description": {
+    "fr": "Dans l'un des districts les plus reculés du Bhoutan, terre ancestrale de la famille royale et des tisserandes du kushüthara, le dzong perché sur son éperon accueille cinq jours de cham, sans presque aucun visiteur étranger.",
+    "en": "In one of Bhutan's most remote districts, ancestral land of the royal family and of the kushüthara weavers, the dzong perched on its spur hosts five days of cham, with almost no foreign visitors."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Lhuntse Dzong (15845318022).jpg",
+      "caption": {
+        "fr": "Lhuentse Dzong"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

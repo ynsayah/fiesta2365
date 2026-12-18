@@ -1,0 +1,71 @@
+{
+  "slug": "yeguita-nicoya",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 10.148,
+    "lng": -85.452
+  },
+  "place": "Nicoya, Guanacaste",
+  "country": {
+    "fr": "Costa Rica",
+    "en": "Costa Rica"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-12",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "La Yegüita, la petite jument qui sépare les frères",
+    "en": "La Yegüita, the little mare who separates the brothers"
+  },
+  "description": {
+    "fr": "Selon la légende chorotega, une jument noire envoyée par la Vierge sépara deux jumeaux qui se battaient à la machette. Depuis, une jument de bois danse avec une poupée à travers la ville, entre la messe, la procession et les pétards.",
+    "en": "According to Chorotega legend, a black mare sent by the Virgin separated two twins fighting with machetes. Ever since, a wooden mare dances with a doll through the town, between Mass, the procession and firecrackers."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Baile de la Yegüita.jpg",
+      "caption": {
+        "fr": "Le baile de la Yegüita"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Nicho de la virgen de guadalupe.jpg",
+      "caption": {
+        "fr": "Niche de la Vierge de Guadalupe"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "iycaBTGlTX0"
+    },
+    {
+      "id": "H5LVD40ahJc"
+    },
+    {
+      "id": "PkZXf4x5O-U"
+    },
+    {
+      "id": "IDrl1qhfU9A"
+    }
+  ],
+  "sources": [
+    "https://qcostarica.com/the-dance-of-the-little-mare/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

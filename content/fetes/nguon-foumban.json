@@ -1,0 +1,71 @@
+{
+  "slug": "nguon-foumban",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 5.727,
+    "lng": 10.9
+  },
+  "place": "Foumban",
+  "country": {
+    "fr": "Cameroun",
+    "en": "Cameroon"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-11",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "Se termine le dimanche 13 décembre ; date de début à confirmer.",
+  "name": {
+    "fr": "Nguon, le roi jugé par son peuple",
+    "en": "Nguon, the king judged by his people"
+  },
+  "description": {
+    "fr": "Pendant le Nguon, les Bamoun évaluent publiquement la façon dont leur sultan gouverne : le roi écoute les reproches avant de reprendre son trône. Autour, un village d’artisans, des concerts et l’ascension du mont Mbapit. C’est la 549e édition.",
+    "en": "During the Nguon, the Bamum people publicly assess how their sultan governs: the king listens to the criticism before taking back his throne. Around it, a craftsmen's village, concerts and the climb of Mount Mbapit. This is the 549th edition."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Bamun sultan palace.jpg",
+      "caption": {
+        "fr": "Le palais des sultans bamoun"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Sultan Ibrahim Mbombo Njoya.jpg",
+      "caption": {
+        "fr": "Le sultan Ibrahim Mbombo Njoya (contexte)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "68aY2Q5u0VA"
+    },
+    {
+      "id": "Fh6YEkZa5o0"
+    },
+    {
+      "id": "P56wzgrt_Ko"
+    },
+    {
+      "id": "ksS5sk--ZvY"
+    }
+  ],
+  "sources": [
+    "https://fr.journalducameroun.com/cameroun-plus-de-500-000-participants-attendus-au-festival-ngouon-2026/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

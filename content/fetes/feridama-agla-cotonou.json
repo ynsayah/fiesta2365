@@ -1,0 +1,65 @@
+{
+  "slug": "feridama-agla-cotonou",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 6.38,
+    "lng": 2.39
+  },
+  "place": "Quartier Agla, Cotonou",
+  "country": {
+    "fr": "Bénin",
+    "en": "Benin"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-18",
+      "end": "2026-12-20"
+    }
+  ],
+  "rule": "18–20 déc. 2026 ; programme détaillé annoncé en conférence de presse.",
+  "name": {
+    "fr": "FeRiDaMa, rituels et danses masquées",
+    "en": "FeRiDaMa, rituals and masked dances"
+  },
+  "description": {
+    "fr": "17e édition d'un festival de quartier où les sociétés de masques viennent danser : les Zangbéto, gardiens de la nuit en meules de raphia qui tournoient sans visage, ouvrent la marche. Projection d'un documentaire sur les masques et échanges avec le public.",
+    "en": "17th edition of a neighbourhood festival where the mask societies come to dance: the Zangbéto, faceless guardians of the night in whirling stacks of raffia, lead the way. Screening of a documentary on masks and discussions with the public."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Kpakliyaho - Masque spécial de Zangbéto au Bénin.jpg",
+      "caption": {
+        "fr": "Kpakliyaho, masque Zangbéto"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Zangbeto Masquerade 01.jpg",
+      "caption": {
+        "fr": "Danse de Zangbéto"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "oezArp1yWno"
+    },
+    {
+      "id": "F2XGSVRN80Q"
+    }
+  ],
+  "sources": [
+    "https://beninwebtv.bj/en/cotonou-masked-dance-festival-returns-to-agla-from-december-18-to-20/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

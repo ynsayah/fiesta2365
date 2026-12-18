@@ -1,0 +1,71 @@
+{
+  "slug": "giant-lantern-festival-pampanga",
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 15.034,
+    "lng": 120.684
+  },
+  "place": "San Fernando, Pampanga",
+  "country": {
+    "fr": "Philippines",
+    "en": "Philippines"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-19",
+      "end": "2026-12-19"
+    }
+  ],
+  "rule": "Prévu le 19 décembre 2026 à Robinsons Starmills : à confirmer par la mairie.",
+  "name": {
+    "fr": "Giant Lantern Festival",
+    "en": "Giant Lantern Festival"
+  },
+  "description": {
+    "fr": "Les barangays s'affrontent avec des parols de six mètres et des milliers d'ampoules, qui clignotent en rythme sur la musique. Concours du « Ligligan Parul ».",
+    "en": "The barangays compete with six-metre parols and thousands of bulbs that blink in rhythm with the music. The “Ligligan Parul” contest."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "WV banner San Fernando Pampanga giant Christmas lanterns.JPG",
+      "caption": {
+        "fr": "Giant Lantern Festival"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "GLFjf1503 03.JPG",
+      "caption": {
+        "fr": "Giant Lantern Festival"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "DylcWKHpjhU"
+    },
+    {
+      "id": "7HronRTA8RE"
+    },
+    {
+      "id": "5wrpyxqqIkg"
+    },
+    {
+      "id": "1oOPjileY6s"
+    }
+  ],
+  "sources": [
+    "https://www.theasianaffairs.com/giant-lantern-festival-2026-pampanga/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

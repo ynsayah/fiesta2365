@@ -1,0 +1,80 @@
+{
+  "slug": "festival-sahara-douz",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 33.457,
+    "lng": 9.021
+  },
+  "place": "Douz",
+  "country": {
+    "fr": "Tunisie",
+    "en": "Tunisia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-19",
+      "end": "2026-12-22"
+    }
+  ],
+  "rule": "58e édition annoncée du 19 au 22 décembre 2026.",
+  "name": {
+    "fr": "Festival international du Sahara",
+    "en": "International Festival of the Sahara"
+  },
+  "description": {
+    "fr": "À la « porte du Sahara », la 58e édition réunit courses de méharis, chasse au lévrier sloughi, noces nomades rejouées et poésie bédouine au milieu des dunes.",
+    "en": "At the “gateway to the Sahara”, the 58th edition brings together camel races, hunting with sloughi greyhounds, re-enacted nomad weddings and Bedouin poetry amid the dunes."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Camels at Festival of the Sahara.jpg",
+      "caption": {
+        "fr": "Festival international du Sahara"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Sahara Festival Douz 09.JPG",
+      "caption": {
+        "fr": "Festival international du Sahara"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Tunisia 10-12 - 083 - Douz and the Festival of the Sahara (6609300263).jpg",
+      "caption": {
+        "fr": "Festival international du Sahara"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "-HXQVfLdmsQ"
+    },
+    {
+      "id": "XwRcCPiooHg"
+    },
+    {
+      "id": "iO527u0-BPA"
+    },
+    {
+      "id": "alIjKgmRdp0"
+    }
+  ],
+  "sources": [
+    "https://www.tunisienumerique.com/tunisie-douz-prepare-la-58e-edition-de-son-festival-international-du-sahara/",
+    "https://en.wikipedia.org/wiki/International_Festival_of_the_Sahara"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "luminarias-retuerta-del-bullaque",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 39.466,
+    "lng": -4.403
+  },
+  "place": "Retuerta del Bullaque, Ciudad Real",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-12",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "Date prévue, à confirmer.",
+  "name": {
+    "fr": "Luminarias de Santa Lucía",
+    "en": "Santa Lucía bonfires (Retuerta del Bullaque)"
+  },
+  "description": {
+    "fr": "Un village des Montes brûle un immense bûcher de romarin sur la place. On chante, on danse autour et on partage chocolat et churros, sans aucune cérémonie officielle.",
+    "en": "A village in the Montes burns a huge rosemary bonfire in the square. People sing, dance around it and share hot chocolate and churros, without any official ceremony."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/luminarias-de-santa-lucia-retuerta-del-bullaque-retuerta-del-bullaque"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

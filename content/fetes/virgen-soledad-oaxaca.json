@@ -1,0 +1,72 @@
+{
+  "slug": "virgen-soledad-oaxaca",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 17.064,
+    "lng": -96.733
+  },
+  "place": "Basílica de la Soledad, Oaxaca",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-16",
+      "end": "2026-12-18"
+    }
+  ],
+  "rule": "Fête le 18 déc. ; calendas les jours précédents (programme 2026 à confirmer).",
+  "name": {
+    "fr": "Virgen de la Soledad",
+    "en": "Our Lady of Solitude (Oaxaca)"
+  },
+  "description": {
+    "fr": "La patronne d'Oaxaca est fêtée par des calendas nocturnes : géants de carton (monos de calenda), fanfares, globes de papier et chinas oaxaqueñas portant des paniers fleuris. À Puerto Escondido, les pêcheurs la promènent en mer.",
+    "en": "The patron saint of Oaxaca is celebrated with night-time calendas: cardboard giants (monos de calenda), brass bands, paper globes and chinas oaxaqueñas carrying flower baskets. In Puerto Escondido, fishermen take her out to sea."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Templosoledadoaxaca.JPG",
+      "caption": {
+        "fr": "Basilique de la Soledad"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "La Soledad de noche.jpg",
+      "caption": {
+        "fr": "La Soledad la nuit"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Yi7qBBCKEUo"
+    },
+    {
+      "id": "Qtxn5lFjwuA"
+    },
+    {
+      "id": "O4WEyD0lQmA"
+    },
+    {
+      "id": "EWMkh9n9UaA"
+    }
+  ],
+  "sources": [
+    "https://www.mexicodesconocido.com.mx/la-virgen-de-la-soledad-oaxaca.html",
+    "https://www.riotimesonline.com/what-to-do-in-oaxaca-in-december-2026/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

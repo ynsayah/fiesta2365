@@ -1,0 +1,54 @@
+{
+  "slug": "losoong-sikkim",
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "regional",
+  "geo": {
+    "lat": 27.33,
+    "lng": 88.613
+  },
+  "place": "Sikkim",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-09",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "Jours fériés du Sikkim du 9 au 13 décembre 2026.",
+  "name": {
+    "fr": "Losoong, le Nouvel An des Bhutia et des Lepcha",
+    "en": "Losoong, the Bhutia and Lepcha New Year"
+  },
+  "description": {
+    "fr": "La récolte est rentrée : danses masquées dans les monastères, tir à l’arc et repas de famille ouvrent l’année au pied du Kangchenjunga. Les Lepcha l’appellent Namsoong.",
+    "en": "The harvest is in: masked dances in the monasteries, archery and family meals open the year at the foot of Kangchenjunga. The Lepcha call it Namsoong."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "esGu5wCkJrI"
+    },
+    {
+      "id": "fbUckpsU4Rw"
+    },
+    {
+      "id": "TjsFZeA8T_8"
+    },
+    {
+      "id": "7uhHOcmbB0M"
+    }
+  ],
+  "sources": [
+    "https://www.officeholidays.com/countries/india/sikkim/2026"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}
