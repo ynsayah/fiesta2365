@@ -1,0 +1,64 @@
+{
+  "slug": "santa-barbara-chango-cuba",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 22.24,
+    "lng": -80.391
+  },
+  "place": "Palmira (Cienfuegos) et toute l'île",
+  "country": {
+    "fr": "Cuba",
+    "en": "Cuba"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-03",
+      "end": "2026-12-04"
+    }
+  ],
+  "rule": "Chaque 4 décembre (veillée le 3 au soir).",
+  "name": {
+    "fr": "Santa Bárbara · Changó",
+    "en": "Santa Bárbara and Changó"
+  },
+  "description": {
+    "fr": "La sainte catholique et l'orisha yoruba du tonnerre partagent la même date : autels rouges, pommes et bananes en offrande, tambours batá jusqu'à l'aube. À Palmira, les confréries sortent la sainte en procession dans les rues.",
+    "en": "The Catholic saint and the Yoruba orisha of thunder share the same date: red altars, apples and bananas as offerings, batá drums until dawn. In Palmira, the brotherhoods carry the saint in procession through the streets."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "SB090_Santería_altar.JPG",
+      "caption": {
+        "fr": "Santa Bárbara · Changó"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "LzLYJPcIntI"
+    },
+    {
+      "id": "x_c-7BK1_xo"
+    },
+    {
+      "id": "gxxWxruIqok"
+    },
+    {
+      "id": "3AnsvtdgjpE"
+    }
+  ],
+  "sources": [
+    "https://www.directoriocubano.info/actualidad/por-que-los-cubanos-veneran-a-santa-barbara-chango-el-4-de-diciembre/",
+    "https://www.cubanet.org/la-fusion-de-fe-santa-barbara-y-shango-en-la-cultura-cubana/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

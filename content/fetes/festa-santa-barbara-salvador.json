@@ -1,0 +1,72 @@
+{
+  "slug": "festa-santa-barbara-salvador",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": -12.972,
+    "lng": -38.509
+  },
+  "place": "Pelourinho, Salvador de Bahia",
+  "country": {
+    "fr": "Brésil",
+    "en": "Brazil"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-04",
+      "end": "2026-12-04"
+    }
+  ],
+  "rule": "Chaque 4 décembre ; ouvre le cycle des fêtes populaires de Bahia.",
+  "name": {
+    "fr": "Festa de Santa Bárbara",
+    "en": "Festa de Santa Bárbara (Saint Barbara festival)"
+  },
+  "description": {
+    "fr": "Tout le Pelourinho s'habille de rouge et blanc pour sainte Barbe, syncrétisée avec l'orixá Iansã. La procession part de l'église du Rosário dos Pretos jusqu'à la caserne des pompiers, qui arrosent les fidèles à la lance, puis on partage le caruru dans les rues.",
+    "en": "The whole Pelourinho dresses in red and white for Saint Barbara, syncretised with the orixá Iansã. The procession runs from the church of Rosário dos Pretos to the fire station, where firefighters hose down the faithful, then caruru is shared in the streets."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Festa_de_santa_Bárbara._Pelorinho_Salvador.JPG",
+      "caption": {
+        "fr": "Festa de Santa Bárbara"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Rosario_dos_Pretos_Pelourinho_Salvador.jpg",
+      "caption": {
+        "fr": "Festa de Santa Bárbara"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "gxB4oZw5vyg"
+    },
+    {
+      "id": "-aN-sJmVAEo"
+    },
+    {
+      "id": "qllSOQaVcko"
+    },
+    {
+      "id": "cBOjGzbNjrc"
+    }
+  ],
+  "sources": [
+    "https://www.salvadordabahia.com/?p=18943",
+    "https://www.ba.gov.br/cultura/noticias/2025-12/63538/multidao-celebra-santa-barbara-com-fe-e-devocao-no-centro-historico-de"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

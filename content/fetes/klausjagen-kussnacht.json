@@ -1,0 +1,71 @@
+{
+  "slug": "klausjagen-kussnacht",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 47.086,
+    "lng": 8.442
+  },
+  "place": "Küssnacht am Rigi, Schwytz",
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-05",
+      "end": "2026-12-05"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Klausjagen",
+    "en": "Klausjagen"
+  },
+  "description": {
+    "fr": "Des centaines d'hommes en blanc portent sur la tête des « Iffelen », mitres géantes de carton ajouré éclairées de l'intérieur comme des vitraux. Derrière eux, cloches de vache, cors et coups de fouet chassent les esprits de l'hiver dans le noir total.",
+    "en": "Hundreds of men in white carry 'Iffelen' on their heads, giant openwork cardboard mitres lit from inside like stained glass. Behind them, cowbells, horns and whip cracks drive out the winter spirits in total darkness."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Klausjagen-Küssnacht2011.jpg",
+      "caption": {
+        "fr": "Klausjagen"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Küssnachter_Samichlaus.jpg",
+      "caption": {
+        "fr": "Klausjagen"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "EoOxyZWEleg"
+    },
+    {
+      "id": "cGydfsAFmjA"
+    },
+    {
+      "id": "y18lNY2XsK8"
+    },
+    {
+      "id": "1yPaWTu8mYw"
+    }
+  ],
+  "sources": [
+    "https://www.myswitzerland.com/en/experiences/events/kuessnachter-klausjagen/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

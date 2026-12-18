@@ -1,0 +1,51 @@
+{
+  "slug": "peregrinacion-lo-vasquez",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": -33.264,
+    "lng": -71.459
+  },
+  "place": "Casablanca, Valparaíso",
+  "country": {
+    "fr": "Chili",
+    "en": "Chile"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Pèlerinage de Lo Vásquez",
+    "en": "Lo Vásquez pilgrimage"
+  },
+  "description": {
+    "fr": "Dans la nuit du 7 au 8, des centaines de milliers de pèlerins marchent sur l'autoroute Santiago–Valparaíso, fermée pour l'occasion, certains à genoux, jusqu'au sanctuaire de la Vierge de Lo Vásquez.",
+    "en": "On the night of the 7th to the 8th, hundreds of thousands of pilgrims walk along the Santiago–Valparaíso motorway, closed for the occasion, some on their knees, to the shrine of the Virgin of Lo Vásquez."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "8H2TsEqFxb4"
+    },
+    {
+      "id": "ZuQgqrwQEks"
+    },
+    {
+      "id": "_MGvBQJDn5M"
+    }
+  ],
+  "sources": [
+    "https://www.aciprensa.com/noticias/97109/mas-de-un-millon-de-chilenos-peregrinan-a-santuario-para-honrar-a-la-virgen"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

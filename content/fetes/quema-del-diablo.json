@@ -1,0 +1,60 @@
+{
+  "slug": "quema-del-diablo",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 14.557,
+    "lng": -90.733
+  },
+  "place": "Antigua et tout le pays",
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-07"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Quema del Diablo",
+    "en": "Quema del Diablo (Burning of the Devil)"
+  },
+  "description": {
+    "fr": "À 18 heures précises, chaque famille brûle devant sa porte des déchets et une piñata de diable pour « purifier » la maison avant la fête de l'Immaculée Conception. Une tradition de plus de 400 ans, aujourd'hui encadrée pour limiter la fumée.",
+    "en": "At exactly 6 pm, every family burns rubbish and a devil piñata in front of its door to 'purify' the house before the feast of the Immaculate Conception. A tradition of more than 400 years, now regulated to limit the smoke."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Tradicional_quema_del_diablo.jpg",
+      "caption": {
+        "fr": "Quema del Diablo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "pABvg6XIIbs"
+    },
+    {
+      "id": "9Fppn8MyQrk"
+    },
+    {
+      "id": "zKfkv7f2Yec"
+    }
+  ],
+  "sources": [
+    "https://agn.gt/por-que-quemamos-al-diablo-cada-7-de-diciembre/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

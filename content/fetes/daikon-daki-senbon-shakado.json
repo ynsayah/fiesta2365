@@ -1,0 +1,60 @@
+{
+  "slug": "daikon-daki-senbon-shakado",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 35.035,
+    "lng": 135.742
+  },
+  "place": "Senbon Shakadō (Daihōon-ji), Kyoto",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Daikon-daki (radis bouillis)",
+    "en": "Daikon-daki (boiled radish ritual)"
+  },
+  "description": {
+    "fr": "Pour l'Éveil du Bouddha, les moines tracent un caractère sanskrit sur des radis daikon, les bénissent puis les font mijoter dans d'immenses marmites. Le bol de radis fumant, servi aux visiteurs, est censé protéger des maladies de l'hiver ; la tradition remonte à l'époque de Kamakura.",
+    "en": "For the Buddha's Enlightenment, monks trace a Sanskrit character on daikon radishes, bless them and simmer them in huge cauldrons. The steaming bowl of radish served to visitors is said to protect against winter illnesses; the tradition dates back to the Kamakura period."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Daihoonji_temple_6.jpg",
+      "caption": {
+        "fr": "Daikon-daki (radis bouillis)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "KwP8x4e4vtA"
+    },
+    {
+      "id": "ow1qoTHP3FM"
+    },
+    {
+      "id": "-1-jt1FJF7M"
+    }
+  ],
+  "sources": [
+    "https://ja.kyoto.travel/event/single.php?event_id=3813"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

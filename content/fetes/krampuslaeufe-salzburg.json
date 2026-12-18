@@ -1,0 +1,68 @@
+{
+  "slug": "krampuslaeufe-salzburg",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 47.128,
+    "lng": 13.81
+  },
+  "place": "Tamsweg, Krispl, Radstadt, Golling…",
+  "country": {
+    "fr": "Autriche",
+    "en": "Austria"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-28",
+      "end": "2026-12-04"
+    }
+  ],
+  "rule": "Courses village par village : 28 nov. (Tamsweg, Krispl, Fuschl), 3 déc. (Radstadt, Flachau), 4 déc. (Golling, St. Veit).",
+  "name": {
+    "fr": "Krampusläufe du pays de Salzbourg",
+    "en": "Krampus runs of the Salzburg region"
+  },
+  "description": {
+    "fr": "Des démons cornus aux masques sculptés à la main et aux cloches énormes déboulent dans les rues pour effrayer les enfants pas sages, escortant saint Nicolas. Dans les villages, les « Passen » rivalisent de fourrures et de fumigènes.",
+    "en": "Horned demons with hand-carved masks and huge bells charge through the streets to frighten naughty children, escorting Saint Nicholas. In the villages, the 'Passen' groups compete with furs and smoke flares."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Krampus_Salzburg_with_bishop_and_angel.jpg",
+      "caption": {
+        "fr": "Krampusläufe du pays de Salzbourg"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Poertschach_Krampuslauf_30112012_944.jpg",
+      "caption": {
+        "fr": "Krampusläufe du pays de Salzbourg"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "bHE8fSFGISQ"
+    },
+    {
+      "id": "ioSnQcu5NKc"
+    },
+    {
+      "id": "CEJna2-oFxk"
+    }
+  ],
+  "sources": [
+    "https://www.salzburg24.at/news/salzburg/alle-krampuslaeufe-2026-in-salzburg-auf-einen-blick-art-340370"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

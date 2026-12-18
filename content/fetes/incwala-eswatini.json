@@ -1,0 +1,51 @@
+{
+  "slug": "incwala-eswatini",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": -26.457,
+    "lng": 31.207
+  },
+  "place": "Ludzidzini, Lobamba",
+  "country": {
+    "fr": "Eswatini",
+    "en": "Eswatini"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-07"
+    }
+  ],
+  "rule": "Début décembre, date à confirmer : le calendrier dépend de la lune et des astrologues royaux.",
+  "name": {
+    "fr": "Incwala (début du cycle)",
+    "en": "Incwala (start of the cycle)"
+  },
+  "description": {
+    "fr": "Cérémonie royale des prémices du peuple swazi. Le cycle s'ouvre quand les Bemanti partent puiser l'eau de mer et des rivières ; la « petite Incwala » suit à la nouvelle lune, avec les régiments chantant des hymnes sacrés devant le roi. Le calendrier dépend de la lune et des astrologues royaux.",
+    "en": "Royal first-fruits ceremony of the Swazi people. The cycle opens when the Bemanti set out to draw sea and river water; the 'little Incwala' follows at the new moon, with regiments singing sacred hymns before the king. The calendar depends on the moon and the royal astrologers."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "EXUM_CqO31U"
+    },
+    {
+      "id": "6F7OBg-EAGQ"
+    },
+    {
+      "id": "Db9-VeIz0Mc"
+    }
+  ],
+  "sources": [
+    "https://gov.sz/index.php/component/content/article/127-home-affairs/2369-the-annual-incwala-ceremony-begins?Itemid=799"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

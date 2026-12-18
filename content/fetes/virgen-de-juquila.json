@@ -1,0 +1,68 @@
+{
+  "slug": "virgen-de-juquila",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 16.239,
+    "lng": -97.292
+  },
+  "place": "Santa Catarina Juquila, Oaxaca",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Fête de la Vierge de Juquila",
+    "en": "Feast of the Virgin of Juquila"
+  },
+  "description": {
+    "fr": "Dans la Sierra Sur d'Oaxaca, des pèlerins arrivent à pied, à vélo ou en camion après des jours de route pour chanter les mañanitas à une minuscule statue de la Vierge. Sur le chemin, au Pedimento, on modèle en argile la maison ou la voiture qu'on espère.",
+    "en": "In Oaxaca's Sierra Sur, pilgrims arrive on foot, by bicycle or by truck after days on the road to sing the mañanitas to a tiny statue of the Virgin. On the way, at El Pedimento, people model in clay the house or car they hope for."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Santuario_de_Juquila,_Oaxaca.JPG",
+      "caption": {
+        "fr": "Fête de la Vierge de Juquila"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Virgen_de_juquila.jpg",
+      "caption": {
+        "fr": "Fête de la Vierge de Juquila"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "nUDIeOGshDc"
+    },
+    {
+      "id": "bXs2YNvIrcc"
+    },
+    {
+      "id": "9EhqcCR4VFo"
+    }
+  ],
+  "sources": [
+    "https://ahoraoaxaca.com/oaxaca/desplegara-policia-vial-dispositivo-durante-festividad-de-la-virgen-de-juquila"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

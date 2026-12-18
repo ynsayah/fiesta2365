@@ -1,0 +1,68 @@
+{
+  "slug": "caacupe",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "celebre",
+  "geo": {
+    "lat": -25.386,
+    "lng": -57.14
+  },
+  "place": "Caacupé, Cordillera",
+  "country": {
+    "fr": "Paraguay",
+    "en": "Paraguay"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Pèlerinage de Caacupé",
+    "en": "Caacupé pilgrimage"
+  },
+  "description": {
+    "fr": "Le cœur religieux du Paraguay : après neuf jours de neuvaine, plus d'un million de fidèles marchent depuis Asunción vers la basilique de la « Vierge bleue » pour la messe du 8 décembre, chapelets, polcas et chipá à la main.",
+    "en": "The religious heart of Paraguay: after a nine-day novena, more than a million faithful walk from Asunción to the basilica of the 'Blue Virgin' for the 8 December mass, rosaries, polkas and chipá in hand."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Peregrinos_frente_al_sancuario_Tupasy_Ykua_en_Caacupé.jpg",
+      "caption": {
+        "fr": "Pèlerinage de Caacupé"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Caacupe.JPG",
+      "caption": {
+        "fr": "Pèlerinage de Caacupé"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Lwbo2ZejqUg"
+    },
+    {
+      "id": "XgA-ew93Dg0"
+    },
+    {
+      "id": "fLntrbPwCpA"
+    }
+  ],
+  "sources": [
+    "https://www.ultimahora.com/esperan-recibir-a-mas-de-2-millones-de-devotos-de-la-virgen-de-caacupe"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "feria-santa-barbara-suchitepequez",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 14.433,
+    "lng": -91.231
+  },
+  "place": "Santa Bárbara, Suchitepéquez",
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-04",
+      "end": "2026-12-04"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Feria de Santa Bárbara",
+    "en": "Santa Bárbara fair"
+  },
+  "description": {
+    "fr": "Fête patronale d'un bourg de la côte Pacifique guatémaltèque : procession de la sainte, danses traditionnelles masquées, marimba et manèges de foire sur la place.",
+    "en": "Patron saint festival of a town on Guatemala's Pacific coast: procession of the saint, traditional masked dances, marimba and fairground rides on the square."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Santa_barbara_suchitepequez_-_panoramio.jpg",
+      "caption": {
+        "fr": "Feria de Santa Bárbara"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "DjBo7sIlrYg"
+    }
+  ],
+  "sources": [
+    "https://livinginguatemala.com/es/ferias/diciembre/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

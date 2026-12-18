@@ -1,0 +1,60 @@
+{
+  "slug": "ala-eh-festival-batangas",
+  "continent": "asie",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 13.756,
+    "lng": 121.058
+  },
+  "place": "Batangas City, Luçon",
+  "country": {
+    "fr": "Philippines",
+    "en": "Philippines"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Ala Eh! Festival",
+    "en": "Ala Eh! Festival"
+  },
+  "description": {
+    "fr": "Fête provinciale de Batangas (445e anniversaire) : procession fluviale du Santo Niño, parade des figures culturelles, défilé de tissage local puis grand concours de danse de rue le 8 décembre.",
+    "en": "Provincial festival of Batangas (445th anniversary): river procession of the Santo Niño, parade of cultural figures, a local weaving show, then a big street-dance competition on 8 December."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "BatangasCathedraljf8678_22.JPG",
+      "caption": {
+        "fr": "Ala Eh! Festival"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "y6kUpOsK7DM"
+    },
+    {
+      "id": "WWVkFpdR6W8"
+    },
+    {
+      "id": "lSd1VChF7gE"
+    }
+  ],
+  "sources": [
+    "https://tribune.net.ph/2026/11/16/batangas-unveils-eight-day-ala-e-festival-program"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

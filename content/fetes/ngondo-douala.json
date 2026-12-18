@@ -1,0 +1,79 @@
+{
+  "slug": "ngondo-douala",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 4.055,
+    "lng": 9.7
+  },
+  "place": "Rives du Wouri, Douala",
+  "country": {
+    "fr": "Cameroun",
+    "en": "Cameroon"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-05",
+      "end": "2026-12-06"
+    }
+  ],
+  "rule": "Annoncé du 5 au 6 décembre 2026 ; programme détaillé à confirmer.",
+  "name": {
+    "fr": "Ngondo",
+    "en": "Ngondo"
+  },
+  "description": {
+    "fr": "Le peuple Sawa honore les esprits de l'eau (miengu) : un initié plonge dans le Wouri et en rapporte le message des ancêtres pour l'année. Courses de pirogues, lutte traditionnelle et élection de Miss Ngondo ; la fête est inscrite au patrimoine immatériel de l'UNESCO depuis 2024.",
+    "en": "The Sawa people honour the water spirits (miengu): an initiate dives into the Wouri and brings back the ancestors' message for the year. Canoe races, traditional wrestling and the election of Miss Ngondo; the festival has been on UNESCO's intangible heritage list since 2024."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Spectacle_pendant_le_Ngondo.jpg",
+      "caption": {
+        "fr": "Ngondo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Course_de_pirogue_pendant_le_Ngondo4.jpg",
+      "caption": {
+        "fr": "Ngondo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Animation_pendant_le_Ngondo.jpg",
+      "caption": {
+        "fr": "Ngondo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "0hpsbBA2yGo"
+    },
+    {
+      "id": "5jNX7nZt_44"
+    },
+    {
+      "id": "9tpGAfJTJRw"
+    },
+    {
+      "id": "im0aqRYrDDw"
+    }
+  ],
+  "sources": [
+    "https://cameroon-tribune.cm/article.html/80789/fr.html/ngondo-2026-le-president-du-comite-dorganisation-yaounde"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "eid-il-burbara-liban",
+  "continent": "moyen-orient",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 33.889,
+    "lng": 35.495
+  },
+  "place": "Liban (villages chrétiens)",
+  "country": {
+    "fr": "Liban",
+    "en": "Lebanon"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-03",
+      "end": "2026-12-04"
+    }
+  ],
+  "rule": "Fixe : 4 décembre.",
+  "name": {
+    "fr": "Eid il-Burbara (Sainte-Barbe)",
+    "en": "Eid il-Burbara (Saint Barbara's Day)"
+  },
+  "description": {
+    "fr": "La « Halloween du Levant » : les enfants se déguisent et passent de maison en maison en chantant « Hechle Barbara », en souvenir de la sainte qui se serait cachée sous un déguisement. On mange de l'amhiyeh (blé bouilli sucré) et des qatayef, et on fait germer du blé pour Noël.",
+    "en": "The 'Halloween of the Levant': children dress up and go from house to house singing 'Hechle Barbara', in memory of the saint who is said to have hidden in disguise. People eat amhiyeh (sweet boiled wheat) and qatayef, and sprout wheat for Christmas."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Jan_van_Eyck_-_St_Barbara_-_WGA07617.jpg",
+      "caption": {
+        "fr": "Eid il-Burbara (Sainte-Barbe)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "cmFl5_a4bjc"
+    },
+    {
+      "id": "CLXDJVQc40c"
+    },
+    {
+      "id": "T9HIrFLvFDU"
+    }
+  ],
+  "sources": [
+    "https://fanack.com/lebanon/culture-of-lebanon/saint-barbara-for-christians-of-the-levant-preservation-and-tradition/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "nouvel-an-hmong-laos",
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "regional",
+  "geo": {
+    "lat": 19.45,
+    "lng": 103.183
+  },
+  "place": "Phonsavan, Luang Prabang et villages hmong",
+  "country": {
+    "fr": "Laos",
+    "en": "Laos"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-10"
+    }
+  ],
+  "rule": "À partir de début décembre, variable selon les provinces ; date à confirmer.",
+  "name": {
+    "fr": "Nouvel An hmong",
+    "en": "Hmong New Year"
+  },
+  "description": {
+    "fr": "Après les récoltes, les villages hmong sortent leurs costumes brodés et leurs bijoux d'argent. Le pov pob, jeu où garçons et filles se lancent une balle de tissu, sert de rituel de rencontre ; combats de toupies et de buffles complètent la fête.",
+    "en": "After the harvest, Hmong villages bring out their embroidered costumes and silver jewellery. Pov pob, a game in which boys and girls toss a cloth ball to each other, serves as a courtship ritual; top-spinning contests and buffalo fights complete the festival."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Hmong_New_Year_-_Hmoob_Noj_Peb_Caug.jpg",
+      "caption": {
+        "fr": "Nouvel An hmong"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Hmong_Girls_New_Year_Celebration_Games.jpg",
+      "caption": {
+        "fr": "Nouvel An hmong"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "93aSP8q1XG8"
+    },
+    {
+      "id": "FcG2rMO3EPE"
+    },
+    {
+      "id": "NcxlLkZq9bo"
+    }
+  ],
+  "sources": [
+    "https://kpl.gov.la/detail.aspx?id=96153"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

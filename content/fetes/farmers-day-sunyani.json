@@ -1,0 +1,60 @@
+{
+  "slug": "farmers-day-sunyani",
+  "continent": "afrique",
+  "category": "recolte",
+  "fame": "regional",
+  "geo": {
+    "lat": 7.339,
+    "lng": -2.327
+  },
+  "place": "Sunyani, région de Bono",
+  "country": {
+    "fr": "Ghana",
+    "en": "Ghana"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-04",
+      "end": "2026-12-04"
+    }
+  ],
+  "rule": "Premier vendredi de décembre ; 42e édition à Sunyani.",
+  "name": {
+    "fr": "National Farmers' Day",
+    "en": "National Farmers' Day"
+  },
+  "description": {
+    "fr": "Le Ghana honore ses paysans : défilés, foire agricole et remise du titre de « meilleur fermier national », récompensé par une maison ou un tracteur. Une fête de la récolte devenue rituel républicain.",
+    "en": "Ghana honours its farmers: parades, an agricultural fair and the award of the 'national best farmer' title, rewarded with a house or a tractor. A harvest festival turned republican ritual."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Sunyani_Cocoa_House.jpg",
+      "caption": {
+        "fr": "National Farmers' Day"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "7eSzs3OzIYM"
+    },
+    {
+      "id": "QIoHIh9KYkg"
+    },
+    {
+      "id": "LnasTMu1pj4"
+    }
+  ],
+  "sources": [
+    "https://gna.org.gh/2026/07/sunyani-to-host-42nd-national-farmers-day-celebration-on-december-4/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

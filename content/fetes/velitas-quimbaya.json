@@ -1,0 +1,63 @@
+{
+  "slug": "velitas-quimbaya",
+  "continent": "ameriques",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 4.623,
+    "lng": -75.763
+  },
+  "place": "Quimbaya, Quindío",
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Festival de velas y faroles",
+    "en": "Festival of candles and lanterns"
+  },
+  "description": {
+    "fr": "Pour la nuit des Velitas, chaque quartier de ce village caféier rivalise de lanternes en papier et de milliers de bougies posées au sol. Le concours, né en 1982, fait de Quimbaya la plus belle nuit de bougies du pays.",
+    "en": "For the night of the Velitas, every neighbourhood of this coffee town competes with paper lanterns and thousands of candles set on the ground. The contest, born in 1982, makes Quimbaya the country's most beautiful candle night."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Diadelasvelitas.jpg",
+      "caption": {
+        "fr": "Festival de velas y faroles"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "lJLhEGFByoY"
+    },
+    {
+      "id": "EXc_kRuhZ6w"
+    },
+    {
+      "id": "1kE6sGbS82Y"
+    },
+    {
+      "id": "jQXcvGCWIoU"
+    }
+  ],
+  "sources": [
+    "https://radionacional.co/cultura/tradiciones/dia-de-velas-el-festival-de-velas-y-faroles-de-quimbaya-quindio"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

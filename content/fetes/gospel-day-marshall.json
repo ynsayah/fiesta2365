@@ -1,0 +1,54 @@
+{
+  "slug": "gospel-day-marshall",
+  "continent": "oceanie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 7.09,
+    "lng": 171.38
+  },
+  "place": "Majuro et atolls",
+  "country": {
+    "fr": "Îles Marshall",
+    "en": "Marshall Islands"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-04",
+      "end": "2026-12-04"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Gospel Day (Kurijmoj)",
+    "en": "Gospel Day (Kurijmoj)"
+  },
+  "description": {
+    "fr": "Jour férié du premier vendredi de décembre : chaque église organise des « kamolo », spectacles chantés et dansés préparés des semaines à l'avance, puis les fidèles couvrent l'estrade de cadeaux.",
+    "en": "Public holiday on the first Friday of December: each church stages 'kamolo', sung and danced performances prepared weeks in advance, then the faithful cover the stage with gifts."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Cathedral_of_the_Assumption,_Majuro.jpg",
+      "caption": {
+        "fr": "Gospel Day (Kurijmoj)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Lr48Z0LaUzE"
+    }
+  ],
+  "sources": [
+    "https://www.timeanddate.com/holidays/marshall-islands/gospel-day"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

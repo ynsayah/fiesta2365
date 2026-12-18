@@ -1,0 +1,60 @@
+{
+  "slug": "festival-chameaux-roi-abdulaziz",
+  "continent": "moyen-orient",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 25.187,
+    "lng": 47.453
+  },
+  "place": "Al-Sayahid, désert d'Ad-Dahna",
+  "country": {
+    "fr": "Arabie saoudite",
+    "en": "Saudi Arabia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2027-01-15"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Festival du chameau du roi Abdulaziz",
+    "en": "King Abdulaziz Camel Festival"
+  },
+  "description": {
+    "fr": "Le plus grand concours de beauté de chameaux au monde : des milliers de bêtes jugées sur la forme des lèvres, du cou et de la bosse, avec courses, poésie bédouine et vente de troupeaux sous des tentes géantes.",
+    "en": "The world's largest camel beauty contest: thousands of animals judged on the shape of their lips, neck and hump, with races, Bedouin poetry and herd sales under giant tents."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Al-Dahna.jpg",
+      "caption": {
+        "fr": "Festival du chameau du roi Abdulaziz"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Qc6HLNesvxQ"
+    },
+    {
+      "id": "KA1fbdL5IGU"
+    },
+    {
+      "id": "XcmGS_NyBFE"
+    }
+  ],
+  "sources": [
+    "https://vacant.day/events/king-abdulaziz-camel-festival-2026"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

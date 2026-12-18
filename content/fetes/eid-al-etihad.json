@@ -1,0 +1,60 @@
+{
+  "slug": "eid-al-etihad",
+  "continent": "moyen-orient",
+  "category": "nationale",
+  "fame": "celebre",
+  "geo": {
+    "lat": 24.453,
+    "lng": 54.377
+  },
+  "place": "Abou Dhabi et les sept émirats",
+  "country": {
+    "fr": "Émirats arabes unis",
+    "en": "United Arab Emirates"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-02",
+      "end": "2026-12-02"
+    }
+  ],
+  "rule": "2 décembre ; 55e fête de l'Union.",
+  "name": {
+    "fr": "Eid Al Etihad",
+    "en": "Eid Al Etihad (UAE National Day)"
+  },
+  "description": {
+    "fr": "La fête de l'Union réveille les arts du Golfe : danse al-ayyala aux bâtons et tambours, fauconnerie, courses de chameaux et feux d'artifice sur les corniches.",
+    "en": "Union Day revives the arts of the Gulf: al-ayyala dance with sticks and drums, falconry, camel races and fireworks over the corniches."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "UAE_National_Day_2014.jpg",
+      "caption": {
+        "fr": "Eid Al Etihad"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "nvvFfw4OpgU"
+    },
+    {
+      "id": "M9y8xSgOQ4Q"
+    },
+    {
+      "id": "mlXUp1Jgomw"
+    }
+  ],
+  "sources": [
+    "https://www.thenationalnews.com/news/uae/2026/11/13/uae-confirms-national-day-holidays-for-private-sector-employees/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

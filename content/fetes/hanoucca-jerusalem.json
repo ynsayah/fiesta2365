@@ -1,0 +1,63 @@
+{
+  "slug": "hanoucca-jerusalem",
+  "continent": "moyen-orient",
+  "category": "lumieres",
+  "fame": "celebre",
+  "geo": {
+    "lat": 31.775,
+    "lng": 35.232
+  },
+  "place": "Quartier juif, Jérusalem",
+  "country": {
+    "fr": "Israël",
+    "en": "Israel"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-04",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "25 Kislev : du soir du 4 au 12 décembre 2026.",
+  "name": {
+    "fr": "Hanoucca dans la vieille ville",
+    "en": "Hanukkah in the Old City"
+  },
+  "description": {
+    "fr": "Huit soirs de suite, chaque famille allume une bougie de plus dans des chandeliers posés dans des boîtes de verre devant les portes. Les ruelles de pierre du quartier juif deviennent des couloirs de petites flammes ; beignets et toupies accompagnent la fête.",
+    "en": "For eight evenings in a row, each family lights one more candle in menorahs set in glass boxes in front of their doors. The stone alleys of the Jewish Quarter become corridors of small flames; doughnuts and spinning tops accompany the festival."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Chanukia.jpg",
+      "caption": {
+        "fr": "Hanoucca dans la vieille ville"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "pUhiw6C0SPE"
+    },
+    {
+      "id": "6v9XhsB-MUA"
+    },
+    {
+      "id": "3oOZ6SYhCB0"
+    },
+    {
+      "id": "cgt4lfb14DM"
+    }
+  ],
+  "sources": [
+    "https://www.hebcal.com/holidays/chanukah"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

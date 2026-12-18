@@ -1,0 +1,71 @@
+{
+  "slug": "bala-chaturdashi",
+  "continent": "asie",
+  "category": "morts",
+  "fame": "regional",
+  "geo": {
+    "lat": 27.71,
+    "lng": 85.349
+  },
+  "place": "Temple de Pashupatinath, Katmandou",
+  "country": {
+    "fr": "Népal",
+    "en": "Nepal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "Vers le 7–8 décembre ; date à confirmer.",
+  "name": {
+    "fr": "Bala Chaturdashi",
+    "en": "Bala Chaturdashi"
+  },
+  "description": {
+    "fr": "Nuit de veille pour les défunts au bord de la Bagmati : on allume des lampes à huile, puis à l'aube on sème sept sortes de graines (satbij) le long d'un circuit autour du temple, pour l'âme des proches disparus.",
+    "en": "A night vigil for the dead on the banks of the Bagmati: oil lamps are lit, then at dawn seven kinds of seeds (satbij) are scattered along a circuit around the temple for the souls of departed relatives."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "The_Pashupatinath_Temple_27.jpg",
+      "caption": {
+        "fr": "Bala Chaturdashi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Pashupatinath_Temple,_Kathmandu,_Nepal_06.jpg",
+      "caption": {
+        "fr": "Bala Chaturdashi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "C4gRYMDuscM"
+    },
+    {
+      "id": "5GM9UuRwyIE"
+    },
+    {
+      "id": "jSIVKe1sXyg"
+    },
+    {
+      "id": "T9koxoAOgfU"
+    }
+  ],
+  "sources": [
+    "https://kathmandupost.com/visual-stories/2025/11/19/thousands-throng-pashupatinath-on-bala-chaturdashi"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

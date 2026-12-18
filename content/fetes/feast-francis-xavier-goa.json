@@ -1,0 +1,77 @@
+{
+  "slug": "feast-francis-xavier-goa",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 15.501,
+    "lng": 73.912
+  },
+  "place": "Basilique du Bom Jesus, Old Goa",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-03",
+      "end": "2026-12-03"
+    }
+  ],
+  "rule": "3 décembre ; neuvaine à partir du 24 nov.",
+  "name": {
+    "fr": "Fête de saint François-Xavier",
+    "en": "Feast of Saint Francis Xavier"
+  },
+  "description": {
+    "fr": "« Goencho Saib », le patron de Goa, attire des foules de toutes confessions autour de ses reliques. Messes en konkani dès l'aube, et grande foire de rue autour des églises baroques d'Old Goa.",
+    "en": "'Goencho Saib', the patron of Goa, draws crowds of all faiths to his relics. Masses in Konkani from dawn, and a large street fair around the baroque churches of Old Goa."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Basilica_of_Bom_Jesus,_Old_Goa,_India.JPG",
+      "caption": {
+        "fr": "Fête de saint François-Xavier"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "St._Francis_Xavier_Relics.JPG",
+      "caption": {
+        "fr": "Fête de saint François-Xavier"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Bom_jesus_church_Goa.jpg",
+      "caption": {
+        "fr": "Fête de saint François-Xavier"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "0r_RdZ9GqfA"
+    },
+    {
+      "id": "qhmKCgKO7Wg"
+    },
+    {
+      "id": "R0PbfUnO-bo"
+    }
+  ],
+  "sources": [
+    "https://www.thegoan.net/goa-news/st-francis-xavier-novenas-to-begin-on-november-24/138987.html",
+    "https://www.officeholidays.com/holidays/india/goa/feast-of-st-francis-xavier"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

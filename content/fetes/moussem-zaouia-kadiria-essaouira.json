@@ -1,0 +1,50 @@
+{
+  "slug": "moussem-zaouia-kadiria-essaouira",
+  "continent": "afrique",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 31.513,
+    "lng": -9.769
+  },
+  "place": "Essaouira",
+  "country": {
+    "fr": "Maroc",
+    "en": "Morocco"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-06",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "Début décembre, date à confirmer (éditions précédentes du 6 au 8 décembre).",
+  "name": {
+    "fr": "Moussem de la zaouïa Kadiria",
+    "en": "Moussem of the Kadiria zawiya"
+  },
+  "description": {
+    "fr": "Rendez-vous soufi annuel de la confrérie Qadiriya dans la médina d'Essaouira : récitations, samâ' et hadra, repas partagés et visites de délégations de confréries venues du Maroc et d'Afrique de l'Ouest. Les éditions précédentes se tenaient début décembre (6–8 déc.).",
+    "en": "Annual Sufi gathering of the Qadiriyya brotherhood in the medina of Essaouira: recitations, samaa and hadra, shared meals and visits from brotherhood delegations from Morocco and West Africa. Previous editions were held in early December (6–8 Dec.)."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Medina_of_Essaouira_(formerly_Mogador)-113169.jpg",
+      "caption": {
+        "fr": "Moussem de la zaouïa Kadiria"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://fr.hespress.com/342577-le-moussem-annuel-de-la-zaouia-kadiria-dessaouira-du-6-au-8-decembre.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

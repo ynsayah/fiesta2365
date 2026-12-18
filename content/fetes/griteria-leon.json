@@ -1,0 +1,68 @@
+{
+  "slug": "griteria-leon",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 12.435,
+    "lng": -86.879
+  },
+  "place": "León",
+  "country": {
+    "fr": "Nicaragua",
+    "en": "Nicaragua"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-07"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "La Gritería",
+    "en": "La Gritería"
+  },
+  "description": {
+    "fr": "Née à León en 1857, la « grande criée » transforme la ville en tournée d'autels : on frappe aux portes en criant « ¿Quién causa tanta alegría? », on répond « ¡La concepción de María! » et l'on reçoit sucreries, fruits ou petits cadeaux.",
+    "en": "Born in León in 1857, the 'great shouting' turns the city into a round of altars: people knock on doors shouting '¿Quién causa tanta alegría?', answer '¡La concepción de María!' and receive sweets, fruit or small gifts."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Purisima_en_León.jpg",
+      "caption": {
+        "fr": "La Gritería"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Iglesia_de_la_Purísima,_León.JPG",
+      "caption": {
+        "fr": "La Gritería"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "zyJY4JAvyIM"
+    },
+    {
+      "id": "qOmla6jWwIM"
+    },
+    {
+      "id": "Oua1EIGBwmA"
+    }
+  ],
+  "sources": [
+    "https://www.aciprensa.com/noticias/102281/nicaragua-celebro-a-la-inmaculada-concepcion-con-la-griteria"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "procession-saint-nicolas-de-port",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 48.629,
+    "lng": 6.3
+  },
+  "place": "Saint-Nicolas-de-Port, Lorraine",
+  "country": {
+    "fr": "France",
+    "en": "France"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-05",
+      "end": "2026-12-05"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Procession de la Saint-Nicolas",
+    "en": "Saint Nicholas procession"
+  },
+  "description": {
+    "fr": "Depuis le Moyen Âge, la basilique accueille une procession aux flambeaux derrière le bras-reliquaire du saint patron de la Lorraine, après les vêpres de 16 h et un défilé de chars en ville.",
+    "en": "Since the Middle Ages, the basilica has hosted a torchlight procession behind the arm reliquary of Lorraine's patron saint, after 4 pm vespers and a parade of floats through the town."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Basilique_saint_nicolas_de_port.jpg",
+      "caption": {
+        "fr": "Procession de la Saint-Nicolas"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Bras_d'argent_de_Saint-Nicolas-de-Port_-_reliquaire.jpg",
+      "caption": {
+        "fr": "Procession de la Saint-Nicolas"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "0fl0xvFNMKo"
+    },
+    {
+      "id": "B3VeVSZRxW8"
+    },
+    {
+      "id": "BLylU-BQkgs"
+    }
+  ],
+  "sources": [
+    "https://www.festivalenfrance.com/festival/procession-de-la-saint-nicolas"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

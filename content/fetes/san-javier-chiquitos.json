@@ -1,0 +1,58 @@
+{
+  "slug": "san-javier-chiquitos",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -16.274,
+    "lng": -62.507
+  },
+  "place": "San Javier, Chiquitanie (Santa Cruz)",
+  "country": {
+    "fr": "Bolivie",
+    "en": "Bolivia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-03",
+      "end": "2026-12-03"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Fiesta patronal de San Javier",
+    "en": "San Javier patron saint festival"
+  },
+  "description": {
+    "fr": "La plus ancienne des missions jésuites de Chiquitos fête saint François Xavier. Les cabildos indigènes, gardiens de l'église en bois peinte classée à l'UNESCO, conduisent procession et danses, au son d'une musique baroque toujours jouée par les orchestres locaux. Programme local à confirmer.",
+    "en": "The oldest of the Jesuit missions of Chiquitos celebrates Saint Francis Xavier. The indigenous cabildos, guardians of the UNESCO-listed painted wooden church, lead the procession and dances to baroque music still played by local orchestras. Local programme to be confirmed."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "San_Javier_church.JPG",
+      "caption": {
+        "fr": "Fiesta patronal de San Javier"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "San_Javier_church_interior.JPG",
+      "caption": {
+        "fr": "Fiesta patronal de San Javier"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://eju.tv/?p=3864434"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

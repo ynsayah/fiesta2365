@@ -1,0 +1,72 @@
+{
+  "slug": "barborka-nikiszowiec",
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 50.243,
+    "lng": 19.083
+  },
+  "place": "Nikiszowiec, Katowice (Silésie)",
+  "country": {
+    "fr": "Pologne",
+    "en": "Poland"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-04",
+      "end": "2026-12-04"
+    }
+  ],
+  "rule": "4 décembre, Sainte-Barbe, patronne des mineurs.",
+  "name": {
+    "fr": "Barbórka",
+    "en": "Barbórka (Miners' Saint Barbara's Day)"
+  },
+  "description": {
+    "fr": "À l'aube, la fanfare de la mine Wieczorek réveille la cité ouvrière de briques rouges de Nikiszowiec. Uniformes noirs à plumet, messe des mineurs et banquets « karczma piwna » le soir.",
+    "en": "At dawn, the Wieczorek mine brass band wakes the red-brick workers' estate of Nikiszowiec. Black plumed uniforms, a miners' mass and 'karczma piwna' banquets in the evening."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Nikiszowiec_(8846346324).jpg",
+      "caption": {
+        "fr": "Barbórka"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Nikiszowiec_-_familoki,_church.jpg",
+      "caption": {
+        "fr": "Barbórka"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VvZ3pYp4Xlw"
+    },
+    {
+      "id": "vP4GZjpJ-QA"
+    },
+    {
+      "id": "AgBrK0SCtuo"
+    },
+    {
+      "id": "WzYaU5fCvCo"
+    }
+  ],
+  "sources": [
+    "https://www.se.pl/slask/barborka-2024-piekna-tradycja-orkiestra-deta-budzi-mieszkancow-nikiszowca-aa-WZhZ-qRoU-g5xC.html",
+    "https://dzieje.pl/node/83294"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "nikolospiel-bad-mitterndorf",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 47.556,
+    "lng": 13.932
+  },
+  "place": "Bad Mitterndorf, Styrie",
+  "country": {
+    "fr": "Autriche",
+    "en": "Austria"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-05",
+      "end": "2026-12-05"
+    }
+  ],
+  "rule": "Fixe : 5 décembre ; dernière représentation sur la place à 21 h.",
+  "name": {
+    "fr": "Nikolospiel",
+    "en": "Nikolospiel (Saint Nicholas play)"
+  },
+  "description": {
+    "fr": "Une troupe de village joue de ferme en auberge un jeu de saint Nicolas centenaire, avec ses textes d'origine : l'évêque distribue des friandises tandis que la Mort, la Habergeiß et les Krampus aux masques de bois sculpté (le plus ancien a plus de 200 ans) font trembler l'assistance.",
+    "en": "A village troupe performs a century-old Saint Nicholas play from farm to inn, with its original texts: the bishop hands out sweets while Death, the Habergeiß and the Krampus in carved wooden masks (the oldest is over 200 years old) make the audience tremble."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Johannes_Nepomuk-Kapelle_Bad_Mitterndorf.JPG",
+      "caption": {
+        "fr": "Nikolospiel"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "k7mTiCkZApA"
+    },
+    {
+      "id": "StAvBUmz8Z8"
+    },
+    {
+      "id": "_pYYxtMbJl4"
+    },
+    {
+      "id": "evd9qSDNgAc"
+    }
+  ],
+  "sources": [
+    "https://www.steiermark.com/en/Ausseerland-Salzkammergut/Events/Traditional-St.Nicholas-game-at-the-village-square-Bad-Mitterndorf_ed_61458663"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

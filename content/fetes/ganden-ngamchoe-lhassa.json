@@ -1,0 +1,76 @@
+{
+  "slug": "ganden-ngamchoe-lhassa",
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 29.653,
+    "lng": 91.133
+  },
+  "place": "Jokhang et monastère de Ganden, Lhassa",
+  "country": {
+    "fr": "Chine (Tibet)",
+    "en": "China (Tibet)"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-03",
+      "end": "2026-12-03"
+    }
+  ],
+  "rule": "25e jour du 10e mois tibétain (3 déc. 2026).",
+  "name": {
+    "fr": "Ganden Ngamchoe",
+    "en": "Ganden Ngamchoe (butter lamp festival)"
+  },
+  "description": {
+    "fr": "Anniversaire de la mort de Tsongkhapa, fondateur de l'école Gelugpa : à la nuit tombée, des milliers de lampes à beurre s'allument sur les toits des monastères et des maisons. Lhassa tout entière vacille sous les flammes.",
+    "en": "Anniversary of the death of Tsongkhapa, founder of the Gelugpa school: at nightfall, thousands of butter lamps are lit on the roofs of monasteries and houses. All of Lhasa flickers under the flames."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Ganden1.JPG",
+      "caption": {
+        "fr": "Ganden Ngamchoe"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Tibetan_Butter_Lamp.JPG",
+      "caption": {
+        "fr": "Ganden Ngamchoe"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Preparing_butter_lamps_at_Thag-Thok_Gompa._2010.jpg",
+      "caption": {
+        "fr": "Ganden Ngamchoe"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "rZ5B2femv4c"
+    },
+    {
+      "id": "ofgioal6tPA"
+    },
+    {
+      "id": "Zj1fS1Ud5Uk"
+    }
+  ],
+  "sources": [
+    "https://www.gototibet.com/tibetan-festivals/tsongkhapa-butter-lamp-festival.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}
