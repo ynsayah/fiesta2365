@@ -1,0 +1,72 @@
+{
+  "slug": "encamisa",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 39.897,
+    "lng": -6.468
+  },
+  "place": "Torrejoncillo (Cáceres, Estrémadure)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "Nuit du 7 au 8 décembre, pour l'Immaculée Conception.",
+  "name": {
+    "fr": "La Encamisá",
+    "en": "La Encamisá (Torrejoncillo)"
+  },
+  "description": {
+    "fr": "Des centaines de cavaliers couverts de draps blancs galopent dans la nuit derrière l'étendard de l'Immaculée, au milieu des coups de fusil tirés en l'air et des feux de joie. Plus de 12 000 personnes envahissent ce village de 3 000 âmes.",
+    "en": "Hundreds of riders draped in white sheets gallop through the night behind the banner of the Immaculate Conception, amid rifle shots fired into the air and bonfires. More than 12,000 people pour into this village of 3,000 souls."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Encamisá.JPG",
+      "caption": {
+        "fr": "La Encamisá"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Jachas.JPG",
+      "caption": {
+        "fr": "La Encamisá"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "MiXiaq7s8oo"
+    },
+    {
+      "id": "PfvXWuQTYAE"
+    },
+    {
+      "id": "hpP1HpxyHtg"
+    },
+    {
+      "id": "evJfeQK9aAI"
+    }
+  ],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/encamisa-torrejoncillo",
+    "https://vivirediciones.es/?p=1164904"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

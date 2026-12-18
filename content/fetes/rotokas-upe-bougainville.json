@@ -1,0 +1,51 @@
+{
+  "slug": "rotokas-upe-bougainville",
+  "continent": "oceanie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -5.95,
+    "lng": 155.15
+  },
+  "place": "Rotokas, Bougainville",
+  "country": {
+    "fr": "Papouasie-Nouvelle-Guinée",
+    "en": "Papua New Guinea"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-15",
+      "end": "2026-12-17"
+    }
+  ],
+  "rule": "15 déc. 9 h – 17 déc. 17 h, 2026.",
+  "name": {
+    "fr": "Rotokas Cultural Show et symposium Upe",
+    "en": "Rotokas Cultural Show and Upe Symposium"
+  },
+  "description": {
+    "fr": "Première édition, au cœur des montagnes de Bougainville, dédiée à l'Upe, rite d'initiation des garçons et à son haut chapeau tressé, avec récits d'anciens, danses et expositions.",
+    "en": "A first edition in the heart of Bougainville's mountains, devoted to the Upe, the boys' initiation rite, and its tall woven hat, with elders' stories, dances and exhibitions."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "uIEHEO-r7oE"
+    },
+    {
+      "id": "E6S8Nx-m8B0"
+    },
+    {
+      "id": "wwx4VEjkgaQ"
+    }
+  ],
+  "sources": [
+    "https://www.discoverbougainville.org/event-calendar/2026/12/15/rotokas-cultural-show-and-upe-symposium"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

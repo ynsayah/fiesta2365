@@ -1,0 +1,50 @@
+{
+  "slug": "guadalupe-san-cristobal-de-las-casas",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 16.737,
+    "lng": -92.629
+  },
+  "place": "San Cristóbal de las Casas (Chiapas)",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-12",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "Chaque 12 décembre.",
+  "name": {
+    "fr": "Vierge de Guadalupe sur sa colline",
+    "en": "Our Lady of Guadalupe on her hill (San Cristóbal de las Casas)"
+  },
+  "description": {
+    "fr": "Coureurs à torches venus des villages tsotsiles et tseltales, enfants en habits indiens et pétards au pied de l’escalier de l’église de Guadalupe.",
+    "en": "Torch runners from Tsotsil and Tseltal villages, children in indigenous dress and firecrackers at the foot of the stairway of the Guadalupe church."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Montaje_de_San_Cristóbal_de_Las_Casas.jpg",
+      "caption": {
+        "fr": "Vierge de Guadalupe sur sa colline"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://en.visitchiapas.com/v1/Day-of-the-virgin-of-guadalupe"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

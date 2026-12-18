@@ -1,0 +1,45 @@
+{
+  "slug": "santa-lucia-utatlan",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 14.767,
+    "lng": -91.267
+  },
+  "place": "Santa Lucía Utatlán, Sololá",
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-13",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "13 décembre (fête patronale).",
+  "name": {
+    "fr": "Feria de Santa Lucía",
+    "en": "Santa Lucía Fair (Santa Lucía Utatlán)"
+  },
+  "description": {
+    "fr": "Village k'iche' des hautes terres au-dessus du lac Atitlán : procession de la sainte patronne, cofradías en huipiles brodés, marimba et danses de conquête sur la place.",
+    "en": "A K'iche' highland village above Lake Atitlán: procession of the patron saint, brotherhoods in embroidered huipiles, marimba and conquest dances on the square."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "rpPhMGNRUTs"
+    }
+  ],
+  "sources": [
+    "https://livinginguatemala.com/es/ferias/diciembre/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

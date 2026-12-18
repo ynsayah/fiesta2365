@@ -1,0 +1,68 @@
+{
+  "slug": "santo-tomas-chichicastenango",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 14.943,
+    "lng": -91.112
+  },
+  "place": "Chichicastenango (Quiché)",
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-05",
+      "end": "2026-12-21"
+    }
+  ],
+  "rule": "Ouverture le 5, jour central le 21 ; programme 2026 non confirmé.",
+  "name": {
+    "fr": "Feria de Santo Tomás",
+    "en": "Santo Tomás Fair (Chichicastenango)"
+  },
+  "description": {
+    "fr": "Fête maya-k’iche’ en cours : 14 confréries, danse des Toritos, encens sur les marches de l’église ; Palo Volador vers le 18–20, jour du saint le 21.",
+    "en": "An ongoing Maya K’iche’ festival: 14 brotherhoods, the Toritos dance, incense on the church steps; Palo Volador around the 18th–20th, saint's day on the 21st."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Iglesia_de_Santo_Tomás_2009.JPG",
+      "caption": {
+        "fr": "Feria de Santo Tomás"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Maraca_02_Baile_de_los_Toritos_de_la_festa_de_Santo_Tomás_de_Chichicastenango.JPG",
+      "caption": {
+        "fr": "Feria de Santo Tomás"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "78_hS_0u72w"
+    },
+    {
+      "id": "LIRNAyQMTfU"
+    },
+    {
+      "id": "kIlhONqrykc"
+    }
+  ],
+  "sources": [
+    "https://livinginguatemala.com/events/santo-tomas-festival-chichicastenango/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

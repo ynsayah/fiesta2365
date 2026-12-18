@@ -1,0 +1,54 @@
+{
+  "slug": "san-lazaro-el-rincon",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 22.951,
+    "lng": -82.391
+  },
+  "place": "El Rincón, Santiago de las Vegas",
+  "country": {
+    "fr": "Cuba",
+    "en": "Cuba"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-16",
+      "end": "2026-12-17"
+    }
+  ],
+  "rule": "Nuit du 16 au 17 décembre.",
+  "name": {
+    "fr": "Pèlerinage de San Lázaro",
+    "en": "Pilgrimage of San Lázaro (El Rincón)"
+  },
+  "description": {
+    "fr": "Toute la nuit du 16, des Cubains rejoignent le sanctuaire en rampant, pierres aux chevilles, pour honorer saint Lazare, que la santería vénère aussi comme Babalú Ayé.",
+    "en": "All through the night of the 16th, Cubans make their way to the sanctuary crawling, stones tied to their ankles, to honour Saint Lazarus, whom Santería also venerates as Babalú Ayé."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "HYVJuEIsdWk"
+    },
+    {
+      "id": "bDl2-1imCmE"
+    },
+    {
+      "id": "UvxUvglvook"
+    },
+    {
+      "id": "Vr1dAA235-8"
+    }
+  ],
+  "sources": [
+    "https://www.lanacion.com.ar/agencias/cubanos-piden-en-peregrinacion-a-san-lazaro-o-a-babalu-aye-prosperidad-y-salud-frente-a-epidemias-nid16122025"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

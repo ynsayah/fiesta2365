@@ -1,0 +1,60 @@
+{
+  "slug": "losar-ladakhi",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 34.164,
+    "lng": 77.585
+  },
+  "place": "Leh et villages du Ladakh",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-09",
+      "end": "2026-12-09"
+    }
+  ],
+  "rule": "1er jour du 11e mois tibétain.",
+  "name": {
+    "fr": "Losar, nouvel an ladakhi",
+    "en": "Losar, Ladakhi New Year"
+  },
+  "description": {
+    "fr": "Le Ladakh fête son nouvel an deux mois avant le Tibet : torches de paille, offrandes aux divinités domestiques, danses et chants dans les villages.",
+    "en": "Ladakh celebrates its new year two months before Tibet: straw torches, offerings to household deities, dances and songs in the villages."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Leh_Palace,_Ladakh_04.jpg",
+      "caption": {
+        "fr": "Losar, nouvel an ladakhi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "IIzw0Ka7nHQ"
+    },
+    {
+      "id": "wvBAVa-Rck0"
+    },
+    {
+      "id": "c7cED4VIhU8"
+    }
+  ],
+  "sources": [
+    "https://lehladakhtaxis.com/practical-info/ladakh-monastery-festivals"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "santa-lucia",
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 37.059,
+    "lng": 15.293
+  },
+  "place": "Syracuse (Sicile)",
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-13",
+      "end": "2026-12-20"
+    }
+  ],
+  "rule": "Procession le 13 décembre, retour du simulacre pour l'octave (20 décembre).",
+  "name": {
+    "fr": "Festa di Santa Lucia",
+    "en": "Feast of Saint Lucy (Syracuse)"
+  },
+  "description": {
+    "fr": "Le simulacre d'argent de la patronne quitte la cathédrale sur les épaules des « berretti verdi » et traverse la ville jusqu'à Santa Lucia al Sepolcro, où il reste huit jours. Ce jour-là on mange la cuccìa, du blé bouilli en souvenir d'un navire de grain qui aurait sauvé la ville de la famine.",
+    "en": "The silver effigy of the patron saint leaves the cathedral on the shoulders of the “berretti verdi” and crosses the city to Santa Lucia al Sepolcro, where it stays for eight days. On that day people eat cuccìa, boiled wheat recalling a grain ship said to have saved the city from famine."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Processione_(Festa_di_Santa_Lucia_Siracusa)_-_panoramio.jpg",
+      "caption": {
+        "fr": "Festa di Santa Lucia"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Santa_Lucia_a_Siracusa.JPG",
+      "caption": {
+        "fr": "Festa di Santa Lucia"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Festa_di_S.Lucia.jpg",
+      "caption": {
+        "fr": "Festa di Santa Lucia"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "5HWB3AXn2jY"
+    },
+    {
+      "id": "KkU993pvvVg"
+    },
+    {
+      "id": "mON9l1ZQcb4"
+    },
+    {
+      "id": "K_Db5RVmSr0"
+    }
+  ],
+  "sources": [
+    "https://www.italia.it/en/sicily/siracusa/things-to-do/event-feast-of-saint-lucy-siracusa",
+    "https://www.visitsicily.info/en/evento-new/festa-di-santa-lucia/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "santa-luzia-mossoro",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": -5.188,
+    "lng": -37.344
+  },
+  "place": "Mossoró, Rio Grande do Norte",
+  "country": {
+    "fr": "Brésil",
+    "en": "Brazil"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "Du 1er au 13 décembre 2026 ; grande procession le 13.",
+  "name": {
+    "fr": "Festa de Santa Luzia",
+    "en": "Festa de Santa Luzia (Mossoró)"
+  },
+  "description": {
+    "fr": "Treize jours de neuvaines, de kermesse et de musique autour de la cathédrale de la sainte patronne de Mossoró, dans le sertão ; le 13, une marée de fidèles suit l'image dans les rues.",
+    "en": "Thirteen days of novenas, fairground fun and music around the cathedral of Mossoró's patron saint, in the sertão; on the 13th, a sea of worshippers follows the image through the streets."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Catedral_de_Santa_Luzia,_Mossoró_(RN).jpg",
+      "caption": {
+        "fr": "Festa de Santa Luzia"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "IypdXoO3TdY"
+    },
+    {
+      "id": "xQ2BH1AbqN4"
+    }
+  ],
+  "sources": [
+    "https://agorarn.com.br/rn/festa-de-santa-luzia-2026-mossoro-lancamento-peregrinacao/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

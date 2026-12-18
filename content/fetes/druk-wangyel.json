@@ -1,0 +1,80 @@
+{
+  "slug": "druk-wangyel",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 27.491,
+    "lng": 89.75
+  },
+  "place": "Col de Dochula (3 100 m), près de Thimphu",
+  "country": {
+    "fr": "Bhoutan",
+    "en": "Bhutan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-13",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "Chaque 13 décembre (date indicative, à reconfirmer).",
+  "name": {
+    "fr": "Druk Wangyel Tshechu",
+    "en": "Druk Wangyel Tshechu"
+  },
+  "description": {
+    "fr": "Face aux 108 chortens du col et aux sommets de l'Himalaya, des danses masquées rendent hommage au quatrième roi et aux soldats de 2003. Un rare tshechu né à l'époque moderne, en plein hiver et en plein air.",
+    "en": "Facing the pass's 108 chortens and the Himalayan peaks, masked dances pay tribute to the fourth king and the soldiers of 2003. A rare tshechu born in modern times, held in mid-winter and in the open air."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Druk_Wangyal_Lhakhang_Temple_at_Dochula_Pass.JPG",
+      "caption": {
+        "fr": "Druk Wangyel Tshechu"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Dochu_La_Pass,_108_Druk_Wangyal_Chortens_(15818199106).jpg",
+      "caption": {
+        "fr": "Druk Wangyel Tshechu"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Druk_Wangyal_Chortens,_Bhutan_01.jpg",
+      "caption": {
+        "fr": "Druk Wangyel Tshechu"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "64n0BmdIXwM"
+    },
+    {
+      "id": "nsKXNF1rhNU"
+    },
+    {
+      "id": "CTbAuO3gOQw"
+    },
+    {
+      "id": "Z1e-xqZtFJ4"
+    }
+  ],
+  "sources": [
+    "https://littlebhutan.com/travel-guide/festival-calendar/",
+    "https://www.dailybhutan.com/article/be-thrilled-by-adrenaline-pumping-dance-moves-at-the-dochula-festival-on-13-december"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

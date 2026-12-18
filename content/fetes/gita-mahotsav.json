@@ -1,0 +1,79 @@
+{
+  "slug": "gita-mahotsav",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 29.963,
+    "lng": 76.832
+  },
+  "place": "Brahma Sarovar, Kurukshetra (Haryana)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-05",
+      "end": "2026-12-25"
+    }
+  ],
+  "rule": "Du 5 au 25 décembre 2026 ; Gita Jayanti le 20 décembre.",
+  "name": {
+    "fr": "Gita Mahotsav international",
+    "en": "International Gita Mahotsav"
+  },
+  "description": {
+    "fr": "Au bord de l'immense bassin sacré de Brahma Sarovar, là où la tradition situe l'enseignement de la Bhagavad-Gita, artisans de toute l'Inde, troupes folkloriques et grand aarti de lampes chaque soir pendant trois semaines.",
+    "en": "On the shores of the vast sacred tank of Brahma Sarovar, where tradition places the teaching of the Bhagavad Gita, artisans from all over India, folk troupes and a great lamp aarti every evening for three weeks."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "THE_MAHA_GEETA_AARTI.jpg",
+      "caption": {
+        "fr": "Gita Mahotsav international"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Brahma_Sarovar.JPG",
+      "caption": {
+        "fr": "Gita Mahotsav international"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Jyotisar-Kurukshetra-India.jpg",
+      "caption": {
+        "fr": "Gita Mahotsav international"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "gdR1aBCS2lQ"
+    },
+    {
+      "id": "eWznBK5SOUk"
+    },
+    {
+      "id": "DVj8XF9pV5Y"
+    },
+    {
+      "id": "zfLaFBvIWOw"
+    }
+  ],
+  "sources": [
+    "https://www.drishtiias.com/state-pcs-current-affairs/haryana-cm-invites-global-indian-diaspora-to-international-gita-mahotsav"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

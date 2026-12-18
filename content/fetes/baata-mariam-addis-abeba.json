@@ -1,0 +1,48 @@
+{
+  "slug": "baata-mariam-addis-abeba",
+  "continent": "afrique",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 9.034,
+    "lng": 38.763
+  },
+  "place": "Monastère Ba’eta Maryam, Addis-Abeba",
+  "country": {
+    "fr": "Éthiopie",
+    "en": "Ethiopia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-12",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "3 Tahsas du calendrier éthiopien.",
+  "name": {
+    "fr": "Ba’ata Mariam (Tahsas 3)",
+    "en": "Ba’ata Mariam (Tahsas 3)"
+  },
+  "description": {
+    "fr": "L’Église orthodoxe célèbre l’entrée de Marie au Temple ; les fidèles vêtus de blanc affluent à l’église où reposent Ménélik II et l’impératrice Zewditu.",
+    "en": "The Orthodox Church celebrates the Presentation of Mary in the Temple; worshippers dressed in white flock to the church where Menelik II and Empress Zewditu rest."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "Zhxjq5gBHcc"
+    },
+    {
+      "id": "Vc9JLGQR4Do"
+    }
+  ],
+  "sources": [
+    "https://boundlessethiopia.com/about-ethiopia/festivals-and-celebrations/other-christian-celebrations/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

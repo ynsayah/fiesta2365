@@ -1,0 +1,68 @@
+{
+  "slug": "las-posadas-mexique",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "celebre",
+  "geo": {
+    "lat": 19.433,
+    "lng": -99.133
+  },
+  "place": "Villages et quartiers",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-16",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Chaque année du 16 au 24 décembre.",
+  "name": {
+    "fr": "Las Posadas",
+    "en": "Las Posadas"
+  },
+  "description": {
+    "fr": "Neuf soirs de suite, un cortège rejoue Marie et Joseph cherchant un toit : chant alterné à la porte, puis ponche et piñata à sept pointes.",
+    "en": "Nine evenings in a row, a procession re-enacts Mary and Joseph looking for shelter: call-and-response singing at the door, then ponche and a seven-pointed piñata."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Las_Posadas_Pinata.jpg",
+      "caption": {
+        "fr": "Las Posadas"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Posada_mexicana.jpg",
+      "caption": {
+        "fr": "Las Posadas"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Mq2vnG2ryV8"
+    },
+    {
+      "id": "hPBCm7aNxfo"
+    },
+    {
+      "id": "Eqw2sLSTaoQ"
+    }
+  ],
+  "sources": [
+    "https://visitmexico.com/en/actividad/830/-"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

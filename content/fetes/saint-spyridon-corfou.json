@@ -1,0 +1,60 @@
+{
+  "slug": "saint-spyridon-corfou",
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 39.624,
+    "lng": 19.923
+  },
+  "place": "Corfou (Kerkyra)",
+  "country": {
+    "fr": "Grèce",
+    "en": "Greece"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-11",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "Fête le 12 décembre, célébrations sur trois jours.",
+  "name": {
+    "fr": "Saint-Spyridon",
+    "en": "Feast of Saint Spyridon (Corfu)"
+  },
+  "description": {
+    "fr": "Le corps momifié du saint patron de Corfou est exposé debout dans sa châsse d'argent pendant trois jours ; les Corfiotes défilent pour baiser ses pantoufles, réputées usées par ses marches nocturnes.",
+    "en": "The mummified body of Corfu's patron saint is displayed upright in its silver casket for three days; Corfiots file past to kiss his slippers, said to be worn out by his night-time walks."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Nikolaos_Koutouzis_Saint_Spyridon.png",
+      "caption": {
+        "fr": "Saint-Spyridon"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "7dR3VdWPV9A"
+    },
+    {
+      "id": "_TThLpOiFXE"
+    },
+    {
+      "id": "bmM5SWibgXI"
+    }
+  ],
+  "sources": [
+    "https://orthodoxtimes.com/three-day-feast-of-saint-spyridon-begins-with-solemnity-in-corfu-greece/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

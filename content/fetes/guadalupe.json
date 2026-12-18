@@ -1,0 +1,79 @@
+{
+  "slug": "guadalupe",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "celebre",
+  "geo": {
+    "lat": 19.484,
+    "lng": -99.117
+  },
+  "place": "Basilique du Tepeyac, Mexico",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-11",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "Nuit du 11 au 12 décembre (Mañanitas à minuit), fête le 12.",
+  "name": {
+    "fr": "Vierge de Guadalupe",
+    "en": "Our Lady of Guadalupe at Tepeyac"
+  },
+  "description": {
+    "fr": "Des millions de pèlerins convergent vers le Tepeyac, parfois après des semaines de marche, avec des danseurs concheros et matachines ; à minuit, la foule chante les Mañanitas à la Vierge. L'un des plus grands pèlerinages du monde.",
+    "en": "Millions of pilgrims converge on Tepeyac, sometimes after weeks of walking, with concheros and matachines dancers; at midnight the crowd sings the Mañanitas to the Virgin. One of the largest pilgrimages in the world."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "12_de_diciembre_de_2024_en_la_Basílica_de_Guadalupe_22.jpg",
+      "caption": {
+        "fr": "Vierge de Guadalupe"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Peregrinos_caminando_hacia_la_Basílica_de_Guadalupe.jpg",
+      "caption": {
+        "fr": "Vierge de Guadalupe"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Día_de_la_virgen.jpg",
+      "caption": {
+        "fr": "Vierge de Guadalupe"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "gVHSYMIXoIY"
+    },
+    {
+      "id": "GPcXTLtc2Rg"
+    },
+    {
+      "id": "nJ4eLGpXdVA"
+    },
+    {
+      "id": "rNgFt_1-cfM"
+    }
+  ],
+  "sources": [
+    "https://visitmexico.com/en/actividad/831/-"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

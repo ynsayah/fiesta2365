@@ -1,0 +1,60 @@
+{
+  "slug": "festival-of-lights-castries",
+  "continent": "ameriques",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 14.01,
+    "lng": -60.99
+  },
+  "place": "Castries",
+  "country": {
+    "fr": "Sainte-Lucie",
+    "en": "Saint Lucia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-12",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "Soir du 12 décembre.",
+  "name": {
+    "fr": "Festival of Lights",
+    "en": "Festival of Lights (Castries)"
+  },
+  "description": {
+    "fr": "La veille de la fête nationale, lanternes, échassiers et tambours défilent jusqu’au square Derek-Walcott, où la ville s’allume d’un coup sous les feux d’artifice.",
+    "en": "On the eve of the national day, lanterns, stilt walkers and drums parade to Derek Walcott Square, where the city lights up all at once under fireworks."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Derek_Walcott_Square_(31946218447).jpg",
+      "caption": {
+        "fr": "Festival of Lights"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "qdPRJnlI78A"
+    },
+    {
+      "id": "d08TupLvl2c"
+    },
+    {
+      "id": "D3K4NOlHhNQ"
+    }
+  ],
+  "sources": [
+    "https://stluciastar.com/festival-lights-kicks-off-holiday-season/amp"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

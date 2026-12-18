@@ -1,0 +1,68 @@
+{
+  "slug": "vivah-panchami-janakpur",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 26.731,
+    "lng": 85.925
+  },
+  "place": "Janakpurdham (Madhesh)",
+  "country": {
+    "fr": "Népal",
+    "en": "Nepal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-14",
+      "end": "2026-12-14"
+    }
+  ],
+  "rule": "5e jour lunaire clair de Margashirsha.",
+  "name": {
+    "fr": "Vivah Panchami",
+    "en": "Vivah Panchami"
+  },
+  "description": {
+    "fr": "Janakpur rejoue les noces de Rama et Sita : cortège de mariage venu d’Ayodhya, temple Janaki illuminé et foule de pèlerins indiens et népalais.",
+    "en": "Janakpur re-enacts the wedding of Rama and Sita: a wedding procession from Ayodhya, the illuminated Janaki temple and crowds of Indian and Nepali pilgrims."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Janki_Mandir.JPG",
+      "caption": {
+        "fr": "Vivah Panchami"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Janaki_Temple_Janakpur_Dhanusha_Nepal_Rajesh_Dhungana_(10).jpg",
+      "caption": {
+        "fr": "Vivah Panchami"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "5YIRnrN0bTQ"
+    },
+    {
+      "id": "n0U3ynHHD9Q"
+    },
+    {
+      "id": "DG6AkIhIenA"
+    }
+  ],
+  "sources": [
+    "https://haindavam.org/festivals/vivaha_panchami/2026-12-14"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

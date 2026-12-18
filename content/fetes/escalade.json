@@ -1,0 +1,79 @@
+{
+  "slug": "escalade",
+  "continent": "europe",
+  "category": "nationale",
+  "fame": "celebre",
+  "geo": {
+    "lat": 46.201,
+    "lng": 6.148
+  },
+  "place": "Vieille ville de Genève",
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-11",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "Week-end le plus proche du 12 décembre ; 11–13 décembre 2026 (programme détaillé sur 1602.ch).",
+  "name": {
+    "fr": "Fête de l'Escalade",
+    "en": "Fête de l'Escalade (Geneva)"
+  },
+  "description": {
+    "fr": "Genève fête l'échec de l'attaque savoyarde de la nuit du 11 au 12 décembre 1602 : cortège historique aux flambeaux en costumes d'époque, proclamations, soupe aux légumes et marmites en chocolat brisées en famille.",
+    "en": "Geneva celebrates the failure of the Savoyard attack on the night of 11–12 December 1602: a historical torchlit parade in period costume, proclamations, vegetable soup and chocolate cauldrons smashed together as a family."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Commémoration-de-l'Escalade-à-Genève_07.jpg",
+      "caption": {
+        "fr": "Fête de l'Escalade"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Commémoration_de_l'Escalade_à_Genève_05.jpg",
+      "caption": {
+        "fr": "Fête de l'Escalade"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Escalade-battle-2.jpg",
+      "caption": {
+        "fr": "Fête de l'Escalade"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "8HJF7vfJvV8"
+    },
+    {
+      "id": "wC0FwMi3fSM"
+    },
+    {
+      "id": "1D0H-VlLN4A"
+    },
+    {
+      "id": "I4kWG9FCEQU"
+    }
+  ],
+  "sources": [
+    "https://www.geneve.com/fr/evenements/la-fete-de-lescalade-2026"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

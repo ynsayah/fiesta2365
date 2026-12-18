@@ -1,0 +1,51 @@
+{
+  "slug": "jamhuri-day-kenya",
+  "continent": "afrique",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": -1.286,
+    "lng": 36.817
+  },
+  "place": "Nairobi et tout le pays",
+  "country": {
+    "fr": "Kenya",
+    "en": "Kenya"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-12",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "12 décembre, chaque année.",
+  "name": {
+    "fr": "Jamhuri Day",
+    "en": "Jamhuri Day"
+  },
+  "description": {
+    "fr": "Le Kenya fête à la fois son indépendance (1963) et la proclamation de la République (1964) : défilés, danses des communautés du pays et chorales dans les stades, du Nyayo de Nairobi aux villes de province.",
+    "en": "Kenya celebrates both its independence (1963) and the proclamation of the Republic (1964): parades, dances by the country's communities and choirs in stadiums, from Nairobi's Nyayo to provincial towns."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "sdaGHlnIqlk"
+    },
+    {
+      "id": "nKNnHzt8ppI"
+    },
+    {
+      "id": "mC0Be4eroec"
+    }
+  ],
+  "sources": [
+    "https://www.globalhighlights.com/kenya/public-holiday"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

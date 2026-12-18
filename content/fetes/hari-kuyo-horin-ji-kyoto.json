@@ -1,0 +1,51 @@
+{
+  "slug": "hari-kuyo-horin-ji-kyoto",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 35.01,
+    "lng": 135.678
+  },
+  "place": "Hōrin-ji, Arashiyama (Kyoto)",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-08",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "Chaque 8 décembre, 13 h–14 h.",
+  "name": {
+    "fr": "Hari Kuyō, l’adieu aux aiguilles",
+    "en": "Hari Kuyō, farewell to needles (Hōrin-ji)"
+  },
+  "description": {
+    "fr": "Les couturières remercient leurs aiguilles cassées de l’année en les plantant dans un bloc de konnyaku, après une danse d’Orihime en costumes de l’époque de Nara.",
+    "en": "Seamstresses thank the needles they broke during the year by sticking them into a block of konnyaku, after a dance of Orihime in Nara-period costumes."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "_XcYZAiYDg4"
+    },
+    {
+      "id": "XoXctdUfX9k"
+    },
+    {
+      "id": "DA8mHZXhcYE"
+    }
+  ],
+  "sources": [
+    "https://www.discoverkyoto.com/event-calendar/december/hari-kuyo-horinji/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

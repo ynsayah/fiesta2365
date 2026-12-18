@@ -1,0 +1,76 @@
+{
+  "slug": "lucia-suede",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "celebre",
+  "geo": {
+    "lat": 59.329,
+    "lng": 18.069
+  },
+  "place": "Toute la Suède",
+  "country": {
+    "fr": "Suède",
+    "en": "Sweden"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-13",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "13 décembre, avant l'aube.",
+  "name": {
+    "fr": "Luciadagen",
+    "en": "Lucia Day (Luciadagen)"
+  },
+  "description": {
+    "fr": "Au plus noir de l'hiver, des cortèges en robes blanches menés par une Lucia couronnée de bougies chantent « Sankta Lucia » dans les églises, écoles et maisons de retraite, avec safran (lussekatter) et glögg.",
+    "en": "In the darkest part of winter, processions in white gowns led by a Lucia crowned with candles sing “Sankta Lucia” in churches, schools and retirement homes, with saffron buns (lussekatter) and glögg."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Lucia_procession.jpg",
+      "caption": {
+        "fr": "Luciadagen"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "SanktaLuciaProcession.jpg",
+      "caption": {
+        "fr": "Luciadagen"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "LuciaCrowning.JPG",
+      "caption": {
+        "fr": "Luciadagen"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "jEirlFocbWo"
+    },
+    {
+      "id": "BGPogvgzDys"
+    },
+    {
+      "id": "sg6Uu7N2GKg"
+    }
+  ],
+  "sources": [
+    "https://visitsweden.com/what-to-do/culture-history-and-art/swedish-traditions/christmas/lucia/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

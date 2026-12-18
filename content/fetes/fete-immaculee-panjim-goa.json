@@ -1,0 +1,65 @@
+{
+  "slug": "fete-immaculee-panjim-goa",
+  "continent": "asie",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 15.498,
+    "lng": 73.829
+  },
+  "place": "Panaji (Goa)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-08",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "Chaque 8 décembre.",
+  "name": {
+    "fr": "Fête de l’Immaculée de Panjim",
+    "en": "Feast of the Immaculate Conception, Panjim"
+  },
+  "description": {
+    "fr": "L’église blanche aux escaliers croisés reçoit procession et feux d’artifice, tandis que la foire de la fête envahit les rues de la capitale goanaise.",
+    "en": "The white church with its criss-crossing stairways hosts a procession and fireworks, while the feast fair fills the streets of Goa's capital."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Panaji,_Goa,_India,_Our_Lady_of_the_Immaculate_Conception_Church_at_night.jpg",
+      "caption": {
+        "fr": "Fête de l’Immaculée de Panjim"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Church_of_the_Immaculate_Conception,_Panjim_Goa.JPG",
+      "caption": {
+        "fr": "Fête de l’Immaculée de Panjim"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "64Y0tyfiwK0"
+    },
+    {
+      "id": "Ybh_Es3k8mU"
+    }
+  ],
+  "sources": [
+    "https://www.heraldgoa.in/goa/december-splendor-panjims-annual-immaculate-conception-feast/418097"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

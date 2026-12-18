@@ -1,0 +1,79 @@
+{
+  "slug": "simbang-gabi",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "celebre",
+  "geo": {
+    "lat": 14.599,
+    "lng": 120.984
+  },
+  "place": "Églises de tout l'archipel",
+  "country": {
+    "fr": "Philippines",
+    "en": "Philippines"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-16",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Chaque année du 16 au 24 décembre.",
+  "name": {
+    "fr": "Simbang Gabi",
+    "en": "Simbang Gabi"
+  },
+  "description": {
+    "fr": "Neuf messes avant l'aube, sous les parol, lanternes étoilées ; on sort ensuite manger bibingka et puto bumbong devant l'église.",
+    "en": "Nine masses before dawn beneath the parol, star-shaped lanterns; afterwards people go out to eat bibingka and puto bumbong in front of the church."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Las_Pinas_Church_during_Simbang_Gabi.jpg",
+      "caption": {
+        "fr": "Simbang Gabi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Balayan_Church_during_Simbang_Gabi.jpg",
+      "caption": {
+        "fr": "Simbang Gabi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Simbang_Gabi.JPG",
+      "caption": {
+        "fr": "Simbang Gabi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "gl1p1hKbCII"
+    },
+    {
+      "id": "j_1D-JSWYwA"
+    },
+    {
+      "id": "EfGuE_ndeRs"
+    },
+    {
+      "id": "JWu9PHM8OpM"
+    }
+  ],
+  "sources": [
+    "https://commons.wikimedia.org/wiki/Category:Simbang_Gabi"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

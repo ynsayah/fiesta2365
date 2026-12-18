@@ -1,0 +1,54 @@
+{
+  "slug": "kasuga-wakamiya-on-matsuri",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 34.681,
+    "lng": 135.848
+  },
+  "place": "Nara",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-15",
+      "end": "2026-12-18"
+    }
+  ],
+  "rule": "Du 15 au 18 décembre, chaque année depuis 1136 ; procession Owatari le 17.",
+  "name": {
+    "fr": "Kasuga Wakamiya On-matsuri",
+    "en": "Kasuga Wakamiya On-matsuri"
+  },
+  "description": {
+    "fr": "À minuit, la divinité est transférée dans l'obscurité totale, sous l'encens et les chants ; le lendemain, un cortège en costumes de onze époques traverse Nara et des danses bugaku, sarugaku et dengaku se jouent sans interruption.",
+    "en": "At midnight the deity is moved in total darkness, amid incense and chanting; the next day a procession in costumes from eleven eras crosses Nara and bugaku, sarugaku and dengaku dances are performed without pause."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "c19VyQI25Es"
+    },
+    {
+      "id": "8LwON61IXMA"
+    },
+    {
+      "id": "Mslf9P0Xy-k"
+    },
+    {
+      "id": "LS2qhA1ASAs"
+    }
+  ],
+  "sources": [
+    "https://narashikanko.or.jp/en/spot/detail_10230.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

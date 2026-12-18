@@ -1,0 +1,63 @@
+{
+  "slug": "igue",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 6.335,
+    "lng": 5.621
+  },
+  "place": "Palais de l'Oba, Benin City (Edo)",
+  "country": {
+    "fr": "Nigeria",
+    "en": "Nigeria"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-13",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Calendrier 2026 du Conseil traditionnel : Ugie Erhoba le 13 déc., Ugie Iron le 16, Emobo le 23, Ugie Ewere le 28.",
+  "name": {
+    "fr": "Ugie Erhoba, ouverture de l'Igue",
+    "en": "Ugie Erhoba, opening of the Igue festival"
+  },
+  "description": {
+    "fr": "L'Oba du royaume du Bénin ouvre la saison de l'Igue par une danse cérémonielle avec l'eben, l'épée d'apparat, devant les chefs parés de corail. Suivent les rites de purification et, pour finir, l'Ugie Ewere où l'on distribue les feuilles porte-bonheur.",
+    "en": "The Oba of the Kingdom of Benin opens the Igue season with a ceremonial dance with the eben, the ceremonial sword, before chiefs adorned with coral. Purification rites follow and, to close, the Ugie Ewere, when lucky leaves are handed out."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Ancestral_shrine_Royal_Palace,_Benin_City,_1891_(cropped).jpg",
+      "caption": {
+        "fr": "Ugie Erhoba, ouverture de l'Igue"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "3IWn_Bxuc7w"
+    },
+    {
+      "id": "t2-LaONbAn0"
+    },
+    {
+      "id": "bFv9IIbzfK4"
+    },
+    {
+      "id": "q0WbNN8BG_k"
+    }
+  ],
+  "sources": [
+    "https://gazettengr.com/oba-of-benin-announces-ugie-festival-timetable/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

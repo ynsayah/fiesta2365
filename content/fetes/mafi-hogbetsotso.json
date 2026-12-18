@@ -1,0 +1,65 @@
+{
+  "slug": "mafi-hogbetsotso",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 6.083,
+    "lng": 0.5
+  },
+  "place": "Mafi Adidome, Volta",
+  "country": {
+    "fr": "Ghana",
+    "en": "Ghana"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "78e édition, 7–12 déc. 2026 ; grand durbar le 12.",
+  "name": {
+    "fr": "Mafi Hogbetsotso Za",
+    "en": "Mafi Hogbetsotso Za"
+  },
+  "description": {
+    "fr": "Les chefs mafi traversent la Volta jusqu'à Kpordoave, berceau du peuple, pour les rites aux ancêtres, puis marchent sous les salves de mousquets. Grand durbar des chefs le samedi 12.",
+    "en": "The Mafi chiefs cross the Volta to Kpordoave, cradle of the people, for rites to the ancestors, then march under volleys of musket fire. Grand durbar of chiefs on Saturday the 12th."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Adome_Bridge,_River_Volta,_Ghana.jpg",
+      "caption": {
+        "fr": "Mafi Hogbetsotso Za"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Adewu_–_Traditional_Eʋe_garment_from_Volta_Region,_Ghana.jpg",
+      "caption": {
+        "fr": "Mafi Hogbetsotso Za"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "FCAIiyCgT6s"
+    },
+    {
+      "id": "zumri8Krnb4"
+    }
+  ],
+  "sources": [
+    "https://www.ghanamma.com/2026/12/07/78th-mafi-hogbetsotso-festival-set-for-december-7-12/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

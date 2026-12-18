@@ -1,0 +1,76 @@
+{
+  "slug": "fiok-festival-sandema",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 10.733,
+    "lng": -1.29
+  },
+  "place": "Sandema (Upper East)",
+  "country": {
+    "fr": "Ghana",
+    "en": "Ghana"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "En décembre, date à confirmer.",
+  "name": {
+    "fr": "Fiok (Feok), la fête des guerriers builsa",
+    "en": "Fiok (Feok), the Builsa warriors' festival"
+  },
+  "description": {
+    "fr": "Arcs, haches et boucliers : les danseurs builsa rejouent la résistance de leurs ancêtres face au chef esclavagiste Babatu.",
+    "en": "Bows, axes and shields: Builsa dancers re-enact their ancestors' resistance against the slave raider Babatu."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "FIOK_festival_at_Sandema_in_the_upper_east_region.jpg",
+      "caption": {
+        "fr": "Fiok (Feok), la fête des guerriers builsa"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Fiok_festival.jpg",
+      "caption": {
+        "fr": "Fiok (Feok), la fête des guerriers builsa"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Fiok_6.jpg",
+      "caption": {
+        "fr": "Fiok (Feok), la fête des guerriers builsa"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "PEVKxdiMfYU"
+    },
+    {
+      "id": "HOGwVwh3Sz0"
+    },
+    {
+      "id": "FyiOpObWxkg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fiok_festival"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

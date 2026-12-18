@@ -1,0 +1,45 @@
+{
+  "slug": "11-decembre-ouagadougou",
+  "continent": "afrique",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 12.371,
+    "lng": -1.52
+  },
+  "place": "Ouagadougou",
+  "country": {
+    "fr": "Burkina Faso",
+    "en": "Burkina Faso"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-11",
+      "end": "2026-12-11"
+    }
+  ],
+  "rule": "Chaque 11 décembre.",
+  "name": {
+    "fr": "11-Décembre, grande parade",
+    "en": "11 December grand parade (Ouagadougou)"
+  },
+  "description": {
+    "fr": "Pour la fête nationale, le grand défilé civil et militaire revient dans la capitale après six ans d’interruption.",
+    "en": "For the national day, the great civil and military parade returns to the capital after a six-year break."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "j3WVxspXeqs"
+    }
+  ],
+  "sources": [
+    "https://beninwebtv.bj/burkina-faso-grande-parade-militaire-ouagadougou-11-decembre-2026/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}
