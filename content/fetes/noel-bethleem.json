@@ -1,0 +1,58 @@
+{
+  "slug": "noel-bethleem",
+  "continent": "moyen-orient",
+  "category": "religieuse",
+  "fame": "celebre",
+  "geo": {
+    "lat": 31.704,
+    "lng": 35.207
+  },
+  "place": "Place de la Mangeoire, Bethléem",
+  "country": {
+    "fr": "Palestine",
+    "en": "Palestine"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-25"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Noël à Bethléem",
+    "en": "Christmas in Bethlehem"
+  },
+  "description": {
+    "fr": "Défilé des scouts palestiniens à cornemuses, entrée du patriarche latin puis messe de minuit à la basilique de la Nativité.",
+    "en": "Parade of Palestinian scouts with bagpipes, entry of the Latin Patriarch, then midnight Mass at the Church of the Nativity."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Manger square on Christmas.jpg",
+      "caption": {
+        "fr": "Noël à Bethléem"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Church of the Nativity, 2019 (01).jpg",
+      "caption": {
+        "fr": "Noël à Bethléem"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://www.pbs.org/newshour/world/thousands-flock-to-bethlehem-to-revive-christmas-spirit-after-2-years-of-war-in-gaza"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

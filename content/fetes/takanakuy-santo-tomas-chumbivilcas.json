@@ -1,0 +1,54 @@
+{
+  "slug": "takanakuy-santo-tomas-chumbivilcas",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": -14.448,
+    "lng": -72.083
+  },
+  "place": "Santo Tomás, Chumbivilcas",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2026-12-25"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Takanakuy",
+    "en": "Takanakuy"
+  },
+  "description": {
+    "fr": "À 4 000 m, les habitants règlent leurs querelles de l’année à mains nues dans un cercle arbitré, masqués et costumés, puis s’embrassent et boivent ensemble. Femmes et enfants combattent aussi.",
+    "en": "At 4,000 m, locals settle the year’s quarrels bare-handed in a refereed ring, masked and in costume, then hug and drink together. Women and children fight too."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "WLIODp3000s"
+    },
+    {
+      "id": "FcY4bgNpJ48"
+    },
+    {
+      "id": "o2KE596y8vc"
+    },
+    {
+      "id": "QjR1ZrG9qqg"
+    }
+  ],
+  "sources": [
+    "https://rove.me/es/to/peru/takanakuythe-fighting-festival"
+  ],
+  "featured": true,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "salsodromo-feria-de-cali",
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "celebre",
+  "geo": {
+    "lat": 3.452,
+    "lng": -76.532
+  },
+  "place": "Cali",
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2026-12-25"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Salsódromo de la Feria de Cali",
+    "en": "Salsódromo of the Cali Fair"
+  },
+  "description": {
+    "fr": "Le jour de Noël, plus de 1 800 danseurs des écoles de salsa caleña défilent en paillettes : ouverture de la 69e Feria de Cali.",
+    "en": "On Christmas Day, more than 1,800 dancers from the caleña salsa schools parade in sequins: the opening of the 69th Cali Fair."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Salsódromo, Feria de Cali, Colombia.JPG",
+      "caption": {
+        "fr": "Salsódromo de la Feria de Cali"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Feria de Cali 25.jpg",
+      "caption": {
+        "fr": "Salsódromo de la Feria de Cali"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "sWM-vehuUA4"
+    },
+    {
+      "id": "BLmxedYAcm8"
+    },
+    {
+      "id": "zruU2iIHLfo"
+    }
+  ],
+  "sources": [
+    "https://www.elpais.com.co/cali/esta-es-la-programacion-oficial-de-la-feria-de-cali-entre-el-25-y-el-30-de-diciembre-habra-eventos-con-entrada-libre-1025.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

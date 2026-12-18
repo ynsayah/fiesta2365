@@ -1,0 +1,60 @@
+{
+  "slug": "negritos-huanuco",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": -9.93,
+    "lng": -76.242
+  },
+  "place": "Huánuco",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Fin estimée au 6 janvier 2027 (la page source indique seulement « jusqu’en janvier ») : date à confirmer.",
+  "name": {
+    "fr": "Negritos de Huánuco",
+    "en": "Negritos of Huánuco"
+  },
+  "description": {
+    "fr": "Plus de cent cofradías de danseurs masqués, héritiers des esclaves des haciendas, défilent en pasacalles au son des bandas : la « Noël la plus longue du monde ».",
+    "en": "More than a hundred cofradías of masked dancers, heirs of the hacienda slaves, parade through the streets in pasacalles to the sound of brass bands: “the longest Christmas in the world”."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Baile de negritos - panao - pachitea - huanuco.jpg",
+      "caption": {
+        "fr": "Negritos de Huánuco"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "aMY15hkOq18"
+    },
+    {
+      "id": "Sq2Q_CMUxro"
+    },
+    {
+      "id": "lbknafD50q4"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-peru-festeja-conoce-las-principales-festividades-celebradas-diciembre-el-pais-1053633.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

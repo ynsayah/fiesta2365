@@ -1,0 +1,57 @@
+{
+  "slug": "missas-do-parto-madere",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 32.65,
+    "lng": -16.908
+  },
+  "place": "Madère",
+  "country": {
+    "fr": "Portugal",
+    "en": "Portugal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-16",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Missas do Parto",
+    "en": "Missas do Parto (dawn masses of Madeira)"
+  },
+  "description": {
+    "fr": "Neuf messes avant l’aube dans toutes les paroisses, suivies de cantiques, de liqueurs et de bolo do caco sur le parvis.",
+    "en": "Nine pre-dawn masses in every parish, followed by carols, liqueurs and bolo do caco on the church square."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Capela Nossa Senhora do Parto (3).jpg",
+      "caption": {
+        "fr": "Missas do Parto"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "FU4P40XGb7Y"
+    },
+    {
+      "id": "YzGIk6hJVIs"
+    }
+  ],
+  "sources": [
+    "https://www.dnoticias.pt/2026/12/8/515616-as-missas-do-parto-so-recentemente-se-transformaram-em-arraiais/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}
