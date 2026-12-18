@@ -23,7 +23,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Fi
         <span class="hero-date" id="herodate">{new Date(BUILD + 'T12:00:00Z').toLocaleDateString(LOCALES[lang], { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</span>
         <h1 id="herotitle" data-tpl={T.hero_now} data-tpl1={T.hero_now_1} data-none={T.hero_none}>{now.length > 1 ? fmt(T.hero_now, { n: now.length }) : now.length === 1 ? T.hero_now_1 : T.hero_none}</h1>
         <p>{T.hero_sub}</p>
-        <div class="cta"><a class="btn primary" href={`/${lang}/map/`}>{T.cta_map}</a><a class="btn ghost" href={`/${lang}/calendar/`}>{T.cta_calendar}</a></div>
+        <div class="cta"><a class="btn primary" href={`/${lang}/map/`}>{T.cta_map}</a><a class="btn ghost" href={`/${lang}/calendar/`}>{T.cta_calendar}</a><a class="btn ghost" href={`/${lang}/tv/`}>▶ {T.nav_tv}</a></div>
       </div>
       <WorldMap lang={lang} id="homemap" />
     </div>

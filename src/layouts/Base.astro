@@ -9,7 +9,7 @@ const fonts = {
   ar: '&family=Noto+Naskh+Arabic:wght@400;600', hi: '&family=Noto+Sans+Devanagari:wght@400;600',
   bn: '&family=Noto+Sans+Bengali:wght@400;600', zh: '&family=Noto+Sans+SC:wght@400;600&family=Noto+Serif+SC:wght@500',
 }[lang] || '';
-const nav = [['', T.nav_home], ['map/', T.nav_map], ['calendar/', T.nav_calendar], ['search/', T.nav_search], ['forum/', T.nav_forum]];
+const nav = [['', T.nav_home], ['map/', T.nav_map], ['calendar/', T.nav_calendar], ['tv/', T.nav_tv], ['search/', T.nav_search], ['forum/', T.nav_forum]];
 const isCur = (p) => (p === '' ? path === '' : path.startsWith(p));
 const fullTitle = path === '' ? `Fiesta365 · ${T.tagline}` : `${title} · Fiesta365`;
 ---
