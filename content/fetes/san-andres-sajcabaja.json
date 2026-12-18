@@ -1,0 +1,41 @@
+{
+  "slug": "san-andres-sajcabaja",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 15.172,
+    "lng": -90.94
+  },
+  "place": "San Andrés Sajcabajá, Quiché",
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-30",
+      "end": "2026-11-30"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Fête de San Andrés Apóstol",
+    "en": "Feast of Saint Andrew the Apostle"
+  },
+  "description": {
+    "fr": "Fête patronale d'un bourg isolé des hautes terres du Quiché, entre processions, marimba et danses de cofradías.",
+    "en": "Patron saint festival of a remote town in the Quiché highlands, with processions, marimba and cofradía dances."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://livinginguatemala.com/ferias/november/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

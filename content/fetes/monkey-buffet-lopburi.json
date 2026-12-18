@@ -1,0 +1,79 @@
+{
+  "slug": "monkey-buffet-lopburi",
+  "continent": "asie",
+  "category": "nature",
+  "fame": "regional",
+  "geo": {
+    "lat": 14.802,
+    "lng": 100.614
+  },
+  "place": "Phra Prang Sam Yot, Lopburi",
+  "country": {
+    "fr": "Thaïlande",
+    "en": "Thailand"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-29",
+      "end": "2026-11-29"
+    }
+  ],
+  "rule": "Traditionnellement le dernier dimanche de novembre ; date 2026 à confirmer",
+  "name": {
+    "fr": "Banquet des singes de Lopburi",
+    "en": "Lopburi Monkey Buffet"
+  },
+  "description": {
+    "fr": "Des tonnes de fruits et de légumes sont dressées en pyramides devant le temple khmer pour les quelque 3 000 macaques de la ville, considérés comme porte-bonheur. Danseurs costumés en singes et curieux assistent au festin.",
+    "en": "Tonnes of fruit and vegetables are piled into pyramids in front of the Khmer temple for the town's 3,000 or so macaques, considered lucky. Dancers in monkey costumes and onlookers watch the feast."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Monkey_Temple,_Lopburi_Province,_Thailand.jpg",
+      "caption": {
+        "fr": "Banquet des singes de Lopburi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Monkeys_at_Prang_Sam_Yot_(Monkey_Temple)_-_Lop_Buri_-_Thailand_-_02_(34217995243).jpg",
+      "caption": {
+        "fr": "Banquet des singes de Lopburi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Crab-eating_macaques_San_Phra_Kan_Lop_Buri.jpg",
+      "caption": {
+        "fr": "Banquet des singes de Lopburi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VFr3nMrfP-A"
+    },
+    {
+      "id": "mu6PQ7juk3k"
+    },
+    {
+      "id": "q4bDXehQJuA"
+    },
+    {
+      "id": "bZwsgXoGo7M"
+    }
+  ],
+  "sources": [
+    "https://itsbetterinthailand.com/festivals/monkey-banquet-festival-in-lopburi/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

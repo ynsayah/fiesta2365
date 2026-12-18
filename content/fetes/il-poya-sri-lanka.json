@@ -1,0 +1,41 @@
+{
+  "slug": "il-poya-sri-lanka",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 8.351,
+    "lng": 80.397
+  },
+  "place": "Tout le pays",
+  "country": {
+    "fr": "Sri Lanka",
+    "en": "Sri Lanka"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Il Poya, pleine lune de novembre",
+    "en": "Il Poya, November full moon"
+  },
+  "description": {
+    "fr": "Jour férié bouddhiste : on commémore l'envoi par le Bouddha de ses 60 premiers disciples pour répandre l'enseignement ; les temples se remplissent de fidèles en blanc, de lampes à huile et de distributions gratuites.",
+    "en": "Buddhist public holiday commemorating the Buddha sending out his first 60 disciples to spread the teaching; temples fill with worshippers in white, oil lamps and free food stalls."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.officeholidays.com/amp/holidays/sri-lanka/ill-full-moon-poya"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

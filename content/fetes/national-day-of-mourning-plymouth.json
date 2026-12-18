@@ -1,0 +1,51 @@
+{
+  "slug": "national-day-of-mourning-plymouth",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 41.958,
+    "lng": -70.662
+  },
+  "place": "Cole's Hill, Plymouth, Massachusetts",
+  "country": {
+    "fr": "États-Unis",
+    "en": "United States"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-26",
+      "end": "2026-11-26"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "National Day of Mourning",
+    "en": "National Day of Mourning"
+  },
+  "description": {
+    "fr": "Le jour de Thanksgiving, des Amérindiens se réunissent depuis 1970 au-dessus du rocher de Plymouth pour un jeûne, des discours et une marche qui rappellent la colonisation plutôt que le banquet.",
+    "en": "On Thanksgiving Day, Native Americans have gathered since 1970 above Plymouth Rock for a fast, speeches and a march that recall colonisation rather than the feast."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "wR4wLyUYFss"
+    },
+    {
+      "id": "OW0s8ToCyU8"
+    },
+    {
+      "id": "UnMJ3z6_wYo"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/National_Day_of_Mourning_(United_States_protest)"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

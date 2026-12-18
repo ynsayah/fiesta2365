@@ -1,0 +1,76 @@
+{
+  "slug": "fiesta-san-andres-xecul",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 14.903,
+    "lng": -91.483
+  },
+  "place": "San Andrés Xecul (Totonicapán)",
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-30",
+      "end": "2026-11-30"
+    }
+  ],
+  "rule": "Fête de saint André, 30 nov.",
+  "name": {
+    "fr": "Feria titular de San Andrés Xecul",
+    "en": "San Andrés Xecul patron saint fair"
+  },
+  "description": {
+    "fr": "Le village k'iche' à l'église jaune couverte de jaguars, d'anges et d'épis de maïs fête son patron : processions, danses masquées, marimbas et pétards montent jusqu'à la chapelle du Calvaire.",
+    "en": "The K'iche' village with the yellow church covered in jaguars, angels and ears of maize celebrates its patron: processions, masked dances, marimbas and firecrackers climb up to the Calvary chapel."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "San_andres_xecul_church_2009.JPG",
+      "caption": {
+        "fr": "Feria titular de San Andrés Xecul"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Iglesia_de_San_Andrés_Xecul_30.jpg",
+      "caption": {
+        "fr": "Feria titular de San Andrés Xecul"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Capilla_del_Calvario,_San_Andrés_Xecul_02.jpg",
+      "caption": {
+        "fr": "Feria titular de San Andrés Xecul"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "7zf4-c7PYS0"
+    },
+    {
+      "id": "w6zVVqEqfc8"
+    },
+    {
+      "id": "W_IP_wTtbLI"
+    }
+  ],
+  "sources": [
+    "https://livinginguatemala.com/es/ferias/noviembre/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

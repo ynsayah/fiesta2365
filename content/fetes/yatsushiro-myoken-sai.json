@@ -1,0 +1,63 @@
+{
+  "slug": "yatsushiro-myoken-sai",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 32.505,
+    "lng": 130.602
+  },
+  "place": "Yatsushiro, Kumamoto",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-22",
+      "end": "2026-11-23"
+    }
+  ],
+  "rule": "22–23 novembre chaque année ; programme 2026 à confirmer",
+  "name": {
+    "fr": "Yatsushiro Myōken-sai",
+    "en": "Yatsushiro Myōken Festival"
+  },
+  "description": {
+    "fr": "Une procession de 6 km et une quarantaine de chars (inscrite à l'UNESCO) mène au sanctuaire Myōken-gū ; la vedette est le Kameja, tortue-serpent géante qui tournoie dans la foule, avant les courses de chevaux dans le lit de la rivière à Togisaki.",
+    "en": "A 6 km procession of some forty floats (UNESCO-listed) leads to Myōken-gū shrine; the star is the Kameja, a giant turtle-snake that spins through the crowd, before horses race along the riverbed at Togisaki."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Yatsushiro-sea_Kamitanoura.JPG",
+      "caption": {
+        "fr": "Yatsushiro Myōken-sai"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "S_EsyvOKWhA"
+    },
+    {
+      "id": "44WRQX3jUE0"
+    },
+    {
+      "id": "C_fMSr69BvI"
+    },
+    {
+      "id": "wSp3cbHct8I"
+    }
+  ],
+  "sources": [
+    "https://rurubu.jp/andmore/spot/20000621"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

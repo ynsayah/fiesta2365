@@ -1,0 +1,65 @@
+{
+  "slug": "perchtenlauf-filzmoos",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 47.434,
+    "lng": 13.519
+  },
+  "place": "Filzmoos, Pongau, Salzbourg",
+  "country": {
+    "fr": "Autriche",
+    "en": "Austria"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-29",
+      "end": "2026-11-29"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Perchtenlauf de Filzmoos",
+    "en": "Filzmoos Perchtenlauf"
+  },
+  "description": {
+    "fr": "Une course de Perchten traditionnelle, masques de bois sculptés et cloches à la ceinture, dans un village de montagne au pied du Dachstein.",
+    "en": "A traditional Perchten run, with carved wooden masks and bells on belts, in a mountain village at the foot of the Dachstein."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Goldegg,_Perchtenlauf_10.JPG",
+      "caption": {
+        "fr": "Perchtenlauf de Filzmoos"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Goldegger_Perchtenlauf_21.JPG",
+      "caption": {
+        "fr": "Perchtenlauf de Filzmoos"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "zb3joUrWBgA"
+    },
+    {
+      "id": "EJgiH4L1zys"
+    }
+  ],
+  "sources": [
+    "https://www.salzburg24.at/news/salzburg/alle-krampuslaeufe-2026-in-salzburg-auf-einen-blick-art-340370"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

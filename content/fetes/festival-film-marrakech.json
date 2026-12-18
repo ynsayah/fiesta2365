@@ -1,0 +1,41 @@
+{
+  "slug": "festival-film-marrakech",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "celebre",
+  "geo": {
+    "lat": 31.629,
+    "lng": -7.981
+  },
+  "place": "Palais des congrès, Marrakech",
+  "country": {
+    "fr": "Maroc",
+    "en": "Morocco"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-25",
+      "end": "2026-11-28"
+    }
+  ],
+  "rule": "En cours ; clôture le 28 nov. au soir, date d'ouverture à confirmer",
+  "name": {
+    "fr": "Festival international du film de Marrakech",
+    "en": "Marrakech International Film Festival"
+  },
+  "description": {
+    "fr": "Pour sa 23e édition, 76 films sont projetés, dont des séances gratuites sur la place Jemaa el-Fna. La clôture a lieu le 28 au soir.",
+    "en": "For its 23rd edition, 76 films are screened, including free screenings on Jemaa el-Fna square. The closing ceremony takes place on the evening of the 28th."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.riotimesonline.com/marrakech-international-film-festival-2026/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "tablas-san-andres-icod",
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 28.367,
+    "lng": -16.719
+  },
+  "place": "Icod de los Vinos, Tenerife",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-27",
+      "end": "2026-11-29"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Tablas de San Andrés",
+    "en": "Tablas de San Andrés"
+  },
+  "description": {
+    "fr": "Les jeunes dévalent à toute vitesse, sur de simples planches de bois, des rues pavées très pentues jusqu'à un mur de pneus. La fête accompagne l'ouverture du vin nouveau et se tiendra même le jour des élections, le 29.",
+    "en": "Young people hurtle down very steep cobbled streets on simple wooden boards into a wall of tyres. The festival goes with the opening of the new wine and will take place even on election day, the 29th."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "rO60Q7guJUg"
+    },
+    {
+      "id": "EFZzf8DDcGY"
+    },
+    {
+      "id": "l-vKFZdEdDY"
+    },
+    {
+      "id": "osrHQlQxF1Q"
+    }
+  ],
+  "sources": [
+    "https://rtvc.es/tablas-san-andres-tenerife-9-octubre-2026/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

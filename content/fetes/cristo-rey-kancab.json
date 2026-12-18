@@ -1,0 +1,41 @@
+{
+  "slug": "cristo-rey-kancab",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 20.191,
+    "lng": -89.463
+  },
+  "place": "Kancab, Tekax, Yucatán",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-19",
+      "end": "2026-11-22"
+    }
+  ],
+  "rule": "semaine précédant le dimanche du Christ-Roi ; dates précises à confirmer",
+  "name": {
+    "fr": "Fête de Cristo Rey à Kancab",
+    "en": "Cristo Rey festival in Kancab"
+  },
+  "description": {
+    "fr": "Dans ce village maya du sud du Yucatán, la « bajada » de l'image du Christ-Roi ouvre une semaine de gremios (confréries en procession), de corridas de village et de bals populaires.",
+    "en": "In this Maya village in southern Yucatán, the \"bajada\" (lowering) of the image of Christ the King opens a week of gremios (processing guilds), village bullfights and popular dances."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.poresto.com/yucatan/2026/11/19/kancab-inicia-festejos-patronales-tradicional-bajada-cristo-rey-2.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

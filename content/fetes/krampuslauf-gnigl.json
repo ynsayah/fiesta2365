@@ -1,0 +1,50 @@
+{
+  "slug": "krampuslauf-gnigl",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 47.812,
+    "lng": 13.072
+  },
+  "place": "Gnigl, Salzbourg",
+  "country": {
+    "fr": "Autriche",
+    "en": "Austria"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-28",
+      "end": "2026-11-28"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "51e Krampuslauf de Gnigl",
+    "en": "51st Gnigl Krampus run"
+  },
+  "description": {
+    "fr": "Un des plus anciens défilés de Krampus de la ville, avec fourrures, cornes et torches. Ce week-end, la région de Salzbourg compte une trentaine de courses.",
+    "en": "One of the city's oldest Krampus parades, with furs, horns and torches. This weekend the Salzburg region has some thirty runs."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Poertschach_Krampuslauf_Perchten_29112013_709.jpg",
+      "caption": {
+        "fr": "51e Krampuslauf de Gnigl"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://www.salzburg24.at/news/salzburg/alle-krampuslaeufe-2026-in-salzburg-auf-einen-blick-art-340370"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

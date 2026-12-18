@@ -1,0 +1,65 @@
+{
+  "slug": "feria-nacional-plata-taxco",
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 18.556,
+    "lng": -99.605
+  },
+  "place": "Taxco de Alarcón (Guerrero)",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-28",
+      "end": "2026-12-05"
+    }
+  ],
+  "rule": "Du 28 nov. au 5 déc. 2026",
+  "name": {
+    "fr": "Feria Nacional de la Plata",
+    "en": "National Silver Fair"
+  },
+  "description": {
+    "fr": "La ville minière aux ruelles blanches célèbre ses orfèvres : concours d'argenterie, expositions de pièces primées et défilés au pied de Santa Prisca.",
+    "en": "The mining town of white lanes celebrates its silversmiths: silverwork competitions, exhibitions of prize-winning pieces and parades at the foot of Santa Prisca."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Taxco_Santa_Prisca.jpg",
+      "caption": {
+        "fr": "Feria Nacional de la Plata"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Santa_Prisca_en_medio_de_Taxco.JPG",
+      "caption": {
+        "fr": "Feria Nacional de la Plata"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "iHxsBijnm9w"
+    },
+    {
+      "id": "4AEVKGT-Elw"
+    }
+  ],
+  "sources": [
+    "https://www.zonaturistica.com/eventos/2026/noviembre"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

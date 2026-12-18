@@ -1,0 +1,41 @@
+{
+  "slug": "srefidensi-suriname",
+  "continent": "ameriques",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 5.852,
+    "lng": -55.204
+  },
+  "place": "Paramaribo",
+  "country": {
+    "fr": "Suriname",
+    "en": "Suriname"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-25",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Srefidensi, fête de l'indépendance",
+    "en": "Srefidensi, Independence Day"
+  },
+  "description": {
+    "fr": "Le Suriname fête son indépendance (1975) : défilés, musique kaseko et rassemblements où se croisent communautés hindoustanie, créole, javanaise, marronne et amérindienne.",
+    "en": "Suriname celebrates its independence (1975): parades, kaseko music and gatherings where Hindustani, Creole, Javanese, Maroon and Indigenous communities mingle."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.officeholidays.com/holidays/suriname/suriname-independence-day"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

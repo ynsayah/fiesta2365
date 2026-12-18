@@ -1,0 +1,45 @@
+{
+  "slug": "sainte-catherine-sierre",
+  "continent": "europe",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 46.292,
+    "lng": 7.535
+  },
+  "place": "Plaine Belle-Vue, Sierre, Valais",
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-20",
+      "end": "2026-11-23"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Foire de la Sainte-Catherine de Sierre",
+    "en": "Sierre Saint Catherine's Fair"
+  },
+  "description": {
+    "fr": "Grande foire valaisanne avec braderie sous tente, concerts et stands ; le lundi soir, on élit la « Miss Catherinette » parmi les jeunes femmes de 25 ans.",
+    "en": "A big Valais fair with a tented flea market, concerts and stalls; on Monday evening, \"Miss Catherinette\" is elected from among the 25-year-old young women."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "vRLwdLhV5YM"
+    }
+  ],
+  "sources": [
+    "https://www.valais.ch/fr/evenements/fete-de-la-sainte-catherine"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

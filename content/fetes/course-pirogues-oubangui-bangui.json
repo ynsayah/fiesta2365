@@ -1,0 +1,63 @@
+{
+  "slug": "course-pirogues-oubangui-bangui",
+  "continent": "afrique",
+  "category": "nationale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 4.361,
+    "lng": 18.555
+  },
+  "place": "Bangui, rivière Oubangui",
+  "country": {
+    "fr": "Centrafrique",
+    "en": "Central African Republic"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-30",
+      "end": "2026-12-01"
+    }
+  ],
+  "rule": "Course la veille ou le jour du 1er décembre ; date exacte 2026 à confirmer.",
+  "name": {
+    "fr": "Course de pirogues de l'Oubangui",
+    "en": "Ubangi river canoe race"
+  },
+  "description": {
+    "fr": "À la veille de la fête nationale, une trentaine de longues pirogues, chacune menée par une trentaine de rameurs en maillots de village, se disputent 5 km sur l'Oubangui face à la RDC. Le village vainqueur repart avec la prime et la fierté de toute une rive.",
+    "en": "On the eve of the national holiday, some thirty long canoes, each powered by about thirty paddlers in village jerseys, race 5 km on the Ubangi facing the DRC. The winning village takes home the prize and the pride of a whole riverbank."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Ubangi_river_near_Bangui.jpg",
+      "caption": {
+        "fr": "Course de pirogues de l'Oubangui"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "JB6F5TMoUYA"
+    },
+    {
+      "id": "3_8Olk9APFo"
+    },
+    {
+      "id": "lSCCmo_R35c"
+    },
+    {
+      "id": "k7jHtTNhmks"
+    }
+  ],
+  "sources": [
+    "https://fr.allafrica.com/stories/202512010314.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

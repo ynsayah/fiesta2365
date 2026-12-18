@@ -1,0 +1,64 @@
+{
+  "slug": "chichibu-yomatsuri",
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "celebre",
+  "geo": {
+    "lat": 35.997,
+    "lng": 139.085
+  },
+  "place": "Chichibu, Saitama",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-02",
+      "end": "2026-12-03"
+    }
+  ],
+  "rule": "Chaque année les 2 et 3 décembre (grande nuit le 3).",
+  "name": {
+    "fr": "Chichibu Yomatsuri",
+    "en": "Chichibu Night Festival"
+  },
+  "description": {
+    "fr": "Six chars géants illuminés de lanternes sont hissés à la force des bras sur la pente de Dango-zaka pendant que des feux d'artifice d'hiver éclatent au-dessus. L'une des trois grandes fêtes de chars du Japon, inscrite à l'Unesco.",
+    "en": "Six giant floats lit with lanterns are hauled by hand up the Dango-zaka slope while winter fireworks burst overhead. One of Japan's three great float festivals, UNESCO-listed."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "ChichibuFes1.jpg",
+      "caption": {
+        "fr": "Chichibu Yomatsuri"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "n4BWkxWQPvU"
+    },
+    {
+      "id": "NUzaeid93eA"
+    },
+    {
+      "id": "F8fhBDfzX0Q"
+    },
+    {
+      "id": "bhh_4LIOPZQ"
+    }
+  ],
+  "sources": [
+    "https://en.japantravel.com/saitama/chichibu-night-festival/32007",
+    "https://www.japan-guide.com/e/e6552.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "fete-republique-mongolie",
+  "continent": "asie",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 47.919,
+    "lng": 106.917
+  },
+  "place": "Oulan-Bator et tout le pays",
+  "country": {
+    "fr": "Mongolie",
+    "en": "Mongolia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-26",
+      "end": "2026-11-26"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Fête de la République",
+    "en": "Republic Day"
+  },
+  "description": {
+    "fr": "Jour férié qui commémore la proclamation de la République populaire en 1924, en plein hiver des steppes.",
+    "en": "Public holiday commemorating the proclamation of the People's Republic in 1924, in the depths of the steppe winter."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.officeholidays.com/holidays/mongolia/mongolia-republic-day"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

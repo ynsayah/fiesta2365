@@ -1,0 +1,41 @@
+{
+  "slug": "fete-drapeau-vlore",
+  "continent": "europe",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 40.466,
+    "lng": 19.489
+  },
+  "place": "Place du Drapeau, Vlorë",
+  "country": {
+    "fr": "Albanie",
+    "en": "Albania"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-28",
+      "end": "2026-11-28"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Fête du drapeau albanais",
+    "en": "Albanian Flag Day"
+  },
+  "description": {
+    "fr": "Cérémonie dans la ville où l'indépendance fut proclamée en 1912, avec drapeaux à l'aigle noir, chants polyphoniques et rassemblement sur la grande place.",
+    "en": "Ceremony in the city where independence was proclaimed in 1912, with black-eagle flags, polyphonic singing and a gathering on the main square."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://albaniandailynews.com/news/pm-president-attend-national-flag-ceremony-in-vlor-1"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

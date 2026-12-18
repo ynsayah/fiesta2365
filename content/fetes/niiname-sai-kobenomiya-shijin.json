@@ -1,0 +1,41 @@
+{
+  "slug": "niiname-sai-kobenomiya-shijin",
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 34.49,
+    "lng": 136.646
+  },
+  "place": "Ōki, Mie",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-23",
+      "end": "2026-11-23"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Niiname-sai du sanctuaire Kōbenomiya Shijin",
+    "en": "Niiname-sai at Kōbenomiya Shijin shrine"
+  },
+  "description": {
+    "fr": "Fête des prémices de la récolte : le grain nouveau est offert aux divinités pour remercier de la moisson, rite célébré le même jour au palais impérial et dans les sanctuaires du pays.",
+    "en": "Festival of the first fruits of the harvest: the new grain is offered to the deities in thanks for the crop, a rite held the same day at the Imperial Palace and in shrines across the country."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.kankomie.or.jp/event/10711"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "santa-caterina-vinyols",
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 41.103,
+    "lng": 1.042
+  },
+  "place": "Vinyols i els Arcs (Baix Camp)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-26"
+    }
+  ],
+  "rule": "Du 24 au 26 nov. 2026",
+  "name": {
+    "fr": "Festa Major de Santa Caterina",
+    "en": "Saint Catherine's Festa Major"
+  },
+  "description": {
+    "fr": "Fête d'hiver d'un village catalan de 1 800 habitants, inscrite au Patrimoine festif de Catalogne : dégustation de « caterinetes », gâteaux dont chaque boulanger a sa recette, géants, procession et bal.",
+    "en": "Winter festival of a Catalan village of 1,800 people, listed as Festive Heritage of Catalonia: tasting of \"caterinetes\", cakes for which every baker has their own recipe, giants, a procession and a dance."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/festa-major-de-santa-caterina-de-vinyols-i-els-arcs-vinyols-i-els-arcs"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

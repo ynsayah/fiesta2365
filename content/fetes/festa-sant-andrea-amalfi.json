@@ -1,0 +1,80 @@
+{
+  "slug": "festa-sant-andrea-amalfi",
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 40.634,
+    "lng": 14.603
+  },
+  "place": "Amalfi, Campanie",
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-30",
+      "end": "2026-11-30"
+    }
+  ],
+  "rule": "Chaque 30 novembre (seconde fête le 27 juin).",
+  "name": {
+    "fr": "Festa di Sant'Andrea",
+    "en": "Feast of Saint Andrew"
+  },
+  "description": {
+    "fr": "Le buste d'argent du saint descend à la mer bénir les flots, puis ses porteurs remontent en courant les 62 marches de la cathédrale, statue sur les épaules, sous les cris de la foule.",
+    "en": "The saint's silver bust is carried down to bless the sea, then its bearers run back up the cathedral's 62 steps with the statue on their shoulders, to the cheers of the crowd."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Amalfi_-_Duomo_di_Sant'Andrea.jpg",
+      "caption": {
+        "fr": "Festa di Sant'Andrea"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Amalfi_-_Duomo_di_Sant'Andrea_3.jpg",
+      "caption": {
+        "fr": "Festa di Sant'Andrea"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Catedral_de_San_Andrés._Duomo_de_Amalfi..JPG",
+      "caption": {
+        "fr": "Festa di Sant'Andrea"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "jHthkroTnGE"
+    },
+    {
+      "id": "9BCsZDc6yx4"
+    },
+    {
+      "id": "1YOuSM5-dWs"
+    },
+    {
+      "id": "zcWjtHx49Wc"
+    }
+  ],
+  "sources": [
+    "https://wetheitalians.com/news/amalfi-santandrea-and-the-race-up-the-duomo-steps",
+    "https://rove.me/to/amalfi/festa-di-sant-andrea"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

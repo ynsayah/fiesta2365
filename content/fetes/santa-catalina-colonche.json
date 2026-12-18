@@ -1,0 +1,50 @@
+{
+  "slug": "santa-catalina-colonche",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -1.986,
+    "lng": -80.664
+  },
+  "place": "Colonche (Santa Elena)",
+  "country": {
+    "fr": "Équateur",
+    "en": "Ecuador"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-15",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Fête le 25 novembre ; neuvaine et processions dans les jours précédents (dates 2026 à confirmer).",
+  "name": {
+    "fr": "Fiestas de Santa Catalina de Colonche",
+    "en": "Saint Catherine festival of Colonche"
+  },
+  "description": {
+    "fr": "Sur la côte équatorienne, la sainte sort de son église de guayacán de la fin du XVIIe siècle et visite les quartiers, accompagnée de prières, de chants et de torches. Une dévotion de plus de trois siècles, le 25 novembre marquant aussi la fondation du village.",
+    "en": "On the Ecuadorian coast, the saint leaves her late-17th-century guayacán-wood church and visits the neighbourhoods, accompanied by prayers, songs and torches. A devotion of more than three centuries, with 25 November also marking the village's founding."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Iglesia_Sta_Catalina.jpg",
+      "caption": {
+        "fr": "Fiestas de Santa Catalina de Colonche"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://www.extra.ec/noticia/ecuador/tradicion-en-colonche-centenaria-devocion-santa-catalina-141652.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

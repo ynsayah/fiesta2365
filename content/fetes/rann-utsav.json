@@ -1,0 +1,41 @@
+{
+  "slug": "rann-utsav",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 23.832,
+    "lng": 69.645
+  },
+  "place": "Dhordo, Grand Rann de Kutch, Gujarat",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-01",
+      "end": "2026-12-01"
+    }
+  ],
+  "rule": "Ouvert depuis le 1er nov. 2026 ; date de clôture à confirmer",
+  "name": {
+    "fr": "Rann Utsav",
+    "en": "Rann Utsav"
+  },
+  "description": {
+    "fr": "Une ville de tentes se dresse au bord du désert de sel blanc : artisanat brodé du Kutch, musiques des Maldharis et nuits de pleine lune sur le sel.",
+    "en": "A tent city rises on the edge of the white salt desert: Kutch embroidery crafts, Maldhari music and full-moon nights on the salt."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.republicworld.com/travel/rann-utsav-202627-to-begin-november-1-evoke-experiences-announces-upgraded-stays-and-new-visitor-experiences-2026-11-03-140302"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "loy-krathong-mueang-tam",
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 14.497,
+    "lng": 102.982
+  },
+  "place": "Prasat Mueang Tam, Prakhon Chai (Buriram)",
+  "country": {
+    "fr": "Thaïlande",
+    "en": "Thailand"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-23",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "23-24 novembre 2026. Les vidéos montrent le temple, pas la fête.",
+  "name": {
+    "fr": "Loy Krathong au sanctuaire de Mueang Tam",
+    "en": "Loy Krathong at Mueang Tam sanctuary"
+  },
+  "description": {
+    "fr": "Dans l'Isan, les krathongs glissent sur les quatre bassins en L d'un temple khmer du XIe siècle, ceinturés de nagas de grès. Une fête de village, loin des foules de Chiang Mai.",
+    "en": "In Isan, krathongs glide across the four L-shaped ponds of an 11th-century Khmer temple, ringed by sandstone nagas. A village festival, far from the crowds of Chiang Mai."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Prasat_Muang_Tam-027.jpg",
+      "caption": {
+        "fr": "Loy Krathong au sanctuaire de Mueang Tam"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Prasat_Muang_Tam_06632.jpg",
+      "caption": {
+        "fr": "Loy Krathong au sanctuaire de Mueang Tam"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "adyhPWWTn7s"
+    },
+    {
+      "id": "eFGiEN4SMHY"
+    }
+  ],
+  "sources": [
+    "https://www.tatnews.org/2026/11/loi-krathong-2026-lights-up-thailands-rivers-and-historic-cities/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

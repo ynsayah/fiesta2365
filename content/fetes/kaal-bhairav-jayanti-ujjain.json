@@ -1,0 +1,76 @@
+{
+  "slug": "kaal-bhairav-jayanti-ujjain",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 23.208,
+    "lng": 75.77
+  },
+  "place": "Temple de Kal Bhairav, Ujjain (Madhya Pradesh)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-01"
+    }
+  ],
+  "rule": "Margashirsha Krishna Ashtami : mardi 1er déc. 2026 (Drik Panchang).",
+  "name": {
+    "fr": "Kaal Bhairav Jayanti",
+    "en": "Kaal Bhairav Jayanti"
+  },
+  "description": {
+    "fr": "Anniversaire de Bhairava, forme redoutable de Shiva et « gardien » d'Ujjain. Au temple de Kal Bhairav, la divinité reçoit en offrande de l'alcool versé directement à ses lèvres, rite unique en Inde ; à Varanasi, longues files de fidèles au temple du gardien de la ville.",
+    "en": "Birthday of Bhairava, the fearsome form of Shiva and \"guardian\" of Ujjain. At the Kal Bhairav temple, the deity is offered liquor poured directly to its lips, a rite unique in India; in Varanasi, long queues of devotees form at the temple of the city's guardian."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Kalabhairava_Temple_Ujjain.JPG",
+      "caption": {
+        "fr": "Kaal Bhairav Jayanti"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Kal_Bhairav_Ujjain_-_entrance.jpg",
+      "caption": {
+        "fr": "Kaal Bhairav Jayanti"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Kal_Bhairav_Ujjain_-_Deepmalika.jpg",
+      "caption": {
+        "fr": "Kaal Bhairav Jayanti"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "QfUv9LCGuhQ"
+    },
+    {
+      "id": "lMvzO7kV6oQ"
+    },
+    {
+      "id": "b5CGDvnMrPY"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/kalabhairava-jayanti-2026/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

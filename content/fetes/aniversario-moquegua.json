@@ -1,0 +1,65 @@
+{
+  "slug": "aniversario-moquegua",
+  "continent": "ameriques",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": -17.194,
+    "lng": -70.935
+  },
+  "place": "Moquegua",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-25",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "25 novembre (fondation, 1541) ; fontaines de vin et pisco inaugurées en 2022, reconduction 2026 à confirmer",
+  "name": {
+    "fr": "Anniversaire de Moquegua",
+    "en": "Moquegua anniversary"
+  },
+  "description": {
+    "fr": "La région fête sa fondation espagnole par des défilés et des danses ; depuis 2022, deux fontaines de la Plaza de Armas font couler vin et pisco des bodegas locales, servis gratuitement à la foule.",
+    "en": "The region celebrates its Spanish founding with parades and dances; since 2022, two fountains on the Plaza de Armas have flowed with wine and pisco from local bodegas, served free to the crowd."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Plaza_de_Armas_de_Moquegua_01.jpg",
+      "caption": {
+        "fr": "Anniversaire de Moquegua"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Ciudad_de_Moquegua_-_Plaza_de_armas.jpg",
+      "caption": {
+        "fr": "Anniversaire de Moquegua"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "ymoiPHz9P9A"
+    },
+    {
+      "id": "tz8LhXaCSCI"
+    }
+  ],
+  "sources": [
+    "https://larepublica.pe/sociedad/2022/11/25/vino-y-pisco-brotan-desde-piletas-de-la-plaza-de-armas-de-moquegua-lrsd"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

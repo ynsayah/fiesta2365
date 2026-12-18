@@ -1,0 +1,80 @@
+{
+  "slug": "river-kwai-bridge-week",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 14.041,
+    "lng": 99.503
+  },
+  "place": "Kanchanaburi",
+  "country": {
+    "fr": "Thaïlande",
+    "en": "Thailand"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-27",
+      "end": "2026-12-07"
+    }
+  ],
+  "rule": "Dates 2026 annoncées : 27 nov. – 7 déc.",
+  "name": {
+    "fr": "Semaine du pont de la rivière Kwaï",
+    "en": "River Kwai Bridge Week"
+  },
+  "description": {
+    "fr": "Chaque soir, un spectacle son et lumière rejoue sur le pont lui-même la construction du « chemin de fer de la mort » et les bombardements de 1945. Autour : foire de la Croix-Rouge thaïe, marché de nuit et cuisine locale.",
+    "en": "Every evening, a sound-and-light show on the bridge itself re-enacts the building of the \"Death Railway\" and the 1945 bombings. Around it: a Thai Red Cross fair, a night market and local food."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "River_Kwai_Bridge_in_Kanchanaburi_Thailand_DSC_3805.jpg",
+      "caption": {
+        "fr": "Semaine du pont de la rivière Kwaï"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Bridge_over_River_Kwai.jpg",
+      "caption": {
+        "fr": "Semaine du pont de la rivière Kwaï"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Khwae_Yai_River_Bridge,_Kanchanaburi,_Thailand_(7115218033).jpg",
+      "caption": {
+        "fr": "Semaine du pont de la rivière Kwaï"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "HfC2RTwOumw"
+    },
+    {
+      "id": "rStkiaSRO5w"
+    },
+    {
+      "id": "KS7557xDSZc"
+    },
+    {
+      "id": "cEFuDOJETpE"
+    }
+  ],
+  "sources": [
+    "https://theo-courant.com/en/river-kwai-bridge-festival-kanchanaburi/",
+    "https://www.thailand.go.th/event-detail/the-river-kwai-bridge-week-and-red-cross-fair?hl=en"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

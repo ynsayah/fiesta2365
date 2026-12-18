@@ -1,0 +1,41 @@
+{
+  "slug": "fiestas-de-quito",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": -0.22,
+    "lng": -78.512
+  },
+  "place": "Quito",
+  "country": {
+    "fr": "Équateur",
+    "en": "Ecuador"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-27",
+      "end": "2026-12-06"
+    }
+  ],
+  "rule": "programme détaillé à confirmer",
+  "name": {
+    "fr": "Fêtes de Quito",
+    "en": "Quito Festivities"
+  },
+  "description": {
+    "fr": "Pour les 492 ans de la fondation de la ville : chivas musicales, défilés et concerts du Quito Fest dans tous les quartiers.",
+    "en": "For the city's 492nd founding anniversary: musical chivas (party buses), parades and Quito Fest concerts in every neighbourhood."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.elcomercio.com/actualidad/quito/conozca-agenda-fiestas-quito-2026/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

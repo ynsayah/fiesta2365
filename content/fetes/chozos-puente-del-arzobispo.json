@@ -1,0 +1,68 @@
+{
+  "slug": "chozos-puente-del-arzobispo",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 39.802,
+    "lng": -5.175
+  },
+  "place": "El Puente del Arzobispo, Tolède",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Les chozos de Sainte-Catherine",
+    "en": "The chozos of Saint Catherine"
+  },
+  "description": {
+    "fr": "À la tombée de la nuit, les habitants embrasent de grandes huttes de paille dressées dans les rues ; sur les braises on cuit migas et gachas partagées autour du feu, puis on danse jusqu'au petit matin avant la procession de sainte Catherine.",
+    "en": "At nightfall, residents set fire to large straw huts built in the streets; migas and gachas are cooked on the embers and shared around the fire, then people dance until dawn before the procession of Saint Catherine."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "El_Puente_del_Arzobispo_Puente_974.jpg",
+      "caption": {
+        "fr": "Les chozos de Sainte-Catherine"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "El_Puente_del_Arzobispo_Puente_973.jpg",
+      "caption": {
+        "fr": "Les chozos de Sainte-Catherine"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "gFUh2FSFDSg"
+    },
+    {
+      "id": "_V8R257ixcY"
+    },
+    {
+      "id": "5Bf-2EM7O-M"
+    }
+  ],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/santa-catalina-chozos-puente-del-arzobispo"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

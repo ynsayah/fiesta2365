@@ -1,0 +1,66 @@
+{
+  "slug": "feria-arbol-esfera-chignahuapan",
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 19.839,
+    "lng": -98.032
+  },
+  "place": "Chignahuapan (Puebla)",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-27",
+      "end": "2026-12-06"
+    }
+  ],
+  "rule": "30e édition, du 27 nov. au 6 déc. 2026",
+  "name": {
+    "fr": "Feria Nacional del Árbol y la Esfera",
+    "en": "National Tree and Bauble Fair"
+  },
+  "description": {
+    "fr": "Dans la Sierra Norte de Puebla, des centaines d'ateliers soufflent et peignent à la main des boules de Noël en verre ; la foire ouvre les ateliers et transforme la place en forêt de sapins.",
+    "en": "In the Sierra Norte of Puebla, hundreds of workshops blow and hand-paint glass Christmas baubles; the fair opens the workshops and turns the square into a forest of fir trees."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Venta_de_esferas_navideñas_en_Chignahuapan,_Puebla_01.jpg",
+      "caption": {
+        "fr": "Feria Nacional del Árbol y la Esfera"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Esferas_navideñas_de_Chignahuapan,_Puebla.jpg",
+      "caption": {
+        "fr": "Feria Nacional del Árbol y la Esfera"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Fabrica_de_Esferas,_Chignahuapan.jpg",
+      "caption": {
+        "fr": "Feria Nacional del Árbol y la Esfera"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://www.zonaturistica.com/eventos/2026/noviembre"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

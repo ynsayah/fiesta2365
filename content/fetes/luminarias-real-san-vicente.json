@@ -1,0 +1,41 @@
+{
+  "slug": "luminarias-real-san-vicente",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 40.135,
+    "lng": -4.69
+  },
+  "place": "El Real de San Vicente (Tolède)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Nuit du 24 au 25 nov.",
+  "name": {
+    "fr": "Luminarias de Santa Catalina",
+    "en": "Saint Catherine bonfires (Luminarias)"
+  },
+  "description": {
+    "fr": "À 20 h les cloches donnent le signal : chaque quartier allume son feu de vieux objets et de branches de thym. Châtaignes grillées, migas et chocolat chaud sont offerts pour saluer la fin des travaux des champs.",
+    "en": "At 8 pm the church bells give the signal: each neighbourhood lights its bonfire of old objects and thyme branches. Roast chestnuts, migas and hot chocolate are handed out to mark the end of the farming season."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/las-luminarias-de-santa-catalina-el-real-de-san-vicente"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

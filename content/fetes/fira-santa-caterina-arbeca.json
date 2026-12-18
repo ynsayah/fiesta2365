@@ -1,0 +1,41 @@
+{
+  "slug": "fira-santa-caterina-arbeca",
+  "continent": "europe",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 41.543,
+    "lng": 0.924
+  },
+  "place": "Arbeca, Lleida",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-20",
+      "end": "2026-11-22"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Fira de Santa Caterina et de l'olive arbequina",
+    "en": "Saint Catherine and Arbequina Olive Fair"
+  },
+  "description": {
+    "fr": "Le village qui a donné son nom à l'olive arbequina fête sa patronne avec une foire de l'huile nouvelle, des dégustations et des animations pour tous.",
+    "en": "The village that gave its name to the arbequina olive celebrates its patron saint with a fair of new olive oil, tastings and activities for all."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://surtdecasa.cat/ponent/agenda/2026/43a-fira-de-santa-caterina-i-23a-fira-de-loliva-arbequina/270689"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

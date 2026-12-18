@@ -1,0 +1,68 @@
+{
+  "slug": "hornbill-festival-kisama",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "celebre",
+  "geo": {
+    "lat": 25.623,
+    "lng": 94.13
+  },
+  "place": "Village du patrimoine naga, Kisama, Nagaland",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-10"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Festival Hornbill",
+    "en": "Hornbill Festival"
+  },
+  "description": {
+    "fr": "Les tribus nagas y reconstruisent leurs morungs, dansent en parures de calao et organisent concours de piments et chants guerriers. C'est la 27e édition.",
+    "en": "The Naga tribes rebuild their morungs, dance in hornbill regalia and hold chilli contests and war songs. This is the 27th edition."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Hornbill_Festival_Nagaland_01.jpg",
+      "caption": {
+        "fr": "Festival Hornbill"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "6_feet_tall_grain_storage_bin,_Hornbill_festival,_Nagaland.jpg",
+      "caption": {
+        "fr": "Festival Hornbill"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "HDCxLduTuK4"
+    },
+    {
+      "id": "v44091U2NuM"
+    },
+    {
+      "id": "Yjc2SIobka4"
+    }
+  ],
+  "sources": [
+    "https://clarityupsc.com/news/article/hornbill-festival-27th-edition-at-kisama-set-for-1-10-december-4468"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "hidar-tsion-aksum",
+  "continent": "afrique",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 14.13,
+    "lng": 38.72
+  },
+  "place": "Église Sainte-Marie-de-Sion, Axoum (Tigré)",
+  "country": {
+    "fr": "Éthiopie",
+    "en": "Ethiopia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-29",
+      "end": "2026-11-30"
+    }
+  ],
+  "rule": "21 Hidar du calendrier éthiopien : 30 novembre, veillée le 29.",
+  "name": {
+    "fr": "Hidar Tsion à Axoum",
+    "en": "Hidar Tsion in Aksum"
+  },
+  "description": {
+    "fr": "Des milliers de pèlerins vêtus de blanc gagnent Axoum, où l'Église dit garder l'Arche d'alliance. Après une veillée de chants, le tabot, réplique sacrée de l'Arche, sort du sanctuaire sous les ombrelles brodées et fait le tour de l'église.",
+    "en": "Thousands of pilgrims dressed in white make their way to Aksum, where the Church says the Ark of the Covenant is kept. After a vigil of chanting, the tabot, a sacred replica of the Ark, leaves the sanctuary under embroidered umbrellas and circles the church."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Church_Our_Lady_Mary_Zion_Axum_Ethio.jpg",
+      "caption": {
+        "fr": "Hidar Tsion à Axoum"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Ark_of_the_Covenant_church_in_Axum_Ethiopia.jpg",
+      "caption": {
+        "fr": "Hidar Tsion à Axoum"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "The_Chapel_Of_The_Tablet,_Axum,_Ethiopia_(2842610803).jpg",
+      "caption": {
+        "fr": "Hidar Tsion à Axoum"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "-6LO3aEmuOI"
+    },
+    {
+      "id": "NNo8Vn4JlNY"
+    },
+    {
+      "id": "4o7CZhbBZvM"
+    },
+    {
+      "id": "cnelVMzJb3A"
+    }
+  ],
+  "sources": [
+    "https://boundlessethiopia.com/about-ethiopia/festivals-and-celebrations/hidar-tsion/",
+    "https://tourismtigrai.com/attraction/view/MTk3"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "noaptea-sfantului-andrei",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 45.943,
+    "lng": 24.967
+  },
+  "place": "Villages de Roumanie",
+  "country": {
+    "fr": "Roumanie",
+    "en": "Romania"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-29",
+      "end": "2026-11-30"
+    }
+  ],
+  "rule": "Nuit du 29 au 30 novembre.",
+  "name": {
+    "fr": "Noaptea Sfântului Andrei, la nuit des strigoï",
+    "en": "Saint Andrew's Night, the night of the strigoi"
+  },
+  "description": {
+    "fr": "La veille de la Saint-André, patron de la Roumanie, on frotte d'ail portes et fenêtres pour tenir à distance les strigoï, ces revenants qui sortiraient cette nuit-là. Les jeunes filles mettent du basilic sous l'oreiller pour rêver de leur futur mari.",
+    "en": "On the eve of Saint Andrew, patron of Romania, doors and windows are rubbed with garlic to keep away the strigoi, revenants said to roam that night. Young women put basil under their pillow to dream of their future husband."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "GFCi2bL8DNM"
+    },
+    {
+      "id": "CPjGDHAOD_0"
+    },
+    {
+      "id": "lXUJybrEIrc"
+    }
+  ],
+  "sources": [
+    "https://evz.ro/sfantul-andrei-cele-mai-cunoscute-obiceiuri-traditii-si-superstitii.html",
+    "https://alba24.ro/noaptea-sfantului-andrei-ce-nu-ar-fi-bine-sa-faci-dupa-ce-se-lasa-intunericul-superstitii-traditii-si-obiceiuri-1009341.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

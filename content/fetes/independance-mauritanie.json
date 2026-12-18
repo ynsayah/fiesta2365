@@ -1,0 +1,41 @@
+{
+  "slug": "independance-mauritanie",
+  "continent": "afrique",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 18.079,
+    "lng": -15.965
+  },
+  "place": "Nouakchott et tout le pays",
+  "country": {
+    "fr": "Mauritanie",
+    "en": "Mauritania"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-28",
+      "end": "2026-11-28"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Fête de l'indépendance",
+    "en": "Independence Day"
+  },
+  "description": {
+    "fr": "Anniversaire de l'indépendance de 1960, célébré par des défilés et des cérémonies, souvent délocalisées dans une ville de l'intérieur.",
+    "en": "Anniversary of independence in 1960, celebrated with parades and ceremonies, often held in a town in the interior."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.officeholidays.com/holidays/mauritania/mauritania-independence-day"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

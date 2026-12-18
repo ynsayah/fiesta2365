@@ -1,0 +1,41 @@
+{
+  "slug": "cristo-rey-pajapita",
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 14.723,
+    "lng": -92.033
+  },
+  "place": "Pajapita, San Marcos",
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-29",
+      "end": "2026-11-29"
+    }
+  ],
+  "rule": "dernier dimanche de novembre, date à confirmer",
+  "name": {
+    "fr": "Feria du Christ-Roi",
+    "en": "Christ the King Fair"
+  },
+  "description": {
+    "fr": "Une foire de la côte Pacifique près de la frontière mexicaine, fêtée le dernier dimanche de novembre.",
+    "en": "A fair on the Pacific coast near the Mexican border, held on the last Sunday of November."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://livinginguatemala.com/ferias/november/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

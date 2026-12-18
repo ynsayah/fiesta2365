@@ -1,0 +1,60 @@
+{
+  "slug": "festival-konark",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 19.888,
+    "lng": 86.095
+  },
+  "place": "Auditorium en plein air, Konark, Odisha",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-05"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Festival de Konark",
+    "en": "Konark Festival"
+  },
+  "description": {
+    "fr": "Odissi, kathak et bharatanatyam sont dansés le soir face au temple du Soleil, avec un festival de sculptures de sable sur la plage de Chandrabhaga.",
+    "en": "Odissi, kathak and bharatanatyam are danced in the evening facing the Sun Temple, alongside a sand sculpture festival on Chandrabhaga beach."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Konark_Natya_Mandap,_Konark,_Puri_district,_Odisha,_India.jpg",
+      "caption": {
+        "fr": "Festival de Konark"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "WnCx4Kmkli0"
+    },
+    {
+      "id": "VepdKIr7tgc"
+    },
+    {
+      "id": "l3h4gzcwri0"
+    }
+  ],
+  "sources": [
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/odisha/konark-festival-2026"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

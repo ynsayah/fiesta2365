@@ -1,0 +1,66 @@
+{
+  "slug": "namo-buddha-mela",
+  "continent": "asie",
+  "category": "morts",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 27.572,
+    "lng": 85.583
+  },
+  "place": "Namo Buddha (Kavrepalanchok)",
+  "country": {
+    "fr": "Népal",
+    "en": "Nepal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Kartik Shukla Purnima (24 nov. 2026, calendrier lunaire)",
+  "name": {
+    "fr": "Namo Buddha Mela",
+    "en": "Namo Buddha Mela"
+  },
+  "description": {
+    "fr": "Au stoupa où, selon la légende, un prince offrit son corps à une tigresse affamée, les familles allument des lampes pour leurs défunts et veillent toute la nuit de pleine lune entre chants et danses.",
+    "en": "At the stupa where, according to legend, a prince offered his body to a starving tigress, families light lamps for their dead and keep vigil through the full-moon night with songs and dances."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Namo_Buddha,_view_from_main_Gumba._Namo_Buddha,_Kavrepalanchowk,_Nepal.jpg",
+      "caption": {
+        "fr": "Namo Buddha Mela"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Seeing_namo_Buddha_Gumba_through_prayer_falgs._Namo_Buddha,_Kavrepalanchowk,_Nepal.jpg",
+      "caption": {
+        "fr": "Namo Buddha Mela"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Namo_Buddha23.JPG",
+      "caption": {
+        "fr": "Namo Buddha Mela"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://english.onlinekhabar.com/namo-buddha-mela-begins-with-lighting-of-lamps-in-memory-of-ancestors.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

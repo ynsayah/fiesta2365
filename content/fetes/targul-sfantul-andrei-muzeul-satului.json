@@ -1,0 +1,59 @@
+{
+  "slug": "targul-sfantul-andrei-muzeul-satului",
+  "continent": "europe",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 44.473,
+    "lng": 26.077
+  },
+  "place": "Muzeul Satului, Bucarest",
+  "country": {
+    "fr": "Roumanie",
+    "en": "Romania"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-28",
+      "end": "2026-12-01"
+    }
+  ],
+  "rule": "Tenue fin novembre – 1er déc. en 2025 ; dates 2026 à confirmer.",
+  "name": {
+    "fr": "Foire de la Saint-André au Musée du Village",
+    "en": "Saint Andrew's Fair at the Village Museum"
+  },
+  "description": {
+    "fr": "Entre la nuit de la Saint-André, où l'on frotte l'ail contre les strigoï et où l'on met le blé à germer, et la fête nationale du 1er décembre, artisans et musiciens populaires s'installent parmi les maisons paysannes du musée en plein air.",
+    "en": "Between Saint Andrew's Night, when garlic is rubbed against the strigoi and wheat is set to sprout, and the 1 December national holiday, craftspeople and folk musicians set up among the peasant houses of the open-air museum."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Muzeul_Satului_11.jpg",
+      "caption": {
+        "fr": "Foire de la Saint-André au Musée du Village"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Muzeul_Satului_din_Bucuresti,_casa_din_Maramures.jpg",
+      "caption": {
+        "fr": "Foire de la Saint-André au Musée du Village"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://agerpres.ro/cultura-media/2025/11/25/muzeul-satului-targul-de-sfantul-andrei-in-perioada-29-noiembrie---1-decembrie--1505851",
+    "https://tvrinfo.ro/in-30-noiembrie-sarbatoarea-sfantului-andrei/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

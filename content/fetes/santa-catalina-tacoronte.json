@@ -1,0 +1,41 @@
+{
+  "slug": "santa-catalina-tacoronte",
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 28.477,
+    "lng": -16.41
+  },
+  "place": "Tacoronte (Tenerife, Canaries)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Fêtes du 19 au 25 nov. 2026 ; procession le 25 à 19 h",
+  "name": {
+    "fr": "Fiestas de Santa Catalina de Tacoronte",
+    "en": "Saint Catherine festival of Tacoronte"
+  },
+  "description": {
+    "fr": "La ville du nord de Tenerife honore sa patronne avec tournoi de bola canaria, soirée humour et, le 25, messe puis procession de sainte Catherine d'Alexandrie dans les rues.",
+    "en": "The town in northern Tenerife honours its patron with a bola canaria tournament, a comedy evening and, on the 25th, mass followed by a procession of Saint Catherine of Alexandria through the streets."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://diariodeavisos.elespanol.com/2026/11/fiestas-tacoronte-2026-programa-abubukaka/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

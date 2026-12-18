@@ -1,0 +1,55 @@
+{
+  "slug": "vautha-mela",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 22.676,
+    "lng": 72.511
+  },
+  "place": "Vautha, confluent du Saptasangam (Ahmedabad, Gujarat)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Autour de Kartik Purnima (24 nov. 2026) ; durée exacte à confirmer.",
+  "name": {
+    "fr": "Vautha Mela, la foire aux ânes",
+    "en": "Vautha Mela, the donkey fair"
+  },
+  "description": {
+    "fr": "Au confluent de sept rivières, la plus grande foire animale du Gujarat est surtout celle des ânes, vendus par milliers et peints de couleurs vives. Pèlerins, potiers et nomades campent sur les berges pendant quelques jours autour de la pleine lune.",
+    "en": "At the confluence of seven rivers, Gujarat's largest animal fair is above all a donkey fair, with thousands sold, painted in bright colours. Pilgrims, potters and nomads camp on the banks for a few days around the full moon."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "rWuWqdYonWY"
+    },
+    {
+      "id": "7EShfVQqG5I"
+    },
+    {
+      "id": "MndqvhFesiQ"
+    },
+    {
+      "id": "lFRULF__0zI"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vautha_fair",
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/vautha-mela"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

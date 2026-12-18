@@ -1,0 +1,54 @@
+{
+  "slug": "festival-warba-zorgho",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 12.249,
+    "lng": -0.617
+  },
+  "place": "Zorgho (Ganzourgou)",
+  "country": {
+    "fr": "Burkina Faso",
+    "en": "Burkina Faso"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-27",
+      "end": "2026-11-29"
+    }
+  ],
+  "rule": "6e édition, du 27 au 29 nov. 2026",
+  "name": {
+    "fr": "Festival Warba du Ganzourgou",
+    "en": "Ganzourgou Warba Festival"
+  },
+  "description": {
+    "fr": "Le warba, danse mossi de tambours et de déhanchements frénétiques, réunit des troupes de 13 provinces dans sa terre d'origine. Village du festival, vernissage au musée du Warba et élection de l'« ambassadrice Warba ».",
+    "en": "Warba, the Mossi dance of drums and frenzied hip movements, brings together troupes from 13 provinces in its homeland. Festival village, an opening at the Warba museum and the election of the \"Warba ambassador\"."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "LVhyKk-8Yy8"
+    },
+    {
+      "id": "6yMSotSetjY"
+    },
+    {
+      "id": "9fpdBT1YD6I"
+    },
+    {
+      "id": "X__EnR899vM"
+    }
+  ],
+  "sources": [
+    "https://fr.allafrica.com/stories/202609150522.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

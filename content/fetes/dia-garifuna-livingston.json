@@ -1,0 +1,71 @@
+{
+  "slug": "dia-garifuna-livingston",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 15.828,
+    "lng": -88.75
+  },
+  "place": "Livingston, Izabal",
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-26",
+      "end": "2026-11-26"
+    }
+  ],
+  "rule": "Chaque 26 novembre (décret 83-96). Programme 2026 non publié ; état de siège en Izabal signalé depuis le 14 nov.",
+  "name": {
+    "fr": "Día nacional del pueblo garífuna",
+    "en": "National Day of the Garifuna People"
+  },
+  "description": {
+    "fr": "À l'aube, le Yurumein rejoue l'arrivée des premiers Garífunas sur la côte : deux cortèges dansants partent de la plage et du barrio San José et fusionnent autour d'une croix ornée de bananes plantains et de noix de coco, au son des tambours. Puis messe, concours de tambours et tapado.",
+    "en": "At dawn, the Yurumein re-enacts the arrival of the first Garifuna on the coast: two dancing processions set off from the beach and the San José barrio and merge around a cross decorated with plantains and coconuts, to the sound of drums. Then mass, a drumming contest and tapado."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Livingston,_school_girls_(15771749110).jpg",
+      "caption": {
+        "fr": "Día nacional del pueblo garífuna"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Carrer_de_Livingston.JPG",
+      "caption": {
+        "fr": "Día nacional del pueblo garífuna"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "rpNEc_ufN7s"
+    },
+    {
+      "id": "u-OpuxUEQzI"
+    },
+    {
+      "id": "mwCIBey7D1E"
+    },
+    {
+      "id": "5dzX6Sg802c"
+    }
+  ],
+  "sources": [
+    "https://livinginguatemala.com/events/garifuna-day-livingston/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

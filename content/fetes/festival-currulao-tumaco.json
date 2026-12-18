@@ -1,0 +1,41 @@
+{
+  "slug": "festival-currulao-tumaco",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 1.807,
+    "lng": -78.765
+  },
+  "place": "Tumaco, Nariño",
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-25",
+      "end": "2026-11-30"
+    }
+  ],
+  "rule": "fin novembre, date à confirmer",
+  "name": {
+    "fr": "Festival international du Currulao",
+    "en": "International Currulao Festival"
+  },
+  "description": {
+    "fr": "Marimbas, cununos et chants afro-colombiens du Pacifique, avec le currulao inscrit au patrimoine immatériel de l'UNESCO.",
+    "en": "Marimbas, cununo drums and Afro-Colombian songs of the Pacific coast, with currulao inscribed on UNESCO's intangible heritage list."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://canaltrece.com.co/noticias/colombia-celebra-en-noviembre-ferias-y-fiestas-que-llenan-de-cultura-sabor-y-alegria-al-pais/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

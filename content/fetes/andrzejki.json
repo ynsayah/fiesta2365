@@ -1,0 +1,41 @@
+{
+  "slug": "andrzejki",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 52.23,
+    "lng": 21.012
+  },
+  "place": "Toute la Pologne",
+  "country": {
+    "fr": "Pologne",
+    "en": "Poland"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-29",
+      "end": "2026-11-29"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Andrzejki",
+    "en": "Andrzejki (Saint Andrew's Eve)"
+  },
+  "description": {
+    "fr": "La veille de la Saint-André, on verse de la cire fondue dans l'eau à travers le trou d'une clé et l'on devine son avenir dans l'ombre de la forme obtenue.",
+    "en": "On Saint Andrew's Eve, molten wax is poured into water through the hole of a key, and the future is read in the shadow of the shape it forms."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.eska.pl/news/andrzejki-2026-wrozby-z-butami-jablkiem-i-woskiem-tradycje-i-pomysly-na-andrzejkowa-noc-aa-joS5-UzAw-vkrC.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "independance-liban",
+  "continent": "moyen-orient",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 33.894,
+    "lng": 35.502
+  },
+  "place": "Beyrouth et tout le pays",
+  "country": {
+    "fr": "Liban",
+    "en": "Lebanon"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-22",
+      "end": "2026-11-22"
+    }
+  ],
+  "rule": "22 novembre ; jour chômé reporté au lundi 23 en 2026",
+  "name": {
+    "fr": "Fête de l'indépendance du Liban",
+    "en": "Lebanese Independence Day"
+  },
+  "description": {
+    "fr": "Anniversaire de l'indépendance de 1943 : drapeaux au cèdre, cérémonies officielles et rassemblements populaires.",
+    "en": "Anniversary of independence in 1943: cedar flags, official ceremonies and popular gatherings."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.officeholidays.com/holidays/lebanon/lebanon-independence-day"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "doburoku-matsuri-koami-jinja",
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 35.684,
+    "lng": 139.78
+  },
+  "place": "Koami-jinja, Nihonbashi (Tokyo)",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-28",
+      "end": "2026-11-28"
+    }
+  ],
+  "rule": "Chaque 28 novembre",
+  "name": {
+    "fr": "Doburoku Matsuri de Koami-jinja",
+    "en": "Koami Shrine Doburoku Festival"
+  },
+  "description": {
+    "fr": "Fête des récoltes dans un minuscule sanctuaire coincé entre les immeubles : après l'offrande de riz, les prêtres servent du doburoku, saké trouble fait maison, puis on danse le sato-kagura vers midi.",
+    "en": "A harvest festival at a tiny shrine squeezed between office blocks: after the rice offering, priests serve doburoku, a cloudy home-made sake, then sato-kagura is danced around noon."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "NUnamCGk72w"
+    },
+    {
+      "id": "t2BhNR8M-oE"
+    }
+  ],
+  "sources": [
+    "https://es.jal.japantravel.com/tokyo/doburoku-matsuri-2026/32851"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}
