@@ -1,0 +1,65 @@
+{
+  "slug": "fuochi-della-venuta",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 43.441,
+    "lng": 13.611
+  },
+  "place": "Loreto et campagnes des Marches",
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-09",
+      "end": "2026-12-10"
+    }
+  ],
+  "rule": "Veille de la fête de Notre-Dame de Lorette (10 déc.).",
+  "name": {
+    "fr": "Fuochi della Venuta",
+    "en": "Fires of the Coming (Fuochi della Venuta)"
+  },
+  "description": {
+    "fr": "Des feux de ferme s'allument dans toute la région pour éclairer le vol des anges qui, selon la légende, transportèrent la maison de Marie de Nazareth jusqu'à Loreto en 1294.",
+    "en": "Farm bonfires are lit across the region to light the flight of the angels who, according to legend, carried Mary's house from Nazareth to Loreto in 1294."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Santuario_di_loreto,_facciata_03_notte.jpg",
+      "caption": {
+        "fr": "Fuochi della Venuta"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Santuario_della_Santa_Casa_in_Loreto_-_Casa_Santa.jpg",
+      "caption": {
+        "fr": "Fuochi della Venuta"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "hDb-isTMV_U"
+    },
+    {
+      "id": "FgTyKc5JR-Y"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/La_Venuta"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "champa-shashti-jejuri",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 18.276,
+    "lng": 74.161
+  },
+  "place": "Jejuri, Maharashtra",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-10",
+      "end": "2026-12-15"
+    }
+  ],
+  "rule": "Margashirsha Shukla Pratipada à Shashti ; début vers le 9–10 déc. selon le panchang.",
+  "name": {
+    "fr": "Champa Shashti de Khandoba",
+    "en": "Champa Shashti of Khandoba"
+  },
+  "description": {
+    "fr": "Six nuits de fête pour Khandoba sur sa colline fortifiée : les fidèles lancent à pleines mains le bhandar, poudre de curcuma qui teint en or le temple, les marches et la foule.",
+    "en": "Six nights of celebration for Khandoba on his fortified hill: devotees throw handfuls of bhandar, turmeric powder that turns the temple, the steps and the crowd golden."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Khandoba_Temple_Jeruri_Pune_Maharashtra.jpg",
+      "caption": {
+        "fr": "Champa Shashti de Khandoba"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "BIFGHtdVwkg"
+    },
+    {
+      "id": "dwOY5UnJjNo"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/champa-shashti-2026-khandoba-date/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

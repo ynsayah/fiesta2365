@@ -1,0 +1,60 @@
+{
+  "slug": "festival-luces-villa-de-leyva",
+  "continent": "ameriques",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 5.633,
+    "lng": -73.524
+  },
+  "place": "Villa de Leyva (Boyacá)",
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-05",
+      "end": "2026-12-07"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Festival de Luces",
+    "en": "Festival of Lights of Villa de Leyva"
+  },
+  "description": {
+    "fr": "Concours d'artificiers (polvoreros) au-dessus de l'immense place pavée coloniale, chorales et concerts, jusqu'au Día de las Velitas où chaque maison allume ses bougies.",
+    "en": "A fireworks contest (polvoreros) above the vast cobbled colonial square, choirs and concerts, until the Día de las Velitas when every house lights its candles."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Leyva_01.JPG",
+      "caption": {
+        "fr": "Festival de Luces"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "2nO1M6ZoSo4"
+    },
+    {
+      "id": "uKuMqOOfIcs"
+    },
+    {
+      "id": "K8Hju4-Do4k"
+    }
+  ],
+  "sources": [
+    "https://www.radionacional.co/noticias-colombia/villa-de-leyva-festival-de-luces-2026"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

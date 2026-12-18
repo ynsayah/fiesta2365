@@ -1,0 +1,63 @@
+{
+  "slug": "festival-tumbe-banggai",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -1.596,
+    "lng": 123.497
+  },
+  "place": "Batui → palais de Banggai Laut (Sulawesi central)",
+  "country": {
+    "fr": "Indonésie",
+    "en": "Indonesia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-04"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Festival Tumbe (Malabot Tumbe)",
+    "en": "Tumbe Festival (Malabot Tumbe)"
+  },
+  "description": {
+    "fr": "Rite vieux de quatre siècles : une famille de Batui convoie en mer les premiers œufs de maléo de la saison jusqu'au palais du roi de Banggai. Navigation traditionnelle, rites contre les esprits, renouvellement des feuilles qui enveloppent les œufs ; accueil final au palais.",
+    "en": "A four-century-old rite: a family from Batui carries the season's first maleo eggs by sea to the palace of the king of Banggai. Traditional sailing, rites against spirits, renewal of the leaves wrapping the eggs; final welcome at the palace."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Macrocephalon_maleo_-_Muara_Pusian_(3).JPG",
+      "caption": {
+        "fr": "Festival Tumbe (Malabot Tumbe)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "2r0dTkbKr68"
+    },
+    {
+      "id": "F0Df8fyCnck"
+    },
+    {
+      "id": "9M5oclI70jI"
+    },
+    {
+      "id": "uarBf7lb31g"
+    }
+  ],
+  "sources": [
+    "https://www.indonesia.travel/in-en/events/event-detail/festival-tumbe-2026"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

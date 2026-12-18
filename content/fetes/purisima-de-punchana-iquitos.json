@@ -1,0 +1,50 @@
+{
+  "slug": "purisima-de-punchana-iquitos",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -3.728,
+    "lng": -73.248
+  },
+  "place": "Punchana, Iquitos (Loreto)",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-08",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Virgen Purísima de Punchana",
+    "en": "Virgen Purísima of Punchana"
+  },
+  "description": {
+    "fr": "Fête patronale d'un quartier d'Iquitos, en pleine Amazonie péruvienne : foires et compétitions sur la place Miguel Grau, puis le 8 messe solennelle, Te Deum et défilé au bord du fleuve.",
+    "en": "Patron saint festival of a district of Iquitos, deep in the Peruvian Amazon: fairs and competitions on Miguel Grau square, then on the 8th a solemn mass, Te Deum and parade along the river."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Collage_de_Iquitos,_2024.jpg",
+      "caption": {
+        "fr": "Virgen Purísima de Punchana"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://andina.pe/agencia/noticia-peru-festeja-conoce-las-principales-festividades-celebradas-diciembre-el-pais-1053633.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

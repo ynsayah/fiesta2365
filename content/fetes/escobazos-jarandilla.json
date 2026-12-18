@@ -1,0 +1,51 @@
+{
+  "slug": "escobazos-jarandilla",
+  "continent": "europe",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 40.13,
+    "lng": -5.659
+  },
+  "place": "Jarandilla de la Vera, Cáceres",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-07"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Los Escobazos",
+    "en": "Los Escobazos"
+  },
+  "description": {
+    "fr": "La veille de l'Immaculée, les habitants allument des balais de genêt et s'en frappent joyeusement dans les ruelles, autour d'un cavalier qui porte la bannière de la Vierge. Le souvenir des bergers qui éclairaient leur chemin vers le village.",
+    "en": "On the eve of the Immaculate Conception, villagers set broom brushes alight and joyfully strike each other with them in the alleys, around a rider carrying the Virgin's banner. A memory of the shepherds who lit their way to the village."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "q0t1dry9b9I"
+    },
+    {
+      "id": "vebfoARespQ"
+    },
+    {
+      "id": "8Kl3kJZNgV0"
+    }
+  ],
+  "sources": [
+    "https://www.spain.info/fr/evenements/fiesta-escobazos-jarandilla-caceres/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

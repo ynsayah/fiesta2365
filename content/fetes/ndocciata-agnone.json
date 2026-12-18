@@ -1,0 +1,51 @@
+{
+  "slug": "ndocciata-agnone",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 41.81,
+    "lng": 14.378
+  },
+  "place": "Agnone, Molise",
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-08",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "’Ndocciata",
+    "en": "’Ndocciata"
+  },
+  "description": {
+    "fr": "Les quartiers d'Agnone portent en procession des « ’ndocce », torches géantes en éventail faites de sapin blanc et de genêt, jusqu'à former un fleuve de feu dans la nuit. Elle revient la veille de Noël.",
+    "en": "The districts of Agnone carry in procession “’ndocce”, giant fan-shaped torches made of silver fir and broom, until they form a river of fire in the night. It returns on Christmas Eve."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "9TT09qv0-RY"
+    },
+    {
+      "id": "Z33G0Q-hI1g"
+    },
+    {
+      "id": "5vKlAt41QtM"
+    }
+  ],
+  "sources": [
+    "https://www.italia.it/en/molise/things-to-do/event-ndocciata-agnone"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

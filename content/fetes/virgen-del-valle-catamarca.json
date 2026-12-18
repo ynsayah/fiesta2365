@@ -1,0 +1,71 @@
+{
+  "slug": "virgen-del-valle-catamarca",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": -28.469,
+    "lng": -65.779
+  },
+  "place": "San Fernando del Valle de Catamarca",
+  "country": {
+    "fr": "Argentine",
+    "en": "Argentina"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-29",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "Descente de la statue le 29 novembre 2026, procession solennelle le 8 décembre.",
+  "name": {
+    "fr": "Fêtes de la Vierge du Valle",
+    "en": "Feasts of the Virgin of the Valley"
+  },
+  "description": {
+    "fr": "La statue descend de son camarín pour dix jours de neuvaine ; des pèlerins viennent à pied des vallées andines et la procession du 8 décembre ferme la fête.",
+    "en": "The statue comes down from its camarín for ten days of novena; pilgrims walk in from the Andean valleys and the 8 December procession closes the festival."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Procesion_de_la_Virgen_del_Valle.JPG",
+      "caption": {
+        "fr": "Fêtes de la Vierge du Valle"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Catedral_Basílica_Nuestra_Señora_del_Valle,_Catamarca.jpg",
+      "caption": {
+        "fr": "Fêtes de la Vierge du Valle"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "PauD6L13ugE"
+    },
+    {
+      "id": "vw2vu-6644c"
+    },
+    {
+      "id": "6sKp0_zZOhA"
+    },
+    {
+      "id": "4SJ5mb1ssmg"
+    }
+  ],
+  "sources": [
+    "https://elancasti.com.ar/informacion-general/con-la-bajada-la-virgen-comenzaron-las-fiestas-marianas-n627036"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

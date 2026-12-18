@@ -1,0 +1,58 @@
+{
+  "slug": "perumthitta-tharavad-theyyam",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 12.37,
+    "lng": 75.15
+  },
+  "place": "Kottamkuzhy, Kasaragod (Kerala)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-16"
+    }
+  ],
+  "rule": "Dates à confirmer (7–16 décembre selon un agenda, « décembre–janvier » selon le temple).",
+  "name": {
+    "fr": "Kaliyattam de Perumthitta Tharavad",
+    "en": "Kaliyattam of Perumthitta Tharavad"
+  },
+  "description": {
+    "fr": "Dans la cour d'une maison ancestrale du nord du Kerala, les danseurs de theyyam deviennent dieux : maquillage rouge et jaune, coiffes immenses, transe au son des tambours chenda. Elayor, Chamundi, Panchurli et Muthor y sont dansés.",
+    "en": "In the courtyard of an ancestral house in northern Kerala, theyyam dancers become gods: red and yellow make-up, huge headdresses, trance to the sound of chenda drums. Elayor, Chamundi, Panchurli and Muthor are danced here."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Moothor_Theyyam_Kanathur.jpeg",
+      "caption": {
+        "fr": "Kaliyattam de Perumthitta Tharavad"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Panchuruli_Theyyam_Kanathur_Kerala.jpg",
+      "caption": {
+        "fr": "Kaliyattam de Perumthitta Tharavad"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://templesofkerala.org/kasargodfest/perumthittatharavadukottamkuzhytheyyam.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

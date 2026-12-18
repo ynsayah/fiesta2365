@@ -1,0 +1,57 @@
+{
+  "slug": "notte-dei-faugni-atri",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 42.58,
+    "lng": 13.976
+  },
+  "place": "Atri, Abruzzes",
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "Nuit du 7 au 8 décembre.",
+  "name": {
+    "fr": "La Notte dei Faugni",
+    "en": "The Night of the Faugni"
+  },
+  "description": {
+    "fr": "Un grand feu veille toute la nuit devant la cathédrale ; à l'aube, la cloche appelle les habitants qui allument leurs faugni, fagots de roseaux, et les portent en procession de feu. Le nom viendrait de Faunus.",
+    "en": "A great bonfire burns all night in front of the cathedral; at dawn the bell calls the inhabitants, who light their faugni, bundles of reeds, and carry them in a procession of fire. The name is said to come from Faunus."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Atri_(TE)_-_duomo_di_Santa_Maria_Assunta_-_vista_notturna.jpg",
+      "caption": {
+        "fr": "La Notte dei Faugni"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "I9R32EMudMw"
+    },
+    {
+      "id": "IrEetgXZGpQ"
+    }
+  ],
+  "sources": [
+    "https://www.voloscontato.it/sagre-ed-eventi/atri-il-7-dicembre-si-accende-un-falo-che-da-il-via-a-una-delle-notti-piu-attese-dabruzzo.php"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

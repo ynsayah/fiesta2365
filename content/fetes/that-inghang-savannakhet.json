@@ -1,0 +1,57 @@
+{
+  "slug": "that-inghang-savannakhet",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 16.607,
+    "lng": 104.849
+  },
+  "place": "Stupa d'Inghang, Savannakhet",
+  "country": {
+    "fr": "Laos",
+    "en": "Laos"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-10"
+    }
+  ],
+  "rule": "Date 2026 à confirmer (5 déc. en 2025)",
+  "name": {
+    "fr": "Boun That Inghang",
+    "en": "Boun That Inghang"
+  },
+  "description": {
+    "fr": "Autour du stupa le plus sacré du sud laotien, les fidèles déposent des « khanmarkbeng », petites tours de feuilles de bananier et de fleurs, et reçoivent des religieuses le baci, fil de coton noué au poignet. Miel et produits de la forêt sont offerts aux moines.",
+    "en": "Around the most sacred stupa of southern Laos, the faithful lay “khanmarkbeng”, small towers of banana leaves and flowers, and receive from the nuns the baci, a cotton thread tied around the wrist. Honey and forest products are offered to the monks."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Savannakhet_ThatIngHang5_tango7174.jpg",
+      "caption": {
+        "fr": "Boun That Inghang"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "FyTm1H0Aeuc"
+    },
+    {
+      "id": "uYm5nBaK6EQ"
+    }
+  ],
+  "sources": [
+    "https://www.tourismlaos.org/event/that-inghang-festival/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

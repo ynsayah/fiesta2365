@@ -1,0 +1,68 @@
+{
+  "slug": "inmaculada-lampa",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": -15.364,
+    "lng": -70.366
+  },
+  "place": "Lampa, Puno",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-08",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "8 décembre, avec octave.",
+  "name": {
+    "fr": "Inmaculada Concepción de Lampa",
+    "en": "Immaculate Conception of Lampa"
+  },
+  "description": {
+    "fr": "Dans la « ville rose » de l'Altiplano, à 3 900 m, les troupes de danses autochtones (wapululos, morenadas) accompagnent la patronne ; la fête est en cours de déclaration au patrimoine culturel national.",
+    "en": "In the “pink city” of the Altiplano, at 3,900 m, troupes of indigenous dances (wapululos, morenadas) accompany the patron saint; the festival is in the process of being declared national cultural heritage."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Iglesia_de_Santiago_apóstol_de_Lampa.jpg",
+      "caption": {
+        "fr": "Inmaculada Concepción de Lampa"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Lampa_6.jpg",
+      "caption": {
+        "fr": "Inmaculada Concepción de Lampa"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "1iwm9RA4Tc8"
+    },
+    {
+      "id": "AYXx1LgnMTs"
+    },
+    {
+      "id": "9V9EYtgO9CY"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-avanza-declaratoria-fiesta-de-virgen-inmaculada-de-lampa-como-patrimonio-cultural-1054805.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

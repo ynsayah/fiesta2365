@@ -1,0 +1,58 @@
+{
+  "slug": "tingban-paab-tone",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 10.862,
+    "lng": 0.205
+  },
+  "place": "Préfecture de Tône (Dapaong), Savanes",
+  "country": {
+    "fr": "Togo",
+    "en": "Togo"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Date 2026 à confirmer : un samedi de décembre (13 décembre en 2025). À surveiller.",
+  "name": {
+    "fr": "Tingban Paab",
+    "en": "Tingban Paab"
+  },
+  "description": {
+    "fr": "Fête ancestrale des cantons de Tône, à l'extrême nord du Togo, relancée en 2025 après six ans d'interruption. Les communautés s'y retrouvent autour des rites et des danses du terroir, avec un message de paix sociale.",
+    "en": "Ancestral festival of the Tône cantons in Togo's far north, revived in 2025 after a six-year break. Communities gather around the rites and dances of their homeland, with a message of social peace."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Grottes_de_Dalwak_(région_des_savanes_au_Togo).jpg",
+      "caption": {
+        "fr": "Tingban Paab"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Paysage_savane_Togo.jpg",
+      "caption": {
+        "fr": "Tingban Paab"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://fr.allafrica.com/stories/202512150142.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

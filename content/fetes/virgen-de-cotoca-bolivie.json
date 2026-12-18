@@ -1,0 +1,68 @@
+{
+  "slug": "virgen-de-cotoca-bolivie",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -17.817,
+    "lng": -63.05
+  },
+  "place": "Cotoca, Santa Cruz",
+  "country": {
+    "fr": "Bolivie",
+    "en": "Bolivia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-07",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Romería de la Virgen de Cotoca",
+    "en": "Pilgrimage of the Virgin of Cotoca"
+  },
+  "description": {
+    "fr": "La nuit du 7, des milliers de Cruceños marchent une vingtaine de kilomètres jusqu'au sanctuaire de la « Mamita de Cotoca », patronne de l'Orient bolivien. Messe à l'aube du 8, puis marché aux sucreries et poteries locales.",
+    "en": "On the night of the 7th, thousands of Cruceños walk some twenty kilometres to the shrine of the “Mamita de Cotoca”, patron saint of eastern Bolivia. Dawn mass on the 8th, followed by a market of local sweets and pottery."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Santuario_de_la_Virgen_de_Cotoca.JPG",
+      "caption": {
+        "fr": "Romería de la Virgen de Cotoca"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Purísima_Virgen_María_de_Cotoca.JPG",
+      "caption": {
+        "fr": "Romería de la Virgen de Cotoca"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "n45vxHwyIT8"
+    },
+    {
+      "id": "yEo9G-83_Fo"
+    },
+    {
+      "id": "DZBl5ttNuPo"
+    }
+  ],
+  "sources": [
+    "https://eju.tv/2025/12/inicia-la-romeria-a-cotoca-miles-de-peregrinos-caminan-al-santuario-con-fe-y-devocion-por-la-mamita/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

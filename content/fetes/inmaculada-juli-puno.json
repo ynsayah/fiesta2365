@@ -1,0 +1,60 @@
+{
+  "slug": "inmaculada-juli-puno",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -16.213,
+    "lng": -69.459
+  },
+  "place": "Juli, rive du lac Titicaca, Puno",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-06",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "Programme 2026 à confirmer",
+  "name": {
+    "fr": "Inmaculada Concepción de Juli",
+    "en": "Immaculate Conception of Juli"
+  },
+  "description": {
+    "fr": "Dans cette « petite Rome des Andes » aux quatre églises coloniales, concours de zampoñas, aubades, diabladas et tinkus en costumes de lumière défilent pour la Vierge, avant les après-midi taurines. Lampa et Macusani fêtent la même Vierge à quelques heures de route.",
+    "en": "In this “little Rome of the Andes” with its four colonial churches, zampoña contests, serenades, diabladas and tinkus in costumes of light parade for the Virgin, before the afternoons of bullfighting. Lampa and Macusani celebrate the same Virgin a few hours' drive away."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Juli_1.jpg",
+      "caption": {
+        "fr": "Inmaculada Concepción de Juli"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "33mf2SMLXxk"
+    },
+    {
+      "id": "vMBOBoJtxpc"
+    },
+    {
+      "id": "kvLVHjzXUjg"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-puno-danzas-folcloricas-juli-macusani-y-lampa-celebran-fiesta-virgen-inmaculada-1010895.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "guadalupe-tizimin",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 21.143,
+    "lng": -88.151
+  },
+  "place": "Tizimín, Yucatán",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-25",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "Du 25 nov. au 13 déc. 2026.",
+  "name": {
+    "fr": "Fiesta de Guadalupe et gremios",
+    "en": "Guadalupe Festival and gremios"
+  },
+  "description": {
+    "fr": "Chaque soir un « gremio » (corporation) honore la Vierge : apiculteurs le 7, tailleurs et confiseurs le 8, charros des ranchs le 9, maçons et sauniers le 10, avant les Mañanitas du 12.",
+    "en": "Each evening a “gremio” (guild) honours the Virgin: beekeepers on the 7th, tailors and confectioners on the 8th, ranch charros on the 9th, masons and salt workers on the 10th, before the Mañanitas on the 12th."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.poresto.com/yucatan/2026/11/16/tizimin-alista-fiesta-patronal-honor-virgen-guadalupe-2.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

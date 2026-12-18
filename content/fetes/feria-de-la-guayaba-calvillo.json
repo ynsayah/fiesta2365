@@ -1,0 +1,58 @@
+{
+  "slug": "feria-de-la-guayaba-calvillo",
+  "continent": "ameriques",
+  "category": "recolte",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 21.847,
+    "lng": -102.719
+  },
+  "place": "Calvillo, Aguascalientes",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "Dates 2026 à confirmer (habituellement début décembre).",
+  "name": {
+    "fr": "Feria Nacional de la Guayaba",
+    "en": "National Guava Fair"
+  },
+  "description": {
+    "fr": "Le « pueblo mágico » de Calvillo, capitale mexicaine de la goyave, célèbre sa récolte : confiseries de goyave, mole de goyave, élection d'une reine et concerts gratuits sur la place.",
+    "en": "The “pueblo mágico” of Calvillo, Mexico's guava capital, celebrates its harvest: guava sweets, guava mole, the election of a queen and free concerts on the square."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Dulces_de_guayaba_típicos_de_Calvillo,_Aguascalientes.JPG",
+      "caption": {
+        "fr": "Feria Nacional de la Guayaba"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Guayaba_de_Calvillo_03.jpg",
+      "caption": {
+        "fr": "Feria Nacional de la Guayaba"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://magicaltowns.mx/festividades/feria-de-la-guayaba-calvillo-aguascalientes"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "open-tai-city-mae-hong-son",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 19.301,
+    "lng": 97.969
+  },
+  "place": "Mae Hong Son",
+  "country": {
+    "fr": "Thaïlande",
+    "en": "Thailand"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-06",
+      "end": "2026-12-10"
+    }
+  ],
+  "rule": "19e édition.",
+  "name": {
+    "fr": "Open Tai City Festival",
+    "en": "Open Tai City Festival"
+  },
+  "description": {
+    "fr": "Dans la province montagneuse frontalière de la Birmanie, la communauté Tai Yai (Shan) montre ses danses, sa cuisine et son artisanat.",
+    "en": "In the mountainous province bordering Myanmar, the Tai Yai (Shan) community showcases its dances, cuisine and crafts."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://tatnews.org/2026/11/thailands-december-2026-festivals-celebrate-culture-and-creativity"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

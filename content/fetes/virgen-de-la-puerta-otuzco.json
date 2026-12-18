@@ -1,0 +1,51 @@
+{
+  "slug": "virgen-de-la-puerta-otuzco",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": -7.902,
+    "lng": -78.566
+  },
+  "place": "Otuzco, La Libertad",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-04",
+      "end": "2026-12-12"
+    }
+  ],
+  "rule": "Neuvaine du 4 au 12 ; grande fête le 15 décembre.",
+  "name": {
+    "fr": "Neuvaine de la Virgen de la Puerta",
+    "en": "Novena of the Virgen de la Puerta"
+  },
+  "description": {
+    "fr": "Dans la sierra de La Libertad, la neuvaine prépare la fête de la « Reine de la Paix » : pèlerins venus à pied depuis Trujillo, troupes de negritos et de gitanos, et cérémonies quotidiennes dans l'église d'Otuzco.",
+    "en": "In the highlands of La Libertad, the novena prepares the feast of the “Queen of Peace”: pilgrims walking from Trujillo, troupes of negritos and gitanos, and daily ceremonies in the church of Otuzco."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "fPFkv3UNpQQ"
+    },
+    {
+      "id": "Eb8SJdX67UQ"
+    },
+    {
+      "id": "tYPPOUvgrpQ"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-peru-festeja-conoce-las-principales-festividades-celebradas-diciembre-el-pais-1053633.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

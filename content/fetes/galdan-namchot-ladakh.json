@@ -1,0 +1,68 @@
+{
+  "slug": "galdan-namchot-ladakh",
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 34.164,
+    "lng": 77.585
+  },
+  "place": "Leh et monastères du Ladakh",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-03",
+      "end": "2026-12-03"
+    }
+  ],
+  "rule": "25e jour du 10e mois tibétain ; date 2026 à confirmer.",
+  "name": {
+    "fr": "Galdan Namchot",
+    "en": "Galdan Namchot"
+  },
+  "description": {
+    "fr": "Anniversaire de Tsongkhapa, fondateur de l'école bouddhiste gelugpa : maisons, monastères et palais de Leh s'allument de lampes à beurre en plein hiver himalayen, et l'on partage la soupe thukpa en famille.",
+    "en": "Anniversary of Tsongkhapa, founder of the Gelugpa school of Buddhism: houses, monasteries and palaces in Leh light up with butter lamps in the depths of the Himalayan winter, and families share thukpa soup."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Leh,_Prayer_flags,_Tibetan_writing,_Ladakh,_India.jpg",
+      "caption": {
+        "fr": "Galdan Namchot"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Namgyal_Tsemo_(48969276107).jpg",
+      "caption": {
+        "fr": "Galdan Namchot"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "n_3NLTcEfOY"
+    },
+    {
+      "id": "sIpooGOuV6c"
+    },
+    {
+      "id": "F9tg9wg4dGQ"
+    }
+  ],
+  "sources": [
+    "https://www.justwravel.com/blog/festivals-event-india-december-2026/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

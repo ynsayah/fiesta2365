@@ -1,0 +1,60 @@
+{
+  "slug": "blues-du-fleuve-podor",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 16.652,
+    "lng": -14.959
+  },
+  "place": "Podor et Ndioum (Fouta)",
+  "country": {
+    "fr": "Sénégal",
+    "en": "Senegal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-04",
+      "end": "2026-12-06"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Les Blues du Fleuve",
+    "en": "Les Blues du Fleuve (River Blues Festival)"
+  },
+  "description": {
+    "fr": "Festival fondé par Baaba Maal au bord du fleuve Sénégal : régates de pirogues, carnaval, conférences et concerts pour faire vivre le patrimoine peul du Fouta. 18e édition.",
+    "en": "Festival founded by Baaba Maal on the banks of the Senegal River: pirogue regattas, carnival, talks and concerts to keep alive the Fula heritage of the Fouta. 18th edition."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "WL-Sénégal-Bou_El_Mogdad_sur_le_fleuve_Sénégal.jpg",
+      "caption": {
+        "fr": "Les Blues du Fleuve"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Sjc2hJkT-iY"
+    },
+    {
+      "id": "pcIwFlt0vcc"
+    },
+    {
+      "id": "ein7ZVaL4J4"
+    }
+  ],
+  "sources": [
+    "https://www.au-senegal.com/festival-les-blues-du-fleuve-18e-edition,18616.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

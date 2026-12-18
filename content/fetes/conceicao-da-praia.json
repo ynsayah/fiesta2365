@@ -1,0 +1,68 @@
+{
+  "slug": "conceicao-da-praia",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": -12.973,
+    "lng": -38.513
+  },
+  "place": "Salvador de Bahia",
+  "country": {
+    "fr": "Brésil",
+    "en": "Brazil"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-08",
+      "end": "2026-12-08"
+    }
+  ],
+  "rule": "Neuvaine fin novembre, fête le 8 décembre.",
+  "name": {
+    "fr": "Fête de la Conceição da Praia",
+    "en": "Feast of Conceição da Praia"
+  },
+  "description": {
+    "fr": "La patronne de Bahia ouvre le cycle des fêtes de rue de Salvador : messe en plein air et procession dans le quartier du Comércio, où la Vierge est aussi saluée comme Oxum par les fidèles du candomblé.",
+    "en": "The patron saint of Bahia opens Salvador's cycle of street festivals: open-air mass and procession in the Comércio district, where the Virgin is also hailed as Oxum by candomblé followers."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Igreja_de_Nossa_Senhora_da_Conceição_da_Praia_Imagem_de_Nossa_Senhora_da_Conceição_2019-0065.jpg",
+      "caption": {
+        "fr": "Fête de la Conceição da Praia"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Salvador,_chiesa_di_nossa_senhora_da_conceiçao_da_praia,_ext._01.JPG",
+      "caption": {
+        "fr": "Fête de la Conceição da Praia"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Agri5uSNKLw"
+    },
+    {
+      "id": "2aqPU8E0ock"
+    },
+    {
+      "id": "R6QEs6WXtPA"
+    }
+  ],
+  "sources": [
+    "https://www.bahianoticias.com.br/noticia/311325-festa-de-nossa-senhora-da-conceicao-da-praia-celebra-476-anos-com-missa-campal-e-procissao-no-comercio"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

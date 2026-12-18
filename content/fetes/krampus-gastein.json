@@ -1,0 +1,71 @@
+{
+  "slug": "krampus-gastein",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 47.171,
+    "lng": 13.104
+  },
+  "place": "Bad Gastein, Bad Hofgastein, Dorfgastein (Salzbourg)",
+  "country": {
+    "fr": "Autriche",
+    "en": "Austria"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-05",
+      "end": "2026-12-06"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Gasteiner Krampuslauf",
+    "en": "Gastein Krampus Run"
+  },
+  "description": {
+    "fr": "Pas de défilé ici : une centaine de « Pässe » (bandes de Krampus, Nikolaus et personnages masqués) vont de maison en maison du soir jusque tard dans la nuit. Masques de bois sculptés à la main, peaux de bête et cloches, la tradition reste familiale et locale.",
+    "en": "No parade here: around a hundred “Pässe” (bands of Krampus, Nikolaus and masked figures) go from house to house from evening until late at night. Hand-carved wooden masks, animal skins and bells: the tradition remains family-based and local."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Krampus,_Treffen_am_Ossiacher_See,_Kärnten,_Austria.jpg",
+      "caption": {
+        "fr": "Gasteiner Krampuslauf"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "HGM_Krampus_2.jpg",
+      "caption": {
+        "fr": "Gasteiner Krampuslauf"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "8JbjXJrTI-4"
+    },
+    {
+      "id": "SeElpFl_AzE"
+    },
+    {
+      "id": "weP0P4WUVpk"
+    },
+    {
+      "id": "NIioaZGuV6I"
+    }
+  ],
+  "sources": [
+    "https://gasteinertal.com/en/krampuslauf"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

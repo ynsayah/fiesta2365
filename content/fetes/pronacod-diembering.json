@@ -1,0 +1,41 @@
+{
+  "slug": "pronacod-diembering",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 12.483,
+    "lng": -16.783
+  },
+  "place": "Diembéring, Basse-Casamance",
+  "country": {
+    "fr": "Sénégal",
+    "en": "Senegal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-10",
+      "end": "2026-12-13"
+    }
+  ],
+  "rule": "1re édition.",
+  "name": {
+    "fr": "PRONACOD Expo",
+    "en": "PRONACOD Expo"
+  },
+  "description": {
+    "fr": "Première foire des produits, savoir-faire et artisanats de la Basse-Casamance, avec un concours de cuisine Sénégal–Guinée-Bissau, dans un village diola au bord de l'océan.",
+    "en": "The first fair of products, know-how and crafts of Lower Casamance, with a Senegal–Guinea-Bissau cooking contest, in a Diola village by the ocean."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://au-senegal.com/festivals-et-evenements-au-senegal-ou-sortir-et-voyager-en-decembre-2026,18631.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

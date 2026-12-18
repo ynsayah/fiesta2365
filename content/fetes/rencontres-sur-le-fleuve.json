@@ -1,0 +1,41 @@
+{
+  "slug": "rencontres-sur-le-fleuve",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 16.652,
+    "lng": -14.959
+  },
+  "place": "De Podor à Richard-Toll",
+  "country": {
+    "fr": "Sénégal",
+    "en": "Senegal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-12",
+      "end": "2026-12-18"
+    }
+  ],
+  "rule": "11e édition ; dates à confirmer auprès des organisateurs.",
+  "name": {
+    "fr": "Rencontres sur le Fleuve",
+    "en": "Encounters on the River"
+  },
+  "description": {
+    "fr": "Une croisière littéraire et artistique à bord du vieux Bou el Mogdad, qui remonte le fleuve d'escale en escale avec lectures, musique et rencontres dans les villages.",
+    "en": "A literary and artistic cruise aboard the old Bou el Mogdad, sailing up the river from stop to stop with readings, music and encounters in the villages."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://au-senegal.com/festivals-et-evenements-au-senegal-ou-sortir-et-voyager-en-decembre-2026,18631.html"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

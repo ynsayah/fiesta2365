@@ -1,0 +1,41 @@
+{
+  "slug": "fete-de-la-cote-mare",
+  "continent": "oceanie",
+  "category": "recolte",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -21.617,
+    "lng": 167.983
+  },
+  "place": "Tribu d'Eni, Maré (îles Loyauté)",
+  "country": {
+    "fr": "Nouvelle-Calédonie",
+    "en": "New Caledonia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-04",
+      "end": "2026-12-06"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Fête de la Côte",
+    "en": "Coast Festival"
+  },
+  "description": {
+    "fr": "La tribu d'Eni célèbre ce que donne l'océan : poissons, coquillages et produits de la côte, gestes coutumiers, artisanat kanak et un trail à travers les falaises et la forêt de Maré.",
+    "en": "The Eni tribe celebrates what the ocean provides: fish, shellfish and coastal produce, customary gestures, Kanak crafts and a trail through the cliffs and forest of Maré."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.newcaledonia.travel/plan-your-trip/agenda/loyalty-islands-festivals/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}
