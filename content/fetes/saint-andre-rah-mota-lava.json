@@ -1,0 +1,60 @@
+{
+  "slug": "saint-andre-rah-mota-lava",
+  "continent": "oceanie",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -13.67,
+    "lng": 167.71
+  },
+  "place": "Îles de Rah et Mota Lava, archipel des Banks (Torba)",
+  "country": {
+    "fr": "Vanuatu",
+    "en": "Vanuatu"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-27",
+      "end": "2026-11-30"
+    }
+  ],
+  "rule": "Autour de la Saint-André (30 nov.) ; dates 2026 à confirmer (édition 2025 : 27-30 nov.).",
+  "name": {
+    "fr": "Fête de la Saint-André de Rah et Mota Lava",
+    "en": "St Andrew's Day festival of Rah and Mota Lava"
+  },
+  "description": {
+    "fr": "Dans les lointaines îles Banks, la fête du saint patron mêle chœurs d'église et danses coutumières anciennes. On y pratique une pêche traditionnelle avec lianes, feuilles de cocotier et arcs, on cuit des plats dans les « fours volcaniques » et l'on grimpe au rocher de Rah.",
+    "en": "In the remote Banks Islands, the patron saint's feast blends church choirs with ancient custom dances. Islanders fish the traditional way with vines, coconut fronds and bows, cook in 'volcanic ovens' and climb the Rah rock."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Mota_Lava.jpg",
+      "caption": {
+        "fr": "Fête de la Saint-André de Rah et Mota Lava"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "rbCPKiFkKZ8"
+    },
+    {
+      "id": "e1fp5ehcWI8"
+    },
+    {
+      "id": "6QZNFDHy9MM"
+    }
+  ],
+  "sources": [
+    "https://www.vanuatu.travel/saint-andrews-day-cultural-festival-a-unique-blend-of-tradition-and-faith"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

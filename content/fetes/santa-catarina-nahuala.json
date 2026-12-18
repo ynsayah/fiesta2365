@@ -1,0 +1,48 @@
+{
+  "slug": "santa-catarina-nahuala",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 14.843,
+    "lng": -91.317
+  },
+  "place": "Nahualá, Sololá",
+  "country": {
+    "fr": "Guatemala",
+    "en": "Guatemala"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-25",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Fête de Santa Catarina à Nahualá",
+    "en": "Feast of Saint Catherine in Nahualá"
+  },
+  "description": {
+    "fr": "Bourg k'iche' des hautes terres, Nahualá honore sa patronne avec processions, danses masquées des conquistadors et feux d'artifice.",
+    "en": "A K'iche' highland town, Nahualá honours its patron saint with processions, masked dances of the conquistadors and fireworks."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "PdCq41bYSnQ"
+    },
+    {
+      "id": "WbyQvnmyVuM"
+    }
+  ],
+  "sources": [
+    "https://livinginguatemala.com/ferias/november/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

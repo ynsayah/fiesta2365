@@ -1,0 +1,63 @@
+{
+  "slug": "kabkaban-carcar",
+  "continent": "asie",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 10.106,
+    "lng": 123.64
+  },
+  "place": "Carcar, Cebu",
+  "country": {
+    "fr": "Philippines",
+    "en": "Philippines"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-25"
+    }
+  ],
+  "rule": "Annuel : 24-25 novembre, fête de sainte Catherine d'Alexandrie ; programme 2026 à confirmer.",
+  "name": {
+    "fr": "Kabkaban Festival de Carcar",
+    "en": "Kabkaban Festival of Carcar"
+  },
+  "description": {
+    "fr": "Pour la fête de sainte Catherine, la ville patrimoniale de Carcar défile en danses de rue retraçant son histoire et ses métiers (chaussures, bolos, vannerie).",
+    "en": "For the feast of Saint Catherine, the heritage town of Carcar parades in street dances retracing its history and crafts (shoes, bolos, basketry)."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Saint_Catherine_of_Alexandria_Church_in_Carcar,_Cebu.jpg",
+      "caption": {
+        "fr": "Kabkaban Festival de Carcar"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "HO0eCTOMbm8"
+    },
+    {
+      "id": "X5kZGED6MAQ"
+    },
+    {
+      "id": "Z9XUsJlBDaE"
+    },
+    {
+      "id": "phnNwGcZqBs"
+    }
+  ],
+  "sources": [
+    "https://rove.me/to/philippines/kabkaban-festival"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

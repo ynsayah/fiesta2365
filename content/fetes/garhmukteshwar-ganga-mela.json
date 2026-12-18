@@ -1,0 +1,54 @@
+{
+  "slug": "garhmukteshwar-ganga-mela",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 28.79,
+    "lng": 78.1
+  },
+  "place": "Garhmukteshwar, district de Hapur, Uttar Pradesh",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Bain principal à la pleine lune de Kartik ; le camp s'installe plusieurs jours avant, dates officielles à confirmer.",
+  "name": {
+    "fr": "Garh Ganga Mela de Garhmukteshwar",
+    "en": "Garh Ganga Mela of Garhmukteshwar"
+  },
+  "description": {
+    "fr": "Une ville de tentes surgit sur les rives du Gange : des centaines de milliers de familles paysannes de l'ouest de l'Uttar Pradesh viennent camper, se baigner à la pleine lune de Kartik et offrir des lampes au fleuve.",
+    "en": "A tent city rises on the banks of the Ganges: hundreds of thousands of farming families from western Uttar Pradesh come to camp, bathe at the Kartik full moon and offer lamps to the river."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "AwQ4Uz7Nk5Q"
+    },
+    {
+      "id": "KU1y_aIi61Y"
+    },
+    {
+      "id": "keuvGyIquTQ"
+    },
+    {
+      "id": "EQ1Y_I0q3pA"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/kartik-purnima-melas-2026-pushkar-sonepur-garhmukteshwar/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

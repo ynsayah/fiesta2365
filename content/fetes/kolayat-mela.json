@@ -1,0 +1,51 @@
+{
+  "slug": "kolayat-mela",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 27.84,
+    "lng": 72.95
+  },
+  "place": "Kolayat, district de Bikaner, Rajasthan",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Pleine lune de Kartik (Kartik Purnima) ; la foire dure plusieurs jours autour, dates exactes à confirmer auprès du district.",
+  "name": {
+    "fr": "Foire de Kolayat (Kapil Muni)",
+    "en": "Kolayat fair (Kapil Muni)"
+  },
+  "description": {
+    "fr": "Dans le désert du Thar, les pèlerins se baignent à la pleine lune de Kartik dans le lac sacré de Kolayat, lié au sage Kapil Muni, et y font flotter des lampes.",
+    "en": "In the Thar Desert, pilgrims bathe at the Kartik full moon in the sacred lake of Kolayat, linked to the sage Kapil Muni, and float lamps on its water."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "ed9QgrHz7sE"
+    },
+    {
+      "id": "K4qvFMF0TpI"
+    },
+    {
+      "id": "2fzGKZ-GVs0"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/kartik-purnima-melas-2026-pushkar-sonepur-garhmukteshwar/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

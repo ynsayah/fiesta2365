@@ -1,0 +1,41 @@
+{
+  "slug": "kathreinmarkt-gnas",
+  "continent": "europe",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 46.874,
+    "lng": 15.826
+  },
+  "place": "Marktplatz, Gnas, Styrie",
+  "country": {
+    "fr": "Autriche",
+    "en": "Austria"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-27",
+      "end": "2026-11-27"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Marché de la Sainte-Catherine de Gnas",
+    "en": "Gnas St Catherine's market (Kathreinmarkt)"
+  },
+  "description": {
+    "fr": "Dans le Vulkanland styrien, la place du bourg de Gnas accueille dès 6 h du matin plus de 150 exposants pour le marché de la Sainte-Catherine : produits du terroir, artisanat, cochonnailles et vin chaud, dernier grand marché paysan avant l'Avent.",
+    "en": "In Styria's Vulkanland, Gnas market square hosts more than 150 stalls from 6 am for St Catherine's market: local produce, crafts, pork specialities and mulled wine, the last big farmers' market before Advent."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.steiermark.com/en/Thermen-Vulkanland/Plan-your-holiday/Events/Gnaser-Kathrein-Market_ed_87688854"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "somnath-kartik-purnima-melo",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 20.888,
+    "lng": 70.401
+  },
+  "place": "Somnath, Gir Somnath, Gujarat",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-24",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "Autour de la pleine lune de Kartik (plusieurs jours) ; dates officielles 2026 à confirmer auprès du Somnath Trust.",
+  "name": {
+    "fr": "Kartiki Purnima Melo de Somnath",
+    "en": "Kartiki Purnima Melo of Somnath"
+  },
+  "description": {
+    "fr": "Au bord de la mer d'Arabie, au pied du premier des douze jyotirlingas, une grande foire populaire gujarati mêle bain rituel à la pleine lune, manèges, artisanat et danses folkloriques.",
+    "en": "On the Arabian Sea, at the foot of the first of the twelve jyotirlingas, a big Gujarati folk fair mixes a ritual full-moon bath with fairground rides, crafts and folk dances."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Guj21_Somnath_Temple_built_by_Ahilya_Bai_Holkar.jpg",
+      "caption": {
+        "fr": "Kartiki Purnima Melo de Somnath"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "4CuHI8CYfiY"
+    }
+  ],
+  "sources": [
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/somnath-kartak-poonam-fair"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

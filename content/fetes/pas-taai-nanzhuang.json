@@ -1,0 +1,63 @@
+{
+  "slug": "pas-taai-nanzhuang",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 24.585,
+    "lng": 121.005
+  },
+  "place": "Lac Xiangtian, village de Donghe, Nanzhuang (Miaoli)",
+  "country": {
+    "fr": "Taïwan",
+    "en": "Taiwan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-20",
+      "end": "2026-11-22"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Pas-ta'ai, grand rituel décennal des Saisiyat",
+    "en": "Pas-ta'ai, the Saisiyat ten-yearly great ritual"
+  },
+  "description": {
+    "fr": "Tous les deux ans, les Saisiyat apaisent les esprits des « petits hommes » noirs que leurs ancêtres auraient exterminés ; tous les dix ans, le rituel prend sa forme la plus solennelle, avec la grande bannière sacrée. Trois nuits de chants et de danses en cercle, de 18 h à l'aube, au bord du lac Xiangtian.",
+    "en": "Every two years the Saisiyat appease the spirits of the dark-skinned 'little people' their ancestors are said to have wiped out; every ten years the ritual takes its most solemn form, with the great sacred banner. Three nights of chanting and circle dances, from 6 pm to dawn, by Lake Xiangtian."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "PaSta’ay.JPG",
+      "caption": {
+        "fr": "Pas-ta'ai, grand rituel décennal des Saisiyat"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "FzOKzEPcg58"
+    },
+    {
+      "id": "lBQGQNDEWdU"
+    },
+    {
+      "id": "8SP4M3DfPjc"
+    },
+    {
+      "id": "7Bvp-ES_dVU"
+    }
+  ],
+  "sources": [
+    "https://www.cna.com.tw/news/aloc/202611190330.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

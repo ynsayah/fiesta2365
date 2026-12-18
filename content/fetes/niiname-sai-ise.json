@@ -1,0 +1,71 @@
+{
+  "slug": "niiname-sai-ise",
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "regional",
+  "geo": {
+    "lat": 34.455,
+    "lng": 136.726
+  },
+  "place": "Ise Jingū, Ise (Mie)",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-23",
+      "end": "2026-11-23"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Niiname-sai, l'offrande du riz nouveau à Ise",
+    "en": "Niiname-sai, the new rice offering at Ise"
+  },
+  "description": {
+    "fr": "Le 23 novembre, l'empereur offre le riz de la nouvelle récolte aux divinités ; au sanctuaire d'Ise, la grande prêtresse de la famille impériale conduit en robes de cour les rites d'offrandes, dans le silence des sanctuaires de cyprès.",
+    "en": "On 23 November the emperor offers the newly harvested rice to the deities; at Ise Shrine the high priestess of the imperial family leads the offering rites in court robes, amid the silence of the cypress sanctuaries."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Naiku_Ise-jingu_Grand_Shrine_01.JPG",
+      "caption": {
+        "fr": "Niiname-sai, l'offrande du riz nouveau à Ise"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Bugaku(Naiku)_02.JPG",
+      "caption": {
+        "fr": "Niiname-sai, l'offrande du riz nouveau à Ise"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "MXr8ojyGVus"
+    },
+    {
+      "id": "Zf-n3vg8Kv0"
+    },
+    {
+      "id": "U5aY8X6JWas"
+    },
+    {
+      "id": "QZPUCqZ0Obo"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Niiname-sai"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}

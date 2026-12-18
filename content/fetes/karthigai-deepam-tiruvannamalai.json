@@ -1,0 +1,79 @@
+{
+  "slug": "karthigai-deepam-tiruvannamalai",
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 12.231,
+    "lng": 79.067
+  },
+  "place": "Tiruvannamalai, Tamil Nadu",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-11-15",
+      "end": "2026-11-24"
+    }
+  ],
+  "rule": "",
+  "name": {
+    "fr": "Karthigai Deepam, le feu sur l'Arunachala",
+    "en": "Karthigai Deepam, the fire on Arunachala"
+  },
+  "description": {
+    "fr": "Au terme de dix jours de processions de chars autour du temple d'Arunachaleswarar, un immense chaudron de ghee est allumé au sommet de la colline sacrée d'Arunachala, visible à des kilomètres. Des centaines de milliers de pèlerins font pieds nus le tour de la montagne (girivalam).",
+    "en": "After ten days of chariot processions around the Arunachaleswarar temple, a huge cauldron of ghee is lit on top of the sacred Arunachala hill, visible for miles. Hundreds of thousands of pilgrims walk barefoot around the mountain (girivalam)."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Thiruvannamalai_Maha_Karthigai_Deepam_(5200919082).jpg",
+      "caption": {
+        "fr": "Karthigai Deepam, le feu sur l'Arunachala"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Tiruvannamalai_ThiruKarthigai_Deepam_Festival.jpg",
+      "caption": {
+        "fr": "Karthigai Deepam, le feu sur l'Arunachala"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Tiruvannamalai_Car.jpg",
+      "caption": {
+        "fr": "Karthigai Deepam, le feu sur l'Arunachala"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "a6UmEc9Nbq8"
+    },
+    {
+      "id": "-HVTCK2TMUk"
+    },
+    {
+      "id": "MJ96oOIA1Nc"
+    },
+    {
+      "id": "m0ggQ49puh8"
+    }
+  ],
+  "sources": [
+    "https://hindutone.com/festivals/karthigai-deepam-brahmotsavam-2026-tiruvannamalai-festival-guide/"
+  ],
+  "featured": false,
+  "added": "2026-12-18",
+  "updated": "2026-12-18",
+  "by": "agent"
+}
