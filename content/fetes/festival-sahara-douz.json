@@ -15,11 +15,11 @@
   "dates": [
     {
       "year": 2026,
-      "start": "2026-12-19",
-      "end": "2026-12-22"
+      "start": "2026-12-23",
+      "end": "2026-12-26"
     }
   ],
-  "rule": "58e édition annoncée du 19 au 22 décembre 2026.",
+  "rule": "58e édition annoncée du 23 au 26 décembre 2026 (La Presse, Webdo) ; chaque hiver, fin décembre.",
   "name": {
     "fr": "Festival international du Sahara",
     "en": "International Festival of the Sahara"
@@ -71,10 +71,96 @@
   ],
   "sources": [
     "https://www.tunisienumerique.com/tunisie-douz-prepare-la-58e-edition-de-son-festival-international-du-sahara/",
-    "https://en.wikipedia.org/wiki/International_Festival_of_the_Sahara"
+    "https://en.wikipedia.org/wiki/International_Festival_of_the_Sahara",
+    "https://www.lapresse.tn/2026/12/18/avant-le-festival-de-douz-plus-de-136-000-visiteurs-et-190-000-nuitees-a-kebili/",
+    "https://www.webdo.tn/fr/actualite/culture/festival-international-de-douz-a-loree-du-sahara-dans-deux-semaines/408263/",
+    "https://www.webmanagercenter.com/2025/12/12/557632/festival-du-sahara-de-douz-2025-patrimoine-innovation-et-nouveautes-au-programme/",
+    "https://www.webmanagercenter.com/2025/12/25/558588/a-douz-le-festival-international-du-sahara-dynamise-le-tourisme-et-valorise-le-patrimoine-du-desert-tunisien",
+    "https://www.aljazeera.com/news/2003/12/29/festival-relives-bedouin-heritage",
+    "https://www.webdo.tn/fr/actualite/chroniques/aux-portes-du-desert-les-mille-et-un-secrets-de-douz-et-des-mrazig/187319/",
+    "https://www.youtube.com/watch?v=-HXQVfLdmsQ",
+    "https://www.youtube.com/watch?v=iO527u0-BPA"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-19",
+  "by": "agent",
+  "illustration": {
+    "file": "festival-sahara-douz.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "La fantasia sur la place el Hnich à Douz : des cavaliers en chemises rouges et turbans lancent leurs chevaux au galop dans un nuage de sable, face aux dunes et aux tentes bédouines."
+    },
+    "palette": [
+      "#e2b36b",
+      "#b8432f",
+      "#2a2420",
+      "#f1e4c8",
+      "#7a5a3a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Fin décembre, à Douz, « porte du Sahara », cavaliers, méharistes et poètes font revivre la culture bédouine face aux dunes, dans le plus ancien festival de Tunisie.",
+      "type": "festival du patrimoine saharien et bédouin",
+      "lieu": {
+        "ville": "Douz",
+        "region": "Gouvernorat de Kébili, Nefzaoua",
+        "pays": "Tunisie",
+        "contexte": "Ville-oasis de palmiers-dattiers au bord du Grand Erg oriental, terre de la tribu des Mrazig, anciens nomades ; en décembre, journées ensoleillées et douces, nuits froides dans le désert."
+      },
+      "dates": {
+        "texte": "58e édition du mercredi 23 au samedi 26 décembre 2026 (dates annoncées par la presse tunisienne en décembre 2026 ; une annonce antérieure évoquait du 19 au 22). 2027 : fin décembre, dates à confirmer.",
+        "regle": "Chaque année, pendant quatre jours de la fin décembre, dates fixées par le comité d'organisation ; des activités parallèles commencent souvent quelques jours avant."
+      },
+      "resume": "Né en 1910 sous le protectorat français comme « fête du chameau », le festival a pris sa forme actuelle en 1967 à l'initiative du président Bourguiba et de M'hammed Marzougui. Les grands tableaux se tiennent sur la place el Hnich, au sud de la ville, face au désert et entourée de tentes bédouines : courses de dromadaires, fantasia de cavaliers sur chevaux arabes, chasse au lièvre avec les lévriers sloughis, mariage traditionnel rejoué, caravane. Le soir, troupes tunisiennes et étrangères chantent et dansent, et l'« Okazia » poétique, concours de poésie bédouine, reste un temps fort très suivi. En ville, défilé d'ouverture, villages du patrimoine, artisanat et Musée du Sahara complètent le programme.",
+      "moment": "Sur la place el Hnich, face aux dunes dorées, les cavaliers en chemises de satin rouge et turbans lancent leurs chevaux arabes au galop pour la fantasia et tirent en l'air dans un nuage de sable, tandis que des méharistes attendent leur tour et que la foule se presse devant les tentes bédouines.",
+      "moments": [
+        {
+          "quand": "Jour 1, matin",
+          "titre": "Le défilé d'ouverture",
+          "texte": "Troupes folkloriques, cavaliers et méharistes traversent la ville (en 2025, de la place des Martyrs à la place du Marché), avant les spectacles au souk de l'artisanat."
+        },
+        {
+          "quand": "Jours 2 et 3, place el Hnich",
+          "titre": "Journée du cheval et fantasia",
+          "texte": "Courses de chevaux et de méharis, voltige équestre, fantasia avec tirs en l'air ; démonstrations de chasse avec les sloughis."
+        },
+        {
+          "quand": "Pendant le festival",
+          "titre": "Le mariage bédouin rejoué",
+          "texte": "Tableau traditionnel retraçant les noces nomades, avec cortège, chants et cavaliers."
+        },
+        {
+          "quand": "Jour 3",
+          "titre": "Le marathon des méharis",
+          "texte": "Départ du marathon international des méharis lors de la « Journée du chameau » (programme 2025 ; à confirmer pour 2026)."
+        },
+        {
+          "quand": "Le soir",
+          "titre": "L'Okazia poétique et les nuits de Douz",
+          "texte": "Joutes de poésie bédouine au centre culturel Mohamed Marzougui, concerts et spectacles ; clôture festive le dernier soir."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Douz est à environ 600 km au sud de Tunis et à une trentaine de kilomètres au sud de Kébili ; aéroports les plus proches à Tozeur et Djerba, puis route ou louage. Hôtels et campements sahariens sont très demandés pendant le festival : réservez tôt."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les matinées et débuts d'après-midi sur la place el Hnich pour les courses et la fantasia ; arrivez tôt pour une place en tribune ou au premier rang, à bonne distance des chevaux lancés."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Demandez avant de photographier les femmes et les familles. Habits sobres en ville, région conservatrice. Restez derrière les barrières : chevaux et dromadaires lancés au galop sont dangereux."
+        },
+        {
+          "titre": "Climat et tenue",
+          "texte": "Soleil franc le jour mais nuits froides, parfois proches de zéro : prévoyez couches chaudes, chèche ou foulard contre le sable et le vent, lunettes de soleil."
+        }
+      ],
+      "le_saviez_vous": "Le festival de Douz est né en 1910, sous le protectorat français, sous le nom de « fête du chameau » : c'est le plus ancien festival de Tunisie, transformé en 1967 en Festival international du Sahara."
+    }
+  }
 }

@@ -25,8 +25,8 @@
     "en": "Datta Jayanti at Narsobawadi"
   },
   "description": {
-    "fr": "À la pleine lune de Margashirsha, les lieux saints de Dattatreya fêtent la naissance du dieu à trois têtes. À Narsobawadi, au confluent de la Krishna et de la Panchganga, les pèlerins se baignent, lisent le Guru Charitra et chantent des bhajans autour des padukas de Narasimha Saraswati jusqu'à l'heure de la naissance, au coucher du soleil.",
-    "en": "On the full moon of Margashirsha, Dattatreya's holy places celebrate the birth of the three-headed god. At Narsobawadi, where the Krishna meets the Panchganga, pilgrims bathe, read the Guru Charitra and sing bhajans around the padukas of Narasimha Saraswati until the hour of birth at sunset."
+    "fr": "À la pleine lune de Margashirsha, les lieux saints de Dattatreya fêtent la naissance du dieu à trois têtes. À Narsobawadi, au confluent de la Krishna et de la Panchganga, les pèlerins se baignent, lisent le Guru Charitra et chantent des bhajans autour des padukas de Nrusinha Saraswati jusqu'à l'heure de la naissance, célébrée le soir.",
+    "en": "On the full moon of Margashirsha, Dattatreya's holy places celebrate the birth of the three-headed god. At Narsobawadi, where the Krishna meets the Panchganga, pilgrims bathe, read the Guru Charitra and sing bhajans around the padukas of Nrusinha Saraswati until the hour of birth, celebrated in the evening."
   },
   "translations_machine": [],
   "photos": [],
@@ -41,10 +41,96 @@
   "sources": [
     "https://www.prokerala.com/festivals/dattatreya-jayanti.html",
     "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/shree-datta-jayanti",
-    "https://hindutone.com/festivals/datta-jayanti-2026-date-dattatreya/"
+    "https://hindutone.com/festivals/datta-jayanti-2026-date-dattatreya/",
+    "https://en.wikipedia.org/wiki/Narsobawadi",
+    "https://en.wikipedia.org/wiki/Datta_Jayanti",
+    "https://www.incredibleindia.gov.in/en/maharashtra/kolhapur/narsobawadi-temple",
+    "https://trekbook.in/narsobawadi",
+    "https://utsav.gov.in/view-event/kolhapur-narsoba-wadi-yatra-1",
+    "https://www.youtube.com/watch?v=7z4Rrn_Gh5M",
+    "https://www.youtube.com/watch?v=a70s9fouYPg",
+    "https://www.youtube.com/watch?v=cXGfDXuUTaU"
   ],
   "featured": false,
   "added": "2026-12-19",
   "updated": "2026-12-19",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "datta-jayanti-narsobawadi.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "Au crépuscule de la pleine lune, une foule de pèlerins sur les marches de la Krishna devant le petit sanctuaire illuminé de lampes à huile de Narsobawadi."
+    },
+    "palette": [
+      "#1f2a44",
+      "#e8813a",
+      "#f4c35a",
+      "#6b4a3a",
+      "#9fb4c7"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au confluent de la Krishna et de la Panchganga, des milliers de pèlerins attendent sur les marches du fleuve l'heure du soir où naît Dattatreya, le dieu qui réunit Brahma, Vishnu et Shiva.",
+      "type": "fête religieuse hindoue (anniversaire de naissance de Dattatreya) dans un grand lieu de pèlerinage",
+      "lieu": {
+        "ville": "Narsobawadi (Nrusinhawadi, Narsobachi Wadi), près de Kurundwad",
+        "region": "Taluka de Shirol, district de Kolhapur, Maharashtra",
+        "pays": "Inde",
+        "contexte": "Petit bourg de pèlerinage sur la rive de la Krishna, là où elle reçoit la Panchganga, dans la plaine agricole du sud du Maharashtra ; en décembre, saison sèche et douce, nuits fraîches (environ 13 °C) et journées chaudes (environ 32 °C)."
+      },
+      "dates": {
+        "texte": "Mercredi 23 décembre 2026 ; vers le 12-13 décembre 2027 (à confirmer selon le calendrier du temple).",
+        "regle": "Pleine lune (Purnima) du mois lunaire de Margashirsha ; la naissance est fêtée le soir, quand la pleine lune est en cours (en 2026, la tithi de Purnima commence le 23 décembre à 10 h 47, heure indienne). Elle est souvent précédée d'une semaine de lecture du Guru Charitra."
+      },
+      "resume": "Narsobawadi est l'un des principaux lieux saints de Dattatreya au Maharashtra : selon le Guru Charitra, Nrusinha Saraswati (1378-1458), tenu pour une incarnation de Datta, y vécut douze ans. Le temple ne contient aucune statue, seulement ses padukas, une paire de sandales sacrées vénérées au bord du fleuve. À la pleine lune de Margashirsha, les pèlerins se baignent au confluent, suivent les pujas, les kirtans et la lecture du Guru Charitra, souvent achevée ce jour-là, puis célèbrent le soir la naissance du dieu ; dans beaucoup de temples de Datta, c'est le rite du berceau (palna), mais son déroulé exact à Narsobawadi reste à confirmer. La journée se termine par la procession du palanquin (palkhi), qui fait partie du culte du soir.",
+      "moment": "Le soir de la pleine lune, au crépuscule, les marches du fleuve noires de pèlerins devant le sanctuaire illuminé de lampes, la Krishna argentée par le soleil couchant tandis que monte l'heure de la naissance de Datta.",
+      "moments": [
+        {
+          "quand": "Les jours précédents",
+          "titre": "La lecture du Guru Charitra",
+          "texte": "Beaucoup de dévots lisent en sept jours ce texte marathi qui raconte la vie de Shripad Shrivallabh et de Nrusinha Saraswati, de façon à le terminer le jour de la fête."
+        },
+        {
+          "quand": "À l'aube",
+          "titre": "Le bain au confluent",
+          "texte": "Les pèlerins descendent les marches pour se plonger dans la Krishna, dont les eaux sont réputées purifier des fautes, puis assistent au kakad aarti et à la puja des padukas."
+        },
+        {
+          "quand": "Midi et après-midi",
+          "titre": "Mahapuja et kirtans",
+          "texte": "Grande puja et aarti de la mi-journée, puis kirtans, chants et récitations pendant l'après-midi ; la foule ne cesse de grossir."
+        },
+        {
+          "quand": "Au crépuscule",
+          "titre": "La naissance de Datta",
+          "texte": "L'heure de la naissance est célébrée le soir, en général avec un berceau et des chants ; l'horaire exact et le déroulé à Narsobawadi sont à confirmer sur place."
+        },
+        {
+          "quand": "Le soir",
+          "titre": "Le palkhi",
+          "texte": "Après le dhoop aarti, le palanquin fait son tour habituel du soir, accompagné de chants, avant le dernier aarti de la nuit."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Kolhapur (aéroport et gare) est à environ 50 km ; Sangli et Miraj sont à une vingtaine de kilomètres, la gare de Jaysingpur à environ 17 km. Kurundwad, à 2 km, offre quelques hôtels ; à Narsobawadi même, on loge souvent chez l'habitant, notamment dans des familles de prêtres."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "L'aube pour le bain et la lumière sur le fleuve ; la fin d'après-midi pour trouver une place sur les marches avant la naissance. Le temple ouvre en général de 5 h à 22 h ; attendez-vous à de longues files ce jour-là."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord un lieu de culte : chaussures retirées, tenue couvrante, pas de cuir. Demandez avant de photographier les fidèles ; dans le sanctuaire, la photographie est souvent mal vue ou interdite. Les rites intérieurs sont menés par les prêtres du temple et ne se suivent qu'en dévot, pas en spectateur."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Vêtements légers mais couvrants, un châle pour le soir et l'aube, sandales faciles à retirer. Goûtez les douceurs du bourg : basundi, kandi pedhe et barfi au kavath."
+        }
+      ],
+      "le_saviez_vous": "Lors des crues de la mousson, l'eau de la Krishna entre par la porte nord du temple et ressort par la porte sud : ce « Dakshin Dwar sohala » est attendu par les dévots comme un événement sacré."
+    }
+  }
 }

@@ -59,10 +59,94 @@
     }
   ],
   "sources": [
-    "https://visitmexico.com/en/actividad/830/-"
+    "https://unamglobal.unam.mx/global_revista/posadas-mexicanas-origen-historia/",
+    "https://vanguardia.com.mx/informacion/letania-para-pedir-posada-letra-origen-y-significado-de-las-posadas-navidenas-en-mexico-ON18628464",
+    "https://www.cronica.com.mx/tendencias/2026/12/16/posadas-navidenas-2026-que-se-necesita-y-como-se-celebran-de-forma-tradicional/",
+    "https://matadornetwork.com/es/por-que-acolman-es-la-cuna-de-la-navidad-mexicana/",
+    "https://folklife.si.edu/magazine/foodways-holidays-las-posadas",
+    "https://www.timeoutmexico.mx/ciudad-de-mexico/que-hacer/feria-internacional-pinata-acolman-cuando-es",
+    "https://www.youtube.com/watch?v=C4LTVu59dwc"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-19",
+  "by": "agent",
+  "illustration": {
+    "file": "las-posadas-mexique.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "Le soir, un cortège de pèlerins à la bougie chante la letanía devant la porte d'une maison décorée de papel picado, dans une rue de village mexicain."
+    },
+    "palette": [
+      "#1b1f4a",
+      "#f4b740",
+      "#d6336c",
+      "#2fa38a",
+      "#e86a2b"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Neuf soirs avant Noël, dans les rues du Mexique, des cortèges à la bougie frappent aux portes en chantant pour demander l'hospitalité à Marie et Joseph, jusqu'à ce que la porte s'ouvre sur le ponche et la piñata.",
+      "type": "neuvaine catholique et fête de quartier",
+      "lieu": {
+        "ville": "Partout au Mexique (berceau revendiqué : San Agustín Acolman)",
+        "region": "Tout le pays, notamment l'État de Mexico et Mexico",
+        "pays": "Mexique",
+        "contexte": "Rues de quartier, cours d'immeubles, parvis d'églises et villages ; mi-décembre, saison sèche, journées douces et nuits fraîches sur les hauts plateaux du centre."
+      },
+      "dates": {
+        "texte": "Du mercredi 16 au jeudi 24 décembre 2026 ; du jeudi 16 au vendredi 24 décembre 2027.",
+        "regle": "Date fixe : les neuf soirs précédant Noël, du 16 au 24 décembre."
+      },
+      "resume": "Les posadas rappellent le voyage de Marie et Joseph de Nazareth à Bethléem, cherchant un gîte avant la naissance de Jésus. Selon la tradition, elles naissent en 1587 au couvent augustin d'Acolman, près de Teotihuacán, où le frère Diego de Soria obtint du pape Sixte V la permission de célébrer des « messes d'aguinaldo » les neuf jours avant Noël, à une période où l'on fêtait auparavant Huitzilopochtli. Chaque soir, après une prière ou le rosaire, les invités se partagent entre « pèlerins » dehors, bougies ou petites lanternes à la main, et « aubergistes » dedans, qui chantent en alternance la « letanía » pour demander puis refuser l'hospitalité, jusqu'à ce que la porte s'ouvre. Suivent le ponche chaud aux fruits, la piñata à sept pointes et les « aguinaldos », sachets de friandises pour les enfants ; si les grandes villes en font souvent une simple fête, les villages gardent les neuf soirs complets et décorent leurs rues.",
+      "moment": "Le soir, à la porte d'une maison décorée de papel picado, le cortège des pèlerins à la bougie chante la « letanía » pendant que, sur le seuil, les aubergistes s'apprêtent à ouvrir.",
+      "moments": [
+        {
+          "quand": "À la tombée de la nuit",
+          "titre": "La prière et le cortège",
+          "texte": "Rosaire ou prière, puis procession dans la rue, bougies ou farolitos à la main ; souvent des enfants jouent Marie et Joseph."
+        },
+        {
+          "quand": "Devant la porte",
+          "titre": "Pedir posada",
+          "texte": "Chant dialogué : les pèlerins demandent un toit « au nom du ciel », les aubergistes refusent, puis reconnaissent les voyageurs et ouvrent."
+        },
+        {
+          "quand": "Après l'entrée",
+          "titre": "La piñata à sept pointes",
+          "texte": "Les yeux bandés, on frappe l'étoile à sept pointes, associée aux sept péchés capitaux, jusqu'à la pluie de fruits et de bonbons, au chant de « Dale, dale, dale »."
+        },
+        {
+          "quand": "Fin de soirée",
+          "titre": "Ponche et aguinaldos",
+          "texte": "Ponche chaud à la goyave, au tejocote, à la canne à sucre et à la cannelle, et sachets de friandises, cacahuètes et fruits distribués aux enfants."
+        },
+        {
+          "quand": "Début décembre",
+          "titre": "La foire de la piñata d'Acolman",
+          "texte": "À Acolman, la Feria Internacional de la Piñata, gratuite, s'est tenue du 3 au 6 décembre 2026 ; dates 2027 à confirmer."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Les posadas ont lieu partout, souvent entre voisins, en paroisse ou en famille ; Acolman et son ancien couvent augustin sont à environ 40 minutes de Mexico, près de Teotihuacán."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "En soirée, entre le 16 et le 24 décembre ; les posadas paroissiales et les fêtes de quartier sont les plus accessibles aux visiteurs."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Beaucoup de posadas sont privées, chez des familles ou entre voisins : on y va invité. Lors des posadas de paroisse, la letanía et le rosaire sont un moment de prière ; tenez votre bougie et chantez si on vous tend les paroles."
+        },
+        {
+          "titre": "Climat et tenue",
+          "texte": "Sur l'altiplano, les nuits de décembre sont fraîches : prévoyez une veste ; attention aux bougies dans la foule et à la piñata pendant qu'on la frappe."
+        }
+      ],
+      "le_saviez_vous": "À l'entrée d'Acolman, que le village présente comme le berceau des posadas et de la piñata mexicaine, une statue montre le frère Diego de Soria en train de frapper une piñata à sept pointes."
+    }
+  }
 }

@@ -15,8 +15,8 @@
   "dates": [
     {
       "year": 2026,
-      "start": "2026-12-08",
-      "end": "2026-12-08"
+      "start": "2026-12-12",
+      "end": "2026-12-12"
     },
     {
       "year": 2026,
@@ -24,7 +24,7 @@
       "end": "2026-12-24"
     }
   ],
-  "rule": "Grande Ndocciata le 8 décembre ; défilé traditionnel des torches la veille de Noël (24 décembre).",
+  "rule": "Grande Ndocciata début décembre (le 8 ou un samedi proche : 12 décembre en 2026) ; défilé traditionnel des torches la veille de Noël (24 décembre).",
   "name": {
     "fr": "’Ndocciata",
     "en": "’Ndocciata"
@@ -48,10 +48,95 @@
   ],
   "sources": [
     "https://www.italia.it/en/molise/things-to-do/event-ndocciata-agnone",
-    "https://www.euronews.com/2026/12/16/agnone-ndocciata-procession-draws-20000-keeping-molises-christmas-solstice-ritual-alive"
+    "https://www.euronews.com/2026/12/16/agnone-ndocciata-procession-draws-20000-keeping-molises-christmas-solstice-ritual-alive",
+    "https://euronews.com/2026/12/16/agnones-grande-ndocciata-in-molise-draws-20000-to-ancient-winter-solstice-fire-ritual",
+    "https://fr.euronews.com/2026/12/16/plus-de-20-000-personnes-a-la-grande-ndocciata-2026-dagnone-dans-le-molise",
+    "https://atlasobscura.com/articles/ndocciata-fire-festival-italy",
+    "https://en.wikipedia.org/wiki/Ndocciata",
+    "https://www.ilmeteo.net/notizie/tempo-libero/il-viaggio-nel-borgo-del-molise-per-la-sfilata-delle-torce-piu-grande-del-mondo-la-vigilia-di-natale.html",
+    "https://www.youtube.com/watch?v=9TT09qv0-RY",
+    "https://www.youtube.com/watch?v=wdBiCmVO9bk"
   ],
   "featured": false,
   "added": "2026-12-18",
   "updated": "2026-12-19",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "ndocciata-agnone.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "Dans une rue de pierre d'Agnone, la nuit, des porteurs en cape noire avancent sous d'immenses éventails de torches enflammées, comme un fleuve de feu."
+    },
+    "palette": [
+      "#0f1628",
+      "#1c1c1f",
+      "#f28c28",
+      "#ffd27a",
+      "#8a6f5a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Quand la grande cloche de Sant'Antonio sonne, Agnone éteint la nuit d'hiver : un millier de torches en éventail descendent les rues du bourg molisan comme un « fleuve de feu ».",
+      "type": "procession de torches du solstice d'hiver et de Noël",
+      "lieu": {
+        "ville": "Agnone",
+        "region": "Haut-Molise, province d'Isernia, Molise",
+        "pays": "Italie",
+        "contexte": "Bourg de moins de 5 000 habitants perché à plus de 800 m dans les montagnes boisées du Haut-Molise, célèbre pour ses cloches ; en décembre, nuits froides, gel fréquent et neige possible."
+      },
+      "dates": {
+        "texte": "Grande Ndocciata : samedi 12 décembre 2026 (passée) ; Ndocciata de la tradition : jeudi 24 décembre 2026 au soir ; vendredi 24 décembre 2027, et une Grande Ndocciata début ou mi-décembre 2027 (date à confirmer).",
+        "regle": "La procession traditionnelle a lieu chaque veille de Noël ; la « Grande Ndocciata », version spectaculaire avec les cinq quartiers, se tient un jour de décembre fixé chaque année (8 décembre ou un samedi selon les années)."
+      },
+      "resume": "La ’ndoccia, « grande torche » en dialecte, est un éventail de lattes de sapin blanc enserrant des tiges sèches de genêt, assemblé par paires de deux à plus de vingt foyers et porté sur les épaules. Autrefois, les paysans s'en éclairaient pour gagner la messe de minuit à l'église Sant'Antonio ; attestée par écrit depuis le début du XIXe siècle et sans doute héritée de rites du solstice, la tradition s'est interrompue pendant la Seconde Guerre mondiale avant d'être relancée dans les années 1950. Aujourd'hui, à la nuit tombée, des figurants en costume paysan portant les fruits de la terre et des animaux ouvrent le cortège, suivis des porteurs des cinq contrade, des enfants aux torches simples jusqu'aux plus grands éventails. Tout finit au bas du corso dans le « Falò della Fratellanza », le feu de la fraternité où l'on jette les ’ndocce.",
+      "moment": "Le corso du vieux bourg transformé en fleuve de feu : des porteurs en grande cape noire avancent sous d'immenses éventails de torches crépitantes, dont les flammes éclairent les façades de pierre et la fumée qui monte dans la nuit d'hiver.",
+      "moments": [
+        {
+          "quand": "À la tombée de la nuit",
+          "titre": "La cloche de Sant'Antonio",
+          "texte": "La grosse cloche de l'église Sant'Antonio, et avec elle les cloches de la ville, donne le signal : les torches s'allument dans le centre historique."
+        },
+        {
+          "quand": "Début du cortège",
+          "titre": "Les figurants",
+          "texte": "Femmes, enfants et anciens en habits ruraux ouvrent la marche avec paniers de produits de la terre, poules, lapins ou agneaux, comme une crèche vivante."
+        },
+        {
+          "quand": "Le cœur de la procession",
+          "titre": "Le crescendo des ’ndocce",
+          "texte": "Les porteurs des contrade (Sant'Onofrio, Guastra, Capammonde et Capabballe, Colle Sente, San Quirico) défilent avec des éventails de plus en plus grands, certains portés à deux, dans le crépitement du genêt."
+        },
+        {
+          "quand": "Fin de soirée",
+          "titre": "Le feu de la fraternité",
+          "texte": "Au bas de la rue principale, les ’ndocce sont jetées dans un bûcher commun, le Falò della Fratellanza, qui lance la fête partagée par tous les quartiers."
+        },
+        {
+          "quand": "24 décembre, minuit",
+          "titre": "La messe de Noël",
+          "texte": "La procession de la veille de Noël garde son sens premier : éclairer la nuit qui mène à la naissance du Christ."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Agnone se rejoint en voiture par les routes de montagne du Haut-Molise, à environ 45 km d'Isernia (distance à vérifier) ; pas de train jusqu'au bourg. Les soirs de Grande Ndocciata, la ville est saturée : arrivez tôt et réservez l'hébergement longtemps à l'avance."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La Grande Ndocciata de décembre pour le spectacle (plus de 20 000 spectateurs en 2026) ; la veille de Noël pour une ambiance plus intime et plus fidèle à la tradition. Placez-vous le long du corso avant la sonnerie des cloches."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le cortège est réservé aux porteurs des contrade : ne traversez pas devant les ’ndocce, qui pèsent lourd et projettent des braises, et suivez les consignes des organisateurs. La veille de Noël reste une fête religieuse qui s'achève à la messe."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Grand froid de montagne : manteau chaud, bonnet, gants et chaussures fermées. Évitez les fibres synthétiques et les vêtements fragiles près des torches, la fumée et les étincelles sont nombreuses."
+        }
+      ],
+      "le_saviez_vous": "Le 8 décembre 1996, les contrade d'Agnone ont défilé place Saint-Pierre, à Rome, devant Jean-Paul II, et c'est le pape qui a donné son nom au bûcher final : le « Falò della Fratellanza », le feu de la fraternité."
+    }
+  }
 }

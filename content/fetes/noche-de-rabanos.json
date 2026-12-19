@@ -19,14 +19,14 @@
       "end": "2026-12-23"
     }
   ],
-  "rule": "",
+  "rule": "Chaque 23 décembre.",
   "name": {
     "fr": "Noche de Rábanos",
     "en": "Night of the Radishes"
   },
   "description": {
-    "fr": "Des radis géants cultivés pour l'occasion sont sculptés en crèches, danseurs et scènes villageoises, exposés une seule nuit sur le zócalo avant de faner : un concours unique au monde, né d'un marché de 1897.",
-    "en": "Giant radishes grown for the occasion are carved into nativity scenes, dancers and village scenes, displayed for a single night on the zócalo before they wilt: a contest unique in the world, born of an 1897 market."
+    "fr": "Des radis géants cultivés pour l'occasion sont sculptés en crèches, danseurs et scènes villageoises, exposés une seule nuit sur le zócalo avant de faner : un concours unique au monde, créé en 1897 à partir d'un marché de Noël d'époque coloniale.",
+    "en": "Giant radishes grown for the occasion are carved into nativity scenes, dancers and village scenes, displayed for a single night on the zócalo before they wilt: a contest unique in the world, created in 1897 from a colonial-era Christmas market."
   },
   "translations_machine": [],
   "photos": [
@@ -70,10 +70,95 @@
     }
   ],
   "sources": [
-    "https://pixidia.com/es/noche-de-rabanos-oaxaca-2026-fechas-horarios/"
+    "https://pixidia.com/es/noche-de-rabanos-oaxaca-2026-fechas-horarios/",
+    "https://en.wikipedia.org/wiki/Night_of_the_Radishes",
+    "https://www.mexicodesconocido.com.mx/noche-de-rabanos-oaxaca-tradicion-diciembre.html",
+    "https://mexiconewsdaily.com/?p=423382",
+    "https://mexiconewsdaily.com/culture/first-look-the-winners-of-mexicos-quirkiest-christmas-competition",
+    "https://mexiconewsdaily.com/news/christmas-in-oaxaca-means-its-time-for-radishes",
+    "https://www.youtube.com/watch?v=xGgwyLta240",
+    "https://www.youtube.com/watch?v=2NF4vGEjl0I"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-19",
+  "by": "agent",
+  "illustration": {
+    "file": "noche-de-rabanos.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "À la nuit tombée sur le zócalo d'Oaxaca, devant la cathédrale illuminée, une crèche sculptée dans des radis rouge vif à chair blanche brille sous les lampes de son stand."
+    },
+    "palette": [
+      "#c8102e",
+      "#f4efe6",
+      "#3f7d3a",
+      "#1f2a52",
+      "#f2a541"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Une seule nuit par an, le zócalo d'Oaxaca devient un musée éphémère où crèches, danseurs et dieux zapotèques sont taillés dans des radis géants, rouges et blancs, qui faneront avant l'aube.",
+      "type": "concours de sculpture sur radis et fête populaire de Noël",
+      "lieu": {
+        "ville": "Oaxaca de Juárez",
+        "region": "État d'Oaxaca",
+        "pays": "Mexique",
+        "contexte": "Place centrale (Plaza de la Constitución) de la ville coloniale classée par l'UNESCO, à environ 1 550 m d'altitude, bordée de lauriers d'Inde, d'arcades et de la cathédrale de pierre verte ; fin décembre, saison sèche, journées douces et ensoleillées, soirées fraîches."
+      },
+      "dates": {
+        "texte": "Mercredi 23 décembre 2026 (129e édition annoncée), précédée d'un convite le 22 au soir ; jeudi 23 décembre 2027. Horaires détaillés à confirmer sur le programme de la mairie (exposition en général à partir de l'après-midi, résultats en soirée).",
+        "regle": "Date fixe : chaque 23 décembre, depuis le premier concours officiel organisé en 1897."
+      },
+      "resume": "À l'époque coloniale, les maraîchers des bords de l'Atoyac sculptaient leurs radis pour attirer les acheteurs au marché de Noël du 23 décembre ; en 1897, le président municipal Francisco Vasconcelos en fit un concours officiel. Aujourd'hui, la mairie sème les radis fin septembre dans le parc El Tequio, à Santa Cruz Xoxocotlán, les récolte le 19 décembre et les distribue gratuitement aux participants, qui en tirent scènes de la Nativité, danses de la Guelaguetza, marchés et légendes, assemblées avec de simples cure-dents. Plus d'une centaine d'artisans de l'État exposent autour du zócalo, en catégories traditionnelle, libre, enfants et jeunes, ainsi qu'en feuilles de maïs (totomoxtle) et en « fleur immortelle ». Les sculptures, non comestibles, se flétrissent en quelques heures : tout se joue en une soirée, devant des milliers de visiteurs.",
+      "moment": "À la tombée de la nuit, devant la cathédrale illuminée, une grande crèche taillée dans des radis rouge vif à chair blanche brille sous les lampes de son stand, tandis que la foule défile lentement le long des barrières.",
+      "moments": [
+        {
+          "quand": "22 décembre au soir",
+          "titre": "Le convite",
+          "texte": "La veille, un défilé festif avec musique et danse annonce la Noche de Rábanos dans les rues du centre (horaire 2026 à confirmer, 18 h ou 20 h selon les sources)."
+        },
+        {
+          "quand": "23 décembre, après-midi",
+          "titre": "Le montage des stands",
+          "texte": "Les familles d'artisans assemblent leurs scènes autour du zócalo, arrosant sans cesse les radis pour qu'ils gardent leur éclat jusqu'au soir."
+        },
+        {
+          "quand": "23 décembre, fin d'après-midi et soirée",
+          "titre": "La grande file",
+          "texte": "Le public suit le parcours balisé autour de la place pour admirer les œuvres ; l'attente peut durer de longues heures en fin de journée."
+        },
+        {
+          "quand": "23 décembre, soirée",
+          "titre": "Le palmarès",
+          "texte": "Un jury désigné par le secrétariat au Tourisme juge esthétique, créativité et technique ; le premier prix de la catégorie traditionnelle est le plus convoité."
+        },
+        {
+          "quand": "Toute la soirée",
+          "titre": "Buñuelos et assiettes brisées",
+          "texte": "Sur les stands voisins, on déguste des buñuelos, beignets nappés de sirop, et, selon une vieille coutume, on brise ensuite l'assiette en terre qui les contenait."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Vols directs depuis Mexico vers l'aéroport d'Oaxaca, puis taxi vers le centre historique ; le zócalo se parcourt à pied. Le centre est complet à Noël : réservez tôt, ou logez dans les quartiers plus calmes de Jalatlaco ou Reforma."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez vers 15-16 h pour voir les œuvres encore fraîches et éviter les heures d'attente du début de soirée ; revenez à la nuit tombée pour l'ambiance et l'annonce des gagnants."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Entrée libre. Ne touchez pas les sculptures, fragiles et périssables, demandez avant de photographier les artisans, et gardez sacs et téléphones à l'œil dans la foule ; en 2023, l'effondrement de gradins pendant les préparatifs a fait plusieurs blessés : repérez les sorties."
+        },
+        {
+          "titre": "Climat",
+          "texte": "Saison sèche : après-midi doux et ensoleillé, soirées nettement plus fraîches ; une veste légère et de bonnes chaussures pour piétiner."
+        }
+      ],
+      "le_saviez_vous": "Les radis du concours sont dopés à l'engrais et récoltés en grand format, jusqu'à environ 50 cm de long et 3 kg : immangeables, ils finissent en compost après la fête, et seuls des cure-dents sont autorisés pour assembler les sculptures."
+    }
+  }
 }

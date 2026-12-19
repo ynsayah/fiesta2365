@@ -25,8 +25,8 @@
     "en": "Fia-Faia of Bagà"
   },
   "description": {
-    "fr": "La nuit de Noël, les habitants de Bagà descendent de la montagne des faisceaux de branches enflammées (les faies) et les promènent en chantant dans les ruelles médiévales jusqu'à la grand-place, où on les brûle ensemble. Ce rite du solstice, partagé avec Sant Julià de Cerdanyola, est inscrit au patrimoine immatériel de l'UNESCO parmi les fêtes du feu pyrénéennes.",
-    "en": "On Christmas Eve, the people of Bagà bring down from the mountain bundles of burning branches (faies) and parade them singing through the medieval lanes to the main square, where they are burned together. This solstice rite, shared with Sant Julià de Cerdanyola, is UNESCO-listed among the Pyrenean fire festivals."
+    "fr": "La nuit de Noël, les fallaires de Bagà descendent de la montagne du Siti avec des torches de plantes séchées (les faies) allumées au feu du coucher du soleil ; au son de la cloche, des centaines de faies s'embrasent dans les rues du bourg médiéval et l'on danse autour du feu sur la place. Ce rite du solstice, partagé avec Sant Julià de Cerdanyola, est inscrit au patrimoine immatériel de l'UNESCO parmi les fêtes du feu pyrénéennes.",
+    "en": "On Christmas Eve, the fallaires of Bagà come down from Siti mountain with torches of dried plants (faies) lit from a sunset bonfire; when the bell rings, hundreds of faies blaze in the lanes of the medieval town and people dance around the fire in the square. This solstice rite, shared with Sant Julià de Cerdanyola, is UNESCO-listed among the Pyrenean fire festivals."
   },
   "translations_machine": [],
   "photos": [
@@ -53,10 +53,95 @@
   "sources": [
     "https://surtdecasa.cat/centre/agenda/2026/festa-de-la-fia-faia/272473",
     "https://www.femturisme.cat/ca/agenda/la-fia-faia-al-bergueda",
-    "https://en.wikipedia.org/wiki/Fia-Faia"
+    "https://en.wikipedia.org/wiki/Fia-Faia",
+    "https://www.femturisme.cat/adjunts/agenda/la-fia-faia-al-bergueda.pdf",
+    "https://femturisme.cat/rutes/fia-faia-tradicio-nadalenca",
+    "https://patrimonicultural.diba.cat/print/pdf/node/40586",
+    "https://diaricatalunya.cat/en/bergueda/baga/la-fia-faia-de-baga-i-sant-julia-de-cerdanyola-celebra-tres-efemerides-clau",
+    "https://naciodigital.cat/bergueda/cultura/la-fia-faia-es-fa-gran-pren-forca-i-emociona-milers-de-persones.html",
+    "https://www.youtube.com/watch?v=o_uH8KLrtlM",
+    "https://www.youtube.com/watch?v=OM0g30Mrmgs"
   ],
   "featured": false,
   "added": "2026-12-19",
   "updated": "2026-12-19",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "fia-faia-baga.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "À la tombée de la nuit, une file de torches enflammées descend en serpentant la pente de la montagne du Siti vers les toits et le clocher de Bagà."
+    },
+    "palette": [
+      "#1b2340",
+      "#4a3f6b",
+      "#f07b2a",
+      "#ffcf6e",
+      "#6e6a5e"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "La nuit de Noël, au pied du Cadí, un feu allumé au soleil couchant sur la montagne du Siti descend en serpent de flammes jusqu'à Bagà, où des centaines de torches végétales s'embrasent au son de la cloche.",
+      "type": "fête du feu du solstice d'hiver (falles des Pyrénées)",
+      "lieu": {
+        "ville": "Bagà (et Sant Julià de Cerdanyola, le même soir)",
+        "region": "Berguedà, Catalogne",
+        "pays": "Espagne",
+        "contexte": "Bourg médiéval d'environ 2 000 habitants, au pied de la serra del Cadí et à l'entrée du parc naturel du Cadí-Moixeró ; nuit de décembre froide de montagne, gel et parfois neige."
+      },
+      "dates": {
+        "texte": "Jeudi 24 décembre 2026 au soir ; vendredi 24 décembre 2027.",
+        "regle": "Chaque 24 décembre, veille de Noël ; quelques jours avant, le « feu de Faia » est rallumé à la Torre de Faia, à Gisclareny, et porté vers les deux villages."
+      },
+      "resume": "Les faies sont des torches tressées avec les hautes tiges sèches de la céphalaire blanche (Cephalaria leucantha), une plante locale que l'on appelle justement « faia » à Bagà ; les plus grandes approchent six mètres. Le soir du 24 décembre, un petit feu est allumé au coucher du soleil sur la montagne du Siti, visible des deux villages, et un groupe de fallaires en redescend les torches allumées en file. À l'heure du toc d'oració, la cloche du soir, les faies s'embrasent sur la place, on chante le cri « fia-faia » qui évoque la naissance du Christ, puis on monte par le carrer Major jusqu'à la plaça Porxada pour danser autour du feu. Quand les torches brûlent les mains, on les jette au sol en petits brasiers que sautent les jeunes, avant de partager la coca et le pain grillé à l'aïoli de coing.",
+      "moment": "La descente des fallaires depuis le Siti à la tombée de la nuit : une file de torches enflammées serpente sur la pente sombre de la montagne vers les toits et le clocher de Bagà.",
+      "moments": [
+        {
+          "quand": "Vers 16 h 30-17 h 15",
+          "titre": "Le feu monte au Siti",
+          "texte": "Les fallaires se réunissent ; le maire remet le « feu de Faia » au président de l'association, qui le porte jusqu'au Siti (horaires du programme 2023, à vérifier pour 2026)."
+        },
+        {
+          "quand": "Vers 18 h",
+          "titre": "Le feu sur la montagne",
+          "texte": "Un feu de joie s'allume au Siti, visible depuis Bagà et Sant Julià de Cerdanyola, là où le soleil vient de se coucher."
+        },
+        {
+          "quand": "Vers 18 h 30",
+          "titre": "La descente des fallaires",
+          "texte": "Les porteurs descendent la montagne avec les faies allumées, en un ruban de feu que l'on voit arriver depuis le chemin, et sont accueillis à l'église Sant Esteve."
+        },
+        {
+          "quand": "Vers 19 h",
+          "titre": "Le toc d'oració",
+          "texte": "À la cloche du soir, le feu est partagé et les faies s'embrasent sur la plaça Catalunya, puis le cortège monte le carrer Major vers la plaça Porxada."
+        },
+        {
+          "quand": "Fin de soirée",
+          "titre": "Danse et aïoli de coing",
+          "texte": "Chant et danse autour du feu, sauts par-dessus les braises, puis coca et pain grillé à l'aïoli de coing pour tous."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Bagà est sur l'axe de la C-16 (Barcelone-Berga-tunnel du Cadí), quelques kilomètres au nord de Guardiola de Berguedà. Venez en voiture et garez-vous à l'entrée du bourg ; Sant Julià de Cerdanyola, tout proche, fait sa propre descente depuis la Closa le même soir, un peu plus tôt."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Soyez là avant 18 h pour voir s'allumer le feu du Siti, puis placez-vous en contrebas pour regarder la file de torches descendre ; ensuite, rejoignez la place pour l'embrasement de 19 h. Le programme précis 2026 était annoncé « à venir » mi-décembre."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La descente depuis le Siti est assurée par les fallaires de l'association ; le public regarde. Sur la place, laissez de l'espace aux porteurs et aux brasiers, surveillez les enfants et écoutez les consignes. Si vous fabriquez une faia, coupez les tiges sans arracher la plante et ne la liez jamais avec de la ficelle plastique."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Nuit froide à près de 800 m d'altitude : vêtements chauds en laine ou en coton plutôt que synthétiques, bonnet, gants et chaussures solides ; un foulard aide contre la fumée."
+        }
+      ],
+      "le_saviez_vous": "Selon la tradition locale, la fête rappellerait l'accueil que les habitants réservaient aux seigneurs de Faia, attestés en 1254, quand ils descendaient de leur tour, à environ 3 km, pour la messe de minuit à Bagà ; mais ses racines, liées au culte du soleil au solstice d'hiver, sont sans doute plus anciennes."
+    }
+  }
 }

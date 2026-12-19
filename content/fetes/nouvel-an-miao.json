@@ -15,11 +15,11 @@
   "dates": [
     {
       "year": 2026,
-      "start": "2026-11-05",
-      "end": "2026-12-31"
+      "start": "2026-11-01",
+      "end": "2026-12-02"
     }
   ],
-  "rule": "Lunaire miao : fin des récoltes (date à confirmer)",
+  "rule": "Lunaire miao : après les récoltes, de fin octobre à décembre selon les villages ; en 2026, temps forts à Leishan du 10 au 12 novembre.",
   "name": {
     "fr": "Nouvel An miao",
     "en": "Miao New Year"
@@ -71,10 +71,96 @@
   ],
   "sources": [
     "https://news.cri.cn/20251107/e07e9aa7-2887-47f9-9164-3e6626cd5f38.html",
-    "https://i.ifeng.com/c/8xHLTMmakDz"
+    "https://i.ifeng.com/c/8xHLTMmakDz",
+    "https://www.ctdsb.net/c1743_202611/2904715.html",
+    "https://www.news.cn/photo/20261112/cbcbf700298542ca9b7098562d597e75/c.html",
+    "https://www.ihchina.cn/project_details/31714.html",
+    "https://govt.chinadaily.com.cn/s/202511/10/WS6911410e498e36855033738a/miao-new-year-celebrations-get-underway-in-guizhous-leishan-county.html",
+    "https://www.chinadaily.com.cn/m/guizhou/2016-11/08/content_27312835.htm",
+    "https://www.travelchinaguide.com/cityguides/guizhou/minority",
+    "https://www.youtube.com/watch?v=kAvibAhsyCQ",
+    "https://www.youtube.com/watch?v=RD84UnA3F6M"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-20",
-  "by": "import Fêtes du monde"
+  "updated": "2026-12-19",
+  "by": "import Fêtes du monde",
+  "illustration": {
+    "file": "nouvel-an-miao.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "Le grand défilé d'ouverture du Nouvel An miao à Leishan : des femmes en jupes brodées et hautes parures d'argent, précédées de joueurs de lusheng, entre les montagnes brumeuses du Guizhou."
+    },
+    "palette": [
+      "#c9ccd1",
+      "#8e1b1f",
+      "#1f2430",
+      "#6f7f5a",
+      "#d8b46a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Chaque mois de novembre, au cœur des montagnes du Guizhou, des dizaines de milliers de Miao en habits de fête, parés d'argent et rythmés par les lusheng, défilent dans les rues de Leishan pour ouvrir leur nouvelle année.",
+      "type": "nouvel an agraire et fête des récoltes miao (patrimoine culturel immatériel national de Chine)",
+      "lieu": {
+        "ville": "Leishan (chef-lieu) et villages du comté, dont Xijiang",
+        "region": "Préfecture autonome miao et dong de Qiandongnan, Guizhou",
+        "pays": "Chine",
+        "contexte": "Comté de montagnes boisées et de rizières en terrasses, villages de maisons de bois sur pilotis accrochées aux pentes ; en novembre, le riz est rentré, l'air est frais et la brume fréquente le matin."
+      },
+      "dates": {
+        "texte": "Édition 2026 : série d'activités du 1er novembre au 2 décembre, spectacles d'ouverture du 10 au 12 novembre, banquet géant les 11 et 12 novembre et grand défilé d'ouverture le 12 novembre ; fêtes dans les villages à partir du 13 novembre. 2027 : vraisemblablement en novembre, dates à confirmer.",
+        "regle": "Fête agraire fixée après la récolte du riz, entre le 9e et le 11e mois du calendrier lunaire chinois selon les lieux ; pour les Miao de Leishan, l'année commence au 10e mois lunaire. Le comté fixe chaque année la date de la cérémonie d'ouverture."
+      },
+      "resume": "Le Nouvel An miao célèbre la récolte rentrée, honore les ancêtres et remercie la nature : on y fait des offrandes (tête de porc, poisson, poulet, vin) et on reçoit parents et visiteurs. À Leishan, la fête est devenue un grand rendez-vous de plus d'un mois, ouvert par un défilé où des dizaines de milliers de Miao en costume brodé et parures d'argent présentent chants, danses de lusheng et danse du tambour de bronze. Suivent un banquet de longues tables de plusieurs centaines de mètres, des chants d'accueil et le rite collectif du « Gaoshan liushui », puis les fêtes de village, avec selon les lieux combats de buffles et de coqs. Le Nouvel An miao est inscrit au patrimoine culturel immatériel national depuis 2008.",
+      "moment": "Le grand défilé d'ouverture dans les rues de Leishan : des rangs de femmes miao en jupes brodées, coiffées de hautes parures d'argent qui tintent à chaque pas, précédées de joueurs de lusheng, entre les montagnes encore voilées de brume.",
+      "moments": [
+        {
+          "quand": "Jour d'ouverture (12 novembre en 2026)",
+          "titre": "Le défilé des dizaines de milliers",
+          "texte": "Cortège du patrimoine immatériel dans le chef-lieu : groupes de villages en grand costume, formations de lusheng, danse du tambour de bronze de Zhangao ; en 2026, les rangs étaient organisés selon quatre genres de chants miao."
+        },
+        {
+          "quand": "Jours d'ouverture (11-12 novembre en 2026)",
+          "titre": "Le banquet des longues tables",
+          "texte": "Des centaines de mètres de tables dressées en ville : vin de riz, poisson au bouillon aigre, riz gluant, lard fumé, et l'accueil chanté par les « barrages de vin » à l'entrée."
+        },
+        {
+          "quand": "Pendant les festivités",
+          "titre": "Le « Gaoshan liushui »",
+          "texte": "Rite de boisson collective où le vin passe de main en main ; en 2026, un millier de personnes y ont pris part pour la première fois ensemble."
+        },
+        {
+          "quand": "À partir du lendemain de l'ouverture",
+          "titre": "Le Nouvel An dans les villages",
+          "texte": "Offrandes aux ancêtres, visites aux familles, chants alternés et danses de lusheng ; selon les villages, combats de buffles, combats de coqs ou escalade de mât (programme local à confirmer)."
+        },
+        {
+          "quand": "Le soir, à Xijiang",
+          "titre": "Les mille foyers de Xijiang",
+          "texte": "Le grand village de maisons sur pilotis s'illumine ; spectacles en plein air et dîner-spectacle sont proposés aux visiteurs (en 2026, un spectacle de plus de 1 000 drones)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Leishan et Xijiang se rejoignent par la route depuis Kaili, desservie par le train à grande vitesse (comptez environ une heure de route, à confirmer). Hébergement dans le chef-lieu ou en auberges de Xijiang, très demandées aux dates d'ouverture : réservez tôt ; le comté propose réservations et infos via son mini-programme « Zhiyou Leishan »."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les jours d'ouverture pour le défilé et le banquet ; arrivez tôt le matin du défilé pour trouver une place le long du parcours. Les semaines suivantes sont plus calmes, idéales pour voir la fête dans les villages."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les rites aux ancêtres et les repas de famille sont privés : n'y entrez que sur invitation. Demandez avant de photographier de près, surtout les anciens. Au barrage de vin, il est d'usage d'accepter au moins de goûter ; on peut décliner poliment de boire davantage."
+        },
+        {
+          "titre": "Climat et tenue",
+          "texte": "Montagne en fin d'automne : matins frais et souvent brumeux, journées douces, pluie possible. Prévoyez des couches chaudes, un imperméable et de bonnes chaussures pour les ruelles en pente."
+        }
+      ],
+      "le_saviez_vous": "Pour les Miao de Leishan, l'année ne commence ni le 1er janvier ni au Nouvel An chinois, mais au 10e mois lunaire, quand le grain est rentré au grenier : c'est la récolte qui marque la fin du cycle annuel."
+    }
+  }
 }

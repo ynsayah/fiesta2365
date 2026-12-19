@@ -59,10 +59,90 @@
     }
   ],
   "sources": [
-    "https://andina.pe/agencia/noticia-peru-festeja-conoce-las-principales-festividades-celebradas-diciembre-el-pais-1053633.aspx"
+    "https://andina.pe/agencia/noticia-peru-festeja-conoce-las-principales-festividades-celebradas-diciembre-el-pais-1053633.aspx",
+    "https://andina.pe/ingles/noticia-christmas-time-how-do-peruvian-towns-celebrate-jesus-crist-birth-1012585.aspx",
+    "https://diariocorreo.pe/edicion/huancavelica/huancavelica-libro-sobre-el-nino-lachocc-busca-salvaguardar-patrimonio-cultural-de-huancavelica-noticia/",
+    "https://elperuano.pe/noticia/136149-celebrando-navidad-en-todo-el-peru",
+    "https://diariocorreo.pe/edicion/huancayo/el-atipanacuy-la-prueba-de-valentia-de-los-danzantes-de-tijeras-fotos-noticia/",
+    "https://es.wikipedia.org/wiki/Danza_de_tijeras",
+    "https://www.youtube.com/watch?v=ZVw45eJFKLw",
+    "https://www.youtube.com/watch?v=pQRrgEn3yO0"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-19",
+  "by": "agent",
+  "illustration": {
+    "file": "nino-lachocc-huancavelica.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "En pleine joute d'atipanakuy à Huancavelica, un danseur de ciseaux en costume pailleté bondit, lames d'acier levées, face à son rival, au son de la harpe et du violon."
+    },
+    "palette": [
+      "#c0392b",
+      "#d4a537",
+      "#1f6e5a",
+      "#5b6f8a",
+      "#3b2f2a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À près de 3 700 m d'altitude, à Huancavelica, l'Enfant Jésus de Lachocc n'aurait accepté de rester en ville qu'à une condition : qu'on danse pour lui. Depuis, chaque Noël, les danseurs de ciseaux s'y affrontent en joutes vertigineuses.",
+      "type": "fête de Noël andine en l'honneur de l'Enfant Jésus, avec joutes de danse des ciseaux (atipanakuy)",
+      "lieu": {
+        "ville": "Huancavelica",
+        "region": "Département de Huancavelica, Andes centrales",
+        "pays": "Pérou",
+        "contexte": "Ville coloniale minière nichée dans une haute vallée andine, vers 3 700 m, entourée de montagnes de puna à herbe ichu ; en décembre, saison des pluies : matinées lumineuses, averses l'après-midi, nuits froides."
+      },
+      "dates": {
+        "texte": "Du mardi 22 au dimanche 27 décembre 2026 ; du 22 au 27 décembre 2027 également, programme détaillé à confirmer auprès de la paroisse et de la municipalité.",
+        "regle": "Dates fixes, du 22 au 27 décembre, autour de Noël ; la vénération suit la messe de minuit (misa de gallo)."
+      },
+      "resume": "Selon la tradition, le Niño Lachocc, une image de l'Enfant Jésus, serait apparu en plusieurs lieux de la région en accomplissant des miracles ; les habitants de Huancavelica ne parvinrent à l'installer en ville qu'après avoir organisé une fête dansée en son honneur devant l'église San Sebastián, où son image demeure. Chaque année, du 22 au 27 décembre, il est fêté avec la Vierge de la Nativité et le Niño Nativo, et le cœur des festivités est l'atipanakuy : des bandes de danseurs de ciseaux, menées par leurs copleros et accompagnées de bouffons, se défient tour à tour pendant 20 à 30 minutes au son de la harpe et du violon. La fête a été déclarée Patrimoine culturel de la Nation, et la danse des ciseaux est inscrite au patrimoine immatériel de l'UNESCO depuis 2010. Ses origines remonteraient à la seconde moitié du XIXe siècle, après le déclin de la mine de Santa Bárbara, selon l'anthropologue Erick Ordaz Ordóñez.",
+      "moment": "En plein atipanakuy, un danseur de ciseaux en costume brodé de paillettes or et argent bondit en l'air, les lames d'acier levées dans la main droite, face à son rival, tandis que harpiste et violoniste jouent au bord du cercle de spectateurs.",
+      "moments": [
+        {
+          "quand": "Nuit du 24 au 25 décembre",
+          "titre": "Messe de minuit et vénération",
+          "texte": "Après la misa de gallo, les fidèles vénèrent l'Enfant de Lachocc dans son sanctuaire, puis la danse des ciseaux commence en style atipanakuy."
+        },
+        {
+          "quand": "Du 22 au 27 décembre",
+          "titre": "L'atipanakuy",
+          "texte": "Les bandes de danseurs se succèdent : chacun dispose de 20 à 30 minutes pour surpasser l'autre en sauts, acrobaties et figures de plus en plus risquées, sous les vivats du public."
+        },
+        {
+          "quand": "Pendant les joutes",
+          "titre": "Harpe, violon et coplas",
+          "texte": "Chaque danseur a ses musiciens, harpiste et violoniste ; les copleros chantent des couplets et les bouffons (latamachos) entretiennent la bonne humeur."
+        },
+        {
+          "quand": "Tout au long de la fête",
+          "titre": "Les trois images",
+          "texte": "Le Niño Lachocc est fêté aux côtés de la Vierge de la Nativité et du Niño Nativo : messes, offrandes et dévotion familiale rythment la semaine (programme précis à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Huancavelica est reliée par la route à Huancayo (environ 3 à 4 h) et à Lima ; un train relie aussi Huancayo à Huancavelica (horaires à vérifier). Hébergement simple en ville, à réserver pour Noël."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les 24 et 25 décembre, autour de la messe de minuit, puis les jours suivants pour les joutes d'atipanakuy, qui durent des heures : venez tôt pour avoir une place dans le cercle."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une fête de dévotion : tenue correcte et discrétion dans l'église, pas de photo pendant les offices sans accord. Pendant les joutes, ne pénétrez pas dans l'aire de danse ; certaines « épreuves » traditionnelles des danseurs (verre, épines, aiguilles) peuvent heurter la sensibilité."
+        },
+        {
+          "titre": "Altitude et climat",
+          "texte": "À près de 3 700 m, acclimatez-vous un jour ou deux et buvez beaucoup ; décembre est en saison des pluies : imperméable, couches chaudes pour les nuits froides, crème solaire pour le soleil d'altitude."
+        }
+      ],
+      "le_saviez_vous": "Les « ciseaux » des danseurs ne coupent rien : ce sont deux lames d'acier séparées d'environ 25 cm, que le danseur entrechoque dans une seule main ; la tradition les dit « mâle » et « femelle », et les prêtres coloniaux soupçonnaient les danseurs d'un pacte avec le diable à cause de leurs prouesses."
+    }
+  }
 }

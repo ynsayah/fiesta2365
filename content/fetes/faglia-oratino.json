@@ -71,10 +71,92 @@
   ],
   "sources": [
     "https://www.italia.it/it/molise/cosa-fare/evento-faglia-di-oratino",
-    "https://www.italia-italy.org/en/evt9027-eventi-oratino-faglia"
+    "https://www.italia-italy.org/en/evt9027-eventi-oratino-faglia",
+    "https://www.ilturista.info/blog/faglia-oratino/",
+    "https://www.lagazzettaitaliana.com/history-culture/9598-the-faglia-of-oratino-a-popular-christmas-eve-tradition",
+    "https://www.youtube.com/watch?v=klcalFPG-70",
+    "https://www.youtube.com/watch?v=WTekxJqfoXo"
   ],
   "featured": true,
   "added": "2026-12-19",
   "updated": "2026-12-19",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "faglia-oratino.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "À la nuit tombée, la torche de roseaux de 13 mètres dressée contre le clocher d'Oratino s'embrase par le haut au-dessus de la foule réunie sur le parvis."
+    },
+    "palette": [
+      "#0f1626",
+      "#f28a2e",
+      "#ffd27a",
+      "#8a7a66",
+      "#3a2a22"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "La veille de Noël, cinquante hommes hissent sur leurs épaules une torche de roseaux de 13 mètres et près de trois tonnes, la portent à travers les ruelles d'Oratino puis l'embrasent au pied du clocher.",
+      "type": "rite du feu de la veille de Noël",
+      "lieu": {
+        "ville": "Oratino",
+        "region": "Province de Campobasso, Molise",
+        "pays": "Italie",
+        "contexte": "Bourg perché d'environ 1 600 habitants, à quelques kilomètres de Campobasso, classé parmi « I Borghi più belli d'Italia » ; ruelles de pierre qui montent jusqu'à l'église Santa Maria Assunta et son clocher, point le plus haut du centre ancien. Fin décembre, froid de montagne, nuit tombée tôt, neige possible."
+      },
+      "dates": {
+        "texte": "Jeudi 24 décembre 2026 (départ vers 15 h, embrasement le soir, horaires à confirmer) ; vendredi 24 décembre 2027.",
+        "regle": "Date fixe : chaque 24 décembre, veille de Noël ; transport en début d'après-midi, embrasement à la nuit tombée."
+      },
+      "resume": "La Faglia est une torche géante de roseaux (canne), longue d'environ 13 mètres et large de plus d'un mètre, pesant 25 à 30 quintaux, cerclée de 26 à 28 anneaux de bois souple. Les roseaux, coupés dans la campagne plusieurs semaines avant, sont triés, nettoyés et liés le soir par des bénévoles du village. Le 24 décembre après-midi, une cinquantaine d'hommes la portent à l'épaule depuis l'entrée du bourg, au pas du « capofaglia » et au son des musiciens, jusqu'au parvis de l'église mère ; dressée et arrimée au clocher par des câbles d'acier, elle est bénie par le curé puis allumée depuis la chambre des cloches, et brûle toute la nuit. Son origine est incertaine : feu du solstice, lumière guidant l'Enfant Jésus ou signal annonçant la fête, les hypothèses divergent.",
+      "moment": "À la nuit tombée, la torche de 13 mètres dressée contre le clocher de Santa Maria Assunta s'embrase par le haut, au-dessus de la foule massée sur le parvis.",
+      "moments": [
+        {
+          "quand": "Novembre-décembre",
+          "titre": "La préparation",
+          "texte": "Les roseaux sont récoltés, triés par longueur et épaisseur, nettoyés puis liés en faisceaux par les bénévoles pendant les soirées de décembre."
+        },
+        {
+          "quand": "24 décembre, vers 15 h",
+          "titre": "Le départ du cortège",
+          "texte": "Une cinquantaine de porteurs soulèvent la Faglia à l'entrée du village (via Borgo Loreto en 2023) et s'élancent au rythme du capofaglia."
+        },
+        {
+          "quand": "Après-midi",
+          "titre": "La montée dans les ruelles",
+          "texte": "Arrêts fréquents pour souffler, musiques populaires, et le capofaglia qui salue ceux qui ont donné les roseaux d'un « Evviva le canne di… »."
+        },
+        {
+          "quand": "Vers 19 h",
+          "titre": "La torche dressée",
+          "texte": "Devant le clocher, la Faglia est relevée à la verticale et arrimée au campanile ; les enfants ont aussi leur petite torche, la « faglietta »."
+        },
+        {
+          "quand": "Soir et nuit",
+          "titre": "Bénédiction et embrasement",
+          "texte": "En présence du curé et du maire, la torche est bénie et allumée depuis la chambre des cloches ; elle brûle jusqu'au matin de Noël."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Oratino est à environ 8 km de Campobasso, desservie par la gare et reliée en bus ; parkings à l'entrée du bourg. Accès gratuit."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Suivez le cortège dès le départ pour sentir l'effort des porteurs, puis montez assez tôt sur le parvis de l'église pour voir l'embrasement."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une fête du village et de ses familles : ne gênez pas les porteurs ni les manœuvres de levage, respectez le périmètre de sécurité et la bénédiction, moment religieux."
+        },
+        {
+          "titre": "Climat et tenue",
+          "texte": "Soirée froide en altitude, parfois neigeuse : manteau, bonnet, chaussures antidérapantes pour les ruelles en pente ; gardez vos distances avec les braises."
+        }
+      ],
+      "le_saviez_vous": "Autrefois, les roseaux de la Faglia étaient « empruntés » sans permission dans les vignes des collines : le cri du capofaglia « Evviva le canne di… », jadis ironique envers les propriétaires volés, est aujourd'hui un vrai remerciement aux donateurs."
+    }
+  }
 }

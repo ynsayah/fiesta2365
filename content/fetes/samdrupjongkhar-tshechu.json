@@ -19,7 +19,7 @@
       "end": "2026-12-24"
     }
   ],
-  "rule": "Calendrier lunaire bhoutanais ; dates provisoires (calendrier ABTO), à confirmer.",
+  "rule": "Calendrier lunaire bhoutanais : du 13e au 15e jour du 11e mois ; pas d'édition en 2027, la suivante annoncée du 10 au 12 janvier 2028 (provisoire).",
   "name": {
     "fr": "Tshechu de Samdrup Jongkhar",
     "en": "Samdrup Jongkhar Tshechu"
@@ -32,10 +32,92 @@
   "photos": [],
   "videos": [],
   "sources": [
-    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026.pdf"
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026.pdf",
+    "https://www.windhorsetours.com/festival/samdrupjongkhar-festival",
+    "https://trulybhutan.com/attractions-in-samdrup-jongkhar/samdrup-jongkhar-festival/",
+    "https://www.bbs.bt/desuups-effectively-manage-waste-during-three-day-samdrup-jongkhar-tshechu",
+    "https://en.wikipedia.org/wiki/Samdrup_Jongkha_District",
+    "https://en.wikipedia.org/wiki/Samdrup_Jongkhar",
+    "https://en.wikivoyage.org/wiki/Samdrup_Jongkhar",
+    "https://littlebhutan.com/travel-guide/festival-schedules-2023-2024",
+    "https://www.youtube.com/watch?v=y5-Q9gWVhf0",
+    "https://www.youtube.com/watch?v=1aS_3rWJsbw"
   ],
   "featured": false,
   "added": "2026-12-19",
   "updated": "2026-12-19",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "samdrupjongkhar-tshechu.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "À l'aube, le grand thongdrel de Guru Tshengye déployé contre le mur du Rabdey de Samdrup Jongkhar, devant les fidèles en kira et gho venus le contempler."
+    },
+    "palette": [
+      "#f2c879",
+      "#a8322a",
+      "#2f5d8a",
+      "#6b2a3a",
+      "#2e3a2c"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À l'aube du dernier jour, dans la petite ville-frontière où le Bhoutan descend vers les plaines de l'Assam, une immense thangka de Guru Rinpoché se déroule devant les fidèles : la voir, dit-on, suffit à laver les fautes.",
+      "type": "tshechu bouddhique de district (danses masquées cham et dévoilement du thongdrel)",
+      "lieu": {
+        "ville": "Samdrup Jongkhar",
+        "region": "Dzongkhag de Samdrup Jongkhar, sud-est du Bhoutan",
+        "pays": "Bhoutan",
+        "contexte": "Plus grande ville de l'est du Bhoutan, à environ 170 m d'altitude, au pied des premières collines boisées de l'Himalaya et à quelques kilomètres de la frontière de l'Assam ; climat subtropical, décembre sec avec matinées fraîches et souvent brumeuses, après-midi ensoleillés."
+      },
+      "dates": {
+        "texte": "Du mardi 22 au jeudi 24 décembre 2026 (dates provisoires des calendriers touristiques, à confirmer sur place) ; aucune édition n'est annoncée pendant l'année civile 2027 : la suivante est prévue du 10 au 12 janvier 2028, à confirmer.",
+        "regle": "Calendrier lunaire bhoutanais : du 13e au 15e jour du 11e mois, ce qui fait osciller la fête entre fin décembre et janvier ; dates publiées un an à l'avance, provisoires."
+      },
+      "resume": "Pendant trois jours, la cour du Rabdey de Samdrup Jongkhar, le corps monastique du district, accueille le tshechu annuel : les moines et les danseurs du dzongkhag y exécutent les danses masquées (cham), accompagnées de chants et de danses folkloriques des écoles et associations locales. Les familles de toute la région viennent regarder, prier et recevoir des bénédictions. La fête culmine le dernier jour avec le dévoilement, à l'aube, du thongdrel de Guru Tshengye, grande thangka des huit manifestations de Guru Rinpoché, puis la danse du même nom. Loin des circuits de l'ouest du pays, c'est un tshechu de proximité, sans foule touristique.",
+      "moment": "À l'aube du troisième jour, le grand thongdrel de Guru Tshengye déployé contre le mur du Rabdey, tandis que les fidèles en kira et gho, encore saisis par la fraîcheur, s'avancent en silence pour le contempler.",
+      "moments": [
+        {
+          "quand": "Jours 1 et 2",
+          "titre": "Les danses masquées",
+          "texte": "Dans la cour, les moines du Rabdey et les danseurs laïcs du district enchaînent les cham, au son des longues trompes, des cymbales et des tambours, sous les yeux des familles assises tout autour."
+        },
+        {
+          "quand": "Entre les cham",
+          "titre": "Chants et danses du pays",
+          "texte": "Écoles et associations locales présentent chants et danses folkloriques, et les atsara, bouffons masqués, font rire l'assistance (leur présence ici est usuelle dans les tshechus, à confirmer pour ce programme)."
+        },
+        {
+          "quand": "Jour 3, à l'aube",
+          "titre": "Le dévoilement du thongdrel",
+          "texte": "La grande thangka de Guru Tshengye est déroulée avant le lever du soleil ; on vient la voir pour recevoir sa bénédiction, car elle est censée purifier ceux qui la contemplent."
+        },
+        {
+          "quand": "Jour 3",
+          "titre": "La danse de Guru Tshengye",
+          "texte": "Les moines dansent les huit manifestations de Guru Rinpoché, point d'orgue religieux de la fête, avant que le thongdrel ne soit roulé à nouveau."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "La ville se trouve à environ 5 km du poste-frontière de Darranga et à quelque 110 km (environ 3 h) de Guwahati, aéroport le plus proche ; par le nord, la route vient de Trashigang. Pour les visiteurs étrangers, un voyage organisé par une agence bhoutanaise agréée, avec la taxe de développement durable, est requis : vérifiez auprès de l'agence les modalités d'entrée par ce poste-frontière."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le dernier jour, très tôt, pour le thongdrel, qui est roulé peu après le lever du soleil ; arrivez tôt chaque jour, les places assises autour de la cour sont vite prises."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une cérémonie religieuse : silence pendant les bénédictions et le dévoilement, pas de flash pendant les rituels, demandez avant de photographier un moine de près, et ne traversez pas l'aire de danse. Tenue correcte exigée, épaules et jambes couvertes."
+        },
+        {
+          "titre": "Climat",
+          "texte": "Matinées fraîches, parfois brumeuses, et après-midi ensoleillés : prévoyez une veste légère, un chapeau et de l'eau ; les échoppes sont limitées autour de la cour. En hiver, évitez la route de nuit côté Assam à cause du brouillard."
+        }
+      ],
+      "le_saviez_vous": "Après deux éditions célébrées à huis clos pendant la pandémie, le tshechu a rouvert au public début janvier 2023 devant plus de 5 000 personnes, et ce sont des volontaires DeSuung qui ont ramassé les déchets toutes les deux heures, sac à la main, pour rendre la cour propre."
+    }
+  }
 }

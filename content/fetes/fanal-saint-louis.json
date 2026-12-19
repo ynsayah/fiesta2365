@@ -71,10 +71,88 @@
   ],
   "sources": [
     "https://www.au-senegal.com/le-fanal-de-saint-louis-une-tradition-lumineuse-au-coeur-de-la-ville,18643.html",
-    "https://www.au-senegal.com/le-fanal-de-saint-louis,560.html"
+    "https://www.au-senegal.com/le-fanal-de-saint-louis,560.html",
+    "https://www.au-senegal.com/le-fanal-de-saint-louis,560.html?lang=fr",
+    "https://www.au-senegal.com/fanal-de-saint-louis-un-evenement-charge-d-histoire,15504.html?lang=fr",
+    "https://www.ndarinfo.com/Le-fanal-de-Saint-Louis-Un-heritage-culturel-a-l-epreuve-de-la-modernite_a17562.html",
+    "https://fr.vikidia.org/wiki/Fanal_de_Saint-Louis",
+    "https://www.youtube.com/watch?v=d8dBAOVmo8s"
   ],
   "featured": true,
   "added": "2026-12-19",
   "updated": "2026-12-19",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "fanal-saint-louis.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "Un fanal géant en forme d'église, illuminé de l'intérieur, défile la nuit dans une rue de l'île de Saint-Louis, escorté de femmes en robes de signares et de batteurs de tam-tam."
+    },
+    "palette": [
+      "#0e1a33",
+      "#f2b84b",
+      "#d9643a",
+      "#e8d9b5",
+      "#2c5f6e"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Entre Noël et la Saint-Sylvestre, l'île de Saint-Louis s'illumine de fanaux géants, maisons, mosquées ou églises de bois et de papier qui roulent dans la nuit au rythme des tam-tams.",
+      "type": "défilé de lanternes et fête du patrimoine saint-louisien",
+      "lieu": {
+        "ville": "Saint-Louis (île de Ndar)",
+        "region": "Région de Saint-Louis",
+        "pays": "Sénégal",
+        "contexte": "Ancienne capitale coloniale posée sur une île étroite du fleuve Sénégal, reliée au continent par le pont Faidherbe et inscrite au patrimoine mondial ; maisons basses à balcons de fer forgé, notamment dans le quartier Sindoné, au sud de l'île. Fin décembre, saison sèche, ciel clair et soirées plus fraîches."
+      },
+      "dates": {
+        "texte": "Du jeudi 24 au mercredi 30 décembre 2026 selon l'agenda d'Au Sénégal (programme détaillé et soir du grand défilé à confirmer) ; fin décembre 2027, dates à confirmer.",
+        "regle": "Chaque année en décembre, autour de Noël et de la fin d'année ; le Fanal historique avait lieu le 31 décembre, l'édition moderne relancée en 2000 s'étale sur une semaine fin décembre (24e édition du 24 au 31 décembre 2024)."
+      },
+      "resume": "Au XVIIIe siècle, alors que Saint-Louis n'avait pas d'éclairage public, les signares, riches femmes métisses de la ville, se rendaient à la messe de minuit de Noël précédées d'esclaves portant des lampions : c'est de ce cortège que serait né le Fanal. Après la Première Guerre mondiale, les menuisiers construisirent de grands fanaux roulants, jusqu'à cinq mètres de haut, reproduisant l'église, la mosquée, le gouvernorat ou la gare, et les quartiers rivalisaient le 31 décembre devant un jury. Interdit sous Senghor, le Fanal a été relancé en 2000 par la journaliste et comédienne Marie Madeleine Diallo, avec un thème chaque année, un « In » et un « Off », troupes de danse et de théâtre. Le défilé, en accès libre, fait revivre costumes de signares, chants à la gloire des parrains et savoir-faire des artisans de Ndar.",
+      "moment": "Le soir du grand défilé, un fanal géant en forme d'église, éclairé de l'intérieur, roule dans une rue de l'île bordée de maisons à balcons, escorté de femmes en robes de signares à larges jupes et de batteurs de tam-tam.",
+      "moments": [
+        {
+          "quand": "Décembre, en amont",
+          "titre": "La fabrication des fanaux",
+          "texte": "Pendant des semaines, artisans et groupes construisent des structures de bois couvertes de papier ou de tissu, souvent sur roues, et répètent les chants en secret."
+        },
+        {
+          "quand": "Fin décembre, en journée",
+          "titre": "Le « In » et le « Off »",
+          "texte": "Spectacles de danse, de théâtre et animations culturelles dans la ville, autour du thème de l'édition (programme à confirmer chaque année)."
+        },
+        {
+          "quand": "Le soir du défilé",
+          "titre": "Le cortège des fanaux",
+          "texte": "Les lanternes illuminées parcourent les rues du centre de l'île, accompagnées de tam-tams, de chants, de danses et de claquements de mains."
+        },
+        {
+          "quand": "Pendant le défilé",
+          "titre": "Les signares et les chants des mbootaye",
+          "texte": "Femmes en robes à volants évoquant les signares, et chants composés à la gloire du parrain ou de la marraine de chaque groupe."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Saint-Louis est au nord du pays, à plusieurs heures de route de Dakar ; on entre sur l'île par le pont Faidherbe. Hôtels et maisons d'hôtes nombreux sur l'île, mais très demandés pendant les fêtes : réservez tôt."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le soir du grand défilé, dont la date et l'heure sont annoncées par les organisateurs et la presse locale (Ndarinfo) : vérifiez sur place. Arrivez tôt pour trouver une place le long du parcours ou près de la place Faidherbe."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le défilé est public et gratuit. Les chants honorent des familles et des parrains : écoutez-les comme un hommage, demandez avant de photographier de près les participants en costume, et laissez passer les fanaux, lourds et fragiles."
+        },
+        {
+          "titre": "Climat et tenue",
+          "texte": "Saison sèche : journées ensoleillées, soirées plus fraîches et vent possible sur le fleuve ; prévoyez une petite laine, des chaussures confortables et une tenue correcte, la ville étant majoritairement musulmane."
+        }
+      ],
+      "le_saviez_vous": "Le premier grand fanal roulant, apparu après la Première Guerre mondiale, est attribué au menuisier Aziz Diallo, du quartier de Sor : il reproduisait l'église dite « de Lourdes » de son quartier, sur un chariot à quatre roues."
+    }
+  }
 }
