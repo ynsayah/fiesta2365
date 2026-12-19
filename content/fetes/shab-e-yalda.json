@@ -59,10 +59,86 @@
     }
   ],
   "sources": [
-    "https://www.remitly.com/blog/lifestyle-culture/yalda-night-dates-meaning-and-traditions/"
+    "https://www.remitly.com/blog/lifestyle-culture/yalda-night-dates-meaning-and-traditions/",
+    "https://en.wikipedia.org/wiki/Yalda_Night",
+    "https://www.youtube.com/watch?v=02tfup4Cbww",
+    "https://www.youtube.com/watch?v=7Lnus_Qoa54"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-19",
+  "by": "agent",
+  "illustration": {
+    "file": "shab-e-yalda.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "La lecture du fal-e Hafez autour de la table de Yalda, quand une aïeule ouvre le Divan au milieu des grenades et des bougies."
+    },
+    "palette": [
+      "#9B1B30",
+      "#E8475B",
+      "#93C572",
+      "#1D2747",
+      "#E0A84A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pour la nuit la plus longue de l'année, les familles iraniennes veillent autour de grenades ouvertes et de pastèques, et laissent le poète Hafez leur répondre.",
+      "type": "veillée familiale du solstice d'hiver",
+      "lieu": {
+        "ville": "Partout en Iran (et dans la diaspora)",
+        "region": "Iran, Afghanistan et monde persanophone",
+        "pays": "Iran",
+        "contexte": "Des montagnes enneigées d'Alborz aux villes du plateau, c'est le début du grand froid : la fête se vit à l'intérieur, chez les aînés, dans la chaleur des maisons."
+      },
+      "dates": {
+        "texte": "Soir du lundi 21 décembre 2026 jusqu'à l'aube du 22 ; en 2027, soir du 21 décembre (à confirmer : selon les années, le 20 ou le 21).",
+        "regle": "Nuit du dernier jour d'Azar au 1er jour de Dey du calendrier solaire iranien, qui correspond au solstice d'hiver."
+      },
+      "resume": "Shab-e Yalda, ou Shab-e Chelleh, est la veillée de la nuit la plus longue de l'année, qui clôt l'automne. Son nom vient d'un mot syriaque signifiant « naissance » : celle du soleil qui va regagner du terrain sur l'obscurité, selon des traditions antérieures à l'islam. Les familles se réunissent chez les plus âgés, partagent grenades, pastèque, fruits secs et douceurs, se racontent des histoires et lisent de la poésie jusque tard. Le geste le plus attendu est le fal-e Hafez : on ouvre au hasard le Divan du poète du XIVe siècle et l'on médite sur le vers tombé. La fête a été inscrite au patrimoine culturel immatériel de l'UNESCO en 2022.",
+      "moments": [
+        {
+          "quand": "Fin d'après-midi",
+          "titre": "Préparer la table",
+          "texte": "Grenades égrenées, pastèque, noix, pistaches, fruits secs et douceurs sont disposés, parfois sur le korsi, table basse chauffée sous une couverture."
+        },
+        {
+          "quand": "Début de soirée",
+          "titre": "Chez les aînés",
+          "texte": "Enfants et petits-enfants rejoignent les grands-parents ; on partage un dîner, parfois des plats régionaux."
+        },
+        {
+          "quand": "Soirée",
+          "titre": "Le fal-e Hafez",
+          "texte": "Un membre de la famille fait un vœu, ouvre le Divan au hasard et lit le ghazal à voix haute ; selon la tradition, il ne faut pas consulter le poète plus de trois fois."
+        },
+        {
+          "quand": "Tard dans la nuit",
+          "titre": "Veiller jusqu'à la lumière",
+          "texte": "Histoires, poésie, musique et jeux prolongent la nuit, pour accueillir le retour de la lumière."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Yalda n'est pas un spectacle public mais une fête de famille : la meilleure façon de la vivre est d'être invité. En voyage, les rues, pâtisseries et marchés de fruits s'animent les jours précédents, et des cafés ou centres culturels organisent des soirées."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les jours qui précèdent pour l'ambiance des marchés (pyramides de grenades et de pastèques), puis la soirée du 21 si l'on est reçu dans une famille."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Si vous êtes invité, apportez des fruits, des douceurs ou des noix ; demandez avant de photographier les personnes chez elles. Le fal-e Hafez est vécu comme un moment de réflexion, pas comme une attraction."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue chaude et correcte pour l'extérieur (et, pour les visiteuses en Iran, le respect des règles vestimentaires en vigueur) ; à l'intérieur, on se déchausse souvent."
+        }
+      ],
+      "le_saviez_vous": "Dans le Khorasan, on prépare pour Yalda une douceur appelée kafbikh, notamment à Gonabad et Birjand ; certaines régions mettent un point d'honneur à servir quarante sortes de mets cette nuit-là.",
+      "moment": "La lecture du fal-e Hafez autour de la table de Yalda, quand une aïeule ouvre le Divan au milieu des grenades et des bougies."
+    }
+  }
 }

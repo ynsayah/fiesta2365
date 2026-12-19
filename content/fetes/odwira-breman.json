@@ -5,8 +5,8 @@
     "en": "Odwira of Breman"
   },
   "description": {
-    "fr": "Fête de purification annuelle des Akan de Breman : les tombes royales sont nettoyées, puis le chef suprême siège en grand apparat sous les parasols pour recevoir l'hommage des chefs et des reines mères. La fête se clôt par un culte interconfessionnel.",
-    "en": "Annual purification festival of the Akan of Breman: royal tombs are cleaned, then the paramount chief sits in state under great umbrellas to receive his people."
+    "fr": "Fête annuelle de purification des Akan de Breman : rites coutumiers, puis grand durbar où les chefs drapés de kente et parés d'or arrivent en palanquin, salués par les salves des compagnies Asafo. La fête se clôt par un culte interconfessionnel.",
+    "en": "Annual purification festival of the Akan of Breman: customary rites, then a grand durbar where chiefs in kente and gold regalia arrive in palanquins, saluted by musket volleys from the Asafo companies. It closes with an interfaith service."
   },
   "country": {
     "fr": "Ghana",
@@ -51,10 +51,94 @@
     }
   ],
   "sources": [
-    "https://gna.org.gh/2026/11/breman-marks-odwira-festival/"
+    "https://gna.org.gh/2026/11/breman-marks-odwira-festival/",
+    "https://www.graphic.com.gh/news/general-news/grand-durbar-climaxes-breman-odwira-festival.html",
+    "https://ghanaweb.com/GhanaHomePage/regional/Breman-Asikuma-marks-Odwira-Afahye-196114",
+    "https://www.newsghana.com.gh/breman-odwira-2026-puts-youth-at-development-centre/",
+    "https://www.myjoyonline.com/2026-breman-odwira-festival-will-be-different-nana-barima-fi-iii/",
+    "https://www.youtube.com/watch?v=mNLGKslhQ1I",
+    "https://www.youtube.com/watch?v=3OS6gUwiJM4"
   ],
   "featured": false,
   "added": "2026-11-20",
-  "updated": "2026-11-20",
-  "by": "agent"
+  "updated": "2026-12-19",
+  "by": "agent",
+  "illustration": {
+    "file": "odwira-breman.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "L'arrivée des chefs en palanquin le jour du grand durbar, portés au-dessus de la foule dans la rue principale de Breman Asikuma."
+    },
+    "palette": [
+      "#D4A017",
+      "#1F7A3E",
+      "#B3261E",
+      "#A0522D",
+      "#EEF2F0"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pendant presque trois semaines, Breman Asikuma se purifie, jeûne, défile et danse, jusqu'au samedi où chefs et reines mères arrivent en palanquin, drapés de kente et d'or.",
+      "type": "fête akan de purification et d'action de grâce (afahye)",
+      "lieu": {
+        "ville": "Breman Asikuma",
+        "region": "Région Centrale (district d'Asikuma Odoben Brakwa)",
+        "pays": "Ghana",
+        "contexte": "Petite ville de collines boisées et de cacaoyères à l'intérieur de la région Centrale ; en novembre, fin de la saison des pluies, air chaud et humide, verdure dense."
+      },
+      "dates": {
+        "texte": "Du mercredi 4 au dimanche 22 novembre 2026 ; grand durbar des chefs le samedi 21 novembre 2026 (déduit du programme publié). Édition 2027 : novembre, dates à confirmer.",
+        "regle": "Fixée chaque année par le Conseil traditionnel de Breman ; en 2026, lancement officiel le 7 juin et festival en novembre."
+      },
+      "resume": "L'Odwira est, chez les Akan, un temps de purification, d'action de grâce et de réunion communautaire. À Breman Asikuma, il rappelle aussi la migration des ancêtres venus d'Asante Breman, dans la région Ashanti, vers 1600 selon la presse ghanéenne. Le programme commence par une période d'interdiction des bruits (Bayeredi), puis enchaîne jeûne et prières, défilés nocturnes, concours, journée de la jeunesse et élection de Miss. Il culmine avec le grand durbar où le chef suprême, Odeefuo Amoakwa Buadu VIII, reçoit l'hommage de ses chefs et de son peuple, avant un culte interconfessionnel de clôture.",
+      "moments": [
+        {
+          "quand": "4-9 novembre 2026",
+          "titre": "Bayeredi, le silence",
+          "texte": "Une interdiction des bruits (tambours, festivités) précède la fête, puis est levée solennellement."
+        },
+        {
+          "quand": "13-14 novembre",
+          "titre": "Jeûne, prières et défilé de nuit",
+          "texte": "Une journée de jeûne et de prières, suivie d'un défilé de chars nocturne et d'un grand nettoyage de la ville."
+        },
+        {
+          "quand": "18 novembre",
+          "titre": "Breman Day et défilé bleu",
+          "texte": "Durbar de la jeunesse et défilé « Wobetwi », temps fort du thème 2026 consacré aux jeunes."
+        },
+        {
+          "quand": "Samedi 21 novembre",
+          "titre": "Le grand durbar des chefs",
+          "texte": "Les chefs et reines mères traversent la ville en palanquin, salués par les tirs des compagnies Asafo, avant de siéger pour recevoir l'hommage du peuple ; carnaval de rue et dîner dansant royal suivent."
+        },
+        {
+          "quand": "Dimanche 22 novembre",
+          "titre": "Culte interconfessionnel",
+          "texte": "Le festival se clôt par un service religieux réunissant les différentes confessions de la ville."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Breman Asikuma est accessible par la route depuis Cape Coast ou Accra (comptez plusieurs heures depuis Accra). Logements limités sur place : réservez tôt ou dormez dans une ville voisine."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le samedi du grand durbar : placez-vous le long de la rue principale le matin pour voir passer les palanquins, puis rejoignez le terrain du durbar."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les rites de purification et les visites aux lieux sacrés relèvent de la chefferie et ne sont pas ouverts au public. Pendant le Bayeredi, le silence demandé s'applique à tous. Ne passez jamais entre un chef et son porte-parole, et demandez avant de photographier les chefs de près."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue correcte et légère ; un tissu wax ou kente est bien accueilli. Le noir et le rouge sont associés au deuil chez les Akan : préférez des couleurs vives ou le blanc. Chapeau et eau indispensables."
+        }
+      ],
+      "le_saviez_vous": "Le chef suprême de Breman, Odeefuo Amoakwa Buadu VIII, préside aussi la Chambre des chefs de toute la région Centrale ; en 2019, le grand durbar marquait en même temps les dix ans de son intronisation.",
+      "moment": "L'arrivée des chefs en palanquin le jour du grand durbar, portés au-dessus de la foule dans la rue principale de Breman Asikuma."
+    }
+  }
 }

@@ -25,8 +25,8 @@
     "en": "Aguinaldo Boyacense"
   },
   "description": {
-    "fr": "Fête de Noël andine née en 1956 : comparsas déguisées, chars de papier mâché, verbenas sur la Plaza de Bolívar et novenas à 2 800 m d'altitude. Le grand défilé traditionnel revient cette année du Bosque de la República aux Nieves.",
-    "en": "An Andean Christmas festival born in 1956: costumed comparsas, papier-mâché floats, verbenas on Plaza de Bolívar and novenas at 2,800 m altitude. The great traditional parade returns this year from the Bosque de la República to Las Nieves."
+    "fr": "Fête de Noël andine née au milieu des années 1950 : comparsas déguisées, chars de papier mâché, verbenas sur la Plaza de Bolívar et novenas à 2 800 m d'altitude. Le grand défilé traditionnel revient cette année du Bosque de la República aux Nieves.",
+    "en": "Andean Christmas festival born in the mid-1950s: costumed comparsas, papier-mâché floats, verbenas on Plaza de Bolívar and novenas at 2,800 m. This year the big traditional parade returns, from the Bosque de la República to Las Nieves."
   },
   "translations_machine": [],
   "photos": [],
@@ -42,10 +42,92 @@
     }
   ],
   "sources": [
-    "https://newsroom.rcnradio.com/colombia/aguinaldo-boyacense-2026-fechas-artistas-y-actividades-para-disfrutar-en-tunja"
+    "https://newsroom.rcnradio.com/colombia/aguinaldo-boyacense-2026-fechas-artistas-y-actividades-para-disfrutar-en-tunja",
+    "https://www.colombia.com/turismo/ferias-y-fiestas/aguinaldo-boyacense/",
+    "https://ciencialatina.org/index.php/cienciala/article/view/8321",
+    "https://www.youtube.com/watch?v=gjfhI_iwVwU",
+    "https://www.youtube.com/watch?v=YXMcmo36mHA"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-19",
+  "by": "agent",
+  "illustration": {
+    "file": "aguinaldo.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "Le grand défilé de carrozas et de comparsas descendant vers la Plazoleta de las Nieves, en fin d'après-midi, sur le thème des mythes et légendes de Tunja."
+    },
+    "palette": [
+      "#F2EEE6",
+      "#C9962E",
+      "#B22A2A",
+      "#2E6B3F",
+      "#B8925A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À 2 800 m d'altitude, Tunja fête Noël pendant une semaine : chars géants, comparsas déguisées et nuits de verbena sur la Plaza de Bolívar.",
+      "type": "fête de Noël populaire et carnaval andin",
+      "lieu": {
+        "ville": "Tunja",
+        "region": "Boyacá",
+        "pays": "Colombie",
+        "contexte": "Capitale de Boyacá sur l'altiplano andin, à environ 2 800 m ; en décembre, saison sèche, journées lumineuses et nuits froides qui imposent ruana et chapeau."
+      },
+      "dates": {
+        "texte": "Du mercredi 16 au mardi 22 décembre 2026 (71e édition), grand défilé le dimanche 20 décembre. Édition 2027 : mi-décembre, dates à confirmer.",
+        "regle": "Chaque année pendant la semaine qui précède Noël, en même temps que les novenas de Navidad (16-24 décembre) ; les dates sont fixées par la mairie de Tunja."
+      },
+      "resume": "L'Aguinaldo Boyacense est la grande fête de Noël de Tunja, née au milieu des années 1950 : selon la légende locale, un sergent de police, Carlos Julio Umaña, se serait déguisé avec ses hommes pour mettre la ville en fête, avant que la mairie ne l'officialise. Pendant une semaine, novenas, concerts gratuits et verbenas se succèdent sur la Plaza de Bolívar et la Plazoleta de las Nieves. Le sommet est le défilé de carrozas (chars) et de comparsas costumées, qui en 2026 retrouve son parcours historique, du Bosque de la República aux Nieves, sur le thème des mythes, légendes et traditions de Tunja. La fête se fait sans feux d'artifice, par égard pour les animaux et les personnes sensibles au bruit.",
+      "moments": [
+        {
+          "quand": "Chaque soir, 16-22 décembre",
+          "titre": "Novenas de Navidad",
+          "texte": "Prières et chants de Noël en famille et dans les quartiers, tradition colombienne qui accompagne toute la semaine."
+        },
+        {
+          "quand": "Dimanche 20 décembre, journée",
+          "titre": "Le grand défilé",
+          "texte": "Chars allégoriques et comparsas costumées descendent du Bosque de la República jusqu'à la Plazoleta de las Nieves, sur le thème des mythes et légendes de Tunja."
+        },
+        {
+          "quand": "Chaque nuit",
+          "titre": "Verbenas sur la Plaza de Bolívar",
+          "texte": "Concerts gratuits de salsa, vallenato, rock ou musique populaire devant la cathédrale, jusque tard dans la nuit froide."
+        },
+        {
+          "quand": "Toute la semaine",
+          "titre": "La Parranda que Anda",
+          "texte": "Une tournée musicale qui va de quartier en quartier (Libertador, Las Quintas, Bello Horizonte en 2026)."
+        },
+        {
+          "quand": "Mardi 22 décembre",
+          "titre": "Grande clôture",
+          "texte": "Dernière nuit de concerts sur la place, avec notamment l'Orquesta Aragón de Cuba à l'affiche 2026."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Tunja est à environ deux heures et demie de route de Bogotá ; bus fréquents depuis le terminal du nord. Réservez l'hébergement tôt pour la semaine de la fête."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le dimanche du défilé pour les chars et comparsas, en se plaçant le long du parcours vers Las Nieves ; puis une nuit de verbena sur la Plaza de Bolívar."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les novenas et les messes sont des moments de prière ouverts mais pas des spectacles : discrétion dans les églises. Foule très dense aux concerts : surveillez vos affaires."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Le froid nocturne de l'altiplano surprend : pull chaud, veste, bonnet ou ruana, et protection solaire le jour (le soleil d'altitude brûle)."
+        }
+      ],
+      "le_saviez_vous": "L'Aguinaldo Boyacense se déroule sans aucun spectacle pyrotechnique : un choix assumé par Tunja pour protéger les personnes sensibles au bruit, les animaux domestiques et la faune.",
+      "moment": "Le grand défilé de carrozas et de comparsas descendant vers la Plazoleta de las Nieves, en fin d'après-midi, sur le thème des mythes et légendes de Tunja."
+    }
+  }
 }

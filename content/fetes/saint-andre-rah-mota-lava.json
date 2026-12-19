@@ -51,10 +51,88 @@
     }
   ],
   "sources": [
-    "https://www.vanuatu.travel/saint-andrews-day-cultural-festival-a-unique-blend-of-tradition-and-faith"
+    "https://www.vanuatu.travel/saint-andrews-day-cultural-festival-a-unique-blend-of-tradition-and-faith",
+    "https://www.vanuatu.travel/fr/experience-fr-fr/tous-les-evenements/event/197-st-andrews-and-leaf-fishing-festival",
+    "https://www.vanuatu.travel/nz/rah-island-kastom-tour",
+    "https://en.wikipedia.org/wiki/Motalava",
+    "https://www.youtube.com/watch?v=rbCPKiFkKZ8",
+    "https://www.youtube.com/watch?v=xhKAZUlMHrc"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-19",
+  "by": "agent",
+  "illustration": {
+    "file": "saint-andre-rah-mota-lava.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "La pêche au grand filet de feuilles de cocotier dans le lagon turquoise entre Rah et Mota Lava, avec le rocher de Rah en toile de fond."
+    },
+    "palette": [
+      "#2BB3B1",
+      "#4C8C2B",
+      "#EFE3C2",
+      "#3E3A36",
+      "#C8372D"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au bout de l'archipel du Vanuatu, deux îles fêtent saint André entre chorales, danses du serpent de mer, pêche au filet de feuilles de cocotier et repas cuits à la vapeur du volcan.",
+      "type": "fête patronale chrétienne et festival coutumier (kastom)",
+      "lieu": {
+        "ville": "Îles de Rah et Mota Lava",
+        "region": "Îles Banks, province de Torba",
+        "pays": "Vanuatu",
+        "contexte": "Mota Lava, île volcanique de 24 km² au profil en selle, et le minuscule îlot de Rah (50 ha), reliés par un platier de corail praticable à marée basse ; fin novembre, début de la saison chaude et humide, avec risque de cyclones."
+      },
+      "dates": {
+        "texte": "Fin novembre 2026, autour du lundi 30 novembre (dates exactes à confirmer ; édition 2025 annoncée du 27 au 30 novembre). 2027 : autour du 30 novembre, à confirmer.",
+        "regle": "Autour du 30 novembre, fête de saint André, patron des communautés ; le programme est fixé chaque année par les organisateurs locaux et l'office du tourisme de Torba."
+      },
+      "resume": "Dans les îles Banks, à l'extrême nord du Vanuatu, la fête de saint André est célébrée depuis plus d'un siècle selon l'office du tourisme, en mêlant foi chrétienne et coutume. Pendant trois jours, chorales gospel et danses coutumières d'hommes et de femmes se succèdent, dont les célèbres danses du serpent de mer de Rah. Les visiteurs peuvent participer à une pêche traditionnelle avec un grand filet de feuilles de cocotier, de lianes et des arcs, pour le repas du soir, cuit dans des fours chauffés par l'activité volcanique. On peut aussi gravir le rocher de Rah, site sacré, ou le mont Tuntog.",
+      "moments": [
+        {
+          "quand": "Matin du 30 novembre",
+          "titre": "Office de la Saint-André",
+          "texte": "La communauté se rassemble pour la célébration chrétienne, portée par les chorales."
+        },
+        {
+          "quand": "Midi, marée favorable",
+          "titre": "Pêche au filet de feuilles",
+          "texte": "Villageois et visiteurs avancent dans le lagon en tirant un long filet de feuilles de cocotier et de lianes pour rabattre les poissons, arcs et flèches à la main."
+        },
+        {
+          "quand": "Après-midi",
+          "titre": "Danses du serpent de mer",
+          "texte": "Sur la place du village de Rah, les danseurs coutumiers ondulent en file au rythme des chants, l'une des danses emblématiques de l'île."
+        },
+        {
+          "quand": "Soir",
+          "titre": "Festin du four volcanique",
+          "texte": "Le poisson et les tubercules sont cuits dans les « fours volcaniques », puis partagés, avec chorales et musique d'orchestre de bambou."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Vols intérieurs vers l'aérodrome de Mota Lava depuis Santo (Luganville), à vérifier car les rotations sont irrégulières ; Rah se rejoint à pied par le platier à marée basse ou en pirogue. Hébergement en petits bungalows locaux, à réserver via le centre d'information touristique de Santo."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le jour même de la Saint-André pour l'office et les danses ; venez quelques jours avant, la logistique dans les Banks demande de la souplesse."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le rocher de Rah est un site kastom sacré : on y va avec un guide local, et la grimpe, non validée par le tourisme de Torba, est risquée. Demandez toujours la permission avant de photographier une danse ou des personnes ; certaines danses coutumières peuvent être soumises à des règles locales."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue modeste (épaules et genoux couverts, surtout à l'église), chaussures pour le corail, protection solaire, anti-moustique ; espèces en vatu, les distributeurs sont absents."
+        }
+      ],
+      "le_saviez_vous": "Selon le tourisme du Vanuatu, le site au pied du rocher de Rah abritait autrefois la « banque » de monnaie de coquillages qui servait aux communautés des îles Banks, jusqu'à ce qu'une catastrophe naturelle en scelle l'entrée.",
+      "moment": "La pêche au grand filet de feuilles de cocotier dans le lagon turquoise entre Rah et Mota Lava, avec le rocher de Rah en toile de fond."
+    }
+  }
 }

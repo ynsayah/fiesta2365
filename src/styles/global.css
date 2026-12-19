@@ -200,3 +200,38 @@ textarea { min-height: 140px; resize: vertical; }
 @media (max-width: 760px) { .foot .wrap { grid-template-columns: 1fr; } }
 .prose { display: grid; gap: 16px; max-width: 70ch; }
 .prose h2 { font-size: var(--step-2); margin-top: 12px; }
+
+/* Pages illustrées : héros plein écran avec l'illustration du moment clé */
+.ihero { position: relative; min-height: min(92svh, 860px); display: flex; align-items: flex-end; color: #fff; overflow: hidden; background: #0b0d1a; isolation: isolate; }
+.ihero-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.ihero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(5,6,14,.25) 0%, transparent 25%, transparent 45%, rgba(5,6,14,.6) 75%, rgba(5,6,14,.9) 100%); }
+.ihero-txt { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 max(5vw, 16px) clamp(28px, 7vh, 64px); display: grid; gap: 12px; }
+.ihero .kick { color: color-mix(in srgb, var(--acc) 45%, #fff); font-weight: 600; font-size: .95rem; text-shadow: 0 1px 10px rgba(0,0,0,.8); }
+@media (max-width: 700px) { .ihero::before { background: linear-gradient(180deg, rgba(5,6,14,.2) 0%, transparent 20%, rgba(5,6,14,.55) 45%, rgba(5,6,14,.92) 100%); } }
+.ihero h1 { font-size: clamp(2.4rem, 1.4rem + 4.4vw, 5rem); line-height: 1.02; max-width: 16ch; text-shadow: 0 2px 28px rgba(0,0,0,.5); margin: 0; }
+.ihero .lede { font-size: clamp(1.05rem, .95rem + .5vw, 1.35rem); max-width: 52ch; margin: 0; text-shadow: 0 1px 14px rgba(0,0,0,.6); }
+.ihero .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; }
+.ihero .pills span { padding: 8px 14px; border-radius: 999px; background: rgba(10,12,24,.45); backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,.22); font-size: .92rem; }
+@media (min-width: 960px) { .ihero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(5,6,14,.6) 0%, rgba(5,6,14,.3) 35%, transparent 60%); } .ihero-txt > * { max-width: min(58%, 720px); } }
+.story { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+@media (min-width: 960px) { .story { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); align-items: start; } .story-side { position: sticky; top: 88px; } }
+.story h2 { font-size: var(--step-2); margin: 28px 0 14px; }
+.story .resume { font-size: 1.15rem; line-height: 1.65; margin: 0; }
+.story .resume::first-letter { float: left; font-size: 3.4em; line-height: .9; margin: 4px 8px 0 0; color: var(--acc); font-family: var(--f-display, Georgia, serif); }
+.story .must { margin-top: 26px; padding: 20px 22px; border-radius: 14px; background: color-mix(in srgb, var(--acc) 14%, transparent); border-inline-start: 5px solid var(--acc); }
+.story .must h2 { margin: 0 0 6px; font-size: var(--step-1, 1.2rem); }
+.story .must p { margin: 0; }
+.story .tl { list-style: none; margin: 0; padding: 0 0 0 22px; border-inline-start: 2px solid color-mix(in srgb, var(--acc) 60%, transparent); display: grid; gap: 18px; }
+.story .tl li { position: relative; }
+.story .tl li::before { content: ""; position: absolute; inset-inline-start: -29px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--acc); }
+.story .tl .q { display: block; font-size: .85rem; font-weight: 600; color: color-mix(in srgb, var(--acc) 55%, currentColor); }
+.story .tl p, .story .tips p { margin: 4px 0 0; }
+.story .tips { margin: 0; padding-inline-start: 22px; display: grid; gap: 14px; }
+.story .tips li::marker { color: var(--acc); font-weight: 700; }
+.story .dyk { margin: 28px 0 0; padding: 18px 22px; border-radius: 14px; background: color-mix(in srgb, var(--acc) 8%, transparent); font-style: italic; }
+.story .dyk b { font-style: normal; color: color-mix(in srgb, var(--acc) 55%, currentColor); }
+.story-side { padding: 22px; border-radius: 16px; background: color-mix(in srgb, var(--acc) 9%, transparent); border: 1px solid color-mix(in srgb, var(--acc) 30%, transparent); }
+.story-side h2 { margin-top: 0; }
+.story-side dl { margin: 0; display: grid; gap: 12px; }
+.story-side dt { font-size: .82rem; font-weight: 600; opacity: .75; }
+.story-side dd { margin: 2px 0 0; }

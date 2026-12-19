@@ -67,10 +67,95 @@
     }
   ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Fiok_festival"
+    "https://en.wikipedia.org/wiki/Fiok_festival",
+    "https://en.wikipedia.org/wiki/Battle_of_Sandema",
+    "https://visitghana.com/feok-festival/",
+    "https://ghana-net.com/fiok-the-festival-of-resistance",
+    "https://www.gbcghanaonline.com/news/builsa-tradional-area-celebrates-feok-festival/2019/",
+    "https://ghanaremembers.com/stories/culture/fiok-festival-celebration-of-heritage-and-valour-by-the-people-of-sandema-in-the-upper-east-region.html",
+    "https://www.youtube.com/watch?v=PEVKxdiMfYU",
+    "https://www.youtube.com/watch?v=HOGwVwh3Sz0"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-19",
+  "by": "agent",
+  "illustration": {
+    "file": "fiok-festival-sandema.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "La danse de guerre : les troupes de danseurs-guerriers rejouent la bataille contre Babatu sur l'aire de fête de Sandema."
+    },
+    "palette": [
+      "#B5562E",
+      "#D9B76A",
+      "#E8DCC4",
+      "#2F3E66",
+      "#6B4226"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Sandema, les villages builsa reprennent arcs, haches et boucliers pour rejouer, en dansant, le jour où ils ont tenu tête aux razzias de Babatu.",
+      "type": "fête commémorative guerrière et action de grâce pour la récolte",
+      "lieu": {
+        "ville": "Sandema",
+        "region": "Upper East (district de Builsa North)",
+        "pays": "Ghana",
+        "contexte": "Savane du nord du Ghana en pleine saison sèche : herbes blondes, baobabs et karités, ciel souvent voilé par la poussière de l'harmattan en décembre."
+      },
+      "dates": {
+        "texte": "Décembre 2026 (jour exact à confirmer) ; l'édition 2024 s'est tenue le 21 décembre. Prochaine édition : décembre 2027, date à confirmer.",
+        "regle": "Chaque année en décembre, après les récoltes ; Wikipédia situe la fête dans la troisième semaine de décembre, la date précise est annoncée par la chefferie."
+      },
+      "resume": "Le Fiok (ou Feok) est la grande fête du peuple builsa, célébrée à Sandema par les chefs et la population de toute l'aire traditionnelle. Elle commémore la résistance victorieuse face aux razzias esclavagistes du chef de guerre zarma Babatu, à la fin du XIXe siècle, et remercie pour la récolte : le nom signifierait d'ailleurs « abondance de nourriture ». Des troupes de danseurs-guerriers venues des différents villages rejouent les combats d'autrefois devant le chef suprême des Builsa. C'est une fête d'identité et de solidarité, plus qu'un spectacle.",
+      "moments": [
+        {
+          "quand": "Matin du jour principal",
+          "titre": "Prières et libations",
+          "texte": "Des prêtres traditionnels versent des libations aux ancêtres pour ouvrir la fête, selon les récits de la presse ghanéenne."
+        },
+        {
+          "quand": "Fin de matinée",
+          "titre": "Arrivée des troupes de villages",
+          "texte": "Les groupes de danseurs-guerriers de chaque village entrent sur l'aire de fête, au son des tambours et des cris de guerre."
+        },
+        {
+          "quand": "Milieu de journée",
+          "titre": "La danse de guerre",
+          "texte": "Armés d'arcs, de flèches, de haches courtes, de lances et de boucliers, les danseurs rejouent la bataille contre Babatu ; c'est le moment que tout le monde filme."
+        },
+        {
+          "quand": "Après-midi",
+          "titre": "Le durbar",
+          "texte": "Le chef suprême de l'aire traditionnelle builsa reçoit l'hommage des sous-chefs, des guerriers et des notables, avec discours et invités officiels."
+        },
+        {
+          "quand": "Fin de journée",
+          "titre": "Danses et fête communautaire",
+          "texte": "Femmes et jeunes dansent à leur tour, les chants de guerre racontent l'histoire et la fête se prolonge dans les familles."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Sandema se trouve dans l'Upper East ; on y accède par la route, en passant en général par Bolgatanga ou Navrongo. Vérifiez la date auprès du district ou de l'office du tourisme ghanéen, elle n'est fixée que quelques semaines avant."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez tôt le matin du jour principal pour voir les libations et l'entrée des troupes avant que la foule ne se densifie autour de l'aire de danse."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les libations aux ancêtres sont un acte religieux : restez en retrait et demandez avant de photographier les prêtres ou les sanctuaires. Les armes des danseurs ne sont pas des accessoires de photo."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements couvrants et légers, chapeau, eau et foulard contre la poussière de l'harmattan ; la chaleur de midi est forte malgré la saison."
+        }
+      ],
+      "le_saviez_vous": "Selon Wikipédia, la danse de guerre du Fiok n'est devenue un événement public qu'en 1972, et des armes prises aux Zabarma seraient encore conservées comme reliques dans un sanctuaire, à Fiisa.",
+      "moment": "La danse de guerre : les troupes de danseurs-guerriers rejouent la bataille contre Babatu sur l'aire de fête de Sandema."
+    }
+  }
 }

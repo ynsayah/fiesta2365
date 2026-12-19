@@ -25,8 +25,8 @@
     "en": "San Martín Jilotepeque fair"
   },
   "description": {
-    "fr": "Fête patronale d'une commune kaqchikel des hautes terres : processions, élection de la reine indigène, palo volador et danses de cofradías.",
-    "en": "Patron-saint fair of a Kaqchikel highland town: processions, election of the indigenous queen, palo volador and cofradía dances."
+    "fr": "Fête patronale d'une commune kaqchikel des hautes terres : processions de saint Martin, foire et danses traditionnelles ; un palo volador y est filmé certaines années.",
+    "en": "Patron saint festival of a Kaqchikel highland town: processions for Saint Martin, a fair and traditional dances; a palo volador has been filmed there in some years."
   },
   "translations_machine": [],
   "photos": [
@@ -71,10 +71,88 @@
   ],
   "sources": [
     "https://www.prensalibre.com/hemeroteca/san-martin-jilotepeque-mezcla-de-costumbres/",
-    "https://livinginguatemala.com/ferias/chimaltenango/"
+    "https://livinginguatemala.com/ferias/chimaltenango/",
+    "https://www.prensalibre.com/?p=290783",
+    "https://livinginguatemala.com/es/municipios/san-martin-jilotepeque/",
+    "https://es.wikipedia.org/wiki/San_Mart%C3%ADn_Jilotepeque",
+    "https://www.youtube.com/watch?v=K0_5CeoVNI8",
+    "https://www.youtube.com/watch?v=CQaohuDRfBM"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-20",
-  "by": "import Fêtes du monde"
+  "updated": "2026-12-19",
+  "by": "import Fêtes du monde",
+  "illustration": {
+    "file": "san-martin-jilotepeque.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "Le palo volador au-dessus de la place pendant la fête de saint Martin, deux voltigeurs tournoyant au bout de leurs cordes au-dessus de la foule et de l'église blanche."
+    },
+    "palette": [
+      "#A3142B",
+      "#5B2A5E",
+      "#3A7BC8",
+      "#F4F1EA",
+      "#4F6B2C"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dans ce bourg kaqchikel perché à près de 1 800 m, la fête de saint Martin réunit procession, marimba, huipils tissés et voltigeurs du palo volador.",
+      "type": "fête patronale (feria titular)",
+      "lieu": {
+        "ville": "San Martín Jilotepeque",
+        "region": "Département de Chimaltenango, hautes terres centrales",
+        "pays": "Guatemala",
+        "contexte": "Bourg de montagne à environ 1 790 m d'altitude, entouré de collines de maïs et de caféiers ; en novembre, début de la saison sèche, matinées fraîches et ciel bleu profond."
+      },
+      "dates": {
+        "texte": "Du 9 au 11 novembre 2026, jour principal le mercredi 11 novembre ; en 2027, du 9 au 11 novembre (jour principal le jeudi 11).",
+        "regle": "Date fixe : le 11 novembre, fête de saint Martin de Tours, patron de la commune, précédée de deux jours de festivités."
+      },
+      "resume": "San Martín Jilotepeque est une commune majoritairement maya kaqchikel des hautes terres, à une heure de route de Guatemala Ciudad, dont le nom náhuatl évoque « la colline du maïs tendre ». Chaque année, du 9 au 11 novembre, elle fête saint Martin de Tours, son patron, avec messes, procession de l'image du saint, marimba, marché et manèges. Le palo volador, haut mât d'où des voltigeurs descendent suspendus à des cordes, fait partie des temps forts que les habitants filment, comme l'élection de la reine indigène et les danses des confréries décrites par les fiches du site. Le village, presque entièrement détruit par le séisme de 1976, est aussi réputé pour son tissage et ses rosaires en feuilles de maïs.",
+      "moments": [
+        {
+          "quand": "9 et 10 novembre",
+          "titre": "La feria s'installe",
+          "texte": "Marché, manèges, stands de douceurs typiques et marimba animent le centre autour de la place et de l'église."
+        },
+        {
+          "quand": "Veille de la fête",
+          "titre": "Élection de la reine indigène",
+          "texte": "Une jeune femme est choisie pour représenter la communauté kaqchikel, en huipil et coiffe traditionnels (programme exact à confirmer auprès de la municipalité)."
+        },
+        {
+          "quand": "11 novembre, matin",
+          "titre": "Messe et procession de saint Martin",
+          "texte": "L'image du saint, souvent représenté à cheval, sort de l'église portée par les fidèles et les confréries, au son de la musique et des pétards."
+        },
+        {
+          "quand": "11 novembre, journée",
+          "titre": "Le palo volador",
+          "texte": "Des voltigeurs grimpent au sommet d'un très haut mât et redescendent en tournoyant, suspendus à des cordes, sous les yeux de la foule."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Environ 70 km de route depuis Guatemala Ciudad, via Chimaltenango ; des bus locaux relient Chimaltenango au bourg. Peu d'hébergement sur place : dormir à Chimaltenango ou à Antigua est une option."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le matin du 11 novembre pour la messe et la procession, puis rester pour le palo volador ; arrivez tôt, la place se remplit vite."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La procession et les rites des confréries sont des actes de foi : ne coupez pas le cortège, restez discret dans l'église et demandez avant de photographier les personnes, surtout les aînés et les femmes en huipil."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Superposez les couches : il fait frais le matin à près de 1 800 m et le soleil tape à midi. Chaussures fermées pour les rues pentues et la foule."
+        }
+      ],
+      "le_saviez_vous": "Selon Prensa Libre, San Martín Jilotepeque a brièvement servi de siège au pouvoir en 1826 : le Congrès de l'État de Guatemala s'y est réuni pendant quatre jours.",
+      "moment": "Le palo volador au-dessus de la place pendant la fête de saint Martin, deux voltigeurs tournoyant au bout de leurs cordes au-dessus de la foule et de l'église blanche."
+    }
+  }
 }

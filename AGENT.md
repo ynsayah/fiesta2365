@@ -64,3 +64,30 @@ B. Emails. Dans Gmail (gestionaacc@gmail.com), cherche les messages reçus depui
    - Ne réponds jamais aux newsletters, notifications automatiques ni au spam. Applique le libellé « fiesta-traite » à chaque message traité.
 C. Termine par un message court à Younes : nombre de réponses envoyées, messages approuvés/rejetés, et la liste des brouillons sensibles à relire (expéditeur + sujet).
 ```
+
+## 3. « Fiesta365 — pages illustrées » (depuis le 19 déc. 2026)
+Chaque soir après la veille. Transforme des fiches en **pages illustrées** : une grande illustration du moment le plus fort de la fête (héros de la page et diaporama « écran TV ») et un contenu éditorial (accroche, résumé, moments clés, conseils pratiques, le saviez-vous, fiche pratique). Le diaporama `/tv/` ne montre QUE les fêtes illustrées. Modèle validé par Younes : les 10 premières pages (aguinaldo, annakut-dakor, fiok-festival-sandema, goenpai-drubchen, odwira-breman, procession-saint-nicolas-de-port, saint-andre-rah-mota-lava, san-martin-jilotepeque, shab-e-yalda, zhalete-hani).
+
+**Quelles fêtes chaque jour** : toutes les fiches ajoutées ou mises à jour par la veille du jour qui n'ont pas encore de champ `illustration` (8 au plus, les plus proches en date d'abord), puis **3 anciennes fiches** sans illustration (celles dont la prochaine date est la plus proche). Ce qui dépasse est repris les jours suivants, jusqu'à ce que toutes les fêtes soient illustrées.
+
+**Pour chaque fête, trois métiers dans l'ordre :**
+1. *Culture et tourisme* : recherche (sources de la fiche, offices de tourisme, presse régionale ; WebSearch sur youtube.com pour lire les titres et descriptions des vidéos et repérer les moments forts). Rien d'inventé ; l'incertain est dit comme tel. Respect des cultures ; signaler ce qui n'est pas ouvert au public.
+2. *Direction artistique* : suivre `agent/illustrations/STYLE.md` (affiche de voyage façon années 1930 en peinture numérique, 1600×1000, 4 à 6 plans, lumière unique, point focal x 500–1100, bas de l'image sombre pour le titre).
+3. *Illustration* : écrire `public/illustrations/<slug>.svg` (autonome, aucun `<text>`, aucune `<image>`, aucune ressource externe, moins de 300 Ko). On peut s'aider de `agent/illustrations/lib.py` et des exemples `agent/illustrations/exemples/*.py` (graine aléatoire fixe). Rendre avec `python3 agent/illustrations/render.py public/illustrations/<slug>.svg`, REGARDER le PNG (outil Read) et retoucher au moins une fois. Pas de visages détaillés, pas de logos, pas de clichés, pas de divinité représentée quand la tradition l'interdit.
+
+**Champs à ajouter à la fiche `content/fetes/<slug>.json`** :
+```json
+"illustration": { "file": "<slug>.svg", "added": "AAAA-MM-JJ", "alt": { "fr": "<le moment illustré, une phrase>" }, "palette": ["#rrggbb", "... 5 couleurs"] },
+"page": { "fr": {
+  "accroche": "une phrase qui donne envie",
+  "type": "ex. fête patronale, rite guerrier",
+  "lieu": { "ville": "", "region": "", "pays": "", "contexte": "paysage, climat de la saison" },
+  "dates": { "texte": "dates lisibles 2026-2027", "regle": "comment la date est fixée" },
+  "resume": "3 à 4 phrases",
+  "moment": "le moment à ne pas manquer (celui de l'illustration)",
+  "moments": [ { "quand": "", "titre": "", "texte": "" } ],
+  "pratique": [ { "titre": "", "texte": "" } ],
+  "le_saviez_vous": "un fait étonnant et vérifié"
+} }
+```
+Ajouter aux `sources` de la fiche les URL réellement utilisées ; corriger la description si la recherche contredit la fiche. `npm run check:data` vérifie ces champs et la présence de l'illustration.

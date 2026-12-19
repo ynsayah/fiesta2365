@@ -51,10 +51,88 @@
     }
   ],
   "sources": [
-    "https://www.etvbharat.com/en/state/divine-feast-and-sacred-theft-the-annakoot-tradition-of-dakor-enn25102103617"
+    "https://www.etvbharat.com/en/state/divine-feast-and-sacred-theft-the-annakoot-tradition-of-dakor-enn25102103617",
+    "https://investmentguruindia.com/newsdetail/over-3-000-kg-of-prasad-looted-in-centuries-old-tradition-annakoot-festival-at-dakor-temple-in-gujarat442367",
+    "https://en.wikipedia.org/wiki/Dakor",
+    "https://deshgujarat.com/2017/10/21/two-dead-during-traditional-annakoot-loot-ceremony-in-ranchhodrayji-temple-of-dakor/",
+    "https://www.youtube.com/watch?v=vMVYCP1iI-Q",
+    "https://www.youtube.com/shorts/7TSayxf6JiI"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
-  "by": "import Fêtes du monde"
+  "updated": "2026-12-19",
+  "by": "import Fêtes du monde",
+  "illustration": {
+    "file": "annakut-dakor.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "L'instant juste avant l'ouverture des portes : la montagne d'Annakut dressée et illuminée devant le sanctuaire, pendant le grand aarti, avec la foule massée derrière les grilles."
+    },
+    "palette": [
+      "#F28C28",
+      "#C99A2E",
+      "#F6F1E1",
+      "#C0272D",
+      "#2B1B12"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le lendemain de Diwali, à Dakor, une montagne de plus de 3 000 kg de mets offerts à Krishna disparaît en une dizaine de minutes, emportée par les villageois aux cris de « Jai Ranchhod ! ».",
+      "type": "offrande rituelle hindoue (Annakut, Govardhan Puja) suivie d'un « pillage » sacré",
+      "lieu": {
+        "ville": "Dakor",
+        "region": "District de Kheda, Gujarat",
+        "pays": "Inde",
+        "contexte": "Ville de pèlerinage de la plaine du Gujarat central, autour du temple de Ranchhodraiji et de son bassin sacré Gomti ; fin octobre-novembre, saison sèche qui commence, journées encore chaudes et lumière dorée."
+      },
+      "dates": {
+        "texte": "Mardi 10 novembre 2026 selon le calendrier du site (à confirmer auprès du temple) ; fin octobre ou début novembre 2027, date à confirmer.",
+        "regle": "Calendrier lunaire hindou : Annakut est célébré le 1er jour de la quinzaine claire de Kartik, avec la Govardhan Puja, le lendemain de Diwali ; le temple peut le décaler d'un jour pour raisons astrologiques, comme en 2025."
+      },
+      "resume": "Au temple de Ranchhodraiji, haut lieu du culte de Krishna au Gujarat, l'Annakut est la « montagne de nourriture » offerte au dieu en souvenir de l'épisode où Krishna souleva le mont Govardhan pour protéger les bouviers des pluies d'Indra. En 2025, plus de 151 man, soit plus de 3 000 kg, de riz, boondi, douceurs au safran et au ghee, dal et curries ont été dressés devant la divinité, couronnés d'un gros laddoo de boondi. Après la Govardhan Puja du matin, l'offrande de midi et le grand aarti, les portes s'ouvrent vers 14 h aux habitants d'environ 80 villages voisins, invités par écrit, qui se ruent pour emporter la nourriture bénie. Selon le temple, la coutume remonte à plus de 250 ans, à la construction du sanctuaire actuel, et ce prasad est censé protéger de la maladie toute l'année.",
+      "moments": [
+        {
+          "quand": "Matin",
+          "titre": "Govardhan Puja",
+          "texte": "Rituels en l'honneur du mont Govardhan et de Krishna, qui ouvrent la journée au temple."
+        },
+        {
+          "quand": "Midi",
+          "titre": "L'offrande de l'Annakut",
+          "texte": "La montagne de mets est présentée à Ranchhodraiji, paré d'une guirlande de tulsi, puis vient le Maha Aarti, grand rite des lampes."
+        },
+        {
+          "quand": "Vers 13 h 30-14 h 30",
+          "titre": "Le « pillage » sacré",
+          "texte": "Les portes s'ouvrent et les villageois invités se précipitent pour emporter riz et douceurs : en 2025, tout a disparu en une dizaine de minutes."
+        },
+        {
+          "quand": "Après-midi et soir",
+          "titre": "Le partage au village",
+          "texte": "Les villageois rapportent le prasad chez eux et le partagent avec leurs proches, souvent gardé précieusement."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Dakor se trouve à environ 1 h 30 de route d'Ahmedabad et un peu moins de Vadodara ; une gare dessert la ville. Hébergement simple en dharamshalas et petits hôtels, complets à Diwali : réservez."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le matin pour assister aux rites dans une ambiance encore calme ; pour le « pillage », restez à l'écart, sur les côtés ou à l'extérieur, la ruée est très violente."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le pillage est réservé aux villageois invités par le temple : un visiteur ne doit pas y participer. Pas de chaussures ni de cuir dans le temple, et la photographie de la divinité dans le sanctuaire est en général interdite. La foule a déjà causé des drames (deux morts en 2017) : suivez les consignes de la police."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue couvrant épaules et jambes, chaussures faciles à retirer, rien de précieux sur soi dans la foule."
+        }
+      ],
+      "le_saviez_vous": "Selon la tradition du temple, l'image de Krishna vénérée à Dakor aurait été rapportée de Dwarka au XIIe siècle par un dévot rajput, Bodana, et cachée un temps dans le bassin de Gomti qui borde aujourd'hui le temple.",
+      "moment": "L'instant juste avant l'ouverture des portes : la montagne d'Annakut dressée et illuminée devant le sanctuaire, pendant le grand aarti, avec la foule massée derrière les grilles."
+    }
+  }
 }

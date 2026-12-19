@@ -72,10 +72,87 @@
   "sources": [
     "https://www.windhorsetours.com/festival/goenpai-drubchen/",
     "https://littlebhutan.com/travel-guide/festival-calendar/",
-    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf"
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf",
+    "https://bhutanpelyabtours.com/festivals-in/trongsa/",
+    "https://en.wikipedia.org/wiki/Trongsa_Dzong",
+    "https://www.youtube.com/watch?v=iYoOF-_S7hY",
+    "https://www.youtube.com/watch?v=eGXTz10o1BY"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-20",
-  "by": "import Fêtes du monde"
+  "updated": "2026-12-19",
+  "by": "import Fêtes du monde",
+  "illustration": {
+    "file": "goenpai-drubchen.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "Les danses masquées cham dans la cour du Trongsa Dzong, le dernier jour, quand les danseurs en brocart tournoient sous le soleil d'hiver."
+    },
+    "palette": [
+      "#F3EFE6",
+      "#8E2A1E",
+      "#6E1423",
+      "#E3A91B",
+      "#2C5FA8"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dans la plus grande forteresse-monastère du Bhoutan, moines et pratiquants laïcs dansent masqués trois jours durant pour le protecteur Mahakala, avant de confier les offrandes rituelles à la rivière.",
+      "type": "rituel tantrique bouddhiste (drubchen) avec danses masquées cham",
+      "lieu": {
+        "ville": "Trongsa",
+        "region": "Centre du Bhoutan, district de Trongsa",
+        "pays": "Bhoutan",
+        "contexte": "Le dzong s'étage sur un éperon rocheux vers 2 200-2 300 m, au-dessus des gorges de la Mangde Chhu ; en novembre-décembre, ciel d'hiver limpide, matins froids et soleil franc sur les murs blanchis."
+      },
+      "dates": {
+        "texte": "Du 14 au 16 novembre 2026 ; en 2027, début décembre (4-6 décembre selon un voyagiste, 3-5 décembre selon un autre : à confirmer).",
+        "regle": "Calendrier lunaire bhoutanais : du 6e au 8e jour du 10e mois selon Bhutan Pelyab Tours (les voyagistes divergent) ; dates arrêtées par le corps monastique et publiées par l'association des voyagistes bhoutanais."
+      },
+      "resume": "Le Goenpai Drubchen, ou Yeshey Goenpoi Drubchen, est un grand rituel dédié à Pel Yeshey Goenpo, forme bhoutanaise de Mahakala, divinité protectrice courroucée du pays. Il se tient au Trongsa Dzong, berceau de la dynastie royale des Wangchuck, après sept jours et sept nuits de rituels menés à huis clos par le chef du corps monastique. Pendant trois jours, moines et gomchen (pratiquants laïcs) exécutent dans la cour des danses masquées différentes chaque jour, pour chasser les forces néfastes et protéger le pays. Ce drubchen, d'abord propre au dzong de Punakha, a été étendu à Trongsa dans les années 1980.",
+      "moments": [
+        {
+          "quand": "Les sept jours précédents",
+          "titre": "Rituels préparatoires",
+          "texte": "Le chef des moines de Trongsa et la communauté monastique accomplissent jour et nuit les rites centrés sur Goenpo, à l'intérieur des temples (non ouverts au public)."
+        },
+        {
+          "quand": "Jours 1 et 2",
+          "titre": "Danses masquées dans la cour",
+          "texte": "Au son des longues trompes, des cymbales et des tambours, les danseurs en robes de brocart et masques tournoient dans la cour pavée ; chaque jour a son propre cycle de danses."
+        },
+        {
+          "quand": "Jour 3",
+          "titre": "Le point culminant",
+          "texte": "Les danses les plus importantes se déroulent le dernier jour, devant une foule de familles en habits de fête."
+        },
+        {
+          "quand": "Jour 3, fin",
+          "titre": "Les tormas confiés à la rivière",
+          "texte": "Une procession porte les gâteaux rituels jusqu'au pont de Bjizam ; le chef des moines récite des prières et les jette dans la Mangde Chhu."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Le Bhoutan se visite avec un visa et le paiement de la taxe de développement durable, en pratique via un voyagiste agréé. Trongsa est au centre du pays, à une journée de route de Thimphu ou Paro par les cols."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le troisième jour, pour les danses majeures et la procession vers la rivière ; arrivez tôt le matin pour trouver une place au bord de la cour."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les rituels préparatoires et l'intérieur des temples ne sont pas ouverts au public et ne se photographient pas. Pendant les danses, pas de flash, ne traversez jamais l'aire de danse et ne vous placez pas devant les fidèles ou les moines."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Manches longues, pantalon ou jupe longue, pas de chapeau dans l'enceinte du dzong ; couches chaudes, l'ombre de la cour est glaciale le matin."
+        }
+      ],
+      "le_saviez_vous": "Avant d'être couronné premier roi du Bhoutan en 1907, Ugyen Wangchuck était penlop (gouverneur) de Trongsa : le dzong reste lié à la dynastie royale.",
+      "moment": "Les danses masquées cham dans la cour du Trongsa Dzong, le dernier jour, quand les danseurs en brocart tournoient sous le soleil d'hiver."
+    }
+  }
 }

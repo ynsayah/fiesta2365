@@ -70,10 +70,93 @@
     }
   ],
   "sources": [
-    "https://yunnanexplorer.com/festivals/zhaleite"
+    "https://yunnanexplorer.com/festivals/zhaleite",
+    "https://www.yunnanexploration.com/?p=26655",
+    "https://www.theworldofchinese.com/2024/12/worlds-longest-celebration-experiencing-luchuns-long-street-banquet/",
+    "https://global.chinadaily.com.cn/a/201812/05/WS5c07c142a310eff30328f502_1.html",
+    "https://www.youtube.com/watch?v=JvWinBrCWt8",
+    "https://www.youtube.com/watch?v=kR35xkwfiqc"
   ],
   "featured": false,
   "added": "2026-11-08",
-  "updated": "2026-11-08",
-  "by": "import Fêtes du monde"
+  "updated": "2026-12-19",
+  "by": "import Fêtes du monde",
+  "illustration": {
+    "file": "zhalete-hani.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "Le banquet des longues rues : une table unique qui serpente à travers un village hani accroché à la montagne, au-dessus des rizières en terrasses."
+    },
+    "palette": [
+      "#1C1C22",
+      "#C8CCD2",
+      "#9E1B32",
+      "#7FA35B",
+      "#B9CFE0"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pour le Nouvel An hani, des milliers de tables mises bout à bout serpentent dans les ruelles des villages perchés au-dessus des rizières en terrasses du Yunnan.",
+      "type": "nouvel an agraire (fête de fin de récolte)",
+      "lieu": {
+        "ville": "Villages et bourgs hani de Honghe (Yuanyang, Lüchun, comté de Honghe)",
+        "region": "Préfecture de Honghe, Yunnan",
+        "pays": "Chine",
+        "contexte": "Montagnes subtropicales sculptées de rizières en terrasses (patrimoine mondial de l'Unesco), vers 1 700 m à Lüchun ; en novembre, après la moisson, brumes matinales et terrasses inondées qui reflètent le ciel."
+      },
+      "dates": {
+        "texte": "Mi-novembre 2026 (14-16 novembre selon le calendrier du site, à confirmer ; chaque comté fixe sa semaine de fête). 2027 : autour du 9 novembre selon Yunnan Explorer, à confirmer.",
+        "regle": "Calendrier lunaire hani : la fête commence le premier jour du Dragon du 10e mois lunaire et dure environ cinq à six jours ; les banquets de rue sont programmés par chaque comté."
+      },
+      "resume": "Zhalete, aussi appelé « Grande année » ou « Année d'octobre », est le Nouvel An des Hani, célébré quand la récolte de riz est rentrée. Chaque village abat un porc en commun, chaque famille offre un coq au ciel et des plats aux ancêtres, puis, sous la conduite du prêtre, la communauté se retrouve pour chanter et danser. Le sommet est le banquet des longues rues : chaque foyer apporte ses plats sur une table, et les tables mises bout à bout forment un seul repas qui traverse tout le village. À Lüchun, la rue Daxing accueille ainsi plusieurs milliers de tables sur près de 4,5 km, avec plus de 40 spécialités locales et l'alcool de riz rouge.",
+      "moments": [
+        {
+          "quand": "Jour du Dragon (1er jour)",
+          "titre": "Le porc du village",
+          "texte": "Un porc est abattu en commun et partagé entre les foyers ; on prépare riz gluant et gâteaux de riz pour le ciel et les ancêtres."
+        },
+        {
+          "quand": "1er et 2e jours",
+          "titre": "Offrandes familiales",
+          "texte": "Chaque famille offre un coq rouge au ciel dans sa cour et dépose des mets pour les ancêtres, jusque sur le bord des chemins."
+        },
+        {
+          "quand": "À partir du 3e jour",
+          "titre": "Le banquet des longues rues",
+          "texte": "Au son des tambours, les familles alignent leurs tables dans la rue ; on passe de table en table en trinquant « Duosa ! »."
+        },
+        {
+          "quand": "Journées",
+          "titre": "Jeux et balançoire",
+          "texte": "Balançoire, lutte, toupies, chants anciens qui racontent l'origine du peuple et visites aux proches ; les jeunes mariées retournent chez leurs parents avec vin et gâteaux."
+        },
+        {
+          "quand": "Soir",
+          "titre": "Danses autour du feu",
+          "texte": "Danse des tambours de récolte et danses en cercle autour d'un grand feu sur la place du village."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Rejoindre Kunming puis Yuanyang (Xinjie) ou Lüchun en bus ou voiture (plusieurs heures de route de montagne). Les dates précises sont annoncées par les comtés quelques semaines avant : vérifiez avant de partir."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le jour du banquet de rue, en arrivant dès le matin ; combinez avec un lever de soleil sur les terrasses de Duoyishu ou Bada, à Yuanyang."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les offrandes familiales et les rites conduits par le prêtre se déroulent dans les cours et les maisons : n'entrez pas sans invitation et ne photographiez pas les autels. Au banquet, accepter un verre est un geste d'amitié, mais on peut boire avec modération."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Couches chaudes pour les matins brumeux et frais, chaussures de marche pour les ruelles en pente et les diguettes des rizières."
+        }
+      ],
+      "le_saviez_vous": "Le premier grand banquet de rue de Lüchun, en 2004, comptait 2 041 tables ; en 2023, pour les 65 ans du comté, il en a aligné 4 065.",
+      "moment": "Le banquet des longues rues : une table unique qui serpente à travers un village hani accroché à la montagne, au-dessus des rizières en terrasses."
+    }
+  }
 }

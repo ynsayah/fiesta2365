@@ -59,10 +59,92 @@
     }
   ],
   "sources": [
-    "https://www.festivalenfrance.com/festival/procession-de-la-saint-nicolas"
+    "https://www.festivalenfrance.com/festival/procession-de-la-saint-nicolas",
+    "https://fr.aleteia.org/2017/12/05/la-procession-de-nuit-de-la-saint-nicolas-a-saint-nicolas-de-port/",
+    "https://infovaticana.com/fr/2026/11/24/un-homme-vole-brule-et-broie-une-relique-de-saint-nicolas-dans-la-basilique-de-saint-nicolas-de-port-en-lorraine/",
+    "https://www.youtube.com/watch?v=0fl0xvFNMKo",
+    "https://www.youtube.com/watch?v=894u-ZNpn-8"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-19",
+  "by": "agent",
+  "illustration": {
+    "file": "procession-saint-nicolas-de-port.svg",
+    "added": "2026-12-19",
+    "alt": {
+      "fr": "La procession aux flambeaux sous les voûtes de la basilique, à l'instant où des milliers de cierges brillent dans la nef plongée dans le noir."
+    },
+    "palette": [
+      "#F6B94A",
+      "#8A7556",
+      "#151A2B",
+      "#C9C6BE",
+      "#8C1C24"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir du 5 décembre, la basilique s'éteint, puis des milliers de cierges s'allument un à un derrière les reliques de saint Nicolas, patron des Lorrains.",
+      "type": "pèlerinage et procession aux flambeaux (fête patronale régionale)",
+      "lieu": {
+        "ville": "Saint-Nicolas-de-Port",
+        "region": "Meurthe-et-Moselle, Lorraine (Grand Est)",
+        "pays": "France",
+        "contexte": "Petite ville de la vallée de la Meurthe, à une douzaine de kilomètres au sud-est de Nancy, dominée par les tours de sa basilique gothique ; début décembre, nuit tombée vers 16 h 45, froid humide et parfois gel."
+      },
+      "dates": {
+        "texte": "Samedi 5 décembre 2026 (vêpres 16 h, défilé 16 h 30, procession aux flambeaux 20 h 30), procession des enfants le dimanche 6 ; en 2027, samedi 4 décembre (date déduite de la règle, à confirmer).",
+        "regle": "Chaque année le samedi le plus proche du 6 décembre, fête de saint Nicolas ; une procession d'été a aussi lieu le lundi de Pentecôte."
+      },
+      "resume": "Saint-Nicolas-de-Port est le grand sanctuaire de saint Nicolas en Lorraine. Selon la tradition, un croisé lorrain, le sire de Réchicourt, libéré de captivité, aurait retrouvé ses chaînes sur le parvis le 6 décembre 1240 et fondé la procession, renouvelée depuis chaque année. La journée mêle vêpres solennelles, défilé de chars en ville, arrivée de saint Nicolas et remise des clefs par le maire, puis, à la nuit, la procession aux flambeaux dans la basilique flamboyante, derrière les reliques et les bannières, au chant du « Saint Nicolas des Lorrains ». En 2026, la cérémonie, présidée par le cardinal Jean-Claude Hollerich, est annoncée comme la 780e.",
+      "moments": [
+        {
+          "quand": "16 h",
+          "titre": "Vêpres solennelles",
+          "texte": "Office dans la basilique, puis fermeture des portes pour préparer la procession du soir."
+        },
+        {
+          "quand": "16 h 30",
+          "titre": "Défilé de chars",
+          "texte": "Chars et groupes musicaux traversent la ville jusqu'à l'arrivée de saint Nicolas."
+        },
+        {
+          "quand": "17 h 45",
+          "titre": "Saint Nicolas reçoit les clefs",
+          "texte": "Allocution de saint Nicolas, remise des clefs de la ville par le maire et son et lumière sur la façade."
+        },
+        {
+          "quand": "20 h 30",
+          "titre": "La procession aux flambeaux",
+          "texte": "Lumières éteintes, les cierges s'allument un à un et le cortège avance sous les voûtes derrière les reliques, la statue du saint et les bannières, au chant des Lorrains rythmé par les cymbales."
+        },
+        {
+          "quand": "Dimanche 15 h",
+          "titre": "Procession des enfants",
+          "texte": "Une procession dédiée aux plus jeunes, le lendemain après-midi."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Train ou voiture depuis Nancy (12 km) ; des navettes sont proposées le soir de la procession. Stationnement très difficile en centre-ville."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les portes rouvrent à 19 h 30 : arrivez tôt pour avoir une place dans la basilique, sinon un grand écran retransmet la cérémonie sur le parvis."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une célébration religieuse, entrée libre : silence pendant l'office, pas de flash, on suit la procession sans couper le cortège. Fin octobre 2026, un fragment de relique a été volé et détruit dans la basilique ; les deux reliques principales portées en décembre n'ont pas été touchées."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Manteau chaud, bonnet et bonnes chaussures : on attend longtemps dehors et la basilique est froide. Prévoir de quoi protéger la cire du cierge."
+        }
+      ],
+      "le_saviez_vous": "Les voûtes de la basilique, bâtie entre 1481 et 1560, culminent à 28 m ; l'édifice fut lancé par René II de Lorraine après la victoire sur les Bourguignons en 1477.",
+      "moment": "La procession aux flambeaux sous les voûtes de la basilique, à l'instant où des milliers de cierges brillent dans la nef plongée dans le noir."
+    }
+  }
 }
