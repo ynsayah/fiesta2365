@@ -1,0 +1,72 @@
+{
+  "slug": "arudra-darshan-chidambaram",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 11.399,
+    "lng": 79.693
+  },
+  "place": "Chidambaram (Tamil Nadu)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Nakshatra Thiruvathirai du mois tamoul de Margazhi (pleine lune) ; en 2026 le 24 décembre, fête de dix jours au temple autour de cette date.",
+  "name": {
+    "fr": "Arudra Darshan de Chidambaram",
+    "en": "Arudra Darshan at Chidambaram"
+  },
+  "description": {
+    "fr": "Au temple de Thillai Nataraja, la nuit de l'astérisme Thiruvathirai du mois de Margazhi, Shiva danseur cosmique reçoit un grand abhishekam avant l'aube puis sort en procession avec Sivakami ; c'est l'un des rares jours où l'idole quitte le sanctuaire. Les fidèles y mangent le kali, douceur de riz et de jaggery propre à la fête.",
+    "en": "At the Thillai Nataraja temple, on the night of the Thiruvathirai star in the month of Margazhi, Shiva as cosmic dancer receives a great pre-dawn abhishekam then comes out in procession with Sivakami; one of the few days the idol leaves the sanctum. Devotees eat kali, a rice and jaggery sweet tied to the festival."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Le_temple_de_Shiva_Nataraja_(Chidambaram,_Inde).jpg",
+      "caption": {
+        "fr": "Le temple de Nataraja à Chidambaram"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Nataraja_Temple_gopuram_artwork_in_Chidambaram,_Tamil_Nadu.jpg",
+      "caption": {
+        "fr": "Gopuram du temple"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "3a72Wz_6Akw"
+    },
+    {
+      "id": "qoOqLJ9DGr8"
+    },
+    {
+      "id": "FAymRQcv4jw"
+    },
+    {
+      "id": "-IWAONxdXc0"
+    }
+  ],
+  "sources": [
+    "https://www.drikpanchang.com/festivals/arudra-darshan/arudra-darshan-date-time.html?year=2026",
+    "https://utsav.gov.in/view-event/arudhra-darisanam-arulmigu-thillai-natarajar-temple-chidambaram-2025-1"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

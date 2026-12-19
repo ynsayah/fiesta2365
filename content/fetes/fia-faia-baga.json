@@ -1,0 +1,62 @@
+{
+  "slug": "fia-faia-baga",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 42.253,
+    "lng": 1.861
+  },
+  "place": "Bagà (Berguedà, Catalogne)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Chaque 24 décembre au soir.",
+  "name": {
+    "fr": "La Fia-Faia de Bagà",
+    "en": "Fia-Faia of Bagà"
+  },
+  "description": {
+    "fr": "La nuit de Noël, les habitants de Bagà descendent de la montagne des faisceaux de branches enflammées (les faies) et les promènent en chantant dans les ruelles médiévales jusqu'à la grand-place, où on les brûle ensemble. Ce rite du solstice, partagé avec Sant Julià de Cerdanyola, est inscrit au patrimoine immatériel de l'UNESCO parmi les fêtes du feu pyrénéennes.",
+    "en": "On Christmas Eve, the people of Bagà bring down from the mountain bundles of burning branches (faies) and parade them singing through the medieval lanes to the main square, where they are burned together. This solstice rite, shared with Sant Julià de Cerdanyola, is UNESCO-listed among the Pyrenean fire festivals."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "La_Fia-faia_Baga_Sant_Julia.jpg",
+      "caption": {
+        "fr": "La Fia-Faia à Bagà"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "o_uH8KLrtlM"
+    },
+    {
+      "id": "OM0g30Mrmgs"
+    },
+    {
+      "id": "2pKQIkmSJ-o"
+    }
+  ],
+  "sources": [
+    "https://surtdecasa.cat/centre/agenda/2026/festa-de-la-fia-faia/272473",
+    "https://www.femturisme.cat/ca/agenda/la-fia-faia-al-bergueda",
+    "https://en.wikipedia.org/wiki/Fia-Faia"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "junkanoo-boxing-day-nassau",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "celebre",
+  "geo": {
+    "lat": 25.078,
+    "lng": -77.343
+  },
+  "place": "Nassau, Bay Street",
+  "country": {
+    "fr": "Bahamas",
+    "en": "Bahamas"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Chaque 26 décembre (et 1er janvier), départ dans la nuit ; horaire 2026 à confirmer.",
+  "name": {
+    "fr": "Junkanoo du Boxing Day",
+    "en": "Boxing Day Junkanoo",
+    "es": "Junkanoo del Boxing Day",
+    "pt": "Junkanoo do Boxing Day",
+    "de": "Boxing-Day-Junkanoo",
+    "ru": "Джанкану в День подарков",
+    "zh": "节礼日的朱卡努游行",
+    "hi": "बॉक्सिंग डे जंकानू",
+    "ar": "جونكانو يوم الملاكمة",
+    "bn": "বক্সিং ডে জাংকানু"
+  },
+  "description": {
+    "fr": "Avant l'aube du 26 décembre, des troupes costumées de papier crépon, certaines sous des parures de près de cinq mètres, déferlent sur Bay Street au son des tambours en peau de chèvre, des cuivres et des cloches à vache. Inscrit par l'UNESCO en 2023, le Junkanoo serait né des trois jours de repos accordés aux esclaves ouest-africains à Noël.",
+    "en": "Before dawn on 26 December, groups in crêpe-paper costumes, some with headpieces nearly five metres tall, rush down Bay Street to goatskin drums, brass and cowbells. Inscribed by UNESCO in 2023, Junkanoo is said to have grown out of the three days off given to enslaved West Africans at Christmas.",
+    "es": "Antes del alba del 26 de diciembre, comparsas con trajes de papel crepé invaden Bay Street al son de tambores de piel de cabra, metales y cencerros. Patrimonio de la UNESCO desde 2023.",
+    "pt": "Antes do amanhecer de 26 de dezembro, grupos com fantasias de papel crepom invadem a Bay Street ao som de tambores de pele de cabra, metais e chocalhos. Património da UNESCO desde 2023.",
+    "de": "Vor dem Morgengrauen des 26. Dezember stürmen Gruppen in Krepppapierkostümen zu Ziegenfelltrommeln, Blech und Kuhglocken die Bay Street. Seit 2023 UNESCO-Kulturerbe.",
+    "ru": "До рассвета 26 декабря группы в костюмах из гофрированной бумаги проносятся по Бэй-стрит под барабаны из козьей кожи, трубы и колокольчики. Наследие ЮНЕСКО с 2023 года.",
+    "zh": "12月26日黎明前，身着皱纹纸服装的队伍伴着羊皮鼓、铜管和牛铃冲上海湾街。2023年列入联合国教科文组织非遗名录。",
+    "hi": "26 दिसंबर की भोर से पहले क्रेप-पेपर की पोशाकों में टोलियाँ बकरी की खाल के ढोल, पीतल वाद्यों और घंटियों के साथ बे स्ट्रीट पर उमड़ती हैं। 2023 से यूनेस्को धरोहर।",
+    "ar": "قبل فجر 26 ديسمبر تندفع فرق بأزياء من الورق المجعد في شارع باي على إيقاع طبول جلد الماعز والأبواق والأجراس. مدرج في تراث اليونسكو منذ 2023.",
+    "bn": "২৬ ডিসেম্বর ভোরের আগে ক্রেপ কাগজের পোশাকে দলগুলো ছাগলের চামড়ার ঢোল, পিতলের বাদ্য আর ঘণ্টা বাজিয়ে বে স্ট্রিটে নামে। ২০২৩ থেকে ইউনেস্কো ঐতিহ্য।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Junkanoo_Festival,_Nassau.jpg",
+      "caption": {
+        "fr": "Junkanoo à Nassau"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Junkanoo.jpg",
+      "caption": {
+        "fr": "Costume de Junkanoo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Junkanoo2.jpg",
+      "caption": {
+        "fr": "Danseurs de Junkanoo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Ikm526woKi0"
+    },
+    {
+      "id": "Ib1rev76fcQ"
+    },
+    {
+      "id": "vszWrR5YjMM"
+    },
+    {
+      "id": "_HcUFfA5J5A"
+    }
+  ],
+  "sources": [
+    "https://www.bahamas.com/pressroom/junkanoo-when-a-bahamian-december-beats-loudest",
+    "https://www.bahamas.com/junkanoo"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

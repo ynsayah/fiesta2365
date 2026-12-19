@@ -1,0 +1,80 @@
+{
+  "slug": "faglia-oratino",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 41.584,
+    "lng": 14.592
+  },
+  "place": "Oratino (Molise)",
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Chaque 24 décembre (veille de Noël) ; transport l'après-midi, embrasement le soir.",
+  "name": {
+    "fr": "La Faglia d'Oratino",
+    "en": "The Faglia of Oratino",
+    "es": "La Faglia de Oratino",
+    "pt": "A Faglia de Oratino",
+    "de": "Die Faglia von Oratino",
+    "ru": "Фалья в Оратино",
+    "zh": "奥拉蒂诺的“法利亚”火炬",
+    "hi": "ओराटिनो की फ़ाल्या",
+    "ar": "فاليا أوراتينو",
+    "bn": "ওরাতিনোর ফালিয়া"
+  },
+  "description": {
+    "fr": "La veille de Noël, une cinquantaine d'hommes portent à bras une torche de roseaux d'environ 13 mètres depuis l'entrée du village jusqu'au clocher. Dressée contre la tour, elle est allumée le soir après la bénédiction du curé : un rite du feu molisan préparé pendant des semaines par les bénévoles.",
+    "en": "On Christmas Eve, about fifty men carry a reed torch some 13 metres long from the village entrance to the bell tower. Raised against the tower, it is lit in the evening after the priest's blessing: a Molise fire rite that volunteers prepare for weeks.",
+    "es": "En Nochebuena, unos cincuenta hombres cargan una antorcha de cañas de unos 13 metros desde la entrada del pueblo hasta el campanario. Erguida contra la torre, se enciende por la noche tras la bendición del párroco.",
+    "pt": "Na véspera de Natal, cerca de cinquenta homens carregam uma tocha de canas com uns 13 metros da entrada da aldeia até ao campanário. Erguida contra a torre, é acesa à noite após a bênção do pároco.",
+    "de": "An Heiligabend tragen rund fünfzig Männer eine etwa 13 Meter lange Schilffackel vom Dorfeingang zum Glockenturm. An den Turm gelehnt, wird sie abends nach dem Segen des Pfarrers entzündet.",
+    "ru": "В сочельник около пятидесяти мужчин несут 13-метровый факел из тростника от въезда в деревню к колокольне. Его ставят у башни и зажигают вечером после благословения священника.",
+    "zh": "平安夜，约五十名男子将一支约13米长的芦苇火炬从村口抬到钟楼。火炬靠在塔上，傍晚经神父祝福后点燃。",
+    "hi": "क्रिसमस की पूर्व संध्या पर लगभग पचास पुरुष करीब 13 मीटर लंबी सरकंडों की मशाल गाँव के प्रवेश द्वार से घंटाघर तक ले जाते हैं। शाम को पादरी के आशीर्वाद के बाद इसे जलाया जाता है।",
+    "ar": "عشية عيد الميلاد يحمل نحو خمسين رجلاً شعلة من القصب طولها قرابة 13 متراً من مدخل القرية إلى برج الجرس، وتُشعل مساءً بعد مباركة الكاهن.",
+    "bn": "বড়দিনের আগের সন্ধ্যায় প্রায় পঞ্চাশ জন পুরুষ প্রায় ১৩ মিটার লম্বা নলখাগড়ার মশাল গ্রামের প্রবেশপথ থেকে ঘণ্টাঘর পর্যন্ত বয়ে নেন। সন্ধ্যায় যাজকের আশীর্বাদের পর তা জ্বালানো হয়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "eSlcpaGKlgs"
+    },
+    {
+      "id": "klcalFPG-70"
+    },
+    {
+      "id": "WTekxJqfoXo"
+    },
+    {
+      "id": "i4QogIWCYLM"
+    }
+  ],
+  "sources": [
+    "https://www.italia.it/it/molise/cosa-fare/evento-faglia-di-oratino",
+    "https://www.italia-italy.org/en/evt9027-eventi-oratino-faglia"
+  ],
+  "featured": true,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

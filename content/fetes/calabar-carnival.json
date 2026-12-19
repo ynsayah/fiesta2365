@@ -1,0 +1,80 @@
+{
+  "slug": "calabar-carnival",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 4.958,
+    "lng": 8.327
+  },
+  "place": "Calabar (État de Cross River)",
+  "country": {
+    "fr": "Nigeria",
+    "en": "Nigeria"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-30"
+    }
+  ],
+  "rule": "Fin décembre. 2026 : carnaval culturel le 26, enfants le 27, parade des bandes le 28 (le 29 selon un autre document officiel, à confirmer), motards le 29, fête de rue le 30.",
+  "name": {
+    "fr": "Carnaval de Calabar",
+    "en": "Calabar Carnival"
+  },
+  "description": {
+    "fr": "Présenté comme « la plus grande fête de rue d'Afrique », le carnaval de Calabar clôt le mois de festivités de l'État de Cross River : soirée culturelle des rois et reines, carnaval des enfants, puis la grande parade des bandes rivales costumées et le carnaval des motards. 2026 marque sa 21e édition.",
+    "en": "Billed as 'Africa's biggest street party', the Calabar Carnival closes Cross River State's month of festivities: a cultural night of kings and queens, a children's carnival, then the grand parade of rival costumed bands and the bikers' carnival. 2026 is its 21st edition."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Calabar_carnival_Dec_2016.jpg",
+      "caption": {
+        "fr": "Carnaval de Calabar, décembre 2016"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Calabar_carnival_Dec_2016...2.jpg",
+      "caption": {
+        "fr": "Bande costumée"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Calabar_carnival_Dec_2016...3.jpg",
+      "caption": {
+        "fr": "Parade de Calabar"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Giv19gWZuRQ"
+    },
+    {
+      "id": "Eg8sUeFu0Fk"
+    },
+    {
+      "id": "yQSs6ROHkiA"
+    },
+    {
+      "id": "fYQiX_krbDs"
+    }
+  ],
+  "sources": [
+    "https://atqnews.com/africa-cross-river-unveils-full-calendar-of-events-for-carnival-calabar-tourism-festival-2026/",
+    "https://www.riotimesonline.com/calabar-carnival-2026-dates-schedule-guide/"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

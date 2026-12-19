@@ -1,0 +1,61 @@
+{
+  "slug": "negritos-huayllay",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -11.002,
+    "lng": -76.364
+  },
+  "place": "Huayllay (Pasco)",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2026-12-25"
+    }
+  ],
+  "rule": "Date centrale le 25 décembre ; les danses se poursuivent les jours suivants (date 2026 à confirmer).",
+  "name": {
+    "fr": "Negritos de Huayllay",
+    "en": "Negritos of Huayllay"
+  },
+  "description": {
+    "fr": "À plus de 4 000 mètres, dans le bourg minier de Huayllay, deux confréries de « negritos » masqués et chamarrés s'affrontent en danse pour honorer l'Enfant Jésus : une rivalité chorégraphique héritée de la mémoire des esclaves africains des mines coloniales.",
+    "en": "At over 4,000 metres in the mining town of Huayllay, two brotherhoods of masked, richly dressed 'negritos' compete in dance to honour the Christ Child: a choreographic rivalry rooted in the memory of the African slaves of the colonial mines."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Santuario_Nacional_Bosque_de_Piedras_de_Huayllay.jpg",
+      "caption": {
+        "fr": "La forêt de pierres de Huayllay"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "U8pXNWA4abk"
+    },
+    {
+      "id": "0VlpCTdzGc4"
+    },
+    {
+      "id": "JaXbtG2D4OA"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-peru-festeja-conoce-las-principales-festividades-celebradas-diciembre-el-pais-1053633.aspx",
+    "https://andina.pe/agencia/noticia-navidad-peru-conoce-las-danzas-regionales-rinden-honor-al-nino-jesus-778969.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

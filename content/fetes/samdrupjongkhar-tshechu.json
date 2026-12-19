@@ -1,0 +1,41 @@
+{
+  "slug": "samdrupjongkhar-tshechu",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 26.801,
+    "lng": 91.505
+  },
+  "place": "Samdrup Jongkhar",
+  "country": {
+    "fr": "Bhoutan",
+    "en": "Bhutan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-22",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Calendrier lunaire bhoutanais ; dates provisoires (calendrier ABTO), à confirmer.",
+  "name": {
+    "fr": "Tshechu de Samdrup Jongkhar",
+    "en": "Samdrup Jongkhar Tshechu"
+  },
+  "description": {
+    "fr": "Dans la petite ville-frontière du sud-est du Bhoutan, aux portes de l'Assam, le tshechu annuel réunit les familles autour des danses masquées (cham) des moines et des laïcs, qui rejouent les enseignements de Guru Rinpoché. Un festival discret, loin des circuits touristiques de l'ouest du pays.",
+    "en": "In the small border town of south-eastern Bhutan, at the gates of Assam, the annual tshechu gathers families around masked cham dances by monks and laymen re-enacting the teachings of Guru Rinpoche. A low-key festival far from the tourist circuits of western Bhutan."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026.pdf"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

@@ -17,9 +17,14 @@
       "year": 2026,
       "start": "2026-12-08",
       "end": "2026-12-08"
+    },
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
     }
   ],
-  "rule": "",
+  "rule": "Grande Ndocciata le 8 décembre ; défilé traditionnel des torches la veille de Noël (24 décembre).",
   "name": {
     "fr": "’Ndocciata",
     "en": "’Ndocciata"
@@ -42,10 +47,11 @@
     }
   ],
   "sources": [
-    "https://www.italia.it/en/molise/things-to-do/event-ndocciata-agnone"
+    "https://www.italia.it/en/molise/things-to-do/event-ndocciata-agnone",
+    "https://www.euronews.com/2026/12/16/agnone-ndocciata-procession-draws-20000-keeping-molises-christmas-solstice-ritual-alive"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "by": "agent"
 }

@@ -1,0 +1,76 @@
+{
+  "slug": "shahidi-jor-mela-fatehgarh-sahib",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 30.646,
+    "lng": 76.393
+  },
+  "place": "Gurdwara Sri Fatehgarh Sahib (Pendjab)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "Fin décembre, habituellement du 25 au 28 décembre ; dates 2026 à confirmer.",
+  "name": {
+    "fr": "Shaheedi Jor Mela de Fatehgarh Sahib",
+    "en": "Shaheedi Jor Mela, Fatehgarh Sahib"
+  },
+  "description": {
+    "fr": "Des centaines de milliers de sikhs convergent vers Fatehgarh Sahib pour commémorer le martyre, en 1705, des deux plus jeunes fils de Guru Gobind Singh, emmurés vivants à Sirhind. Kirtan, lectures continues du Guru Granth Sahib, langars géants et grand nagar kirtan font de ce rassemblement de deuil l'un des plus importants du Pendjab.",
+    "en": "Hundreds of thousands of Sikhs converge on Fatehgarh Sahib to commemorate the 1705 martyrdom of Guru Gobind Singh's two youngest sons, bricked up alive at Sirhind. Kirtan, continuous readings of the Guru Granth Sahib, huge langars and a great nagar kirtan make this gathering of mourning one of Punjab's largest."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Gurdwara_Fatehgarh_Sahib.jpg",
+      "caption": {
+        "fr": "Gurdwara Fatehgarh Sahib"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Sarovar_(sacred_pool)_at_Fatehgarh_Sahib_Gurdwara,_Punjab,_India.jpg",
+      "caption": {
+        "fr": "Le sarovar du gurdwara"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Original_Gurdwara_Sri_Fatehgarh_Sahib.jpg",
+      "caption": {
+        "fr": "Le gurdwara d'origine"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "HSN5xqjPgwQ"
+    },
+    {
+      "id": "fG63UcYrN0E"
+    },
+    {
+      "id": "H_dqKcDwJKY"
+    }
+  ],
+  "sources": [
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/punjab/shahidi-jor-mela-sri-fatehgarh-sahib"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

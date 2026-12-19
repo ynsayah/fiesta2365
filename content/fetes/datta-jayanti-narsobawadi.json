@@ -1,0 +1,50 @@
+{
+  "slug": "datta-jayanti-narsobawadi",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 16.693,
+    "lng": 74.6
+  },
+  "place": "Narsobawadi (Nrusinhawadi, Maharashtra)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-23",
+      "end": "2026-12-23"
+    }
+  ],
+  "rule": "Pleine lune (Purnima) du mois de Margashirsha ; 23 décembre en 2026.",
+  "name": {
+    "fr": "Datta Jayanti à Narsobawadi",
+    "en": "Datta Jayanti at Narsobawadi"
+  },
+  "description": {
+    "fr": "À la pleine lune de Margashirsha, les lieux saints de Dattatreya fêtent la naissance du dieu à trois têtes. À Narsobawadi, au confluent de la Krishna et de la Panchganga, les pèlerins se baignent, lisent le Guru Charitra et chantent des bhajans autour des padukas de Narasimha Saraswati jusqu'à l'heure de la naissance, au coucher du soleil.",
+    "en": "On the full moon of Margashirsha, Dattatreya's holy places celebrate the birth of the three-headed god. At Narsobawadi, where the Krishna meets the Panchganga, pilgrims bathe, read the Guru Charitra and sing bhajans around the padukas of Narasimha Saraswati until the hour of birth at sunset."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "cXGfDXuUTaU"
+    },
+    {
+      "id": "7z4Rrn_Gh5M"
+    }
+  ],
+  "sources": [
+    "https://www.prokerala.com/festivals/dattatreya-jayanti.html",
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/shree-datta-jayanti",
+    "https://hindutone.com/festivals/datta-jayanti-2026-date-dattatreya/"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "crucian-christmas-festival",
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 17.712,
+    "lng": -64.882
+  },
+  "place": "Sainte-Croix (Frederiksted, Christiansted)",
+  "country": {
+    "fr": "Îles Vierges des États-Unis",
+    "en": "United States Virgin Islands"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Du 26 décembre au début janvier ; dates des parades et de J'ouvert 2026-2027 à confirmer.",
+  "name": {
+    "fr": "Festival de Noël crucien",
+    "en": "Crucian Christmas Festival"
+  },
+  "description": {
+    "fr": "À Sainte-Croix, Noël se prolonge en carnaval : le village du festival ouvre le 26 décembre avec des concerts gratuits chaque soir, puis viennent J'ouvert, la foire gastronomique, les courses de bateaux et les grandes parades costumées, jusqu'au feu d'artifice final.",
+    "en": "On St Croix, Christmas turns into carnival: the festival village opens on 26 December with free nightly concerts, followed by J'ouvert, the food fair, boat races and big costumed parades, up to the closing fireworks."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Downtown_and_harbor,_Christiansted,_St._Croix.jpg",
+      "caption": {
+        "fr": "Christiansted, Sainte-Croix"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "PPRQCK-IbOw"
+    },
+    {
+      "id": "NKF_MczuPws"
+    },
+    {
+      "id": "rEIyFXniBGk"
+    }
+  ],
+  "sources": [
+    "https://www.caribjournal.com/2026/09/27/st-croix-christmas-usvi/"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

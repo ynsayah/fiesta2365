@@ -1,0 +1,52 @@
+{
+  "slug": "jouvert-sugar-mas-basseterre",
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 17.296,
+    "lng": -62.725
+  },
+  "place": "Basseterre",
+  "country": {
+    "fr": "Saint-Kitts-et-Nevis",
+    "en": "Saint Kitts and Nevis"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "J'ouvert le 26 décembre avant l'aube ; saison du carnaval du 11 décembre 2026 au 2 janvier 2027 (grande parade le 1er janvier).",
+  "name": {
+    "fr": "J'ouvert du Sugar Mas",
+    "en": "Sugar Mas J'ouvert"
+  },
+  "description": {
+    "fr": "Au petit matin du 26 décembre, Basseterre s'éveille sous la peinture et la poudre : les bandes de J'ouvert ouvrent le cœur du Sugar Mas, le carnaval de Noël de Saint-Kitts-et-Nevis, qui fête en 2026 sa 55e édition. Les couleurs doivent être lavables et biodégradables, et le défilé des costumes suit au Nouvel An.",
+    "en": "In the early hours of 26 December, Basseterre wakes up under paint and powder: the J'ouvert bands open the heart of Sugar Mas, the Christmas carnival of St Kitts and Nevis, celebrating its 55th edition in 2026. Paints must be washable and biodegradable, and the costume parade follows at New Year."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "Sf9OorEsM20"
+    },
+    {
+      "id": "tyjWSMhx5XM"
+    },
+    {
+      "id": "Yb8alPmjzsE"
+    }
+  ],
+  "sources": [
+    "https://www.riotimesonline.com/sugar-mas-55-st-kitts-and-nevis-carnival-2026/",
+    "https://wicnews.com/saint-kitts-nevis/st-kitts-and-nevis-to-mark-55th-sugar-mas-carnival-with-major-celebrations"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

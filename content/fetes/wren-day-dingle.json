@@ -1,0 +1,90 @@
+{
+  "slug": "wren-day-dingle",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 52.141,
+    "lng": -10.268
+  },
+  "place": "Dingle (comté de Kerry)",
+  "country": {
+    "fr": "Irlande",
+    "en": "Ireland"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Chaque 26 décembre (Saint-Étienne).",
+  "name": {
+    "fr": "Wren Day, la chasse au roitelet de Dingle",
+    "en": "Wren Day in Dingle",
+    "es": "Wren Day en Dingle",
+    "pt": "Wren Day em Dingle",
+    "de": "Wren Day in Dingle",
+    "ru": "День крапивника в Дингле",
+    "zh": "丁格尔鹪鹩节",
+    "hi": "डिंगल का रेन डे",
+    "ar": "يوم النمنمة في دينغل",
+    "bn": "ডিঙ্গলের রেন ডে"
+  },
+  "description": {
+    "fr": "Le lendemain de Noël, les « wren boys » de Dingle, masqués de paille et costumés, envahissent les rues dès le matin au son des fifres, tambours et bodhráns, en portant au bout d'une perche un roitelet symbolique. Chaque quartier a sa bande et ses couleurs : une coutume celtique bien plus ancienne que le christianisme, encore très vivante dans la péninsule.",
+    "en": "On the day after Christmas, Dingle's wren boys, in straw masks and costumes, take over the streets from morning with fifes, drums and bodhráns, carrying a symbolic wren on a pole. Each quarter has its own band and colours: a Celtic custom far older than Christianity, still very much alive on the peninsula.",
+    "es": "El día después de Navidad, los «wren boys» de Dingle, con máscaras de paja, recorren las calles con pífanos y tambores portando un reyezuelo simbólico. Una costumbre celta muy viva en la península.",
+    "pt": "No dia a seguir ao Natal, os «wren boys» de Dingle, com máscaras de palha, percorrem as ruas com pífaros e tambores levando uma carriça simbólica. Um costume celta muito vivo na península.",
+    "de": "Am Tag nach Weihnachten ziehen die Wren Boys von Dingle mit Strohmasken, Pfeifen und Trommeln durch die Straßen und tragen einen symbolischen Zaunkönig. Ein keltischer Brauch, auf der Halbinsel sehr lebendig.",
+    "ru": "На следующий день после Рождества «wren boys» в соломенных масках проходят по улицам Дингла с дудками и барабанами, неся символического крапивника. Древний кельтский обычай.",
+    "zh": "圣诞节翌日，丁格尔的“鹪鹩少年”戴着草编面具，吹笛击鼓走上街头，竿头挑着象征性的鹪鹩。这一凯尔特习俗在半岛上依然鲜活。",
+    "hi": "क्रिसमस के अगले दिन डिंगल के 'रेन बॉयज़' भूसे के मुखौटे पहनकर बांसुरी और ढोल के साथ गलियों में निकलते हैं और प्रतीकात्मक रेन पक्षी ले जाते हैं। यह प्राचीन केल्टिक परंपरा है।",
+    "ar": "في اليوم التالي لعيد الميلاد يجوب «فتيان النمنمة» في دينغل الشوارع بأقنعة من القش مع المزامير والطبول حاملين طائراً رمزياً، في عادة كلتية قديمة.",
+    "bn": "বড়দিনের পরদিন ডিঙ্গলের 'রেন বয়েজ' খড়ের মুখোশ পরে বাঁশি ও ঢোল নিয়ে রাস্তায় নামে, খুঁটির মাথায় প্রতীকী রেন পাখি নিয়ে। এটি প্রাচীন কেল্টিক প্রথা।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "St._Stephens_Day_(26_December)_in_Dingle,_Co_Kerry.jpg",
+      "caption": {
+        "fr": "Le 26 décembre à Dingle"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "TGsPl-_Udsg"
+    },
+    {
+      "id": "MS7K1DqW2y4"
+    },
+    {
+      "id": "lCpBJxt6qXs"
+    },
+    {
+      "id": "KV96GlqSb7A"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wren_Day",
+    "https://www.rte.ie/brainstorm/2017/1219/928393-ill-see-you-the-wrans-day-in-dingle",
+    "https://www.irishtimes.com/ireland/2023/12/27/those-that-went-before-us-kept-it-going-from-generation-to-generation"
+  ],
+  "featured": true,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

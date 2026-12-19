@@ -1,0 +1,45 @@
+{
+  "slug": "nino-dios-sondorillo",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -5.333,
+    "lng": -79.433
+  },
+  "place": "Sondorillo (Huancabamba, Piura)",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "Habituellement 26-27 décembre (préparatifs dès le 17) ; date 2026 à confirmer.",
+  "name": {
+    "fr": "Fête du Niño Dios de Sondorillo",
+    "en": "Feast of the Niño Dios of Sondorillo"
+  },
+  "description": {
+    "fr": "Dans les hautes terres de Huancabamba, le village de Sondorillo honore son Enfant-Dieu : après des jours de préparatifs, première messe et foires le 26 décembre, puis messe solennelle et procession le 27, au son des bandes et des danseurs venus des hameaux voisins.",
+    "en": "In the Huancabamba highlands, the village of Sondorillo honours its Christ Child: after days of preparation, a first mass and fairs on 26 December, then a solemn mass and procession on the 27th, to the sound of bands and dancers from neighbouring hamlets."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "vE9ISAnMcIQ"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-peru-festeja-conoce-las-principales-festividades-celebradas-diciembre-el-pais-1053633.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}

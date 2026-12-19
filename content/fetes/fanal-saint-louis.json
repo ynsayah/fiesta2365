@@ -1,0 +1,80 @@
+{
+  "slug": "fanal-saint-louis",
+  "continent": "afrique",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 16.026,
+    "lng": -16.505
+  },
+  "place": "Saint-Louis (île de Ndar)",
+  "country": {
+    "fr": "Sénégal",
+    "en": "Senegal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-30"
+    }
+  ],
+  "rule": "Autour de Noël ; édition 2026 annoncée du 24 au 30 décembre (programme précis à confirmer).",
+  "name": {
+    "fr": "Le Fanal de Saint-Louis",
+    "en": "The Fanal of Saint-Louis",
+    "es": "El Fanal de Saint-Louis",
+    "pt": "O Fanal de Saint-Louis",
+    "de": "Der Fanal von Saint-Louis",
+    "ru": "Фанал в Сен-Луи",
+    "zh": "圣路易灯笼节",
+    "hi": "सेंट-लुई का फ़नाल",
+    "ar": "فانال سان لويس",
+    "bn": "সাঁ-লুইয়ের ফানাল"
+  },
+  "description": {
+    "fr": "Dans les rues de l'île de Saint-Louis, des lanternes géantes de bois et de papier, souvent hautes de plusieurs mètres et figurant la cathédrale, la grande mosquée ou le palais du Gouverneur, défilent au son des tambours et des chants. La tradition remonte au XVIIIe siècle, quand les signares se rendaient à la messe de minuit escortées de porteurs de lanternes.",
+    "en": "Through the streets of Saint-Louis island, giant lanterns of wood and paper, often several metres high and depicting the cathedral, the great mosque or the Governor's palace, parade to drums and songs. The custom goes back to the 18th century, when the signares went to midnight mass escorted by lantern bearers.",
+    "es": "Por las calles de la isla de Saint-Louis desfilan linternas gigantes de madera y papel que representan la catedral, la gran mezquita o el palacio del Gobernador. La tradición se remonta a las signares del siglo XVIII y su misa del gallo.",
+    "pt": "Pelas ruas da ilha de Saint-Louis desfilam lanternas gigantes de madeira e papel que representam a catedral, a grande mesquita ou o palácio do Governador. A tradição remonta às signares do século XVIII e à missa do galo.",
+    "de": "Durch die Straßen der Insel Saint-Louis ziehen riesige Laternen aus Holz und Papier, die Kathedrale, Große Moschee oder Gouverneurspalast darstellen. Der Brauch geht auf die Signares des 18. Jahrhunderts und ihre Christmette zurück.",
+    "ru": "По улицам острова Сен-Луи проходят гигантские фонари из дерева и бумаги в виде собора, мечети или губернаторского дворца. Традиция восходит к синьярам XVIII века и их пути к полуночной мессе.",
+    "zh": "圣路易岛的街道上，木与纸制成的巨型灯笼游行而过，造型有大教堂、大清真寺或总督府。这一传统可追溯到18世纪“西尼亚尔”贵妇提灯赴午夜弥撒。",
+    "hi": "सेंट-लुई द्वीप की गलियों में लकड़ी और कागज़ की विशाल लालटेनें निकलती हैं, जो गिरजाघर, मस्जिद या गवर्नर महल जैसी दिखती हैं। यह परंपरा 18वीं सदी की सिन्यार महिलाओं से जुड़ी है।",
+    "ar": "تجوب شوارع جزيرة سان لويس فوانيس عملاقة من الخشب والورق تمثل الكاتدرائية أو المسجد الكبير أو قصر الحاكم، وتعود التقاليد إلى نساء السينيار في القرن الثامن عشر.",
+    "bn": "সাঁ-লুই দ্বীপের রাস্তায় কাঠ ও কাগজের বিশাল লণ্ঠন শোভাযাত্রা করে, যা গির্জা, বড় মসজিদ বা গভর্নরের প্রাসাদের আকারে তৈরি। এই প্রথা আঠারো শতকের সিনিয়ার নারীদের সময় থেকে চলে আসছে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Saintlouis_pont_Faidherbe.jpg",
+      "caption": {
+        "fr": "Le pont Faidherbe à Saint-Louis"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "d8dBAOVmo8s"
+    }
+  ],
+  "sources": [
+    "https://www.au-senegal.com/le-fanal-de-saint-louis-une-tradition-lumineuse-au-coeur-de-la-ville,18643.html",
+    "https://www.au-senegal.com/le-fanal-de-saint-louis,560.html"
+  ],
+  "featured": true,
+  "added": "2026-12-19",
+  "updated": "2026-12-19",
+  "by": "agent"
+}
