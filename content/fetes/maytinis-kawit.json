@@ -33,8 +33,8 @@
     "bn": "কাওয়িতের মায়তিনিস"
   },
   "description": {
-    "fr": "La nuit de Noël, Kawit rejoue la quête de Marie et Joseph cherchant une auberge : un long cortège de chars illuminés portant des scènes bibliques, des fanfares et des habitants costumés serpente jusqu'à l'église. Organisée par une confrérie depuis des générations, c'est l'une des plus anciennes « panunuluyan » des Philippines.",
-    "en": "On Christmas Eve Kawit re-enacts Mary and Joseph's search for an inn: a long procession of illuminated floats bearing biblical scenes, brass bands and costumed townspeople winds its way to the church. Run by a confraternity for generations, it is one of the oldest 'panunuluyan' in the Philippines.",
+    "fr": "La nuit de Noël, Kawit déroule toute l'histoire sainte en tableaux vivants : des habitants costumés, immobiles sur des chars illuminés, figurent Adam et Ève, les archanges, Esther ou l'Annonciation, jusqu'à la quête d'un gîte par Marie et Joseph et la Nativité, au son des fanfares. Organisée par une confrérie paroissiale depuis des générations, c'est l'une des plus anciennes traditions de Noël des Philippines.",
+    "en": "On Christmas Eve Kawit unfolds the whole of sacred history in living tableaux: costumed townspeople, motionless on illuminated floats, portray Adam and Eve, the archangels, Esther or the Annunciation, up to Mary and Joseph's search for an inn and the Nativity, to the sound of brass bands. Run by a parish confraternity for generations, it is one of the oldest Christmas traditions in the Philippines.",
     "es": "En Nochebuena, Kawit recrea la búsqueda de posada de María y José: un largo cortejo de carrozas iluminadas con escenas bíblicas, bandas y vecinos disfrazados avanza hasta la iglesia. Organizado por una cofradía desde hace generaciones, es uno de los «panunuluyan» más antiguos de Filipinas.",
     "pt": "Na véspera de Natal, Kawit reencena a procura de pousada de Maria e José: um longo cortejo de carros iluminados com cenas bíblicas, bandas e moradores fantasiados segue até à igreja. Organizado por uma confraria há gerações, é um dos mais antigos «panunuluyan» das Filipinas.",
     "de": "An Heiligabend spielt Kawit die Herbergssuche von Maria und Josef nach: Ein langer Zug beleuchteter Wagen mit biblischen Szenen, Blaskapellen und kostümierten Bewohnern zieht zur Kirche. Seit Generationen von einer Bruderschaft ausgerichtet, gehört er zu den ältesten „Panunuluyan“ der Philippinen.",
@@ -80,10 +80,97 @@
   ],
   "sources": [
     "https://ptvnews.ph/kawits-maytinis-highlights-true-spirit-of-christmas/",
-    "https://ptvnews.ph/cavite-holds-3-festivals-this-december/"
+    "https://ptvnews.ph/cavite-holds-3-festivals-this-december/",
+    "https://www.pna.gov.ph/articles/1019812",
+    "https://thelasallian.com/2022/12/23/art-meets-religion-kawits-unique-christmas-tradition/",
+    "https://thecaviterising.com/kawitenos-exhibit-floats-depicting-biblical-stories-in-maytinis-festival/",
+    "https://www.explained.ph/2020/12/cavite-town-celebrates-maytinis.html",
+    "https://attykulot.blogspot.com/2008/12/pinoy-christmas-top-10-day-8.html",
+    "https://ptvnews.ph/kawit-town-to-close-roads-for-maytinis-2018-on-dec-24/",
+    "https://www.youtube.com/watch?v=Ci7zAkOrLK4",
+    "https://www.youtube.com/watch?v=TTT605yiY3g",
+    "https://www.youtube.com/watch?v=WcTtV-e4hGA"
   ],
   "featured": false,
   "added": "2026-12-20",
   "updated": "2026-12-20",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "maytinis-kawit.svg",
+    "added": "2026-12-20",
+    "alt": {
+      "fr": "De nuit à Kawit, une jeune femme en robe blanche et manteau bleu figure l'Immaculée Conception, immobile sur un char fleuri et illuminé, précédé d'une fanfare et regardé par la foule."
+    },
+    "palette": [
+      "#0f1b3d",
+      "#f4c45a",
+      "#ffffff",
+      "#3a6fd8",
+      "#c8323b"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir de Noël, à Kawit, toute l'histoire sainte défile en tableaux vivants : d'Adam et Ève à la Nativité, immobiles sur des chars illuminés.",
+      "type": "procession religieuse de Noël, tableaux vivants (panunuluyan élargie)",
+      "lieu": {
+        "ville": "Kawit",
+        "region": "Province de Cavite, région CALABARZON (île de Luçon)",
+        "pays": "Philippines",
+        "contexte": "Petite ville côtière au bord de la baie de Manille, à une vingtaine de kilomètres au sud de Manille, ville natale d'Emilio Aguinaldo. Fin décembre, c'est la saison sèche et « fraîche » : soirées douces autour de 24-25 °C, air humide, rues décorées de parols (lanternes-étoiles)."
+      },
+      "dates": {
+        "texte": "Jeudi 24 décembre 2026, à partir de la tombée de la nuit ; vendredi 24 décembre 2027 (déduit de la règle, à confirmer)",
+        "regle": "Chaque veille de Noël (24 décembre), en soirée ; le défilé a déjà commencé vers 18 h (horaire à confirmer chaque année auprès de la paroisse)."
+      },
+      "resume": "La Maytinis est organisée par la Confradia de Sagrada Familia de la paroisse Sainte-Marie-Madeleine de Kawit, avec le conseil pastoral. Chaque barangay (quartier) prépare un char où des habitants costumés figurent, en gardant la pose tout le parcours, une scène biblique : Adam et Ève, les sept archanges, Caïn et Abel, l'arche de Noé, la Purísima Concepción, David, Samson et Dalila, la reine Esther, l'Annonciation… jusqu'à la naissance de Jésus. Fanfares et marching bands accompagnent le cortège, qui rappelle aussi la quête d'un gîte par Joseph et Marie. Chaque année, un couple de parrains, l'« Ama » et l'« Ina » (Hermano et Hermana Mayor), finance l'essentiel de la fête.",
+      "moment": "À la nuit tombée, sur la route bordée de foule, un char couvert de fleurs et d'ampoules avance lentement derrière une fanfare : une jeune femme en robe blanche et manteau bleu, figurant la Purísima Concepción, reste parfaitement immobile sous la lumière chaude des projecteurs, entourée d'anges aux ailes blanches.",
+      "moments": [
+        {
+          "quand": "Des mois avant",
+          "titre": "Les ateliers des barangays",
+          "texte": "Décorateurs, couturiers et bénévoles construisent les chars en papier mâché, les peignent et cousent les costumes ; le thème de l'année est accordé à l'homélie du prêtre."
+        },
+        {
+          "quand": "24 décembre, vers 18 h (à confirmer)",
+          "titre": "Le départ du cortège",
+          "texte": "Les marching bands ouvrent la marche en jouant des chants de Noël ; les chars s'élancent le long d'un parcours qui a relié par le passé Marulas, Gahak et Panamitan jusqu'au quartier de Potol (itinéraire variable selon les années)."
+        },
+        {
+          "quand": "Pendant le défilé",
+          "titre": "Les tableaux vivants",
+          "texte": "Des archanges à la reine Esther, les figurants tiennent la pose pendant des heures, sans presque boire ni manger : c'est toute l'histoire du salut racontée de l'Ancien au Nouveau Testament."
+        },
+        {
+          "quand": "Fin du cortège",
+          "titre": "La Nativité",
+          "texte": "Le défilé se clôt sur la naissance de Jésus, après l'évocation de Joseph et Marie cherchant un gîte à Bethléem ; une crèche grandeur nature est aussi exposée à l'autel de l'église Sainte-Marie-Madeleine."
+        },
+        {
+          "quand": "Nuit de Noël",
+          "titre": "Messe et Noche Buena",
+          "texte": "Comme partout aux Philippines, la soirée se poursuit par la messe de Noël puis le repas familial de la Noche Buena (horaire de la messe à Kawit à vérifier auprès de la paroisse)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Kawit est à environ 20 km au sud de Manille par la voie express CAVITEX (sortie Kawit/Marulas) ; prévoir jeepney, bus ou voiture. Des routes sont fermées le 24 au soir : arriver tôt et finir à pied."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Se placer le long du parcours un peu avant le départ, en début de soirée, pour voir passer les chars éclairés et les fanfares ; combiner avec une visite de jour au sanctuaire Aguinaldo, illuminé pour les fêtes."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une procession de foi catholique avant d'être un spectacle : ne pas grimper sur les chars ni déranger les figurants qui tiennent la pose, tenue correcte à l'église, photos sans flash pendant la messe. La fête est gratuite et ouverte au public."
+        },
+        {
+          "titre": "Tenue / Climat",
+          "texte": "Soirée douce et humide (environ 24-28 °C) : vêtements légers couvrant les épaules pour l'église, chaussures confortables, eau ; foule dense, surveiller ses affaires."
+        }
+      ],
+      "le_saviez_vous": "Le nom « Maytinis » vient des matines (en latin matutinum), l'office de prière chrétien de la nuit et du petit matin : une trace de l'héritage espagnol d'une tradition dont l'origine exacte reste inconnue, mais qu'on dit pluricentenaire."
+    }
+  }
 }

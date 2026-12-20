@@ -61,10 +61,96 @@
   "sources": [
     "https://www.hindu-blog.com/2008/11/sabarimala-ayyappa-temple-mandalam.html",
     "https://hindutone.com/festivals/sabarimala-mandala-pooja-2026-date-significance/",
-    "https://haindavam.org/festivals/mandalakala_pooja/2026-12-27/fiji"
+    "https://haindavam.org/festivals/mandalakala_pooja/2026-12-27/fiji",
+    "https://telanganatoday.com/sabarimala-opens-for-mandala-makaravilakku-pilgrimage-season",
+    "https://telanganatoday.com/mandala-pooja-at-sabarimala-to-be-held-on-december-27",
+    "https://www.onmanorama.com/news/kerala/2025/12/23/thanka-anki-procession-pathanamthitta-sabarimala.amp.html",
+    "https://hindutone.com/temples/sabarimala-mandalam-makaravilakku-2026-27-season-guide/",
+    "https://www.wikiwand.com/en/articles/Entry_of_women_to_Sabarimala",
+    "https://www.youtube.com/watch?v=GtfSeDQCCj8",
+    "https://www.youtube.com/watch?v=SrHfaJ7LGQ8",
+    "https://www.youtube.com/watch?v=7F1oeJ9wMIY"
   ],
   "featured": false,
   "added": "2026-11-20",
   "updated": "2026-12-20",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "sabarimala-mandala.svg",
+    "added": "2026-12-20",
+    "alt": {
+      "fr": "À la tombée de la nuit, le coffre de l'armure d'or d'Ayyappan arrive au pied des 18 marches de Sabarimala, entouré de pèlerins vêtus de noir, sous la lueur des lampes à huile."
+    },
+    "palette": [
+      "#111111",
+      "#d4a017",
+      "#e07b24",
+      "#2f4a2a",
+      "#1e2a44"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pieds nus, vêtus de noir, le baluchon d'offrandes sur la tête : des centaines de milliers de pèlerins gravissent chaque hiver la forêt du Kerala en scandant « Swamiye Saranam Ayyappa ».",
+      "type": "pèlerinage hindou de saison (Mandala Kalam)",
+      "lieu": {
+        "ville": "Sabarimala (Sannidhanam), au-dessus de Pamba",
+        "region": "district de Pathanamthitta, Kerala",
+        "pays": "Inde",
+        "contexte": "Sanctuaire perché sur une colline des Ghâts occidentaux, au cœur de la forêt tropicale de la réserve de tigres de Periyar ; fin de mousson du nord-est, journées chaudes et humides, nuits plus fraîches en altitude, averses possibles."
+      },
+      "dates": {
+        "texte": "Saison 2026 : ouverture le 16 novembre au soir, Mandala du 17 novembre au 27 décembre (Mandala Pooja le dimanche 27 décembre), réouverture le 30 décembre pour le Makaravilakku (vers le 14 janvier 2027), fermeture vers le 20 janvier 2027. Saison 2027 : ouverture vers le 16 novembre 2027 et Mandala Pooja vers le 27 décembre 2027 (déduites de la règle, à confirmer).",
+        "regle": "Le temple ouvre la veille du 1er Vrischikam du calendrier malayalam (mi-novembre) ; la saison Mandala dure 41 jours et se clôt par la Mandala Pooja, fixée chaque année par le Travancore Devaswom Board (le plus souvent le 26 ou 27 décembre)."
+      },
+      "resume": "Sabarimala est le sanctuaire d'Ayyappan (Dharma Sastha), l'un des pèlerinages les plus fréquentés d'Inde. Avant de venir, les fidèles observent un vœu (vratham) de 41 jours : chasteté, nourriture végétarienne simple, ni alcool ni tabac, collier de tulasi ou de rudraksha au cou, vêtements noirs, bleus ou safran. Depuis Pamba, ils montent à pied environ 5 km de sentier escarpé jusqu'au temple, l'irumudi (baluchon à deux poches contenant notamment une noix de coco remplie de ghee) sur la tête. La saison culmine avec l'arrivée de la Thanka Anki, l'armure d'or du dieu, puis la Mandala Pooja.",
+      "moment": "Le soir du 26 décembre, à la tombée de la nuit, le coffre de la Thanka Anki porté en procession arrive au pied des 18 marches sacrées, au milieu d'une foule de pèlerins en noir qui scandent « Swamiye Saranam Ayyappa », avant la deeparadhana où les lampes à huile illuminent le sanctuaire au toit doré.",
+      "moments": [
+        {
+          "quand": "16-17 novembre",
+          "titre": "Ouverture du sanctuaire",
+          "texte": "Le temple ouvre la veille au soir pour les rites de passation entre prêtres en chef ; le 17 novembre 2026, à 3 h du matin, le nouveau melsanthi a ouvert le saint des saints pour le premier darshan (nirmalya) de la saison."
+        },
+        {
+          "quand": "Toute la saison",
+          "titre": "La montée des 18 marches",
+          "texte": "Après le sentier depuis Pamba, seuls les pèlerins portant l'irumudi gravissent la Pathinettam Padi, les 18 marches sacrées menant au sanctuaire ; les ruées nocturnes y sont fréquentes."
+        },
+        {
+          "quand": "23-26 décembre",
+          "titre": "Procession de la Thanka Anki",
+          "texte": "L'armure d'or du dieu quitte le temple Parthasarathy d'Aranmula le 23 décembre et chemine pendant quatre jours, accueillie de temple en temple, jusqu'au Sannidhanam qu'elle atteint le 26 au soir (calendrier 2025, reconduit en 2026 : à confirmer)."
+        },
+        {
+          "quand": "26 décembre au soir",
+          "titre": "Deeparadhana",
+          "texte": "Le tantri et le melsanthi reçoivent l'armure et en parent l'idole d'Ayyappan ; l'arati aux lampes a lieu vers 18 h 30 (horaire 2025)."
+        },
+        {
+          "quand": "27 décembre",
+          "titre": "Mandala Pooja et Harivarasanam",
+          "texte": "La Mandala Pooja clôt les 41 jours, en fin de matinée ou vers midi (horaire 2026 à confirmer) ; le soir, le temple ferme après le chant de la berceuse Harivarasanam, avant de rouvrir le 30 décembre."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Réservation obligatoire du créneau en ligne (Virtual Q, sabarimalaonline.org) ; spot booking limité à Nilakkal, Erumeli et Vandiperiyar, aucun à Pamba. Accès routier jusqu'à Nilakkal puis navette vers Pamba, ensuite environ 5 km à pied par Neelimala et Saramkuthi."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les jours du 26 et 27 décembre sont les plus spectaculaires mais aussi les plus bondés ; en semaine au début de la saison, l'attente est souvent plus courte."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Lieu de culte actif : seuls les pèlerins portant l'irumudi montent les 18 marches. Selon la tradition toujours appliquée par le temple, les femmes de 10 à 50 ans n'y sont pas admises (sujet juridique sensible, encore devant la Cour suprême). Pas de photos dans le sanctuaire, rien jeté ni abandonné dans la rivière Pampa."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Les pèlerins sont pieds nus et vêtus de noir, bleu ou safran ; les visiteurs s'habillent sobrement. Chaleur humide le jour, sentier raide et glissant par temps de pluie : eau, rythme lent, attention au cœur (postes médicaux tout le long du chemin)."
+        }
+      ],
+      "le_saviez_vous": "La Thanka Anki, l'armure d'or qui pare Ayyappan pour la Mandala Pooja, pèse 453 souverains d'or (environ 3,6 kg) ; elle a été offerte par la famille royale de Travancore dans les années 1970."
+    }
+  }
 }

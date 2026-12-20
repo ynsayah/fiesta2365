@@ -25,8 +25,8 @@
     "en": "FeRiDaMa, rituals and masked dances"
   },
   "description": {
-    "fr": "17e édition d'un festival de quartier où les sociétés de masques viennent danser : les Zangbéto, gardiens de la nuit en meules de raphia qui tournoient sans visage, ouvrent la marche. Projection d'un documentaire sur les masques et échanges avec le public.",
-    "en": "17th edition of a neighbourhood festival where the mask societies come to dance: the Zangbéto, faceless guardians of the night in whirling stacks of raffia, lead the way. Screening of a documentary on masks and discussions with the public."
+    "fr": "Festival de quartier à Agla où les sociétés de masques du Bénin viennent danser ; en 2026, ce sont les Zangbéto de Grand-Popo, gardiens de la nuit en meules de raphia qui tournoient sans visage, qui assurent la clôture. Projection d'un documentaire sur les masques et échanges avec le public (dates signalées reportées, à confirmer).",
+    "en": "A neighbourhood festival in Agla where Benin's mask societies come to dance; in 2026 the Zangbéto of Grand-Popo, faceless guardians of the night in whirling stacks of raffia, close the event. Screening of a documentary on masks and discussions with the public (dates reported as postponed, to be confirmed)."
   },
   "translations_machine": [],
   "photos": [
@@ -56,10 +56,89 @@
     }
   ],
   "sources": [
-    "https://beninwebtv.bj/en/cotonou-masked-dance-festival-returns-to-agla-from-december-18-to-20/"
+    "https://beninwebtv.bj/en/cotonou-masked-dance-festival-returns-to-agla-from-december-18-to-20/",
+    "https://beninwebtv.bj/cotonou-le-festival-des-danses-masquees-revient-a-agla-du-18-au-20-decembre/",
+    "https://lanouvelletribune.info/2013/12/festival-des-rituels-et-des-danses-masquees-assurer-la-promotion-des-masques-et-la-transmission/",
+    "https://lanouvelletribune.info/2019/12/10eme-edition-de-feridama-au-benin-les-masques-touloulou-de-guyane-a-cotonou/",
+    "https://www.youtube.com/watch?v=oezArp1yWno",
+    "https://www.youtube.com/watch?v=3HOijidgLsg",
+    "https://www.youtube.com/watch?v=9y-bu4hhSQI"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-20",
+  "by": "agent",
+  "illustration": {
+    "file": "feridama-agla-cotonou.svg",
+    "added": "2026-12-20",
+    "alt": {
+      "fr": "Des Zangbéto, hautes meules de raphia sans visage, tournoient dans une cour sablonneuse d'Agla à Cotonou sous la lumière dorée et brumeuse de l'harmattan."
+    },
+    "palette": [
+      "#c9a45c",
+      "#a0522d",
+      "#7a1f1f",
+      "#e8d9b5",
+      "#2f3b2a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Agla, en plein cœur de Cotonou, les meules de raphia des Zangbéto tournoient sans visage : un festival de quartier où les sociétés de masques du Bénin sortent de leurs villages pour danser.",
+      "type": "festival de masques et de rituels traditionnels (vodun)",
+      "lieu": {
+        "ville": "Cotonou (quartier Agla)",
+        "region": "Littoral",
+        "pays": "Bénin",
+        "contexte": "Quartier populaire de l'ouest de Cotonou, rues de sable et cours de concessions ; fin décembre, c'est la saison sèche : harmattan, ciel voilé de poussière, chaleur autour de 30 °C."
+      },
+      "dates": {
+        "texte": "Annoncé du 18 au 20 décembre 2026, puis signalé reporté au 25-27 décembre 2026 (à confirmer auprès des organisateurs) ; 2027 : vraisemblablement mi- ou fin décembre, à confirmer.",
+        "regle": "Pas de date fixe : l'édition annuelle, en décembre, est fixée par le comité d'organisation et annoncée en conférence de presse."
+      },
+      "resume": "Le Festival des rituels et des danses masquées (FeRiDaMa) est organisé à Cotonou par la structure Towara ; sa 4e édition date de 2013 et sa 10e de 2019, ce qui place 2026 vers la 17e (numéro à confirmer). Il invite chaque année des sociétés de masques venues de tout le Bénin, parfois de pays voisins ou de Guyane : Zangbéto, Guèlèdè, Bourian, Kaléta, Abikou… Son but affiché est de valoriser ces sociétés, transmettre leurs savoirs aux jeunes et lutter contre le vol et le trafic de masques authentiques. L'édition 2026, à Agla, prévoit une conférence de presse, la projection d'un documentaire suivie d'un échange, puis une clôture avec les Zangbéto de Hèvè Dogbadji (Grand-Popo) au siège de Towara.",
+      "moment": "En fin d'après-midi, dans la cour poussiéreuse du siège de Towara à Agla, les hautes meules de raphia des Zangbéto de Hèvè tournoient sous la lumière dorée et voilée de l'harmattan, au son des tambours, devant un cercle de spectateurs.",
+      "moments": [
+        {
+          "quand": "Jour 1",
+          "titre": "Conférence de presse",
+          "texte": "Les organisateurs présentent le programme et les sociétés de masques invitées ; c'est là que les horaires définitifs sont annoncés."
+        },
+        {
+          "quand": "Jour 2",
+          "titre": "Documentaire et débat",
+          "texte": "Projection d'un documentaire sur les masques suivie d'un échange avec le public (titre non communiqué)."
+        },
+        {
+          "quand": "Jour 3",
+          "titre": "Clôture avec les Zangbéto",
+          "texte": "Les Zangbéto de Hèvè Dogbadji, venus de Grand-Popo, dansent au siège de Towara : cônes de raphia qui tournent, s'affaissent et se relèvent."
+        },
+        {
+          "quand": "Éditions précédentes",
+          "titre": "Guèlèdè, Kaléta et autres masques",
+          "texte": "En 2025 étaient annoncés les Kaléta d'Abomey, les Guèlèdè de Kétou et les Zangbéto de Bazounkpa ; le programme 2026 complet reste à confirmer."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Agla est un quartier de Cotonou accessible en zémidjan (moto-taxi) ou en taxi. Vérifiez les dates (report signalé) et le lieu exact auprès des organisateurs avant de vous déplacer."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La sortie des Zangbéto lors de la clôture, généralement en fin de journée ; arrivez tôt pour trouver une place autour de l'aire de danse."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les Zangbéto sont des gardiens sacrés du vodun : ne touchez jamais les masques, ne cherchez pas à voir dessous, suivez les consignes des adeptes et demandez avant de photographier. Les rites internes du couvent ne sont pas publics."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Saison sèche et harmattan : chaleur, poussière et ciel brumeux. Vêtements légers et couvrants, chapeau, eau, et un foulard contre la poussière."
+        }
+      ],
+      "le_saviez_vous": "Dès ses débuts, le FeRiDaMa s'est donné pour mission de mobiliser contre le vol et le trafic illicite des masques authentiques, qui menacent les sociétés de masques béninoises."
+    }
+  }
 }

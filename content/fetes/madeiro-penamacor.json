@@ -15,11 +15,11 @@
   "dates": [
     {
       "year": 2026,
-      "start": "2026-12-24",
+      "start": "2026-12-23",
       "end": "2026-12-25"
     }
   ],
-  "rule": "Allumé la veille de Noël et entretenu jusqu'à l'Épiphanie ; heure 2026 à confirmer.",
+  "rule": "Bois amené le 8 décembre en cortège de tracteurs ; allumé dans la nuit du 23 au 24 décembre (heure annoncée par la mairie).",
   "name": {
     "fr": "Le Madeiro de Penamacor",
     "en": "The Christmas Madeiro of Penamacor",
@@ -33,8 +33,8 @@
     "bn": "পেনামাকোরের মাদেইরো"
   },
   "description": {
-    "fr": "Dans la « Vila Madeiro », les conscrits de l'année abattent et traînent jusqu'au parvis des tonnes de troncs de chêne pour dresser le plus grand feu de Noël du Portugal. Allumé la veille de Noël, le brasier réchauffe tout le village et brûle pendant des jours, symbole de la chaleur offerte à l'Enfant Jésus.",
-    "en": "In the self-styled 'Vila Madeiro', the year's conscripts cut and haul tons of oak trunks to the church square to build Portugal's largest Christmas fire. Lit on Christmas Eve, the blaze warms the whole village and burns for days, a symbol of the warmth offered to the Christ Child.",
+    "fr": "Dans la « Vila Madeiro », les mancebos, les jeunes de 20 ans de l'année, amènent le 8 décembre en cortège de tracteurs des tonnes de troncs jusqu'au parvis de l'église pour dresser ce que Penamacor présente comme le plus grand madeiro du Portugal. Allumé dans la nuit du 23 au 24 décembre, le brasier réchauffe le bourg pendant les fêtes, symbole de la chaleur offerte à l'Enfant Jésus.",
+    "en": "In the self-styled 'Vila Madeiro', the mancebos, the town's young people turning 20 that year, haul tons of logs to the church square in a tractor convoy on 8 December to build what Penamacor bills as Portugal's largest Christmas madeiro. Lit on the night of 23 to 24 December, the blaze warms the town through the holidays, a symbol of the warmth offered to the Christ Child.",
     "es": "En la «Vila Madeiro», los quintos del año talan y arrastran toneladas de troncos de roble hasta el atrio para levantar la mayor hoguera navideña de Portugal. Encendida en Nochebuena, calienta a todo el pueblo durante días, símbolo del calor ofrecido al Niño Jesús.",
     "pt": "Na «Vila Madeiro», os mancebos do ano cortam e arrastam toneladas de troncos de carvalho até ao adro para erguer o maior madeiro de Natal de Portugal. Aceso na véspera de Natal, aquece toda a vila durante dias, símbolo do calor oferecido ao Menino Jesus.",
     "de": "In der „Vila Madeiro“ fällen die Rekruten des Jahrgangs tonnenweise Eichenstämme und schleppen sie zum Kirchplatz, um Portugals größtes Weihnachtsfeuer zu errichten. An Heiligabend entzündet, wärmt es tagelang das ganze Dorf – ein Sinnbild der Wärme für das Jesuskind.",
@@ -72,10 +72,97 @@
   "sources": [
     "https://www.visitportugal.com/pt-pt/content/o-madeiro-de-natal",
     "https://www.visitportugal.com/pt-pt/node/524975",
-    "https://www.vagamundos.pt/visitar-penamacor-vila-madeiro/"
+    "https://www.vagamundos.pt/visitar-penamacor-vila-madeiro/",
+    "https://www.cm-penamacor.pt/autarquia/comunicacao/noticias/noticia/penamacor-vila-madeiro-com-programa-completo",
+    "https://www.reconquista.pt/articles/madeiro-de-2023-chegou-a-penamacor",
+    "https://www.reconquista.pt/articles/madeiro-chegou-a-penamacor-ate-ao-natal-ha-vila-madeiro",
+    "https://www.publico.pt/2022/12/05/fugas/noticia/penamacor-vila-madeiro-volta-aquecer-tradicao-2030285",
+    "https://centerofportugal.com/article/christmas-bonfires",
+    "https://www.e-konomista.pt/madeiro-de-natal/",
+    "https://www.youtube.com/watch?v=qKrzT8EM_WU",
+    "https://www.youtube.com/watch?v=oSlOw5pLGls",
+    "https://www.youtube.com/watch?v=KjvwXknDv7A"
   ],
   "featured": false,
   "added": "2026-12-20",
   "updated": "2026-12-20",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "madeiro-penamacor.svg",
+    "added": "2026-12-20",
+    "alt": {
+      "fr": "Sur le parvis de l'église de Penamacor, une immense pile de troncs s'embrase dans la nuit d'hiver devant un cercle d'habitants emmitouflés."
+    },
+    "palette": [
+      "#0d0b14",
+      "#ff7a1a",
+      "#f4c542",
+      "#e8e1d4",
+      "#8a3b1e"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dans la nuit du 23 au 24 décembre, Penamacor met le feu à ce qu'elle présente comme le plus grand madeiro du Portugal, une montagne de troncs dressée devant son église.",
+      "type": "Feu de Noël communautaire (madeiro), tradition des conscrits",
+      "lieu": {
+        "ville": "Penamacor",
+        "region": "Beira Baixa, district de Castelo Branco (Centre)",
+        "pays": "Portugal",
+        "contexte": "Bourg perché de l'intérieur du pays, près de la frontière espagnole et de la serra da Malcata ; nuits de décembre froides et sèches, souvent proches de 0 °C, parfois de la brume."
+      },
+      "dates": {
+        "texte": "Arrivée du bois : 8 décembre 2026 (passée) ; allumage : nuit du 23 au 24 décembre 2026 ; en 2027 : arrivée le 8 décembre et allumage dans la nuit du 23 au 24 décembre (déduit de la règle, à confirmer).",
+        "regle": "Le bois est amené le 8 décembre (jour férié de l'Immaculée Conception) en cortège de tracteurs, puis le madeiro est allumé dans la nuit du 23 au 24 décembre ; heure exacte annoncée chaque année par la mairie."
+      },
+      "resume": "Chaque année, les « mancebos », les jeunes de la commune qui ont 20 ans dans l'année, rassemblent de grands troncs et les amènent en cortège de dizaines de tracteurs jusqu'au parvis de l'église, au centre du bourg. L'arrivée a lieu le 8 décembre, en fanfare ; en 2023, ils étaient neuf jeunes nés en 2003. Pendant les week-ends de décembre, la mairie organise autour du bûcher l'événement « Penamacor Vila Madeiro » : marché de Noël, tasquinhas, concerts, ateliers et animations. Le brasier, présenté localement comme « o maior madeiro do país », est allumé dans la nuit du 23 au 24 décembre et sert de point de rencontre pendant les fêtes.",
+      "moment": "La nuit de l'allumage : sur le parvis de l'église, la montagne de troncs s'embrase, les flammes orange montent plus haut que les façades blanches et les habitants emmitouflés forment un cercle dans la lueur, sous un ciel d'hiver noir.",
+      "moments": [
+        {
+          "quand": "8 décembre, vers 14 h",
+          "titre": "Le cortège des tracteurs",
+          "texte": "Les mancebos de l'année conduisent un long défilé de tracteurs et de remorques chargés de troncs depuis le recinto de Nossa Senhora do Incenso jusqu'au centre du bourg, sous les applaudissements."
+        },
+        {
+          "quand": "8 décembre, après-midi",
+          "titre": "Le montage du madeiro",
+          "texte": "Les troncs sont déchargés et empilés sur le parvis de l'église, où le bûcher attend Noël pendant deux semaines."
+        },
+        {
+          "quand": "Week-ends de décembre",
+          "titre": "Penamacor Vila Madeiro",
+          "texte": "Marché de Noël, tasquinhas de produits locaux, concerts, showcooking et animations de rue autour du madeiro (programme publié chaque année par la mairie)."
+        },
+        {
+          "quand": "Nuit du 23 au 24 décembre",
+          "titre": "L'allumage",
+          "texte": "Le moment fort : le bûcher est mis à feu et devient le grand foyer du village pour la nuit et les jours de fête qui suivent."
+        },
+        {
+          "quand": "24-25 décembre",
+          "titre": "Autour des braises",
+          "texte": "Après la messe de minuit et le jour de Noël, on revient se réchauffer et bavarder près du brasier ; la durée exacte de la combustion est à confirmer."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Penamacor est à environ 45 km de Castelo Branco ; la voiture est quasi indispensable dans cette région de l'intérieur. Mieux vaut réserver tôt son hébergement pour les week-ends de décembre."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 8 décembre pour l'arrivée des tracteurs, la nuit du 23 au 24 pour l'allumage. L'heure exacte est à vérifier dans le programme de la mairie de Penamacor."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une tradition des jeunes de la commune, liée à Noël et à l'église : on laisse les mancebos et les tracteurs travailler, on reste à distance du feu et on ne grimpe pas sur les troncs."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Nuits froides de l'intérieur portugais : manteau chaud, bonnet et bonnes chaussures. Les vêtements en fibres synthétiques craignent les escarbilles, mieux vaut de la laine ou du coton."
+        }
+      ],
+      "le_saviez_vous": "Au Portugal, le madeiro était traditionnellement l'affaire des conscrits, les jeunes appelés au service militaire. À Penamacor, la tradition des « mancebos » a survécu à la fin de la conscription obligatoire : ce sont désormais les jeunes qui ont 20 ans dans l'année qui l'assurent."
+    }
+  }
 }

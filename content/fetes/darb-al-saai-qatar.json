@@ -16,17 +16,17 @@
     {
       "year": 2026,
       "start": "2026-12-10",
-      "end": "2026-12-20"
+      "end": "2026-12-19"
     }
   ],
-  "rule": "Darb Al Saai du 10 déc. ; fête nationale le 18 déc.",
+  "rule": "Darb Al Saai du 10 au 19 déc. 2026 (15 h-23 h) ; fête nationale le 18 déc.",
   "name": {
     "fr": "Fête nationale du Qatar à Darb Al Saai",
     "en": "Qatar National Day at Darb Al Saai"
   },
   "description": {
-    "fr": "Un village éphémère reconstitue la vie bédouine et perlière : tentes, chameaux, fauconnerie, danse de l'ardah aux sabres et tambours. Le 18 décembre, défilé et feux d'artifice sur la corniche de Doha.",
-    "en": "A temporary village recreates Bedouin and pearl-diving life: tents, camels, falconry, the ardah sword-and-drum dance. On 18 December, a parade and fireworks on the Doha Corniche."
+    "fr": "Du 10 au 19 décembre, un village patrimonial à Umm Salal fait revivre la vie bédouine et perlière : tentes, chameaux, majlis, danse de l'ardah aux sabres et tambours. Le 18 décembre au matin, défilé national sur la corniche de Doha, clos par les cavaliers et les chameliers.",
+    "en": "From 10 to 19 December, a heritage village in Umm Salal recreates Bedouin and pearl-diving life: tents, camels, majlis, the ardah sword-and-drum dance. On the morning of 18 December, the national parade on the Doha Corniche ends with horsemen and camel riders."
   },
   "translations_machine": [],
   "photos": [
@@ -70,10 +70,99 @@
     }
   ],
   "sources": [
-    "https://qna.org.qa/en/News-Area/News/2026-12/9/national-day-festivities-begin-thursday-at-darb-al-saai"
+    "https://qna.org.qa/en/News-Area/News/2026-12/9/national-day-festivities-begin-thursday-at-darb-al-saai",
+    "https://www.qatarliving.com/en/article/your-guide-to-qatar-national-day-2026-celebrations",
+    "https://www.qatar-tribune.com/article/269200/front/culture-minister-opens-national-day-festivities-at-darb-al-saai",
+    "https://qna.org.qa/en/News-Area/News/2026-12/14/darb-al-saai-festivities-feature-aerial-displays",
+    "https://www.qatar-tribune.com/article/270401/latest-news/amir-attends-qatar-national-day-parade",
+    "https://www.qatarliving.com/en/article/qatar-national-day-parade-2026-public-entrances-to-close-at-7-30-am",
+    "https://www.qatarliving.com/en/article/qatar-national-day-events",
+    "https://www.gulf-times.com/story/419558/darb-al-saais-rich-history-brought-to-life",
+    "https://thepeninsulaqatar.com/article/18/12/2025/darb-al-saai-events-cancelled-due-to-weather-conditions-culture-ministry",
+    "https://www.youtube.com/watch?v=eN2E5SvtiyM",
+    "https://www.youtube.com/watch?v=mczz9aLSMJg",
+    "https://www.youtube.com/watch?v=re7AkUGbL_o"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-20",
+  "by": "agent",
+  "illustration": {
+    "file": "darb-al-saai-qatar.svg",
+    "added": "2026-12-20",
+    "alt": {
+      "fr": "Au crépuscule, à Darb Al Saai, des hommes en thobe blanc dansent l'ardah, sabres levés, au son des tambours, devant les drapeaux du Qatar et des tentes bédouines."
+    },
+    "palette": [
+      "#8a1538",
+      "#f5f1e8",
+      "#c9a66b",
+      "#1f2a44",
+      "#e0892b"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dix soirs durant, dans le désert d'Umm Salal, le Qatar rejoue la vie de ses ancêtres bédouins et marins, entre tambours de l'ardah, chameaux et majlis sous la tente.",
+      "type": "fête nationale, festival du patrimoine",
+      "lieu": {
+        "ville": "Umm Salal (Darb Al Saai), au nord de Doha ; défilé sur la Corniche de Doha",
+        "region": "Municipalité d'Umm Salal",
+        "pays": "Qatar",
+        "contexte": "Plaine désertique et sablonneuse aux portes de Doha ; en décembre, c'est la saison douce du Golfe : journées ensoleillées autour de 20 à 25 °C, soirées fraîches et parfois venteuses."
+      },
+      "dates": {
+        "texte": "Darb Al Saai : du 10 au 19 décembre 2026, de 15 h à 23 h ; défilé national le 18 décembre 2026 au matin. En 2027 : vers le 10-19 décembre, fête nationale le samedi 18 décembre 2027 (à confirmer).",
+        "regle": "La fête nationale tombe chaque 18 décembre, date anniversaire de l'accession au pouvoir de Cheikh Jassim bin Mohammed Al Thani, fondateur du Qatar moderne, en 1878 ; le ministère de la Culture fixe chaque année les dates du site Darb Al Saai, qui ouvre environ une semaine avant."
+      },
+      "resume": "Darb Al Saai est le grand village patrimonial monté chaque année par le ministère de la Culture pour la fête nationale, sur un site permanent d'Umm Salal. Ses pavillons font revivre la maison qatarie, la vie bédouine (Al Muqtar), l'élevage des chameaux (Al Ezbah) et le patrimoine maritime et perlier (Al Bidda), avec des ateliers, des soirées de poésie, des spectacles équestres et des espaces pour enfants. Le thème 2026 est « Tu es le trésor de la nation ». Le 18 décembre, l'émir assiste sur la Corniche de Doha au défilé national, qui se termine par des cavaliers et des chameliers.",
+      "moment": "À la tombée du jour, sous les projecteurs de Darb Al Saai, deux rangées d'hommes en thobe blanc et ghutra lèvent leurs sabres au rythme des grands tambours de l'ardah, devant les drapeaux bordeaux et blanc du Qatar et les tentes en poil de chèvre.",
+      "moments": [
+        {
+          "quand": "10 décembre, après-midi",
+          "titre": "Ouverture du village",
+          "texte": "Le ministre de la Culture inaugure Darb Al Saai ; les familles qataries et les résidents affluent dès 15 h vers les pavillons d'Umm Salal."
+        },
+        {
+          "quand": "Chaque soir, du 10 au 19 décembre",
+          "titre": "Ardah et poésie sous la tente",
+          "texte": "Danse guerrière des sabres et des tambours, chants et soirées de poésie nabati animent les tentes et le majlis traditionnel."
+        },
+        {
+          "quand": "Pendant tout le festival",
+          "titre": "Le désert et la mer",
+          "texte": "Chameaux d'Al Ezbah, campement bédouin d'Al Muqtar, maquettes de boutres et jeux d'autrefois d'Al Bidda ; des démonstrations aériennes et de parachutisme ont aussi eu lieu en 2026."
+        },
+        {
+          "quand": "18 décembre, matin",
+          "titre": "Défilé national sur la Corniche",
+          "texte": "Hymne, 18 coups de canon, passage d'avions et d'hélicoptères, troupes, fanfares étrangères, puis un contingent de cavaliers et de chameliers clôt le défilé devant l'émir."
+        },
+        {
+          "quand": "18 décembre, soir",
+          "titre": "Feux d'artifice",
+          "texte": "Des feux sont traditionnellement tirés au-dessus de la baie de Doha, face à West Bay ; lieu et horaire exacts de 2026 à confirmer."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Darb Al Saai se trouve à Umm Salal, à une vingtaine de minutes en voiture au nord de Doha ; l'entrée est libre (à confirmer). Pour le défilé, les accès publics à la Corniche fermaient à 7 h 30 en 2026."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "En fin d'après-midi et en soirée, quand la chaleur tombe et que les spectacles commencent ; les week-ends (vendredi et samedi) sont les plus fréquentés."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Tenue couvrant épaules et genoux, demander avant de photographier les personnes, surtout les femmes ; certains spectacles, comme le chant féminin, peuvent être réservés aux femmes. Le défilé militaire se suit derrière les barrières officielles."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Douceur hivernale : vêtements légers le jour, une veste pour le soir dans le désert ; chaussures fermées pour le sable. En cas de pluie ou de vent fort, les activités peuvent être annulées, comme le 18 décembre 2025."
+        }
+      ],
+      "le_saviez_vous": "« Darb Al Saai » signifie « la route du messager » : c'était le chemin des émissaires de Cheikh Jassim, choisis pour leur courage et leur loyauté, et qui devaient savoir monter à cheval et à chameau, tirer et pratiquer la fauconnerie."
+    }
+  }
 }

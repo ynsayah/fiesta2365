@@ -53,10 +53,94 @@
   "sources": [
     "https://www.rudaw.net/english/kurdistan/311220242",
     "https://shafaq.com/en/Kurdistan/Erbil-gears-up-for-Christmas-and-New-Year-2026-celebrations",
-    "https://www.hawlergov.org/app/en/node/12373"
+    "https://www.hawlergov.org/app/en/node/12373",
+    "https://shafaq.com/en/Kurdistan/Christians-mark-Christmas-Eve-in-Kurdistan-Region",
+    "https://www.rudaw.net/english/categories/kurdistan/1014892/kurdistan-celebrates-christmas-bells-ring-in-villages-major-cities",
+    "https://officeholidays.com/news/20181225-iraq-christmas",
+    "https://www.youtube.com/watch?v=7BlypW42TK4",
+    "https://www.youtube.com/watch?v=KXBc4pmC5iY",
+    "https://www.youtube.com/watch?v=mz9pmeU0wn8"
   ],
   "featured": false,
   "added": "2026-12-20",
   "updated": "2026-12-20",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "noel-ankawa.svg",
+    "added": "2026-12-20",
+    "alt": {
+      "fr": "Le soir de Noël, à Ankawa, des familles sortent de la messe devant la cathédrale chaldéenne Saint-Joseph, illuminée, avec un grand sapin et une crèche sur le parvis."
+    },
+    "palette": [
+      "#0f1d3a",
+      "#e8b04a",
+      "#b3262e",
+      "#f2e6cf",
+      "#2f5d3a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dans le faubourg chrétien d'Erbil, les cloches de Noël sonnent pour une communauté qui a trouvé refuge ici, et chrétiens comme musulmans viennent se promener le soir sous les guirlandes.",
+      "type": "fête religieuse chrétienne (Noël des Églises orientales) et festivités de quartier",
+      "lieu": {
+        "ville": "Ankawa (Erbil)",
+        "region": "Région du Kurdistan",
+        "pays": "Irak",
+        "contexte": "Faubourg au nord-ouest d'Erbil, sur la plaine qui s'étend au pied de la citadelle. En décembre, les journées sont fraîches et souvent grises, les nuits froides, parfois proches de 0 °C, avec des pluies d'hiver possibles."
+      },
+      "dates": {
+        "texte": "Jeudi 24 décembre 2026 (veillée et messes du soir) et vendredi 25 décembre 2026 (Noël, jour férié en Irak). Il y a généralement des festivités du soir sur environ deux semaines, jusqu'au Nouvel An (programme 2026 à confirmer). En 2027 : 24 et 25 décembre (date fixe, à confirmer pour les festivités).",
+        "regle": "Date fixe du calendrier grégorien, que suivent les Églises chaldéenne, assyrienne et syriaques d'Ankawa : messe de la veillée le 24 au soir et messe de Noël le 25. Les festivités de quartier (soirées en plein air, billetterie) changent chaque année et vont souvent jusqu'au 31 décembre."
+      },
+      "resume": "Ankawa est le grand quartier chrétien d'Erbil. Sa population a fortement augmenté en 2014, quand des chrétiens fuyant l'État islamique, venus de Mossoul et de la plaine de Ninive, s'y sont réfugiés. La nuit de Noël, des familles et des visiteurs remplissent les églises, notamment Mar Shimoni et Mar Yousif (Saint-Joseph), pour des messes traditionnelles. Le 25, les autorités kurdes y viennent présenter leurs vœux. Fin décembre, un festival en plein air ouvert à tous a lieu le soir : en 2024, il a duré 14 jours, de 20 h à minuit, avec 8 000 à 10 000 personnes par soir.",
+      "moment": "Le soir du 24 décembre, des familles endimanchées sortent de la messe de la veillée sur le parvis de la cathédrale chaldéenne Saint-Joseph. Elles passent devant un grand sapin illuminé et une crèche. Les guirlandes dorées se reflètent sur la pierre claire de l'église, dans l'air froid de la nuit.",
+      "moments": [
+        {
+          "quand": "Mi-décembre et jours suivants",
+          "titre": "La rue s'illumine",
+          "texte": "Les rues principales d'Ankawa et d'Erbil se couvrent de guirlandes, de décorations et de sapins. Les commerçants vendent des décorations de Noël plusieurs semaines à l'avance."
+        },
+        {
+          "quand": "24 décembre, en soirée",
+          "titre": "Messe de la veillée",
+          "texte": "Les fidèles remplissent les églises Mar Shimoni et Mar Yousif (Saint-Joseph) pour les messes traditionnelles. Selon le rite de chaque Église, une partie de la liturgie est en syriaque ou en soureth, l'araméen parlé aujourd'hui (à confirmer selon la paroisse)."
+        },
+        {
+          "quand": "25 décembre",
+          "titre": "Jour de Noël et visites officielles",
+          "texte": "Noël est férié dans tout l'Irak. Le 25 décembre 2025, le gouverneur d'Erbil et un ministre du gouvernement kurde sont venus à l'église Mar Shimoni présenter leurs vœux au patriarche Mar Awa et aux évêques."
+        },
+        {
+          "quand": "Fin décembre, de 20 h à minuit",
+          "titre": "Le festival du soir",
+          "texte": "Un festival en plein air avec billets réunit chaque soir chrétiens et non-chrétiens jusqu'au Nouvel An. En 2024, il y avait environ 20 000 billets et 8 000 à 10 000 personnes par soir (dates 2026 à confirmer)."
+        },
+        {
+          "quand": "31 décembre",
+          "titre": "Le Nouvel An à Erbil",
+          "texte": "Les fêtes se prolongent jusqu'au réveillon. Pour l'arrivée de 2025, des feux d'artifice ont été tirés au-dessus de la citadelle d'Erbil, et la ville a accueilli environ 63 000 touristes."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "L'aéroport international d'Erbil est tout proche d'Ankawa, où se trouvent beaucoup d'hôtels et de restaurants. Avant de partir, consultez les conseils aux voyageurs de votre pays et les règles de visa du Kurdistan irakien."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 24 au soir pour l'ambiance des messes et des rues décorées. Ensuite, n'importe quel soir entre Noël et le Nouvel An pour le festival, de 20 h à minuit. Il faut acheter un billet ; les dates sont à confirmer."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les messes sont des offices religieux, pas des spectacles. Les visiteurs sont généralement bien accueillis, mais il faut rester discret, ne pas utiliser le flash et demander avant de photographier quelqu'un. Les contrôles de sécurité sont courants aux entrées des églises et des événements."
+        },
+        {
+          "titre": "Tenue / Climat",
+          "texte": "Prévoyez un manteau chaud, car les soirées sont froides en décembre. À l'église, portez une tenue correcte qui couvre les épaules et les genoux."
+        }
+      ],
+      "le_saviez_vous": "C'est seulement en décembre 2018 que le gouvernement irakien a fait du 25 décembre un jour férié officiel pour tous les citoyens, chrétiens ou non."
+    }
+  }
 }

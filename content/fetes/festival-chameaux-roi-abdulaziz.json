@@ -25,8 +25,8 @@
     "en": "King Abdulaziz Camel Festival"
   },
   "description": {
-    "fr": "Le plus grand concours de beauté de chameaux au monde : des milliers de bêtes jugées sur la forme des lèvres, du cou et de la bosse, avec courses, poésie bédouine et vente de troupeaux sous des tentes géantes.",
-    "en": "The world's largest camel beauty contest: thousands of animals judged on the shape of their lips, neck and hump, with races, Bedouin poetry and herd sales under giant tents."
+    "fr": "Le plus grand concours de beauté de chameaux au monde : des dizaines de milliers de bêtes jugées sur la forme de la tête, des lèvres, du cou et de la bosse, avec courses, poésie bédouine, souks d'artisanat et enchères de troupeaux aux portes du désert.",
+    "en": "The world's largest camel beauty contest: tens of thousands of animals judged on the shape of their head, lips, neck and hump, with races, Bedouin poetry, craft souks and herd auctions on the edge of the desert."
   },
   "translations_machine": [],
   "photos": [
@@ -51,10 +51,92 @@
     }
   ],
   "sources": [
-    "https://vacant.day/events/king-abdulaziz-camel-festival-2026"
+    "https://vacant.day/events/king-abdulaziz-camel-festival-2026",
+    "https://saudipedia.com/fr/festival-du-chameau-du-roi-abdulaziz",
+    "https://en.wikipedia.org/wiki/Mazayen_al-Ibl",
+    "https://english.aawsat.com/culture/5087137-ninth-king-abdulaziz-camel-festival-starts-al-sayahid",
+    "https://www.arabnews.pk/node/2627616",
+    "https://www.arabnews.pk/node/2628031",
+    "https://english.ajel.sa/business/global-visitors-flock-to-10th-king-abdulaziz-camel-festival",
+    "https://www.youtube.com/watch?v=KA1fbdL5IGU",
+    "https://www.youtube.com/watch?v=Qc6HLNesvxQ",
+    "https://www.youtube.com/watch?v=TKCZeElY4Ec"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-20",
+  "by": "agent",
+  "illustration": {
+    "file": "festival-chameaux-roi-abdulaziz.svg",
+    "added": "2026-12-20",
+    "alt": {
+      "fr": "Des éleveurs saoudiens en thobe blanc mènent un troupeau de chamelles noires parées de pompons colorés sur la piste de sable, devant les dunes rouges d'Ad-Dahna au coucher du soleil."
+    },
+    "palette": [
+      "#c1502e",
+      "#e8c48a",
+      "#f5f1e8",
+      "#1f1a17",
+      "#006c35"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dans les dunes rouges d'Ad-Dahna, des milliers de chamelles défilent comme des reines de beauté, sous l'œil d'un jury qui scrute la courbe d'un cou et le galbe d'une lèvre.",
+      "type": "foire et concours de beauté de chameaux, fête du patrimoine bédouin",
+      "lieu": {
+        "ville": "Al-Sayahid (entre Rumah et Rumahiyah, environ 120 km au nord-est de Riyad)",
+        "region": "Riyad",
+        "pays": "Arabie saoudite",
+        "contexte": "Vaste plaine aménagée de plus de 225 km² au bord des dunes ocre-rouge du désert d'Ad-Dahna ; hiver sec, journées douces et ensoleillées, nuits fraîches, voire froides."
+      },
+      "dates": {
+        "texte": "Édition 2026-2027 annoncée du 1er décembre 2026 au 15 janvier 2027 environ (à confirmer) ; la précédente (10e) s'est achevée le 3 janvier 2026.",
+        "regle": "Pas de date fixe : chaque édition est programmée par le Club saoudien du chameau, généralement de début décembre à début ou mi-janvier, sur 30 à 45 jours."
+      },
+      "resume": "Né du prix Mazayen al-Ibl du roi Abdelaziz (organisé depuis 2000), le festival a pris sa forme actuelle en 2016-2017 et est organisé depuis 2018 par le Club saoudien du chameau. Des dizaines de milliers de chameaux y concourent en concours de beauté (mazayen), courses et épreuves d'obéissance, avec des dotations parmi les plus élevées au monde. Les jurys jugent notamment la longueur du cou, la forme de la tête et des lèvres, la taille, la couleur et la démarche, en catégories par robe (majahim noires, maghatir blanches…). Autour des arènes : souks d'artisanat, musée, poésie, chants bédouins, enchères de troupeaux et campements du désert.",
+      "moment": "En fin d'après-midi, un troupeau de chamelles noires (majahim) parées de pompons et de franges colorées est mené au pas par des éleveurs en thobe blanc et ghutra rouge à carreaux sur la piste de sable du concours, devant les tribunes, dans la lumière dorée et rasante qui fait rougeoyer les dunes d'Ad-Dahna.",
+      "moments": [
+        {
+          "quand": "Début décembre",
+          "titre": "L'ouverture",
+          "texte": "Cérémonie d'inauguration à Al-Sayahid ; les premières rondes de mazayen commencent, catégorie par catégorie et par couleur de robe."
+        },
+        {
+          "quand": "Tout au long du festival",
+          "titre": "Les défilés de beauté",
+          "texte": "Les éleveurs présentent leurs troupeaux (jusqu'à 50 ou 80 bêtes dans les grandes catégories) ; contrôles vétérinaires et puces électroniques encadrent la compétition."
+        },
+        {
+          "quand": "Après-midi et soirées",
+          "titre": "Souk et patrimoine",
+          "texte": "Marché d'artisanat familial, musée, pavillons régionaux, balade, traite et nourrissage des chameaux, joutes poétiques et chants (shaylah)."
+        },
+        {
+          "quand": "Fin décembre - début janvier",
+          "titre": "Les finales royales",
+          "texte": "Les grandes catégories comme Bayraq al-Mu'assis, Sayf al-Malik ou Shalfa Wali al-Ahd désignent les troupeaux champions ; dates exactes à confirmer selon l'édition."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Depuis Riyad, compter environ 1 h 30 de route vers le nord-est ; voiture indispensable. Conditions d'accès et billetterie à vérifier sur les canaux officiels du Club saoudien du chameau (à confirmer)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Fin d'après-midi pour les défilés dans la lumière dorée, et un week-end (vendredi-samedi) pour l'ambiance la plus animée ; les finales tombent en fin de festival."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Demander avant de photographier les personnes, en particulier les femmes et les familles ; ne pas toucher les chameaux sans l'accord de leur propriétaire ; certaines zones (enclos, campements privés) ne sont pas ouvertes au public."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Tenue couvrant épaules et genoux ; journées douces mais nuits froides dans le désert : prévoir une couche chaude, lunettes de soleil et chaussures fermées pour le sable."
+        }
+      ],
+      "le_saviez_vous": "En 2021, plus de 40 chameaux ont été disqualifiés du festival pour « tricherie » : des éleveurs leur avaient injecté du Botox ou posé des élastiques pour leur gonfler les lèvres et la tête."
+    }
+  }
 }

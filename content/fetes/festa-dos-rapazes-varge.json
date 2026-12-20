@@ -75,10 +75,95 @@
   "sources": [
     "https://www.visitportugal.com/pt-pt/content/festa-dos-rapazes",
     "https://www.rtp.pt/noticias/cultura/tras-os-montes-mantem-tradicoes-de-raiz-medieval_n626519",
-    "https://en.wikipedia.org/wiki/Careto"
+    "https://en.wikipedia.org/wiki/Careto",
+    "https://www.sibetrans.com/trans/public/docs/5db-final-trans-2019_1.pdf",
+    "https://www.rotaterrafria.com/rotaterrafria/uploads/writer_file/document/304/festas_de_inverno_2024_25_folheto_2.pdf",
+    "https://www.sabado.pt/vida/amp/nestas-localidades-portuguesas-o-natal-celebra-se-de-forma-diferente-conheca-as-tradicoes",
+    "https://tomorrowalgarve.com/?p=20263",
+    "https://www.youtube.com/watch?v=rnzmFJaKUJ0",
+    "https://www.youtube.com/watch?v=8Bl7ViFV3TY",
+    "https://www.youtube.com/playlist?list=PLTdmroMOfdIq2RyFKkEClrIiltb7T2ygb"
   ],
   "featured": true,
   "added": "2026-12-20",
   "updated": "2026-12-20",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "festa-dos-rapazes-varge.svg",
+    "added": "2026-12-20",
+    "alt": {
+      "fr": "Au matin de Noël, des caretos masqués de fer-blanc peint et vêtus de lambeaux multicolores courent en secouant leurs sonnailles entre les maisons de pierre de Varge."
+    },
+    "palette": [
+      "#c8321e",
+      "#e8b021",
+      "#2f6b3a",
+      "#6e6258",
+      "#b9c3c9"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le matin de Noël, à Varge, des garçons masqués de fer-blanc peint dévalent les ruelles de schiste dans un fracas de sonnailles : l'hiver du Trás-os-Montes se fête à leur façon.",
+      "type": "fête des garçons, rite de passage d'hiver",
+      "lieu": {
+        "ville": "Varge (et Aveleda, village voisin)",
+        "region": "Bragança, Trás-os-Montes, parc naturel de Montesinho",
+        "pays": "Portugal",
+        "contexte": "Petit village de pierre sur le plateau, à quelques kilomètres de la frontière espagnole ; fin décembre froid et sec ou brumeux, gelées matinales fréquentes, neige possible (à confirmer selon l'année), fumée des cheminées et chênes dénudés."
+      },
+      "dates": {
+        "texte": "Du 24 au 26 décembre 2026 (jour fort : vendredi 25 décembre) ; en 2027, du 24 au 26 décembre (25 = samedi), à confirmer",
+        "regle": "Date fixe liée au calendrier liturgique : messe de Noël (25 déc.) et de la Saint-Étienne (26 déc.), avec des rondes nocturnes les jours précédents ; le cycle des fêtes d'hiver de la région s'étend jusqu'aux Rois (6 janvier). Programme village par village à confirmer auprès de la paroisse ou de la mairie de Bragança."
+      },
+      "resume": "À Varge, les jeunes hommes célibataires (rapazes) organisent chaque Noël leur fête, encadrés par deux « mordomos » désignés l'année précédente. Déguisés en caretos — costumes faits de couvertures et tissus effilochés multicolores, masques de fer-blanc peints, chocalhos (sonnailles) à la ceinture et bâton à la main —, ils font la tournée des maisons pour la quête et se livrent à de faux larcins de charcuterie fumée. Après la messe, on déclame les « loas », vers satiriques écrits par les garçons qui épinglent les travers du village. La fête se clôt le 26 avec la « corrida da rosca » et la désignation des nouveaux mordomos.",
+      "moment": "Le matin du 25 décembre, sous une lumière d'hiver basse et froide, une bande de caretos aux masques de fer-blanc rouge et jaune et aux costumes de lambeaux colorés court entre les maisons de pierre de Varge en secouant ses sonnailles, au son de la cornemuse, tandis que les habitants les regardent depuis leurs portes.",
+      "moments": [
+        {
+          "quand": "Nuits précédant Noël",
+          "titre": "Les rondes des adegas",
+          "texte": "Les garçons font la tournée des caves (adegas) ; les novices y sont mis à l'épreuve par les aînés masqués."
+        },
+        {
+          "quand": "25 décembre, matin",
+          "titre": "Messe et loas",
+          "texte": "Les rapazes se tiennent près de l'autel pendant la messe, puis un careto, souvent l'un des plus âgés et parfois à visage découvert, déclame les loas, satire en vers de la vie du village."
+        },
+        {
+          "quand": "25-26 décembre",
+          "titre": "Tournée de maison en maison",
+          "texte": "Mordomos et caretos visitent chaque foyer : quête accrochée aux bâtons des mordomos, vacarme des chocalhos, faux vols de viande fumée, au son de la gaita de foles, de la caisse claire et des ferrinhos."
+        },
+        {
+          "quand": "26 décembre, après-midi",
+          "titre": "La corrida da rosca",
+          "texte": "Course entre deux chaises portant des couronnes de pain dorées à l'œuf, disputée entre hommes mariés et jeunes gens."
+        },
+        {
+          "quand": "26 décembre, soir",
+          "titre": "Nouveaux mordomos et bal",
+          "texte": "Les chapeaux de la mordomia passent au-dessus de la tête de chaque garçon avant d'être posés sur les élus ; un bal avec cornemuse réunit ensuite le village."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Varge est à une vingtaine de minutes de route au nord de Bragança (distance à confirmer) ; voiture indispensable, peu ou pas de transports en commun les jours fériés. Hébergement à Bragança ou en maison rurale dans le parc de Montesinho."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La matinée du 25 décembre (sortie de la messe, loas, courses des caretos) et l'après-midi du 26 pour la corrida da rosca. Horaires non publiés officiellement : renseignez-vous sur place ou auprès de l'office de tourisme de Bragança."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête de village, d'abord pour ses habitants : les repas des rapazes et les rondes nocturnes dans les caves sont réservés aux garçons du village. Les caretos chahutent volontiers les visiteurs : restez bon public, ne retirez jamais un masque et demandez avant de photographier de près."
+        },
+        {
+          "titre": "Tenue / Climat",
+          "texte": "Froid vif sur le plateau (souvent proche de 0 °C le matin) : manteau chaud, bonnet, chaussures fermées pour les ruelles pavées et parfois boueuses."
+        }
+      ],
+      "le_saviez_vous": "Selon l'anthropologue Paula Godinho, les amendes infligées aux garçons en retard ou indisciplinés se payaient autrefois en eau-de-vie, puis en argent, et aujourd'hui surtout « avec le corps » : le fautif est porté à moitié dévêtu et jeté dans la rivière ou un bassin, en plein décembre."
+    }
+  }
 }

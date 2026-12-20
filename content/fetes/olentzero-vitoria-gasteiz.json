@@ -33,8 +33,8 @@
     "bn": "ভিতোরিয়া-গাস্তেইসে ওলেন্তসেরো ও মারি দোমিঙ্গি"
   },
   "description": {
-    "fr": "La veille de Noël, Olentzero, le charbonnier basque descendu des montagnes, et sa compagne Mari Domingi traversent la vieille ville avec quatre chars et quelque 400 participants en costume traditionnel. Ils saluent la foule du balcon de San Miguel, sur la Virgen Blanca, avant d'apporter les cadeaux aux enfants.",
-    "en": "On Christmas Eve Olentzero, the Basque charcoal burner who comes down from the mountains, and his companion Mari Domingi cross the old town with four floats and some 400 participants in traditional dress. They greet the crowd from the San Miguel balcony above Virgen Blanca square before bringing presents to the children.",
+    "fr": "La veille de Noël, Olentzero, le charbonnier basque descendu des montagnes, et sa compagne Mari Domingi traversent le centre de la ville avec quatre chars et quelque 400 participants en costume traditionnel. Ils saluent la foule du balcon de San Miguel, sur la Virgen Blanca, avant d'apporter les cadeaux aux enfants.",
+    "en": "On Christmas Eve Olentzero, the Basque charcoal burner who comes down from the mountains, and his companion Mari Domingi cross the city centre with four floats and some 400 participants in traditional dress. They greet the crowd from the San Miguel balcony above Virgen Blanca square before bringing presents to the children.",
     "es": "En Nochebuena, Olentzero, el carbonero vasco que baja del monte, y Mari Domingi recorren el centro con cuatro carrozas y unos 400 participantes vestidos de baserritarra. Saludan desde la balconada de San Miguel, en la Virgen Blanca, antes de traer los regalos a los niños.",
     "pt": "Na véspera de Natal, Olentzero, o carvoeiro basco que desce da montanha, e a companheira Mari Domingi atravessam o centro com quatro carros alegóricos e cerca de 400 participantes em traje tradicional. Saúdam o público da varanda de San Miguel antes de levar os presentes às crianças.",
     "de": "An Heiligabend ziehen Olentzero, der baskische Köhler aus den Bergen, und seine Gefährtin Mari Domingi mit vier Wagen und rund 400 Teilnehmern in Tracht durch die Altstadt. Vom Balkon von San Miguel über der Plaza de la Virgen Blanca grüßen sie die Menge, bevor sie den Kindern Geschenke bringen.",
@@ -76,10 +76,98 @@
     }
   ],
   "sources": [
-    "https://www.gasteizhoy.com/olentzero-y-mari-domingi-volveran-en-nochebuena-a-vitoria-gasteiz/"
+    "https://www.gasteizhoy.com/olentzero-y-mari-domingi-volveran-en-nochebuena-a-vitoria-gasteiz/",
+    "https://www.gasteizhoy.com/eventos/desfile-de-olentzero-y-mari-domingi-2/",
+    "https://www.gasteizhoy.com/programa-navidad-vitoria-2026-2027/",
+    "https://www.gasteizhoy.com/fotos-olentzero-y-mari-domingi-llenan-vitoria-gasteiz-de-magia-y-mitologia/",
+    "https://www.gasteizhoy.com/fotos-olentzero-y-mari-domingi-recorren-vitoria-gasteiz-bajo-la-lluvia/",
+    "https://orain.eus/es/actualidad/sociedad/2022/12/21/olentzero-y-mari-domingi-terminaran-desfile-en-plaza-de-virgen-blanca-en-vitoriagasteiz/",
+    "https://turismo.euskadi.eus/fr/blog/decouverte-de-lorigine-dolentzero-et-mari-domingi/webtur00-contfichapost/fr/",
+    "https://en.wikipedia.org/wiki/Olentzero",
+    "https://www.youtube.com/watch?v=4jKrs_fGt9g",
+    "https://www.youtube.com/watch?v=6iHzD4Hfal4",
+    "https://www.youtube.com/watch?v=-oQjQc143Hw"
   ],
   "featured": false,
   "added": "2026-12-20",
   "updated": "2026-12-20",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "olentzero-vitoria-gasteiz.svg",
+    "added": "2026-12-20",
+    "alt": {
+      "fr": "De nuit, Olentzero en béret noir et Mari Domingi saluent depuis la Balconada de San Miguel une Plaza de la Virgen Blanca bondée de familles à Vitoria-Gasteiz."
+    },
+    "palette": [
+      "#1b2433",
+      "#e3a64a",
+      "#b0262b",
+      "#2f4f3a",
+      "#efe8dc"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "La nuit tombe sur Vitoria quand le charbonnier basque, pipe au bec, descend de la montagne avec sa bergère Mari Domingi et toute une forêt de créatures pour saluer les enfants depuis le balcon de San Miguel.",
+      "type": "défilé de la veille de Noël, tradition basque d'hiver",
+      "lieu": {
+        "ville": "Vitoria-Gasteiz",
+        "region": "Álava (Araba), Pays basque",
+        "pays": "Espagne",
+        "contexte": "Capitale basque perchée sur un plateau à plus de 500 m d'altitude : soirées de décembre froides et souvent humides (le défilé de 2024 s'est déroulé sous la pluie), nuit tombée dès 18 h, rues du centre illuminées pour Noël."
+      },
+      "dates": {
+        "texte": "Jeudi 24 décembre 2026, départ à 18 h, salut au balcon vers 19 h ; vendredi 24 décembre 2027 (déduit de la règle, horaire à confirmer).",
+        "regle": "Chaque 24 décembre (Nochebuena), en fin d'après-midi ; horaire et parcours fixés chaque année par la ville."
+      },
+      "resume": "Chaque veille de Noël, Olentzero, charbonnier de la légende basque qui apporte les cadeaux aux enfants, et Mari Domingi, bergère qui connaît les plantes et les phases de la lune, défilent dans le centre de Vitoria-Gasteiz. En 2026, le cortège part de la Plaza de Bilbao à 18 h et passe par les rues Francia, La Paz, Olaguibel et Mateo Moraza jusqu'à la Plaza de la Virgen Blanca. Quatre chars (une forêt magique, celui de Mari Domingi, celui d'Olentzero et un char de bonbons) et environ 400 participants y prennent part : marionnettes mythologiques, joaldunak, géants et grosses-têtes, laitières, charbonniers, bûcherons, bergères, herboristes et dantzaris. Vers 19 h, le couple salue et chante depuis la Balconada de San Miguel.",
+      "moment": "Vers 19 h, dans la nuit froide, Olentzero en txapela noire, pipe à la main, et Mari Domingi en tenue paysanne apparaissent sous les lumières dorées de la Balconada de San Miguel, au-dessus d'une Plaza de la Virgen Blanca noire de monde où les enfants sur les épaules lèvent les bras vers eux.",
+      "moments": [
+        {
+          "quand": "Les jours précédents",
+          "titre": "La ferme de Zulueta",
+          "texte": "Olentzero et Mari Domingi accueillent les enfants dans un caserío (baserri) reconstitué au palais de Zulueta, avec moutons, poules et galtzagorris, les petits lutins basques. Ils font aussi la tournée des quartiers (dates à vérifier dans le programme municipal)."
+        },
+        {
+          "quand": "24 décembre, 18 h",
+          "titre": "Départ de la Plaza de Bilbao",
+          "texte": "Le cortège s'élance avec le char de la forêt magique et les marionnettes géantes de la mythologie basque de l'association Indarra : on y a vu Basajaun, le seigneur de la forêt, le cyclope Tartalo et la déesse Mari."
+        },
+        {
+          "quand": "Pendant le défilé",
+          "titre": "Cloches et cerfs-volants",
+          "texte": "Les joaldunak de Judimendi font sonner leurs grosses sonnailles, la compagnie Araka Escénica présente un spectacle aérien itinérant (« Haizearen lorategia ») et le Gargantua de la comparsa des géants accompagne la marche. Des bonbons sont lancés depuis le dernier char."
+        },
+        {
+          "quand": "Vers 19 h",
+          "titre": "Le salut de la Balconada de San Miguel",
+          "texte": "Arrivés à la Virgen Blanca, Olentzero et Mari Domingi montent à la Balconada de San Miguel, la terrasse de l'église qui domine la place, pour saluer la foule et chanter avec elle."
+        },
+        {
+          "quand": "Nuit du 24 au 25",
+          "titre": "La tournée des cadeaux",
+          "texte": "Selon la tradition, le couple passe ensuite de maison en maison pour déposer les cadeaux des enfants pendant la nuit de Noël."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Le défilé est gratuit, en plein air et ouvert à tous. Les rues du parcours sont fermées à la circulation en fin d'après-midi : venez à pied ou en tramway, qui dessert le centre."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Pour voir le salut au balcon, prenez place sur la Plaza de la Virgen Blanca avant 19 h : la place se remplit vite. Pour voir passer les chars plus tranquillement, mieux vaut se poster rue Francia ou rue La Paz, au début du parcours."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête familiale avant tout, centrée sur les enfants. Laissez-leur le premier rang et ne retirez pas leurs illusions : pour beaucoup de familles basques, Olentzero est celui qui apporte les cadeaux. On vous saluera en basque : « Eguberri on ! » (Joyeux Noël)."
+        },
+        {
+          "titre": "Tenue/Climat",
+          "texte": "Habits chauds, bonnet et imperméable : il fait souvent entre 0 et 8 °C en soirée fin décembre et la pluie n'est pas rare. Chaussures fermées pour les pavés mouillés."
+        }
+      ],
+      "le_saviez_vous": "Mari Domingi n'accompagne Olentzero que depuis 1994 : elle n'existait auparavant que dans un chant de Noël basque. Lui est bien plus ancien, puisque son nom apparaît déjà au XVIIe siècle chez le chroniqueur Lope de Isasti, qui note qu'on appelle la nuit de Noël « onenzaro »."
+    }
+  }
 }

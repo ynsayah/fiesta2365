@@ -96,10 +96,96 @@
   ],
   "sources": [
     "https://tchadinfos.com/2026/12/18/festival-dary-la-place-de-la-nation-est-fin-prete-pour-le-coup-denvoi/",
-    "https://tchadinfos.com/2026/12/06/festival-dary-2026-la-tandjile-mobilisee-pour-la-collecte-dobjets-dart-et-de-ressources/"
+    "https://tchadinfos.com/2026/12/06/festival-dary-2026-la-tandjile-mobilisee-pour-la-collecte-dobjets-dart-et-de-ressources/",
+    "https://tchadinfos.com/2026/01/05/festival-dary-2025-2026-une-edition-mouvementee/",
+    "https://www.alwihdainfo.com/festival-dary-7-le-tchad-celebre-son-genie-createur-a-la-place-de-la-nation-a146854/",
+    "https://www.alwihdainfo.com/festival-dary-le-dromadaire-un-symbole-fort-des-cultures-de-l-ennedi-ouest-et-du-kanem-a137593/",
+    "https://www.alwihdainfo.com/Tchad-Festival-Dary-La-Province-de-Ndjamena-etait-a-l-honneur-ce-dimanche_a129580.html",
+    "https://en.yenisafak.com/world/chad-gears-up-to-celebrate-its-cultural-diversity-with-dary-festival-3711486",
+    "https://www.youtube.com/watch?v=cwdO4NF-3NI",
+    "https://www.youtube.com/watch?v=Q9xUDIAMBgw",
+    "https://www.youtube.com/watch?v=DYHrGvoXeXM"
   ],
   "featured": false,
   "added": "2026-12-20",
   "updated": "2026-12-20",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "festival-dary-ndjamena.svg",
+    "added": "2026-12-20",
+    "alt": {
+      "fr": "Parade nocturne de chameliers et de danseurs devant les stands des provinces, sur la Place de la Nation à N'Djamena."
+    },
+    "palette": [
+      "#c9873e",
+      "#e8d2a6",
+      "#7a2e1f",
+      "#2f5d62",
+      "#f2b134"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pendant deux semaines, tout le Tchad tient sur une seule place : 23 provinces, leurs danses, leurs plats et leurs dromadaires, au cœur de N'Djamena.",
+      "type": "festival national des arts et des cultures, foire des provinces",
+      "lieu": {
+        "ville": "N'Djamena",
+        "region": "Province de N'Djamena",
+        "pays": "Tchad",
+        "contexte": "Grande esplanade de la capitale, au bord du Chari ; saison sèche d'hiver, ciel souvent voilé par l'harmattan, journées chaudes et soirées nettement plus fraîches."
+      },
+      "dates": {
+        "texte": "8e édition du 19 décembre 2026 au 3 janvier 2027 ; l'édition suivante est attendue fin décembre 2027 – début janvier 2028 (à confirmer).",
+        "regle": "Pas de date fixe : le ministère de la Culture annonce chaque année des dates à cheval sur Noël et le Nouvel An, sur environ deux semaines (2025-2026 : 20 décembre – 4 janvier ; 2026-2027 : 19 décembre – 3 janvier)."
+      },
+      "resume": "Lancé en 2018 et organisé par le ministère tchadien de la Culture avec l'ONPTA, le Festival Dary réunit chaque année les 23 provinces du pays. Chacune y tient un stand où elle expose son artisanat, ses objets anciens et sa cuisine, et présente ses danses traditionnelles lors de soirées qui lui sont consacrées. En 2025, le festival est revenu sur la Place de la Nation, son lieu d'origine, après plusieurs éditions au Palais des Arts et de la Culture. Concours culinaires, concerts de réveillon et prix pour les jeunes porteurs de projets complètent le programme.",
+      "moment": "Une soirée provinciale sur la Place de la Nation : sous les projecteurs, dans la poussière dorée de l'harmattan, une parade de chameliers de l'Ennedi Ouest ou du Kanem fait défiler ses dromadaires harnachés devant les stands, tandis que les danseurs enchaînent chants et pas au rythme des tambours.",
+      "moments": [
+        {
+          "quand": "Jour d'ouverture (19 décembre 2026)",
+          "titre": "Lancement officiel",
+          "texte": "Cérémonie en présence du chef de l'État, des autorités et du corps diplomatique ; les délégations des provinces défilent et dansent devant la tribune."
+        },
+        {
+          "quand": "Chaque jour",
+          "titre": "Village des 23 provinces",
+          "texte": "Stands et cases provinciales : objets d'art, instruments, ustensiles anciens, plats régionaux à goûter ; les provinces ont collecté ces pièces dans les villages en amont."
+        },
+        {
+          "quand": "Soirées",
+          "titre": "Soirées provinciales",
+          "texte": "Une province à l'honneur : danses (Saï, Kidi, Adoumayé…), costumes et chants ; en 2024, l'Ennedi Ouest et le Kanem ont offert une parade de chameliers."
+        },
+        {
+          "quand": "31 décembre",
+          "titre": "Réveillon en musique",
+          "texte": "Concert du Nouvel An sur la place ; en 2025, Naza et Keblack s'y sont produits (programmation 2026 à confirmer)."
+        },
+        {
+          "quand": "Fin du festival (3 janvier 2027)",
+          "titre": "Clôture et palmarès",
+          "texte": "Remise des prix (art culinaire inter-provinces, concours de projets de jeunes) et concert de clôture."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Place de la Nation, au centre de N'Djamena, accessible en taxi ou moto-taxi. Vérifiez les conseils aux voyageurs de votre pays avant de partir et les formalités de visa."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "En fin d'après-midi pour les stands et la lumière dorée, puis en soirée pour les danses ; le week-end et le réveillon attirent la plus grande foule."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Demandez toujours avant de photographier danseurs, chefs traditionnels ou familles ; tenue et attitude réservées, beaucoup de visiteurs sont musulmans. La tribune officielle n'est pas ouverte au public."
+        },
+        {
+          "titre": "Tenue/Climat",
+          "texte": "Saison sèche : environ 30-33 °C le jour, autour de 15 °C la nuit, vent de poussière fréquent. Vêtements couvrants et légers, une couche chaude pour le soir, foulard contre la poussière, eau."
+        }
+      ],
+      "le_saviez_vous": "Dès sa deuxième édition, le Festival Dary a attiré environ 300 000 visiteurs et plus de 150 artistes, et certains jours de la troisième édition ont dépassé 37 000 entrées."
+    }
+  }
 }
