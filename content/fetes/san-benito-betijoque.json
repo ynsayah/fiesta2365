@@ -1,0 +1,58 @@
+{
+  "slug": "san-benito-betijoque",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 9.383,
+    "lng": -70.733
+  },
+  "place": "Betijoque, église Saint-Jean-Baptiste (Trujillo)",
+  "country": {
+    "fr": "Venezuela",
+    "en": "Venezuela"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Chaque 25 et 26 décembre ; programme 2026 à confirmer.",
+  "name": {
+    "fr": "Grande fête de San Benito à Betijoque",
+    "en": "Great feast of San Benito in Betijoque"
+  },
+  "description": {
+    "fr": "Dans les Andes de Trujillo, les tamboreros sortent le « Saint noir » de l'église Saint-Jean-Baptiste et le promènent deux jours durant au rythme des tambours, entourés de « vassaux », d'enfants et de danseurs. Une version andine, moins connue, du culte afro-vénézuélien de San Benito.",
+    "en": "In the Trujillo Andes, drummers carry the 'Black Saint' out of St John the Baptist church and parade him for two days to the beat of drums, surrounded by 'vassals', children and dancers. A lesser-known Andean version of the Afro-Venezuelan cult of San Benito."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Parroquia San Juan Bautista-Betijoque.jpg",
+      "caption": {
+        "fr": "L'église Saint-Jean-Baptiste de Betijoque"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Betijoque Trujillo 000.jpg",
+      "caption": {
+        "fr": "Betijoque, dans les Andes de Trujillo"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://diariodelosandes.com/la-gran-fiesta-de-san-benito-es-el-25-y-26-de-diciembre-en-betijoque"
+  ],
+  "featured": false,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "joulurauha-turku",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 60.4506,
+    "lng": 22.2756
+  },
+  "place": "Turku, Vieille Grand-Place, balcon de la maison Brinkkala",
+  "country": {
+    "fr": "Finlande",
+    "en": "Finland"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Chaque 24 décembre à midi.",
+  "name": {
+    "fr": "Proclamation de la Paix de Noël à Turku",
+    "en": "Declaration of Christmas Peace in Turku",
+    "es": "Proclamación de la Paz de Navidad en Turku",
+    "pt": "Proclamação da Paz de Natal em Turku",
+    "de": "Ausrufung des Weihnachtsfriedens in Turku",
+    "ru": "Провозглашение Рождественского мира в Турку",
+    "zh": "图尔库圣诞和平宣言",
+    "hi": "तुर्कू में क्रिसमस शांति की घोषणा",
+    "ar": "إعلان سلام الميلاد في توركو",
+    "bn": "তুর্কুতে বড়দিনের শান্তি ঘোষণা"
+  },
+  "description": {
+    "fr": "À midi pile le 24 décembre, du balcon de la maison Brinkkala, un greffier lit en finnois et en suédois le vieux texte qui ordonne à chacun de se tenir paisiblement pendant les fêtes, sous peine de peine aggravée. La tradition remonte au Moyen Âge ; des milliers de personnes chantent l'hymne dans le froid et tout le pays suit la retransmission.",
+    "en": "At noon sharp on 24 December, from the balcony of the Brinkkala mansion, a clerk reads in Finnish and Swedish the old text ordering everyone to keep the peace over the holidays on pain of harsher punishment. The custom dates back to the Middle Ages; thousands sing hymns in the cold while the whole country watches on TV.",
+    "es": "A mediodía del 24 de diciembre, desde el balcón de la casa Brinkkala, se lee en finés y sueco el antiguo texto que ordena guardar la paz durante las fiestas. La tradición se remonta a la Edad Media; miles de personas cantan en el frío y todo el país la sigue por televisión.",
+    "pt": "Ao meio-dia de 24 de dezembro, da varanda da casa Brinkkala, lê-se em finlandês e sueco o antigo texto que ordena a todos que mantenham a paz durante as festas. A tradição remonta à Idade Média; milhares cantam no frio e todo o país acompanha pela televisão.",
+    "de": "Punkt zwölf Uhr am 24. Dezember wird vom Balkon des Brinkkala-Hauses auf Finnisch und Schwedisch der alte Text verlesen, der allen gebietet, über die Feiertage Frieden zu halten. Der Brauch reicht ins Mittelalter zurück; Tausende singen in der Kälte, und das ganze Land sieht im Fernsehen zu.",
+    "ru": "Ровно в полдень 24 декабря с балкона дома Бринккала на финском и шведском зачитывают старинный текст, повелевающий всем хранить мир в праздники. Традиция восходит к Средневековью; тысячи людей поют на морозе, а вся страна смотрит трансляцию.",
+    "zh": "12月24日正午，在布林卡拉宅邸的阳台上，人们用芬兰语和瑞典语宣读古老的文告，要求所有人在节日期间安守和平。这一传统可追溯至中世纪，数千人在寒风中合唱，全国观众通过电视收看。",
+    "hi": "24 दिसंबर को ठीक दोपहर, ब्रिंक्काला भवन की बालकनी से फ़िनिश और स्वीडिश में वह पुराना पाठ पढ़ा जाता है जो त्योहारों में सबको शांति बनाए रखने का आदेश देता है। यह परंपरा मध्य युग से चली आ रही है; हज़ारों लोग ठंड में भजन गाते हैं और पूरा देश इसे टीवी पर देखता है।",
+    "ar": "عند الظهر تماماً في 24 ديسمبر، من شرفة بيت برينكالا، يُتلى بالفنلندية والسويدية النص القديم الذي يأمر الجميع بالتزام السلام خلال الأعياد. يعود التقليد إلى العصور الوسطى؛ ويرتل الآلاف في البرد بينما تتابعه البلاد كلها على التلفزيون.",
+    "bn": "২৪ ডিসেম্বর ঠিক দুপুরে ব্রিঙ্কালা ভবনের বারান্দা থেকে ফিনিশ ও সুইডিশে সেই পুরোনো ঘোষণা পড়া হয়, যা উৎসবের দিনগুলোয় সবাইকে শান্তি বজায় রাখতে বলে। প্রথাটি মধ্যযুগের; হাজারো মানুষ শীতে স্তোত্র গায় আর গোটা দেশ টিভিতে দেখে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Joulurauhan julistus.JPG",
+      "caption": {
+        "fr": "Proclamation de la Paix de Noël à Turku"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Julfred utlyses Gamla Stortorget 2009.jpg",
+      "caption": {
+        "fr": "La foule sur la Vieille Grand-Place, 2009"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Brinkkalan talo Turku.jpg",
+      "caption": {
+        "fr": "La maison Brinkkala, d'où l'on proclame la paix"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "PnWlhVE5Xog"
+    },
+    {
+      "id": "IZoqQoZfbkA"
+    },
+    {
+      "id": "T42Mh_X9W3c"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Christmas_Peace",
+    "https://www.verkkouutiset.fi/a/suomen-turku-julisti-joulurauhan-700-vuotinen-perinne/"
+  ],
+  "featured": false,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

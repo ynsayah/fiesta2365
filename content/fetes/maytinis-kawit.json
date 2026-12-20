@@ -1,0 +1,89 @@
+{
+  "slug": "maytinis-kawit",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 14.444,
+    "lng": 120.904
+  },
+  "place": "Kawit, autour de l'église Sainte-Marie-Madeleine (Cavite)",
+  "country": {
+    "fr": "Philippines",
+    "en": "Philippines"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Chaque veille de Noël (24 déc.), le soir.",
+  "name": {
+    "fr": "Maytinis de Kawit",
+    "en": "Maytinis of Kawit",
+    "es": "Maytinis de Kawit",
+    "pt": "Maytinis de Kawit",
+    "de": "Maytinis in Kawit",
+    "ru": "Майтинис в Кавите",
+    "zh": "卡维特的“迈蒂尼斯”圣诞游行",
+    "hi": "कावित का मायतिनिस",
+    "ar": "مايتينيس في كاويت",
+    "bn": "কাওয়িতের মায়তিনিস"
+  },
+  "description": {
+    "fr": "La nuit de Noël, Kawit rejoue la quête de Marie et Joseph cherchant une auberge : un long cortège de chars illuminés portant des scènes bibliques, des fanfares et des habitants costumés serpente jusqu'à l'église. Organisée par une confrérie depuis des générations, c'est l'une des plus anciennes « panunuluyan » des Philippines.",
+    "en": "On Christmas Eve Kawit re-enacts Mary and Joseph's search for an inn: a long procession of illuminated floats bearing biblical scenes, brass bands and costumed townspeople winds its way to the church. Run by a confraternity for generations, it is one of the oldest 'panunuluyan' in the Philippines.",
+    "es": "En Nochebuena, Kawit recrea la búsqueda de posada de María y José: un largo cortejo de carrozas iluminadas con escenas bíblicas, bandas y vecinos disfrazados avanza hasta la iglesia. Organizado por una cofradía desde hace generaciones, es uno de los «panunuluyan» más antiguos de Filipinas.",
+    "pt": "Na véspera de Natal, Kawit reencena a procura de pousada de Maria e José: um longo cortejo de carros iluminados com cenas bíblicas, bandas e moradores fantasiados segue até à igreja. Organizado por uma confraria há gerações, é um dos mais antigos «panunuluyan» das Filipinas.",
+    "de": "An Heiligabend spielt Kawit die Herbergssuche von Maria und Josef nach: Ein langer Zug beleuchteter Wagen mit biblischen Szenen, Blaskapellen und kostümierten Bewohnern zieht zur Kirche. Seit Generationen von einer Bruderschaft ausgerichtet, gehört er zu den ältesten „Panunuluyan“ der Philippinen.",
+    "ru": "В сочельник Кавит разыгрывает поиски ночлега Марией и Иосифом: длинная процессия освещённых платформ с библейскими сценами, духовых оркестров и ряженых горожан тянется к церкви. Её поколениями устраивает братство — это одно из старейших «панунулуян» на Филиппинах.",
+    "zh": "平安夜，卡维特重现玛利亚和约瑟寻找客店的故事：载着圣经场景的灯光花车、铜管乐队和盛装居民组成长长的队伍蜿蜒走向教堂。由一个善会世代主办，是菲律宾最古老的“寻宿”游行之一。",
+    "hi": "क्रिसमस की पूर्वसंध्या पर कावित मरियम और यूसुफ़ की सराय की तलाश का मंचन करता है: बाइबिल के दृश्यों वाली रोशन झाँकियाँ, बैंड और वेशभूषा में सजे लोग जुलूस में चर्च तक जाते हैं। पीढ़ियों से एक भ्रातृसंघ द्वारा आयोजित यह फ़िलीपीन्स के सबसे पुराने 'पानुनुलुयान' में से है।",
+    "ar": "ليلة الميلاد تعيد كاويت تمثيل بحث مريم ويوسف عن نُزُل: موكب طويل من العربات المضاءة بمشاهد من الكتاب المقدس وفرق نحاسية وسكان بالأزياء يتجه إلى الكنيسة. تنظمه أخوية منذ أجيال، وهو من أقدم مواكب \"بانونولويان\" في الفلبين.",
+    "bn": "বড়দিনের আগের রাতে কাওয়িত মরিয়ম ও যোসেফের সরাইখানা খোঁজার দৃশ্য পুনর্নির্মাণ করে: বাইবেলের দৃশ্যসহ আলোকিত গাড়ি, ব্যান্ড আর সাজপোশাকে বাসিন্দাদের দীর্ঘ মিছিল গির্জার দিকে এগোয়। প্রজন্ম ধরে এক ভ্রাতৃসংঘের আয়োজনে এটি ফিলিপাইনের প্রাচীনতম 'পানুনুলুয়ান'-গুলোর একটি।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "KawitChurchjf1408 06.JPG",
+      "caption": {
+        "fr": "L'église Sainte-Marie-Madeleine de Kawit"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Ci7zAkOrLK4"
+    },
+    {
+      "id": "WcTtV-e4hGA"
+    },
+    {
+      "id": "TTT605yiY3g"
+    },
+    {
+      "id": "oiYdDYRTCiE"
+    }
+  ],
+  "sources": [
+    "https://ptvnews.ph/kawits-maytinis-highlights-true-spirit-of-christmas/",
+    "https://ptvnews.ph/cavite-holds-3-festivals-this-december/"
+  ],
+  "featured": false,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

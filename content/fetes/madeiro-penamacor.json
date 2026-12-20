@@ -1,0 +1,81 @@
+{
+  "slug": "madeiro-penamacor",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 40.168,
+    "lng": -7.17
+  },
+  "place": "Penamacor, parvis de l'église (Beira Baixa)",
+  "country": {
+    "fr": "Portugal",
+    "en": "Portugal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-25"
+    }
+  ],
+  "rule": "Allumé la veille de Noël et entretenu jusqu'à l'Épiphanie ; heure 2026 à confirmer.",
+  "name": {
+    "fr": "Le Madeiro de Penamacor",
+    "en": "The Christmas Madeiro of Penamacor",
+    "es": "El Madeiro de Penamacor",
+    "pt": "O Madeiro de Penamacor",
+    "de": "Das Madeiro von Penamacor",
+    "ru": "Мадейру в Пенамакоре",
+    "zh": "佩纳马科尔的圣诞巨火",
+    "hi": "पेनामाकोर का मादेइरो",
+    "ar": "مادييرو بيناماكور",
+    "bn": "পেনামাকোরের মাদেইরো"
+  },
+  "description": {
+    "fr": "Dans la « Vila Madeiro », les conscrits de l'année abattent et traînent jusqu'au parvis des tonnes de troncs de chêne pour dresser le plus grand feu de Noël du Portugal. Allumé la veille de Noël, le brasier réchauffe tout le village et brûle pendant des jours, symbole de la chaleur offerte à l'Enfant Jésus.",
+    "en": "In the self-styled 'Vila Madeiro', the year's conscripts cut and haul tons of oak trunks to the church square to build Portugal's largest Christmas fire. Lit on Christmas Eve, the blaze warms the whole village and burns for days, a symbol of the warmth offered to the Christ Child.",
+    "es": "En la «Vila Madeiro», los quintos del año talan y arrastran toneladas de troncos de roble hasta el atrio para levantar la mayor hoguera navideña de Portugal. Encendida en Nochebuena, calienta a todo el pueblo durante días, símbolo del calor ofrecido al Niño Jesús.",
+    "pt": "Na «Vila Madeiro», os mancebos do ano cortam e arrastam toneladas de troncos de carvalho até ao adro para erguer o maior madeiro de Natal de Portugal. Aceso na véspera de Natal, aquece toda a vila durante dias, símbolo do calor oferecido ao Menino Jesus.",
+    "de": "In der „Vila Madeiro“ fällen die Rekruten des Jahrgangs tonnenweise Eichenstämme und schleppen sie zum Kirchplatz, um Portugals größtes Weihnachtsfeuer zu errichten. An Heiligabend entzündet, wärmt es tagelang das ganze Dorf – ein Sinnbild der Wärme für das Jesuskind.",
+    "ru": "В «Вила-Мадейру» призывники года рубят и свозят к церкви тонны дубовых стволов, чтобы сложить крупнейший рождественский костёр Португалии. Зажжённый в сочельник, он несколько дней согревает весь посёлок — символ тепла, подаренного Младенцу Иисусу.",
+    "zh": "在号称“巨木之镇”的佩纳马科尔，当年的适龄青年砍伐并拖运数吨橡木到教堂广场，堆起葡萄牙最大的圣诞篝火。平安夜点燃后，火焰连烧数日温暖全村，象征献给圣婴的温暖。",
+    "hi": "'विला मादेइरो' कहलाने वाले इस कस्बे में उस वर्ष के युवा रंगरूट टनों ओक के तने काटकर चर्च के आँगन तक खींचते हैं और पुर्तगाल का सबसे बड़ा क्रिसमस अलाव बनाते हैं। क्रिसमस की पूर्वसंध्या पर जलाई गई यह आग कई दिनों तक पूरे गाँव को गर्माती है।",
+    "ar": "في \"فيلا مادييرو\" يقطع شبان المجندين لهذا العام أطناناً من جذوع البلوط ويجرّونها إلى ساحة الكنيسة لإشعال أكبر نار ميلادية في البرتغال. تُوقد ليلة الميلاد وتدفئ البلدة كلها أياماً، رمزاً للدفء المقدَّم للطفل يسوع.",
+    "bn": "'ভিলা মাদেইরো'-তে সে বছরের তরুণ রিক্রুটরা টন টন ওক গাছের গুঁড়ি কেটে গির্জার চত্বরে টেনে এনে পর্তুগালের সবচেয়ে বড় বড়দিনের আগুন সাজায়। বড়দিনের আগের রাতে জ্বালানো এই আগুন দিনের পর দিন গোটা গ্রামকে উষ্ণ রাখে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "h__4ehxFwjY"
+    },
+    {
+      "id": "6smc5jJzXF4"
+    },
+    {
+      "id": "KjvwXknDv7A"
+    },
+    {
+      "id": "wp-QYuh4tVc"
+    }
+  ],
+  "sources": [
+    "https://www.visitportugal.com/pt-pt/content/o-madeiro-de-natal",
+    "https://www.visitportugal.com/pt-pt/node/524975",
+    "https://www.vagamundos.pt/visitar-penamacor-vila-madeiro/"
+  ],
+  "featured": false,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

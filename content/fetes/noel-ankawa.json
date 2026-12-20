@@ -1,0 +1,62 @@
+{
+  "slug": "noel-ankawa",
+  "continent": "moyen-orient",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 36.228,
+    "lng": 43.995
+  },
+  "place": "Ankawa, faubourg chrétien d'Erbil (Kurdistan irakien)",
+  "country": {
+    "fr": "Irak",
+    "en": "Iraq"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-25"
+    }
+  ],
+  "rule": "Veillée du 24 et messe du 25 décembre ; festivités de quartier pendant les fêtes (programme 2026 à confirmer).",
+  "name": {
+    "fr": "Noël à Ankawa",
+    "en": "Christmas in Ankawa"
+  },
+  "description": {
+    "fr": "Refuge de milliers de chrétiens chassés de Mossoul et de la plaine de Ninive, Ankawa s'illumine pour Noël : messes en soureth (néo-araméen) à la cathédrale chaldéenne Saint-Joseph et à Mart Shmoni, crèches, sapins géants et soirées festives dans les rues. Musulmans et chrétiens d'Erbil s'y retrouvent chaque soir.",
+    "en": "Home to thousands of Christians displaced from Mosul and the Nineveh Plains, Ankawa lights up for Christmas: masses in Sureth (Neo-Aramaic) at St Joseph's Chaldean cathedral and Mart Shmoni, nativity scenes, giant trees and festive evenings in the streets, where Erbil's Muslims and Christians mingle."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Chaldean Catholic Cathedral of Saint Joseph 2005 (Ankawa, Erbil, Iraq).jpg",
+      "caption": {
+        "fr": "La cathédrale chaldéenne Saint-Joseph d'Ankawa"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "7BlypW42TK4"
+    },
+    {
+      "id": "JlyTSK8nlKU"
+    },
+    {
+      "id": "lNNndLm38D4"
+    }
+  ],
+  "sources": [
+    "https://www.rudaw.net/english/kurdistan/311220242",
+    "https://shafaq.com/en/Kurdistan/Erbil-gears-up-for-Christmas-and-New-Year-2026-celebrations",
+    "https://www.hawlergov.org/app/en/node/12373"
+  ],
+  "featured": false,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

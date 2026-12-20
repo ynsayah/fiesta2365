@@ -1,0 +1,85 @@
+{
+  "slug": "olentzero-vitoria-gasteiz",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 42.8465,
+    "lng": -2.6727
+  },
+  "place": "Vitoria-Gasteiz, de la Plaza de Bilbao à la Virgen Blanca",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Chaque 24 décembre ; défilé à 18 h en 2026.",
+  "name": {
+    "fr": "Olentzero et Mari Domingi à Vitoria-Gasteiz",
+    "en": "Olentzero and Mari Domingi parade in Vitoria-Gasteiz",
+    "es": "Olentzero y Mari Domingi en Vitoria-Gasteiz",
+    "pt": "Olentzero e Mari Domingi em Vitoria-Gasteiz",
+    "de": "Olentzero und Mari Domingi in Vitoria-Gasteiz",
+    "ru": "Олентцеро и Мари Доминги в Витории-Гастейсе",
+    "zh": "维多利亚-加斯特伊斯的奥伦采罗与玛丽·多明吉",
+    "hi": "विटोरिया-गास्तेइस में ओलेन्त्सेरो और मारी दोमिंगी",
+    "ar": "أولنتسيرو وماري دومينغي في فيتوريا-غاستيز",
+    "bn": "ভিতোরিয়া-গাস্তেইসে ওলেন্তসেরো ও মারি দোমিঙ্গি"
+  },
+  "description": {
+    "fr": "La veille de Noël, Olentzero, le charbonnier basque descendu des montagnes, et sa compagne Mari Domingi traversent la vieille ville avec quatre chars et quelque 400 participants en costume traditionnel. Ils saluent la foule du balcon de San Miguel, sur la Virgen Blanca, avant d'apporter les cadeaux aux enfants.",
+    "en": "On Christmas Eve Olentzero, the Basque charcoal burner who comes down from the mountains, and his companion Mari Domingi cross the old town with four floats and some 400 participants in traditional dress. They greet the crowd from the San Miguel balcony above Virgen Blanca square before bringing presents to the children.",
+    "es": "En Nochebuena, Olentzero, el carbonero vasco que baja del monte, y Mari Domingi recorren el centro con cuatro carrozas y unos 400 participantes vestidos de baserritarra. Saludan desde la balconada de San Miguel, en la Virgen Blanca, antes de traer los regalos a los niños.",
+    "pt": "Na véspera de Natal, Olentzero, o carvoeiro basco que desce da montanha, e a companheira Mari Domingi atravessam o centro com quatro carros alegóricos e cerca de 400 participantes em traje tradicional. Saúdam o público da varanda de San Miguel antes de levar os presentes às crianças.",
+    "de": "An Heiligabend ziehen Olentzero, der baskische Köhler aus den Bergen, und seine Gefährtin Mari Domingi mit vier Wagen und rund 400 Teilnehmern in Tracht durch die Altstadt. Vom Balkon von San Miguel über der Plaza de la Virgen Blanca grüßen sie die Menge, bevor sie den Kindern Geschenke bringen.",
+    "ru": "В сочельник Олентцеро, баскский угольщик, спускающийся с гор, и его спутница Мари Доминги проходят по старому городу с четырьмя платформами и около 400 участниками в народных костюмах. С балкона Сан-Мигель над площадью Вирхен-Бланка они приветствуют толпу, прежде чем разнести детям подарки.",
+    "zh": "平安夜，从山上下来的巴斯克烧炭人奥伦采罗和同伴玛丽·多明吉带着四辆花车和约400名身着传统服装的参与者穿过老城。他们在白圣母广场上的圣米格尔阳台向人群致意，然后给孩子们送礼物。",
+    "hi": "क्रिसमस की पूर्वसंध्या पर पहाड़ों से उतरने वाला बास्क कोयलावाला ओलेन्त्सेरो और उसकी साथी मारी दोमिंगी चार झाँकियों और पारंपरिक वेशभूषा में लगभग 400 लोगों के साथ पुराने शहर से गुज़रते हैं। वे सान मिगेल की बालकनी से भीड़ का अभिवादन कर बच्चों को उपहार देते हैं।",
+    "ar": "ليلة الميلاد يعبر أولنتسيرو، الفحّام الباسكي النازل من الجبال، ورفيقته ماري دومينغي المدينة القديمة مع أربع عربات ونحو 400 مشارك بالزي التقليدي. يحيّون الجمهور من شرفة سان ميغيل فوق ساحة العذراء البيضاء قبل أن يحملوا الهدايا للأطفال.",
+    "bn": "বড়দিনের আগের সন্ধ্যায় পাহাড় থেকে নেমে আসা বাস্ক কয়লাওয়ালা ওলেন্তসেরো ও তার সঙ্গী মারি দোমিঙ্গি চারটি সজ্জিত গাড়ি আর ঐতিহ্যবাহী পোশাকে প্রায় ৪০০ জনকে নিয়ে পুরোনো শহর পেরোয়। সান মিগেলের বারান্দা থেকে ভিড়কে শুভেচ্ছা জানিয়ে তারা শিশুদের উপহার দেয়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "OlentzeroZurriola1973.png",
+      "caption": {
+        "fr": "Olentzero, image d'archive (1973)"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "4jKrs_fGt9g"
+    },
+    {
+      "id": "6iHzD4Hfal4"
+    },
+    {
+      "id": "-oQjQc143Hw"
+    }
+  ],
+  "sources": [
+    "https://www.gasteizhoy.com/olentzero-y-mari-domingi-volveran-en-nochebuena-a-vitoria-gasteiz/"
+  ],
+  "featured": false,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

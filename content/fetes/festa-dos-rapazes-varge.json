@@ -1,0 +1,84 @@
+{
+  "slug": "festa-dos-rapazes-varge",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 41.866,
+    "lng": -6.695
+  },
+  "place": "Varge, Aveleda et villages du nord de Bragança (Trás-os-Montes)",
+  "country": {
+    "fr": "Portugal",
+    "en": "Portugal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Autour de Noël (24-26 déc.) dans la plupart des villages ; certains la font au Nouvel An ou à l'Épiphanie. Programme 2026 village par village à confirmer.",
+  "name": {
+    "fr": "Fête des garçons (Festa dos Rapazes)",
+    "en": "Festa dos Rapazes (Young Men's Festival)",
+    "es": "Fiesta de los Mozos (Festa dos Rapazes)",
+    "pt": "Festa dos Rapazes",
+    "de": "Fest der jungen Männer (Festa dos Rapazes)",
+    "ru": "Праздник юношей (Феста-душ-Рапазеш)",
+    "zh": "少年节（Festa dos Rapazes）",
+    "hi": "युवकों का उत्सव (फ़ेस्ता दोस रापाज़ेस)",
+    "ar": "عيد الفتيان (فيستا دوس رابازيس)",
+    "bn": "তরুণদের উৎসব (ফেস্তা দোস রাপাজেস)"
+  },
+  "description": {
+    "fr": "Entre Noël et la Saint-Étienne, les jeunes hommes des villages de la frontière enfilent des costumes à franges multicolores et des masques de fer-blanc ou de bois : ce sont les caretos. Ils courent les ruelles en agitant leurs sonnailles, quêtent de maison en maison et chahutent les filles, rite de passage hérité d'un vieux fonds d'hiver pré-chrétien.",
+    "en": "Between Christmas and St Stephen's Day, young men of the border villages put on fringed multicoloured suits and tin or wooden masks to become caretos. They run through the lanes shaking cowbells, collect gifts from house to house and tease the girls, a coming-of-age rite rooted in old midwinter customs.",
+    "es": "Entre Navidad y San Esteban, los mozos de las aldeas fronterizas se visten con trajes de flecos de colores y máscaras de hojalata o madera: son los caretos. Recorren las calles agitando cencerros, piden de casa en casa y bromean con las chicas, un rito de paso de raíz invernal muy antigua.",
+    "pt": "Entre o Natal e o Santo Estêvão, os rapazes das aldeias raianas vestem fatos de franjas coloridas e máscaras de lata ou madeira: são os caretos. Correm as ruas a sacudir chocalhos, pedem de porta em porta e provocam as raparigas, um rito de passagem de antigas tradições de inverno.",
+    "de": "Zwischen Weihnachten und Stephanstag ziehen die jungen Männer der Grenzdörfer bunte Fransenkostüme und Masken aus Blech oder Holz an und werden zu Caretos. Mit Kuhglocken rennen sie durch die Gassen, sammeln Gaben von Haus zu Haus und necken die Mädchen – ein uralter Initiationsritus der Winterzeit.",
+    "ru": "Между Рождеством и днём святого Стефана юноши приграничных деревень надевают пёстрые костюмы с бахромой и маски из жести или дерева — это карету. С колокольчиками они бегают по улочкам, обходят дома и подшучивают над девушками: древний зимний обряд взросления.",
+    "zh": "圣诞节到圣斯德望日之间，边境村庄的年轻男子穿上五彩流苏服装，戴上铁皮或木制面具，化身“卡雷托”。他们摇着牛铃奔跑于小巷，挨家挨户讨要礼物、逗弄姑娘，这是源自古老冬季习俗的成年礼。",
+    "hi": "क्रिसमस और संत स्टीफ़न दिवस के बीच सीमावर्ती गाँवों के युवक रंग-बिरंगे झालरदार कपड़े और टिन या लकड़ी के मुखौटे पहनकर 'करेतो' बनते हैं। वे घंटियाँ बजाते गलियों में दौड़ते, घर-घर भेंट माँगते और लड़कियों को छेड़ते हैं — सर्दियों की प्राचीन परंपरा से जुड़ा वयस्कता का संस्कार।",
+    "ar": "بين عيد الميلاد وعيد القديس إسطفانوس يرتدي شبان قرى الحدود أزياء ملونة مهدبة وأقنعة من الصفيح أو الخشب ليصبحوا \"كاريتوس\". يجوبون الأزقة وهم يهزون الأجراس ويطوفون على البيوت ويمازحون الفتيات، في طقس عبور ضارب في تقاليد الشتاء القديمة.",
+    "bn": "বড়দিন ও সেন্ট স্টিফেন দিবসের মাঝে সীমান্ত গ্রামের তরুণেরা রঙিন ঝালরের পোশাক আর টিন বা কাঠের মুখোশ পরে 'কারেতো' হয়ে ওঠে। ঘণ্টা বাজিয়ে তারা গলিতে ছোটে, বাড়ি বাড়ি উপহার চায় আর মেয়েদের সঙ্গে মজা করে — প্রাচীন শীতকালীন প্রথা থেকে আসা বয়ঃপ্রাপ্তির আচার।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Caretos de Podence em desfile.jpg",
+      "caption": {
+        "fr": "Caretos de Podence (carnaval), cousins des masques de la Festa dos Rapazes"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "rnzmFJaKUJ0"
+    },
+    {
+      "id": "SqzoET8YZGE"
+    }
+  ],
+  "sources": [
+    "https://www.visitportugal.com/pt-pt/content/festa-dos-rapazes",
+    "https://www.rtp.pt/noticias/cultura/tras-os-montes-mantem-tradicoes-de-raiz-medieval_n626519",
+    "https://en.wikipedia.org/wiki/Careto"
+  ],
+  "featured": true,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

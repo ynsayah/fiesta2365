@@ -1,0 +1,105 @@
+{
+  "slug": "festival-dary-ndjamena",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 12.106,
+    "lng": 15.044
+  },
+  "place": "N'Djamena, Place de la Nation",
+  "country": {
+    "fr": "Tchad",
+    "en": "Chad"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-19",
+      "end": "2027-01-03"
+    }
+  ],
+  "rule": "Chaque année à cheval sur Noël et le Nouvel An ; 8e édition du 19 déc. 2026 au 3 janv. 2027.",
+  "name": {
+    "fr": "Festival Dary",
+    "en": "Dary Festival",
+    "es": "Festival Dary",
+    "pt": "Festival Dary",
+    "de": "Dary-Festival",
+    "ru": "Фестиваль Дари",
+    "zh": "达里文化节",
+    "hi": "दारी उत्सव",
+    "ar": "مهرجان داري",
+    "bn": "দারি উৎসব"
+  },
+  "description": {
+    "fr": "Deux semaines durant, les 23 provinces du Tchad installent leurs cases, artisans et troupes sur la Place de la Nation : danses du Guéra et de la Tandjilé, cavaliers et chameliers du Batha, cuisines et objets d'art venus du Sahara comme des rives du Logone. Une rare occasion de voir réunie toute la diversité culturelle du pays.",
+    "en": "For two weeks Chad's 23 provinces set up their huts, craftspeople and troupes on the Place de la Nation: dances from Guéra and Tandjilé, horsemen and camel riders from Batha, food and artworks from the Sahara to the banks of the Logone. A rare chance to see the country's whole cultural diversity in one place.",
+    "es": "Durante dos semanas, las 23 provincias de Chad instalan sus chozas, artesanos y grupos en la Plaza de la Nación: danzas del Guéra y la Tandjilé, jinetes y camelleros del Batha, cocinas y arte del Sáhara a las orillas del Logone. Una ocasión única de ver reunida toda la diversidad del país.",
+    "pt": "Durante duas semanas, as 23 províncias do Chade montam as suas cabanas, artesãos e grupos na Praça da Nação: danças do Guéra e da Tandjilé, cavaleiros e cameleiros do Batha, cozinhas e arte do Saara às margens do Logone. Uma rara ocasião de ver reunida toda a diversidade do país.",
+    "de": "Zwei Wochen lang bauen die 23 Provinzen des Tschad ihre Hütten, Handwerker und Ensembles auf der Place de la Nation auf: Tänze aus Guéra und Tandjilé, Reiter und Kamelführer aus Batha, Küche und Kunst von der Sahara bis zum Logone. Eine seltene Gelegenheit, die ganze kulturelle Vielfalt des Landes zu erleben.",
+    "ru": "Две недели 23 провинции Чада расставляют свои хижины, ремесленников и труппы на площади Нации: танцы Гера и Танджиле, всадники и погонщики верблюдов из Батхи, кухня и искусство от Сахары до берегов Логоне. Редкая возможность увидеть всё культурное многообразие страны.",
+    "zh": "两周时间里，乍得23个省在民族广场搭起茅屋、工匠摊位和表演团：盖拉和坦吉莱的舞蹈、巴塔的骑手和驼队、从撒哈拉到洛贡河畔的美食与艺术品。这是一睹该国全部文化多样性的难得机会。",
+    "hi": "दो सप्ताह तक चाड के 23 प्रांत प्लास द ला नास्योँ पर अपनी झोपड़ियाँ, कारीगर और मंडलियाँ लगाते हैं: गेरा और तांजिले के नृत्य, बाथा के घुड़सवार और ऊँटवान, सहारा से लोगोन नदी तट तक के व्यंजन और कलाकृतियाँ। देश की पूरी सांस्कृतिक विविधता एक जगह देखने का दुर्लभ अवसर।",
+    "ar": "على مدى أسبوعين تنصب أقاليم تشاد الثلاثة والعشرون أكواخها وحرفييها وفرقها في ساحة الأمة: رقصات قيرا وتانجيلي، وفرسان وجمّالة البطحاء، ومأكولات وتحف من الصحراء إلى ضفاف نهر لوغون. فرصة نادرة لرؤية تنوع البلاد الثقافي كله في مكان واحد.",
+    "bn": "দুই সপ্তাহ ধরে চাদের ২৩টি প্রদেশ প্লাস দ্য লা নাসিওঁ-তে নিজেদের কুটির, কারিগর আর দল বসায়: গেরা ও তানজিলের নাচ, বাথার অশ্বারোহী ও উটচালক, সাহারা থেকে লোগোন নদীর তীর পর্যন্ত খাবার ও শিল্পকর্ম। দেশের সমগ্র সাংস্কৃতিক বৈচিত্র্য এক জায়গায় দেখার বিরল সুযোগ।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Place de la nation (Tchad).jpg",
+      "caption": {
+        "fr": "La Place de la Nation à N'Djamena, cadre du festival"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Danse folklorique Batha (Tchad).jpg",
+      "caption": {
+        "fr": "Danse folklorique du Batha"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Culture Ennedi Ouest.jpg",
+      "caption": {
+        "fr": "Délégation de l'Ennedi Ouest"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "cwdO4NF-3NI"
+    },
+    {
+      "id": "DYHrGvoXeXM"
+    },
+    {
+      "id": "is8FIWQP1IU"
+    },
+    {
+      "id": "Q9xUDIAMBgw"
+    }
+  ],
+  "sources": [
+    "https://tchadinfos.com/2026/12/18/festival-dary-la-place-de-la-nation-est-fin-prete-pour-le-coup-denvoi/",
+    "https://tchadinfos.com/2026/12/06/festival-dary-2026-la-tandjile-mobilisee-pour-la-collecte-dobjets-dart-et-de-ressources/"
+  ],
+  "featured": false,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

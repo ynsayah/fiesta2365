@@ -27,9 +27,26 @@
       "end": "2026-12-27"
     }
   ],
-  "rule": "Temple ouvert le 16 nov. ; saison Mandala du 17 nov. au 27 déc.",
+  "rule": "Temple ouvert le 16 nov. ; saison Mandala du 17 nov. au 27 déc. 2026, close par la Mandala Pooja (27 déc., date attendue) après l'arrivée de la Thanka Anki (armure d'or) ; réouverture pour Makaravilakku le 30 déc.",
   "translations_machine": [],
-  "photos": [],
+  "photos": [
+    {
+      "file": "Sabarimala 2.jpg",
+      "caption": {
+        "fr": "Le sanctuaire de Sabarimala"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "18 steps at sabarimala.jpg",
+      "caption": {
+        "fr": "Les 18 marches sacrées de Sabarimala"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
   "videos": [
     {
       "id": "2M5VTa29FcY"
@@ -42,10 +59,12 @@
     }
   ],
   "sources": [
-    "https://www.hindu-blog.com/2008/11/sabarimala-ayyappa-temple-mandalam.html"
+    "https://www.hindu-blog.com/2008/11/sabarimala-ayyappa-temple-mandalam.html",
+    "https://hindutone.com/festivals/sabarimala-mandala-pooja-2026-date-significance/",
+    "https://haindavam.org/festivals/mandalakala_pooja/2026-12-27/fiji"
   ],
   "featured": false,
   "added": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-20",
   "by": "agent"
 }

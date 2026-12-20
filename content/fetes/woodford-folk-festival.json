@@ -1,0 +1,51 @@
+{
+  "slug": "woodford-folk-festival",
+  "continent": "oceanie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": -26.953,
+    "lng": 152.776
+  },
+  "place": "Woodfordia, Woodford (Queensland)",
+  "country": {
+    "fr": "Australie",
+    "en": "Australia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-27",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque année du 27 décembre au 1er janvier (programme 2026-27 à confirmer).",
+  "name": {
+    "fr": "Festival folk de Woodford",
+    "en": "Woodford Folk Festival"
+  },
+  "description": {
+    "fr": "Six jours et six nuits de musiques du monde, de débats et d'ateliers dans une colline reboisée au nord de Brisbane. Le festival culmine le jour de l'An avec une cérémonie au lever du soleil et le « Fire Event », où d'immenses sculptures de lanternes sont livrées aux flammes devant des milliers de spectateurs.",
+    "en": "Six days and nights of world music, talks and workshops on a reforested hillside north of Brisbane. It peaks on New Year's Day with a sunrise ceremony and the 'Fire Event', when giant lantern sculptures are set ablaze before thousands of spectators."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "96AjAXG9U5I"
+    },
+    {
+      "id": "BPJa8DojehQ"
+    },
+    {
+      "id": "Aj4w2DTptJ8"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Woodford_Folk_Festival"
+  ],
+  "featured": false,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

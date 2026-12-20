@@ -1,0 +1,80 @@
+{
+  "slug": "tope-nacional-san-jose",
+  "continent": "ameriques",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 9.927,
+    "lng": -84.075
+  },
+  "place": "San José, de la Plaza Víquez au parc de La Sabana",
+  "country": {
+    "fr": "Costa Rica",
+    "en": "Costa Rica"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Chaque 26 décembre (Jour national du cavalier) ; départ à midi en 2026.",
+  "name": {
+    "fr": "Tope national, le défilé des cavaliers",
+    "en": "Tope Nacional horse parade",
+    "es": "Tope Nacional, desfile de caballistas",
+    "pt": "Tope Nacional, desfile de cavaleiros",
+    "de": "Tope Nacional, die Reiterparade",
+    "ru": "Топе Насьональ — парад всадников",
+    "zh": "全国骑手大游行（Tope Nacional）",
+    "hi": "टोपे नासियोनाल — घुड़सवारों की परेड",
+    "ar": "توبي ناسيونال، استعراض الفرسان",
+    "bn": "তোপে নাসিওনাল — অশ্বারোহীদের শোভাযাত্রা"
+  },
+  "description": {
+    "fr": "Le 26 décembre, des milliers de chevaux criollos et de cavaliers en chapeau et chemise brodée traversent la capitale au pas espagnol, du Plaza Víquez jusqu'au parc de La Sabana. Après trois ans d'absence, le Tope revient à San José en 2026, porté par le ministère de la Culture, avec charrettes à bœufs peintes et mariachis.",
+    "en": "On 26 December thousands of criollo horses and riders in hats and embroidered shirts parade through the capital, from Plaza Víquez to La Sabana park. After a three-year absence the Tope returns to San José in 2026, organised by the Ministry of Culture, with painted ox carts and mariachis.",
+    "es": "El 26 de diciembre miles de caballos criollos y jinetes de sombrero y camisa bordada recorren la capital, de Plaza Víquez a La Sabana. Tras tres años de ausencia, el Tope vuelve a San José en 2026 de la mano del Ministerio de Cultura, con carretas pintadas y mariachis.",
+    "pt": "Em 26 de dezembro, milhares de cavalos crioulos e cavaleiros de chapéu e camisa bordada atravessam a capital, da Plaza Víquez ao parque La Sabana. Após três anos de ausência, o Tope volta a San José em 2026, organizado pelo Ministério da Cultura, com carros de bois pintados e mariachis.",
+    "de": "Am 26. Dezember ziehen Tausende Criollo-Pferde und Reiter mit Hut und bestickten Hemden durch die Hauptstadt, von der Plaza Víquez zum Park La Sabana. Nach drei Jahren Pause kehrt der Tope 2026 nach San José zurück, organisiert vom Kulturministerium, mit bemalten Ochsenkarren und Mariachis.",
+    "ru": "26 декабря тысячи лошадей породы криолло и всадники в шляпах и вышитых рубахах проходят по столице от площади Викес до парка Ла-Сабана. После трёхлетнего перерыва Топе в 2026 году возвращается в Сан-Хосе при поддержке министерства культуры — с расписными воловьими повозками и мариачи.",
+    "zh": "12月26日，数千匹克里奥略马和头戴礼帽、身着刺绣衬衫的骑手穿过首都，从维克斯广场一路行进到萨巴纳公园。时隔三年，2026年该游行在文化部组织下重返圣何塞，彩绘牛车和墨西哥流浪乐队同行。",
+    "hi": "26 दिसंबर को हज़ारों क्रियोल्लो घोड़े और टोपी व कढ़ाईदार कमीज़ पहने घुड़सवार राजधानी में प्लाज़ा विकेस से ला साबाना पार्क तक निकलते हैं। तीन साल बाद 2026 में संस्कृति मंत्रालय के आयोजन में टोपे सान होसे लौट रहा है, रंगी हुई बैलगाड़ियों और मारियाची के साथ।",
+    "ar": "في 26 ديسمبر تجوب آلاف الخيول الكريولية وفرسان بقبعات وقمصان مطرزة العاصمة من ساحة فيكيس إلى حديقة لا سابانا. بعد غياب ثلاث سنوات يعود \"التوبي\" إلى سان خوسيه عام 2026 بتنظيم من وزارة الثقافة، مع عربات ثيران ملونة وفرق مارياتشي.",
+    "bn": "২৬ ডিসেম্বর হাজারো ক্রিওইয়ো ঘোড়া আর টুপি ও কারুকাজ করা জামা পরা অশ্বারোহী রাজধানী পেরোয় — প্লাসা ভিকেস থেকে লা সাবানা পার্ক। তিন বছর পর ২০২৬-এ সংস্কৃতি মন্ত্রণালয়ের আয়োজনে তোপে সান হোসেতে ফিরছে, রঙিন গরুর গাড়ি আর মারিয়াচি নিয়ে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "u33Dt2FHza8"
+    },
+    {
+      "id": "eDTw4Y_uyLg"
+    },
+    {
+      "id": "TOcDPhCOZdo"
+    },
+    {
+      "id": "QIr9p_kmhUE"
+    }
+  ],
+  "sources": [
+    "https://www.diarioextra.com/noticia/tope-nacional-2026-conozca-el-recorrido-y-como-asistir/",
+    "https://www.nacion.com/viva/cuando-es-el-tope-nacional-2026-conozca-la-fecha/47HBEWESN5APNIAKR7SN3HRYYY/story/"
+  ],
+  "featured": false,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

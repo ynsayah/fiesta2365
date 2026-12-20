@@ -1,0 +1,89 @@
+{
+  "slug": "gombeys-boxing-day-bermudes",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 32.293,
+    "lng": -64.782
+  },
+  "place": "Hamilton, Warwick et quartiers de toute l'île",
+  "country": {
+    "fr": "Bermudes",
+    "en": "Bermuda"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Chaque 26 décembre (Boxing Day), troupes dans les rues sans itinéraire fixe.",
+  "name": {
+    "fr": "Les Gombeys du Boxing Day",
+    "en": "Boxing Day Gombeys",
+    "es": "Los Gombeys del Boxing Day",
+    "pt": "Os Gombeys do Boxing Day",
+    "de": "Die Gombeys am Boxing Day",
+    "ru": "Гомбеи в День подарков",
+    "zh": "节礼日的贡贝舞者",
+    "hi": "बॉक्सिंग डे के गोम्बे नर्तक",
+    "ar": "راقصو الغومبي في يوم الصناديق",
+    "bn": "বক্সিং ডে-র গোম্বে নৃত্যশিল্পীরা"
+  },
+  "description": {
+    "fr": "Le lendemain de Noël, les troupes de Gombeys surgissent dans les rues des Bermudes : danseurs masqués coiffés de hautes plumes de paon, capes couvertes de miroirs et de rubans, menés par les tambours et le sifflet du capitaine. Leur danse acrobatique mêle racines africaines, amérindiennes et britanniques, et l'on suit les troupes de quartier en quartier.",
+    "en": "The day after Christmas, Gombey troupes burst into Bermuda's streets: masked dancers in tall peacock-feather headdresses and capes covered in mirrors and ribbons, driven by drums and the captain's whistle. Their acrobatic dance blends African, Native American and British roots, and crowds follow them from one neighbourhood to the next.",
+    "es": "El día después de Navidad, las comparsas de Gombeys irrumpen en las calles de Bermudas: bailarines enmascarados con altos tocados de plumas de pavo real y capas de espejos y cintas, guiados por tambores y el silbato del capitán. Su danza acrobática mezcla raíces africanas, indígenas y británicas.",
+    "pt": "No dia seguinte ao Natal, os grupos de Gombeys invadem as ruas das Bermudas: dançarinos mascarados com altos cocares de penas de pavão e capas de espelhos e fitas, guiados por tambores e pelo apito do capitão. A dança acrobática mistura raízes africanas, indígenas e britânicas.",
+    "de": "Am Tag nach Weihnachten ziehen die Gombey-Truppen durch die Straßen Bermudas: maskierte Tänzer mit hohem Pfauenfederkopfschmuck und Umhängen voller Spiegel und Bänder, angetrieben von Trommeln und der Pfeife des Kapitäns. Ihr akrobatischer Tanz vereint afrikanische, indigene und britische Wurzeln.",
+    "ru": "На следующий день после Рождества на улицы Бермуд выходят труппы гомбеев: танцоры в масках, высоких уборах из павлиньих перьев и плащах с зеркальцами и лентами, под барабаны и свисток капитана. Их акробатический танец соединяет африканские, индейские и британские корни.",
+    "zh": "圣诞节翌日，贡贝舞团涌上百慕大街头：舞者戴着面具和高耸的孔雀羽冠，披着缀满镜片和彩带的斗篷，随鼓声和领队的哨声起舞。这种杂技般的舞蹈融合了非洲、美洲原住民和英国的传统。",
+    "hi": "क्रिसमस के अगले दिन बरमूडा की सड़कों पर गोम्बे मंडलियाँ उतरती हैं: मुखौटे, मोर पंखों के ऊँचे मुकुट और शीशों-फीतों से सजे लबादे पहने नर्तक, ढोल और कप्तान की सीटी पर नाचते हैं। उनका कलाबाज़ी भरा नृत्य अफ़्रीकी, मूल अमेरिकी और ब्रिटिश जड़ों का संगम है।",
+    "ar": "في اليوم التالي لعيد الميلاد تنطلق فرق الغومبي في شوارع برمودا: راقصون مقنعون بأغطية رأس عالية من ريش الطاووس وعباءات مرصعة بالمرايا والأشرطة، تقودهم الطبول وصفارة القائد. يمزج رقصهم البهلواني جذوراً أفريقية وأمريكية أصلية وبريطانية.",
+    "bn": "বড়দিনের পরদিন বারমুডার রাস্তায় নামে গোম্বে দলগুলো: মুখোশ, ময়ূরপালকের উঁচু মুকুট আর আয়না-ফিতেয় মোড়া আলখাল্লা পরা নর্তকেরা ঢোল ও দলনেতার বাঁশির তালে নাচে। তাদের কসরতময় নাচে মিশেছে আফ্রিকান, আদিবাসী আমেরিকান ও ব্রিটিশ শিকড়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Gombey dancers Bermuda.JPG",
+      "caption": {
+        "fr": "Danseurs gombeys aux Bermudes"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "HL9QlKAQg_8"
+    },
+    {
+      "id": "15mM3OVwup8"
+    },
+    {
+      "id": "bJjeV4F7tEw"
+    },
+    {
+      "id": "ZOhoOnMzm1U"
+    }
+  ],
+  "sources": [
+    "https://www.gotobermuda.com/article/bermudas-national-holidays",
+    "https://bernews.com/2025/12/photos-warwick-gombey-troupe-on-boxing-day"
+  ],
+  "featured": true,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}

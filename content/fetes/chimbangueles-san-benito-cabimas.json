@@ -1,0 +1,98 @@
+{
+  "slug": "chimbangueles-san-benito-cabimas",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 10.399,
+    "lng": -71.453
+  },
+  "place": "Cabimas, rive est du lac de Maracaibo (Zulia)",
+  "country": {
+    "fr": "Venezuela",
+    "en": "Venezuela"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-27",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "Chaque 27 décembre à Cabimas (fête officielle du saint le 4 avril) ; date 2026 à confirmer.",
+  "name": {
+    "fr": "Chimbangueles de San Benito à Cabimas",
+    "en": "Chimbangueles of San Benito in Cabimas",
+    "es": "Chimbangueles de San Benito en Cabimas",
+    "pt": "Chimbangueles de São Benedito em Cabimas",
+    "de": "Chimbangueles des heiligen Benedikt in Cabimas",
+    "ru": "Чимбанглес святого Бенито в Кабимасе",
+    "zh": "卡比马斯的圣贝尼托鼓乐节",
+    "hi": "कबीमास में सान बेनितो के चिम्बांगेलेस",
+    "ar": "طبول تشيمبانغيليس للقديس بينيتو في كابيماس",
+    "bn": "কাবিমাসে সান বেনিতোর চিম্বাঙ্গেলেস"
+  },
+  "description": {
+    "fr": "Le 27 décembre, la statue de San Benito, le saint noir de Palerme, sort de son église portée par les fidèles et une vingtaine de groupes de chimbangueles, ces batteries de tambours afro-vénézuéliens. On danse le saint en le faisant tournoyer, on l'arrose de rhum et l'on chante en dialogue tambour contre tambour toute la journée.",
+    "en": "On 27 December the statue of San Benito, the black saint of Palermo, leaves its church carried by devotees and some twenty chimbangueles, Afro-Venezuelan drum ensembles. The saint is danced and spun, sprinkled with rum, and drums answer each other in call-and-response all day long.",
+    "es": "El 27 de diciembre la imagen de San Benito, el santo negro de Palermo, sale de su iglesia llevada por sus devotos y una veintena de grupos de chimbangueles, baterías de tambores afrovenezolanos. Al santo se le baila y se le hace girar, se le rocía con ron y los tambores se responden todo el día.",
+    "pt": "Em 27 de dezembro, a imagem de São Benedito, o santo negro de Palermo, sai da igreja carregada pelos devotos e por cerca de vinte grupos de chimbangueles, conjuntos de tambores afro-venezuelanos. O santo é dançado e girado, regado com rum, e os tambores dialogam o dia inteiro.",
+    "de": "Am 27. Dezember verlässt die Statue des heiligen Benedikt, des schwarzen Heiligen von Palermo, ihre Kirche – getragen von Gläubigen und rund zwanzig Chimbangueles, afrovenezolanischen Trommelgruppen. Der Heilige wird getanzt und gedreht, mit Rum besprengt, und die Trommeln antworten einander den ganzen Tag.",
+    "ru": "27 декабря статую святого Бенито, чернокожего святого из Палермо, выносят из церкви верующие и около двадцати групп чимбанглес — афровенесуэльских барабанщиков. Святого «танцуют» и кружат, окропляют ромом, а барабаны весь день перекликаются друг с другом.",
+    "zh": "12月27日，巴勒莫黑人圣徒圣贝尼托的雕像由信众和约二十支“钦班格莱斯”非裔委内瑞拉鼓队簇拥出教堂。人们抬着圣像旋转起舞、洒上朗姆酒，鼓队整日对答呼应。",
+    "hi": "27 दिसंबर को पलेर्मो के अश्वेत संत सान बेनितो की प्रतिमा भक्तों और लगभग बीस 'चिम्बांगेलेस' — अफ़्रो-वेनेज़ुएलाई ढोल मंडलियों — के साथ चर्च से निकलती है। संत को नचाया और घुमाया जाता है, उस पर रम छिड़की जाती है और ढोल दिन भर एक-दूसरे को जवाब देते हैं।",
+    "ar": "في 27 ديسمبر يخرج تمثال القديس بينيتو، القديس الأسود من باليرمو، من كنيسته محمولاً على أكتاف المؤمنين ترافقه نحو عشرين فرقة \"تشيمبانغيليس\" للطبول الأفروفنزويلية. يُرقَّص القديس ويُدار ويُرش بالروم، وتتجاوب الطبول طوال النهار.",
+    "bn": "২৭ ডিসেম্বর পালের্মোর কৃষ্ণাঙ্গ সন্ত সান বেনিতোর মূর্তি ভক্ত আর প্রায় কুড়িটি 'চিম্বাঙ্গেলেস' আফ্রো-ভেনেজুয়েলান ঢোলদলের সঙ্গে গির্জা থেকে বের হয়। সন্তকে নাচিয়ে ঘোরানো হয়, রাম ছিটানো হয় আর সারাদিন ঢোলে ঢোলে প্রশ্নোত্তর চলে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "San Benito de Palermo en Bobure.JPG",
+      "caption": {
+        "fr": "San Benito de Palermo porté en procession à Bobure (Zulia)"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "San Benito de Palermo en Bobure 01.JPG",
+      "caption": {
+        "fr": "Fête de San Benito à Bobure, sud du lac de Maracaibo"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "J-Dl-kEo2oo"
+    },
+    {
+      "id": "khSDKnvtSJE"
+    },
+    {
+      "id": "X6yOrdVyHbQ"
+    },
+    {
+      "id": "n_W7tJNCM-c"
+    }
+  ],
+  "sources": [
+    "https://eldiario.com/2025/12/30/zulia-merida-falcon-celebraron-san-benito/",
+    "https://ground.news/article/procession-of-san-benito-in-cabimas-will-have-more-than-20-chimbangueles",
+    "https://www.aporrea.org/cultura/a348104.html"
+  ],
+  "featured": true,
+  "added": "2026-12-20",
+  "updated": "2026-12-20",
+  "by": "agent"
+}
