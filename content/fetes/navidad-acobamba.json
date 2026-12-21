@@ -1,0 +1,86 @@
+{
+  "slug": "navidad-acobamba",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -12.843,
+    "lng": -74.569
+  },
+  "place": "Acobamba, province d'Acobamba (région de Huancavelica)",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-22",
+      "end": "2026-12-29"
+    }
+  ],
+  "rule": "Chaque année du 22 au 29 décembre (dates 2026 à confirmer).",
+  "name": {
+    "fr": "Noël d'Acobamba",
+    "en": "Christmas in Acobamba",
+    "es": "Navidad de Acobamba",
+    "pt": "Natal de Acobamba",
+    "de": "Weihnachten in Acobamba",
+    "ru": "Рождество в Акобамбе",
+    "zh": "阿科班巴的圣诞节",
+    "hi": "अकोबाम्बा का क्रिसमस",
+    "ar": "عيد الميلاد في أكوبامبا",
+    "bn": "আকোবাম্বার বড়দিন"
+  },
+  "description": {
+    "fr": "Dans ce bourg andin, deux quartiers rivaux, Santos et Pueblo Viejo, rivalisent pendant une semaine autour de leurs Enfants Jésus, avec processions et une danse de muletiers où défilent caporal, negrito, chuti et latamacho. Patrimoine culturel de la nation depuis 2015, ce Noël paysan est l'un des plus vivants des Andes centrales.",
+    "en": "In this Andean town, two rival barrios, Santos and Pueblo Viejo, compete for a week around their Child Jesus images, with processions and a muleteers' dance featuring the caporal, negrito, chuti and latamacho. Declared Cultural Heritage of the Nation in 2015, this rural Christmas is one of the liveliest in the central Andes.",
+    "es": "En este pueblo andino, los barrios rivales de Santos y Pueblo Viejo compiten durante una semana en torno a sus Niños Jesús, con procesiones y una danza de arrieros. Patrimonio Cultural de la Nación desde 2015.",
+    "pt": "Nesta vila andina, os bairros rivais de Santos e Pueblo Viejo competem durante uma semana em torno dos seus Meninos Jesus, com procissões e uma dança de tropeiros. Património Cultural da Nação desde 2015.",
+    "de": "In diesem Andenstädtchen wetteifern die rivalisierenden Viertel Santos und Pueblo Viejo eine Woche lang um ihre Jesuskinder, mit Prozessionen und einem Maultiertreibertanz. Seit 2015 nationales Kulturerbe.",
+    "ru": "В этом андском городке соперничающие кварталы Сантос и Пуэбло-Вьехо неделю состязаются вокруг своих статуй Младенца Иисуса — с процессиями и танцем погонщиков мулов. С 2015 года — культурное наследие страны.",
+    "zh": "在这座安第斯小镇，桑托斯和老镇两个街区围绕各自的圣婴像竞赛一周，举行游行和赶骡人舞蹈。自2015年起被列为秘鲁国家文化遗产。",
+    "hi": "इस एंडीज़ कस्बे में सांतोस और पुएब्लो वीयो नाम के दो प्रतिद्वंद्वी मोहल्ले एक सप्ताह तक अपने बाल यीशु के लिए जुलूस और खच्चरवालों के नृत्य से होड़ करते हैं। 2015 से यह राष्ट्रीय सांस्कृतिक धरोहर है।",
+    "ar": "في هذه البلدة الأنديزية، يتنافس حيّا سانتوس وبويبلو فييخو طوال أسبوع حول تماثيل الطفل يسوع، بمواكب ورقصة للبغّالين. وهو تراث ثقافي وطني منذ 2015.",
+    "bn": "এই আন্দিজ শহরে সান্তোস ও পুয়েবলো ভিয়েখো নামের দুই প্রতিদ্বন্দ্বী পাড়া এক সপ্তাহ ধরে নিজেদের শিশু যিশুকে ঘিরে শোভাযাত্রা ও খচ্চরচালকদের নৃত্যে প্রতিযোগিতা করে। ২০১৫ সাল থেকে এটি জাতীয় সাংস্কৃতিক ঐতিহ্য।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Iglesia Colonial San Juan Bautista Acobamba-Huancavelica.jpg",
+      "caption": {
+        "fr": "L'église coloniale Saint-Jean-Baptiste d'Acobamba"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VM-QzWF02w0"
+    },
+    {
+      "id": "EsJj6zrRwZ0"
+    },
+    {
+      "id": "mPjK8e25ai8"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-navidad-peru-asi-se-celebra-jubilo-provincias-nacimiento-jesus-967498.aspx",
+    "https://andina.pe/agencia/noticia-navidad-peru-conoce-las-festividades-regionales-celebran-nacimiento-jesus-922539.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

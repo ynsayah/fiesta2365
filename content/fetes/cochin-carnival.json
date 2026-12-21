@@ -1,0 +1,70 @@
+{
+  "slug": "cochin-carnival",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 9.966,
+    "lng": 76.242
+  },
+  "place": "Fort Kochi, Kochi (Kerala)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-22",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Fin décembre jusqu'au 1er janvier ; crémation du Pappanji à minuit le 31. Date de début exacte 2026 à confirmer.",
+  "name": {
+    "fr": "Carnaval de Cochin",
+    "en": "Cochin Carnival"
+  },
+  "description": {
+    "fr": "Dans les ruelles coloniales de Fort Kochi, la fin d'année tourne au carnaval : régates, courses de vélo, matchs de football sur la plage, défilé costumé, et un immense Pappanji, effigie du vieil homme de l'année, brûlé à minuit sur le Parade Ground. Une fête héritée des Portugais, devenue le grand rendez-vous du Nouvel An au Kerala.",
+    "en": "In the colonial lanes of Fort Kochi, the year's end turns into a carnival: boat races, cycle races, beach football, a costume parade and a huge Pappanji, the effigy of the old year, burned at midnight on the Parade Ground. A festival inherited from the Portuguese, now Kerala's big New Year gathering."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Parade Ground Kochi.jpg",
+      "caption": {
+        "fr": "Le Parade Ground de Fort Kochi"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Kochi, Old Kochi, Kerala, India.jpg",
+      "caption": {
+        "fr": "Les rues de Fort Kochi"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "onGTTci-EqI"
+    },
+    {
+      "id": "mnUwZzoYRZk"
+    },
+    {
+      "id": "H1MMtNVxuuE"
+    }
+  ],
+  "sources": [
+    "https://www.onmanorama.com/travel/kerala/2026/12/07/cochin-carnival-2026-till-january-1-main-events-safety-precautions-and-more.html",
+    "https://www.onmanorama.com/travel/travel-news/2026/12/17/pappanji-burning-on-new-year-s-eve-at-two-venues-in-fort-kochi.html",
+    "https://www.keralatourism.org/event/cochin-carnival/114/"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

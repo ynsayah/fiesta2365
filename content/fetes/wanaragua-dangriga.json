@@ -1,0 +1,98 @@
+{
+  "slug": "wanaragua-dangriga",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 16.97,
+    "lng": -88.22
+  },
+  "place": "Dangriga et villages garifunas du sud du Belize (Hopkins, Seine Bight, Punta Gorda)",
+  "country": {
+    "fr": "Belize",
+    "en": "Belize"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Saison de Noël, de la veille de Noël au Jour des Rois, avec temps forts à Noël et au Jour de l'An ; jours exacts variables selon les villages (à confirmer).",
+  "name": {
+    "fr": "Wanaragua (Jankunu), la danse de Noël garifuna",
+    "en": "Wanaragua (Jankunu), the Garifuna Christmas dance",
+    "es": "Wanaragua (Jankunu), la danza navideña garífuna",
+    "pt": "Wanaragua (Jankunu), a dança de Natal garífuna",
+    "de": "Wanaragua (Jankunu), der Weihnachtstanz der Garifuna",
+    "ru": "Ванарагуа (Джанкану) — рождественский танец гарифуна",
+    "zh": "瓦纳拉瓜（詹库努）：加利福纳圣诞舞",
+    "hi": "वानारागुआ (जंकुनू), गारिफ़ुना क्रिसमस नृत्य",
+    "ar": "واناراغوا (جانكونو)، رقصة الميلاد لدى الغاريفونا",
+    "bn": "ওয়ানারাগুয়া (জানকুনু), গারিফুনা বড়দিনের নৃত্য"
+  },
+  "description": {
+    "fr": "Masques de grillage peints en rose aux traits européens, couronnes à plumes et coquillages cousus aux genoux : les danseurs garifunas vont de maison en maison, frappant le sol au rythme des tambours segunda et primero. Satire des maîtres coloniaux britanniques, le Wanaragua est inscrit au patrimoine immatériel de l'UNESCO avec la culture garifuna.",
+    "en": "Pink-painted wire masks with European features, feathered crowns and shells sewn at the knees: Garifuna dancers go house to house, stamping to the beat of the segunda and primero drums. A satire of British colonial masters, Wanaragua is part of the Garifuna culture inscribed by UNESCO.",
+    "es": "Con máscaras de malla pintadas de rosa, coronas de plumas y conchas en las rodillas, los danzantes garífunas van de casa en casa al ritmo de los tambores. Sátira de los amos coloniales británicos, forma parte de la cultura garífuna inscrita por la UNESCO.",
+    "pt": "Com máscaras de rede pintadas de rosa, coroas de penas e conchas nos joelhos, os dançarinos garífunas vão de casa em casa ao ritmo dos tambores. Sátira dos senhores coloniais britânicos, integra a cultura garífuna inscrita pela UNESCO.",
+    "de": "Mit rosa bemalten Drahtmasken, Federkronen und Muscheln an den Knien ziehen Garifuna-Tänzer von Haus zu Haus, im Takt der Trommeln. Als Satire auf die britischen Kolonialherren gehört der Tanz zum UNESCO-Kulturerbe der Garifuna.",
+    "ru": "В розовых проволочных масках, коронах из перьев и с ракушками на коленях танцоры гарифуна ходят от дома к дому под барабаны. Сатира на британских колонизаторов, танец входит в культуру гарифуна, признанную ЮНЕСКО.",
+    "zh": "舞者戴着涂成粉色的铁丝面具、羽毛王冠，膝上缝着贝壳，伴着鼓声挨家挨户起舞。这种讽刺英国殖民者的舞蹈属于联合国教科文组织认定的加利福纳文化遗产。",
+    "hi": "गुलाबी रंगे तार के मुखौटे, पंखों के मुकुट और घुटनों पर सीपियाँ पहने गारिफ़ुना नर्तक ढोल की थाप पर घर-घर जाते हैं। ब्रिटिश औपनिवेशिक मालिकों पर व्यंग्य यह नृत्य यूनेस्को द्वारा मान्य गारिफ़ुना संस्कृति का हिस्सा है।",
+    "ar": "بأقنعة شبكية مطلية بالوردي وتيجان من الريش وأصداف مخيطة عند الركبتين، يجول راقصو الغاريفونا من بيت إلى بيت على إيقاع الطبول. وهي سخرية من السادة الاستعماريين البريطانيين، وجزء من ثقافة الغاريفونا المدرجة لدى اليونسكو.",
+    "bn": "গোলাপি রং করা তারের মুখোশ, পালকের মুকুট আর হাঁটুতে ঝিনুক সেলাই করে গারিফুনা নর্তকেরা ঢোলের তালে বাড়ি বাড়ি যান। ব্রিটিশ ঔপনিবেশিক প্রভুদের ব্যঙ্গ করা এই নৃত্য ইউনেস্কো-স্বীকৃত গারিফুনা সংস্কৃতির অংশ।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Garifuna dancers in Dangriga, Belize.jpg",
+      "caption": {
+        "fr": "Danseurs garifunas à Dangriga"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Garifuna Teen Embracing Drums by the Sea, Dangriga, Belize.jpg",
+      "caption": {
+        "fr": "Jeune tambourinaire garifuna à Dangriga"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "d31enU6lq3s"
+    },
+    {
+      "id": "-QvVz-FUB2w"
+    },
+    {
+      "id": "2wP-O7-cF_I"
+    },
+    {
+      "id": "TQW47pxNjg4"
+    }
+  ],
+  "sources": [
+    "https://www.travelbelize.org/blog/wanaragua-a-garifuna-christmas-dance-tradition",
+    "https://www.unicef.org/belize/stories/preserving-garifuna-culture-and-engaging-youth-through-dance-known-wanaragua-belize",
+    "https://islandexpeditions.com/belize-vacations-blog/jankunu-and-charikanari-celebrating-holidays-dangriga-belize"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

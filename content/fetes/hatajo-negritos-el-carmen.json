@@ -1,0 +1,60 @@
+{
+  "slug": "hatajo-negritos-el-carmen",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": -13.499,
+    "lng": -76.057
+  },
+  "place": "El Carmen, province de Chincha (Ica)",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Du 24 décembre au 6 janvier (Pascua de Reyes), temps fort les 24-27 décembre.",
+  "name": {
+    "fr": "Hatajo de Negritos d'El Carmen",
+    "en": "Hatajo de Negritos of El Carmen"
+  },
+  "description": {
+    "fr": "Berceau de la culture afro-péruvienne, El Carmen voit ses « negritos » en blanc, rubans croisés et clochettes, faire claquer le zapateo devant les crèches au son du violon, accompagnés des « pallitas ». Chants hérités des esclaves des haciendas et dévotion à l'Enfant Jésus se mêlent dans ce Noël inscrit au patrimoine immatériel de l'UNESCO.",
+    "en": "The cradle of Afro-Peruvian culture, El Carmen sees its 'negritos' in white, with crossed ribbons and bells, tap out the zapateo before nativity scenes to the violin, joined by the 'pallitas'. Songs inherited from hacienda slaves and devotion to the Child Jesus blend in this Christmas inscribed by UNESCO."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Cajoneros en El Carmen Chincha.jpg",
+      "caption": {
+        "fr": "Joueurs de cajón à El Carmen"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "M6Mrv-zWMHw"
+    },
+    {
+      "id": "4K1qNcX0adI"
+    },
+    {
+      "id": "cKkhH2lIliA"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-navidad-peru-asi-se-celebra-jubilo-provincias-nacimiento-jesus-967498.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

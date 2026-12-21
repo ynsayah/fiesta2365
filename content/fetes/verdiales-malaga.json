@@ -1,0 +1,72 @@
+{
+  "slug": "verdiales-malaga",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 36.758,
+    "lng": -4.493
+  },
+  "place": "Puerto de la Torre, Málaga (Andalousie)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-28",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Chaque 28 décembre, jour des Saints Innocents, de midi à la tombée de la nuit.",
+  "name": {
+    "fr": "Fiesta Mayor de Verdiales",
+    "en": "Verdiales Grand Festival"
+  },
+  "description": {
+    "fr": "Venues des montagnes de Málaga, des dizaines de « pandas » coiffées de chapeaux couverts de fleurs, de miroirs et de rubans s'affrontent en musique : violon, guitare, cymbales et chant aigu des styles Almogía, Comares et Montes. Le « fiestero » brandit la bannière tandis que les couples dansent : un folklore paysan d'origine très ancienne, Bien d'intérêt culturel.",
+    "en": "Coming down from the Málaga hills, dozens of 'pandas' in hats covered with flowers, mirrors and ribbons compete in music: violin, guitar, cymbals and the high-pitched singing of the Almogía, Comares and Montes styles. The 'fiestero' waves the banner as couples dance: a very old peasant folklore, listed as a Site of Cultural Interest."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Panda verdiales.jpg",
+      "caption": {
+        "fr": "Une panda de verdiales"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Por verdiales.jpg",
+      "caption": {
+        "fr": "Musiciens et danseurs de verdiales"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "d8MZyB8IlXU"
+    },
+    {
+      "id": "mQBcjVXY8oU"
+    },
+    {
+      "id": "fFjRRu-zSIs"
+    },
+    {
+      "id": "byIihTVQ0aY"
+    }
+  ],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/fiesta-mayor-verdiales-malaga",
+    "https://andalucia.com/festival/verdiales.htm"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

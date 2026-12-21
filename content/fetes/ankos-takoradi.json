@@ -1,0 +1,106 @@
+{
+  "slug": "ankos-takoradi",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 4.898,
+    "lng": -1.76
+  },
+  "place": "Sekondi-Takoradi, région Ouest",
+  "country": {
+    "fr": "Ghana",
+    "en": "Ghana"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Chaque année du 24 au 26 décembre ; grand défilé de rue le 26 (Boxing Day). Programme 2026 à confirmer.",
+  "name": {
+    "fr": "Ankos, le carnaval des masques de Takoradi",
+    "en": "Ankos Masquerade Carnival of Takoradi",
+    "es": "Ankos, el carnaval de máscaras de Takoradi",
+    "pt": "Ankos, o carnaval de máscaras de Takoradi",
+    "de": "Ankos, der Maskenkarneval von Takoradi",
+    "ru": "Анкос — карнавал масок в Такоради",
+    "zh": "塔科拉迪安科斯面具狂欢节",
+    "hi": "अंकोस, ताकोराडी का मुखौटा कार्निवल",
+    "ar": "أنكوس، كرنفال الأقنعة في تاكورادي",
+    "bn": "আনকোস, তাকোরাদির মুখোশ কার্নিভাল"
+  },
+  "description": {
+    "fr": "À Noël, des dizaines de troupes de « masqueraders » en costumes bouffants, masques peints et chaussettes rayées envahissent les rues de Takoradi au son des fanfares de cuivres. Né des fêtes de Noël coloniales et réinventé par les quartiers fanti, l'Ankos (aujourd'hui Westside Carnival) culmine le 26 décembre par un défilé et un concours de danse « atwimu ».",
+    "en": "At Christmas, dozens of masquerade troupes in puffy costumes, painted masks and striped socks take over Takoradi's streets to brass-band music. Born from colonial-era Christmas revels and reinvented by Fante neighbourhoods, Ankos (now the Westside Carnival) peaks on 26 December with a parade and an 'atwimu' dance contest.",
+    "es": "En Navidad, decenas de comparsas de enmascarados con trajes abullonados, máscaras pintadas y calcetines a rayas toman las calles de Takoradi al son de bandas de metales. El Ankos culmina el 26 de diciembre con un gran desfile.",
+    "pt": "No Natal, dezenas de grupos de mascarados com fatos volumosos, máscaras pintadas e meias listradas tomam as ruas de Takoradi ao som de bandas de metais. O Ankos culmina a 26 de dezembro com um grande desfile.",
+    "de": "Zu Weihnachten erobern Dutzende Maskengruppen in bauschigen Kostümen, bemalten Masken und gestreiften Socken zu Blechbläsermusik die Straßen von Takoradi. Höhepunkt des Ankos ist der Umzug am 26. Dezember.",
+    "ru": "На Рождество десятки групп ряженых в пышных костюмах, расписных масках и полосатых гольфах заполняют улицы Такоради под звуки духовых оркестров. Кульминация Анкоса — шествие 26 декабря.",
+    "zh": "圣诞期间，数十支身穿蓬松服装、戴彩绘面具、穿条纹袜的面具队伴着铜管乐涌上塔科拉迪街头。安科斯在12月26日的大游行中达到高潮。",
+    "hi": "क्रिसमस पर फूले हुए परिधानों, रंगे मुखौटों और धारीदार मोज़ों वाले दर्जनों मुखौटा दल ब्रास बैंड की धुन पर ताकोराडी की सड़कों पर उतर आते हैं। अंकोस का चरम 26 दिसंबर की परेड है।",
+    "ar": "في عيد الميلاد، تجتاح عشرات فرق المقنّعين بأزيائها المنتفخة وأقنعتها الملوّنة وجواربها المخططة شوارع تاكورادي على أنغام الفرق النحاسية. ويبلغ أنكوس ذروته في موكب 26 ديسمبر.",
+    "bn": "বড়দিনে ফোলানো পোশাক, রঙিন মুখোশ আর ডোরাকাটা মোজা পরা কয়েক ডজন মুখোশধারী দল ব্রাস ব্যান্ডের সুরে তাকোরাদির রাস্তা দখল করে। ২৬ ডিসেম্বরের শোভাযাত্রায় আনকোস চূড়ায় পৌঁছায়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Masquerades Dancing in Takoradi.jpg",
+      "caption": {
+        "fr": "Masqueraders dansant dans les rues de Takoradi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "A dressed masquerade with mask on in Takoradi.jpg",
+      "caption": {
+        "fr": "Un masquerader costumé et masqué à Takoradi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "A lady Masquerade - Takoradi.jpg",
+      "caption": {
+        "fr": "Une masqueradeuse à Takoradi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "cwA9Nwd1KuA"
+    },
+    {
+      "id": "6xuIGtZfk7Q"
+    },
+    {
+      "id": "fHrh2mFvDv8"
+    },
+    {
+      "id": "QAPNFn0m6ao"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ankos_Festival",
+    "https://www.myjoyonline.com/the-masqueraders-summoned-and-the-people-obeyed-during-takoradi-xmas-street-festival/",
+    "https://www.ghanaweb.com/GhanaHomePage/entertainment/TadiFest-2024-A-spectacle-of-culture-color-and-unity-at-Sekondi-Takoradi-1965498?audio=1"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

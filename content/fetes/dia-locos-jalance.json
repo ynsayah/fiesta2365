@@ -1,0 +1,48 @@
+{
+  "slug": "dia-locos-jalance",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 39.192,
+    "lng": -1.077
+  },
+  "place": "Jalance, vallée de Cofrentes (province de Valence)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-28",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Chaque 28 décembre, jour des Saints Innocents.",
+  "name": {
+    "fr": "Le Jour des Fous de Jalance",
+    "en": "Day of the Madmen in Jalance"
+  },
+  "description": {
+    "fr": "Pendant 24 heures, une bande de jeunes « locos » renverse l'ordre établi : leur « alcalde » prend le bâton de maire, ils arrêtent les voitures, entraînent les voisins dans la danse et infligent des amendes symboliques. La tradition veut qu'ils tentent de « pendre » une effigie du curé, et la nuit s'achève par le « Baile de los Locos », où chacun paie pour danser.",
+    "en": "For 24 hours, a band of young 'locos' turns the established order upside down: their 'alcalde' takes the mayor's staff, they stop cars, drag neighbours into dances and impose symbolic fines. By tradition they try to 'hang' an effigy of the parish priest, and the night ends with the 'Baile de los Locos', where everyone pays a toll to dance."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "HRfgMaa7nRQ"
+    },
+    {
+      "id": "z3QhuXw1RQE"
+    }
+  ],
+  "sources": [
+    "https://www.comunitatvalenciana.com/es/valencia/jalance/fiestas/dia-de-los-locos"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

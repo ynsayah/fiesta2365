@@ -1,0 +1,79 @@
+{
+  "slug": "kulubi-gabriel",
+  "continent": "afrique",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 9.42,
+    "lng": 41.69
+  },
+  "place": "Kulubi, à environ 60-70 km de Dire Dawa (Hararghe oriental)",
+  "country": {
+    "fr": "Éthiopie",
+    "en": "Ethiopia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-28",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "19 Tahsas du calendrier éthiopien (fête de l'archange Gabriel), soit le 28 décembre en 2026 ; certaines sources indiquent le 29 : date à confirmer. Seconde fête le 19 Hamle (juillet).",
+  "name": {
+    "fr": "Pèlerinage de Kulubi Gabriel",
+    "en": "Kulubi Gabriel pilgrimage",
+    "es": "Peregrinación de Kulubi Gabriel",
+    "pt": "Peregrinação de Kulubi Gabriel",
+    "de": "Wallfahrt von Kulubi Gabriel",
+    "ru": "Паломничество Кулуби Габриэль",
+    "zh": "库卢比加百列朝圣",
+    "hi": "कुलुबी गेब्रियल तीर्थयात्रा",
+    "ar": "حج كولوبي جبرائيل",
+    "bn": "কুলুবি গ্যাব্রিয়েল তীর্থযাত্রা"
+  },
+  "description": {
+    "fr": "Des dizaines, voire des centaines de milliers de pèlerins orthodoxes convergent vers la colline de Kulubi, certains après des jours de marche pieds nus ou une pierre sur le dos en signe de pénitence. Toute la nuit, chants, prières et offrandes à l'archange Gabriel entourent l'église, l'un des plus grands pèlerinages d'Éthiopie.",
+    "en": "Tens, even hundreds of thousands of Orthodox pilgrims converge on the hill of Kulubi, some after days of walking barefoot or carrying a stone on their back as penance. All night long, chants, prayers and offerings to the Archangel Gabriel surround the church in one of Ethiopia's largest pilgrimages.",
+    "es": "Decenas de miles de peregrinos ortodoxos acuden a la colina de Kulubi, algunos tras días caminando descalzos o cargando una piedra como penitencia. Cantos y ofrendas al arcángel Gabriel rodean la iglesia toda la noche.",
+    "pt": "Dezenas de milhares de peregrinos ortodoxos convergem para a colina de Kulubi, alguns após dias a caminhar descalços ou carregando uma pedra como penitência. Cânticos e oferendas ao arcanjo Gabriel envolvem a igreja durante toda a noite.",
+    "de": "Zehntausende orthodoxe Pilger ziehen zum Hügel von Kulubi, manche nach tagelangem Barfußmarsch oder mit einem Bußstein auf dem Rücken. Die ganze Nacht umgeben Gesänge und Opfergaben für den Erzengel Gabriel die Kirche.",
+    "ru": "Десятки тысяч православных паломников стекаются на холм Кулуби, некоторые после многодневного пути босиком или с камнем на спине в знак покаяния. Всю ночь у храма звучат песнопения и приносятся дары архангелу Гавриилу.",
+    "zh": "数以万计的东正教朝圣者汇聚到库卢比山丘，有人赤脚步行数日，有人背负石块以示忏悔。整夜，教堂周围回荡着献给天使长加百列的圣歌与祈祷。",
+    "hi": "हज़ारों ऑर्थोडॉक्स तीर्थयात्री कुलुबी की पहाड़ी पर पहुँचते हैं, कुछ कई दिनों तक नंगे पाँव चलकर या प्रायश्चित के लिए पीठ पर पत्थर लादकर। रात भर चर्च के चारों ओर महादूत गेब्रियल के भजन और चढ़ावे होते हैं।",
+    "ar": "يتوافد عشرات الآلاف من الحجاج الأرثوذكس إلى تلة كولوبي، بعضهم بعد أيام من المشي حفاة أو حاملين حجرًا على ظهورهم تكفيرًا. وطوال الليل تحيط الترانيم والقرابين لرئيس الملائكة جبرائيل بالكنيسة.",
+    "bn": "হাজার হাজার অর্থোডক্স তীর্থযাত্রী কুলুবি পাহাড়ে জড়ো হন, কেউ কেউ দিনের পর দিন খালি পায়ে হেঁটে বা প্রায়শ্চিত্তের জন্য পিঠে পাথর বয়ে। সারারাত গির্জা ঘিরে প্রধান দূত গ্যাব্রিয়েলের উদ্দেশে স্তোত্র ও অর্ঘ্য চলে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "z7u8MBiBR0c"
+    },
+    {
+      "id": "zCeEOQh2XIk"
+    },
+    {
+      "id": "hU1uDbDJz2c"
+    }
+  ],
+  "sources": [
+    "https://tesfatours.com/kulubi-gabriel",
+    "https://afrikamonamour.blogspot.com/2025/12/ethiopia-celebrates-annual-feast-of-st.html",
+    "https://etd.aau.edu.et/items/13a6fab9-1504-42da-90c6-c839b7c6ef7b",
+    "https://www.afro.who.int/news/protecting-devoted-cholera-pilgrimage-sites-ethiopia"
+  ],
+  "featured": true,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

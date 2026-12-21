@@ -1,0 +1,103 @@
+{
+  "slug": "festival-oasis-tozeur",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 33.919,
+    "lng": 8.134
+  },
+  "place": "Tozeur, oasis du Djérid (gouvernorat de Tozeur)",
+  "country": {
+    "fr": "Tunisie",
+    "en": "Tunisia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-22",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Chaque année fin décembre ; édition 2026 annoncée du 22 au 26 décembre (programme détaillé à confirmer).",
+  "name": {
+    "fr": "Festival international des Oasis de Tozeur",
+    "en": "International Oasis Festival of Tozeur",
+    "es": "Festival Internacional de los Oasis de Tozeur",
+    "pt": "Festival Internacional dos Oásis de Tozeur",
+    "de": "Internationales Oasenfestival von Tozeur",
+    "ru": "Международный фестиваль оазисов в Тозёре",
+    "zh": "托泽尔国际绿洲节",
+    "hi": "तोज़ेर अंतरराष्ट्रीय नख़लिस्तान महोत्सव",
+    "ar": "مهرجان توزر الدولي للواحات",
+    "bn": "তোজের আন্তর্জাতিক মরূদ্যান উৎসব"
+  },
+  "description": {
+    "fr": "Au bord du chott el-Djérid, l'un des plus anciens festivals de Tunisie fait défiler cavaliers, méharistes, troupes de stambali et musiciens bédouins entre les palmeraies. Spectacles nocturnes, jeux équestres et artisanat de la palme rythment cinq jours où l'oasis célèbre la fin de la récolte des dattes.",
+    "en": "On the edge of the Chott el-Djerid, one of Tunisia's oldest festivals parades horsemen, camel riders, stambali troupes and Bedouin musicians through the palm groves. Night shows, equestrian games and palm crafts fill five days as the oasis celebrates the end of the date harvest.",
+    "es": "A orillas del Chott el-Djerid, uno de los festivales más antiguos de Túnez hace desfilar jinetes, camelleros, grupos de stambali y músicos beduinos entre los palmerales. Espectáculos nocturnos y juegos ecuestres celebran el final de la cosecha de dátiles.",
+    "pt": "À beira do Chott el-Djerid, um dos festivais mais antigos da Tunísia faz desfilar cavaleiros, cameleiros, grupos de stambali e músicos beduínos entre os palmeirais. Espetáculos noturnos e jogos equestres celebram o fim da colheita das tâmaras.",
+    "de": "Am Rand des Schott el-Djerid lässt eines der ältesten Feste Tunesiens Reiter, Kamelreiter, Stambali-Gruppen und Beduinenmusiker durch die Palmenhaine ziehen. Nachtshows und Reiterspiele feiern das Ende der Dattelernte.",
+    "ru": "На краю солончака Шотт-эль-Джерид один из старейших фестивалей Туниса проводит по пальмовым рощам всадников, погонщиков верблюдов, ансамбли стамбали и бедуинских музыкантов. Ночные представления и конные игры отмечают конец сбора фиников.",
+    "zh": "在杰里德盐湖边，这个突尼斯最古老的节日之一让骑手、骆驼骑士、斯坦巴里乐队和贝都因乐手穿行于棕榈林间。夜间演出和马术表演庆祝椰枣收获的结束。",
+    "hi": "शॉट अल-जरीद के किनारे, ट्यूनीशिया के सबसे पुराने उत्सवों में से एक में घुड़सवार, ऊँट सवार, स्तम्बाली दल और बद्दू संगीतकार खजूर के बागों से गुज़रते हैं। रात के कार्यक्रम और घुड़सवारी खेल खजूर की फ़सल के अंत का जश्न मनाते हैं।",
+    "ar": "على حافة شط الجريد، يستعرض أحد أعرق مهرجانات تونس الفرسان والمهاريين وفرق السطمبالي والموسيقيين البدو بين غابات النخيل. وتحتفي العروض الليلية والألعاب الفروسية بنهاية موسم جني التمور.",
+    "bn": "শট আল-জেরিদের ধারে তিউনিসিয়ার প্রাচীনতম উৎসবগুলোর একটিতে অশ্বারোহী, উটচালক, স্তাম্বালি দল ও বেদুইন সংগীতশিল্পীরা খেজুরবাগানের মধ্য দিয়ে শোভাযাত্রা করেন। রাতের অনুষ্ঠান ও অশ্বক্রীড়া খেজুর সংগ্রহের সমাপ্তি উদযাপন করে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Bled El Hadhar valley in Tozeur, Tunisia (Djerid Oasis).jpg",
+      "caption": {
+        "fr": "La palmeraie du Djérid à Tozeur"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Dromadaire Tozeur.jpg",
+      "caption": {
+        "fr": "Dromadaire aux portes de Tozeur"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Tozeur sud tunisien.jpg",
+      "caption": {
+        "fr": "Tozeur, dans le sud tunisien"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "OJ_qPJUYVic"
+    },
+    {
+      "id": "wDeeqfo9Yfw"
+    },
+    {
+      "id": "RSijemIjy3Q"
+    }
+  ],
+  "sources": [
+    "https://www.lapresse.tn/2026/12/11/tozeur-se-prepare-a-une-forte-affluence-touristique-durant-les-vacances-dhiver/",
+    "https://www.discovertunisia.com/en/evenements/43rd-edition-international-festival-oases-tozeur",
+    "https://www.smithsonianmag.com/blogs/smithsonian-center-folklife-cultural-heritage/2023/05/11/international-oasis-festival-tozeur-tunisia/"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

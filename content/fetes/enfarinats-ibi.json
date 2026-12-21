@@ -1,0 +1,90 @@
+{
+  "slug": "enfarinats-ibi",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "celebre",
+  "geo": {
+    "lat": 38.626,
+    "lng": -0.572
+  },
+  "place": "Ibi, province d'Alicante (Communauté valencienne)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-28",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Chaque 28 décembre, jour des Saints Innocents ; bataille vers 10 h, danses l'après-midi et « ball del virrei » le soir.",
+  "name": {
+    "fr": "Els Enfarinats d'Ibi",
+    "en": "Els Enfarinats of Ibi",
+    "es": "Els Enfarinats de Ibi",
+    "pt": "Els Enfarinats de Ibi",
+    "de": "Els Enfarinats in Ibi",
+    "ru": "Энфаринатс в Иби",
+    "zh": "伊比的“面粉人”节",
+    "hi": "इबी का एन्फ़ारिनात्स उत्सव",
+    "ar": "إنفاريناتس في إيبي",
+    "bn": "ইবির এনফারিনাতস উৎসব"
+  },
+  "description": {
+    "fr": "Pour une journée, des hommes déguisés en soldats s'emparent de la mairie, proclament la « justícia nova » et imposent des amendes absurdes aux passants. Leur pouvoir se défend à coups de farine, d'œufs et de pétards contre l'opposition, dans une bataille qui blanchit toute la place : une fête des fous vieille de plus de deux siècles.",
+    "en": "For one day, men dressed as soldiers seize the town hall, proclaim the 'justícia nova' and impose absurd fines on passers-by. Their rule is defended with flour, eggs and firecrackers against the opposition in a battle that whitens the whole square: a feast of fools over two centuries old.",
+    "es": "Durante un día, hombres disfrazados de soldados toman el ayuntamiento, proclaman la «justícia nova» e imponen multas absurdas. Su poder se defiende con harina, huevos y petardos en una batalla que blanquea toda la plaza.",
+    "pt": "Durante um dia, homens disfarçados de soldados tomam a câmara, proclamam a «justícia nova» e impõem multas absurdas. O seu poder defende-se com farinha, ovos e petardos numa batalha que branqueia toda a praça.",
+    "de": "Einen Tag lang besetzen als Soldaten verkleidete Männer das Rathaus, rufen die „justícia nova“ aus und verhängen absurde Strafen. Ihre Herrschaft wird mit Mehl, Eiern und Knallern verteidigt, bis der ganze Platz weiß ist.",
+    "ru": "На один день мужчины в солдатских костюмах захватывают ратушу, провозглашают «новое правосудие» и штрафуют прохожих за нелепые проступки. Их власть защищают мукой, яйцами и петардами, пока вся площадь не побелеет.",
+    "zh": "这一天，扮成士兵的男子占领市政厅，宣布“新法”，向路人开出荒诞罚单。他们用面粉、鸡蛋和爆竹捍卫政权，整个广场被染成白色。",
+    "hi": "एक दिन के लिए सैनिक बने लोग नगर भवन पर क़ब्ज़ा कर 'नया न्याय' घोषित करते हैं और राहगीरों पर बेतुके जुर्माने लगाते हैं। आटे, अंडों और पटाखों की लड़ाई में पूरा चौक सफ़ेद हो जाता है।",
+    "ar": "ليوم واحد، يستولي رجال متنكرون في زي جنود على البلدية ويعلنون «العدالة الجديدة» ويفرضون غرامات عبثية على المارة. ويدافعون عن سلطتهم بالطحين والبيض والمفرقعات حتى تبيضّ الساحة كلها.",
+    "bn": "এক দিনের জন্য সৈনিক সাজা পুরুষেরা পৌরভবন দখল করে 'নতুন বিচার' ঘোষণা করেন ও পথচারীদের অদ্ভুত জরিমানা করেন। ময়দা, ডিম আর পটকার লড়াইয়ে পুরো চত্বর সাদা হয়ে যায়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Enfarinats.JPG",
+      "caption": {
+        "fr": "Les Enfarinats d'Ibi"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "tHp5dBfDyLQ"
+    },
+    {
+      "id": "qts0o3jAjy8"
+    },
+    {
+      "id": "1oYXRCcqvdo"
+    },
+    {
+      "id": "NCjsZWu-DPg"
+    }
+  ],
+  "sources": [
+    "https://alicanteplaza.es/alicanteplaza/el-28-de-desembre-a-la-vila-dibi-dels-enfarinats-al-ball-del-virrei",
+    "https://www.comunitatvalenciana.com/va/alacant-alicante/ibi/festes/festes-d-hivern",
+    "https://www.euronews.com/2025/12/28/els-enfarinats-revelers-battle-with-flour-and-eggs-in-traditional-spanish-festival"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

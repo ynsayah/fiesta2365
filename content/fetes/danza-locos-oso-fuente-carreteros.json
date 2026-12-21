@@ -1,0 +1,81 @@
+{
+  "slug": "danza-locos-oso-fuente-carreteros",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 37.657,
+    "lng": -5.137
+  },
+  "place": "Fuente Carreteros, commune de Fuente Palmera (province de Cordoue)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-28",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Chaque 28 décembre, jour des Saints Innocents.",
+  "name": {
+    "fr": "Danse des Fous et Danse de l'Ours de Fuente Carreteros",
+    "en": "Dance of the Madmen and Bear Dance of Fuente Carreteros",
+    "es": "Danza de los Locos y Baile del Oso de Fuente Carreteros",
+    "pt": "Dança dos Loucos e Dança do Urso de Fuente Carreteros",
+    "de": "Narrentanz und Bärentanz von Fuente Carreteros",
+    "ru": "Танец безумцев и Танец медведя в Фуэнте-Карретерос",
+    "zh": "富恩特卡雷特罗斯的疯人舞与熊舞",
+    "hi": "फ़ुएंते कार्रेतेरोस का पागलों का नृत्य और भालू नृत्य",
+    "ar": "رقصة المجانين ورقصة الدب في فوينتي كاريتيروس",
+    "bn": "ফুয়েন্তে কারেতেরোসের পাগলদের নৃত্য ও ভালুক নৃত্য"
+  },
+  "description": {
+    "fr": "Dans ce hameau andalou fondé en 1768 par des colons d'Europe centrale, les « locos » en costumes fleuris et chapeaux enrubannés miment le massacre des Innocents, menés par la « Loca » et le « Capitán ». Puis un homme déguisé en ours, tenu en laisse, est chassé à travers les rues pour éloigner les mauvais esprits : un rite unique, déclaré Bien d'intérêt culturel.",
+    "en": "In this Andalusian hamlet founded in the 1760s by Central European settlers, the 'locos' in flowered costumes and ribboned hats mime the massacre of the Innocents, led by the 'Loca' and the 'Capitán'. Then a man dressed as a bear, on a leash, is chased through the streets to drive away evil spirits: a unique rite listed as a Site of Cultural Interest.",
+    "es": "En esta aldea andaluza fundada por colonos centroeuropeos en el siglo XVIII, los «locos» con trajes floreados representan la matanza de los Inocentes. Después, un hombre disfrazado de oso es perseguido por las calles para ahuyentar a los malos espíritus.",
+    "pt": "Nesta aldeia andaluza fundada por colonos centro-europeus no século XVIII, os «loucos» com trajes floridos encenam o massacre dos Inocentes. Depois, um homem disfarçado de urso é perseguido pelas ruas para afastar os maus espíritos.",
+    "de": "In diesem andalusischen Weiler, im 18. Jahrhundert von mitteleuropäischen Siedlern gegründet, stellen die „Locos“ in geblümten Kostümen den Kindermord dar. Danach wird ein als Bär verkleideter Mann durch die Gassen gejagt, um böse Geister zu vertreiben.",
+    "ru": "В этой андалусской деревне, основанной в XVIII веке переселенцами из Центральной Европы, «безумцы» в цветастых костюмах изображают избиение младенцев. Затем по улицам гоняют человека в костюме медведя, чтобы прогнать злых духов.",
+    "zh": "在这座18世纪由中欧移民建立的安达卢西亚小村，身着花衣的“疯人”演绎无辜婴孩被屠杀的故事。随后，一名扮成熊的男子被追赶着穿过街巷，以驱除恶灵。",
+    "hi": "18वीं सदी में मध्य यूरोपीय बसने वालों द्वारा बसाए इस अंडालूसी गाँव में फूलदार पोशाक पहने 'लोकोस' निर्दोषों के नरसंहार का अभिनय करते हैं। फिर भालू बना एक आदमी बुरी आत्माओं को भगाने के लिए गलियों में दौड़ाया जाता है।",
+    "ar": "في هذه القرية الأندلسية التي أسسها مستوطنون من أوروبا الوسطى في القرن الثامن عشر، يمثّل «المجانين» بأزيائهم المزهرة مذبحة الأبرياء. ثم يُطارَد رجل متنكر في هيئة دب في الشوارع لطرد الأرواح الشريرة.",
+    "bn": "আঠারো শতকে মধ্য ইউরোপীয় বসতিস্থাপনকারীদের গড়া এই আন্দালুসীয় গ্রামে ফুলেল পোশাকের 'লোকোস' নিরপরাধ শিশুহত্যার দৃশ্য অভিনয় করেন। তারপর ভালুক সাজা এক ব্যক্তিকে অশুভ আত্মা তাড়াতে রাস্তায় তাড়া করা হয়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "wO-QPwvbRK8"
+    },
+    {
+      "id": "jgOA3oP007w"
+    },
+    {
+      "id": "gIVUv_SEOTw"
+    },
+    {
+      "id": "mF1F6rYYmMw"
+    }
+  ],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/danza-de-los-locos-y-baile-del-oso-fuente-carreteros",
+    "https://www.upo.es/fundacionmunicipios/la-junta-de-andalucia-avanza-en-la-proteccion-de-las-danzas-tradicionales-de-fuente-carreteros",
+    "https://cdn.juntadeandalucia.es/boja/2022/115/BOJA22-115-00028-10147-01_00263431.pdf"
+  ],
+  "featured": true,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

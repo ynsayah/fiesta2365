@@ -1,0 +1,65 @@
+{
+  "slug": "fara-rotuma",
+  "continent": "oceanie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -12.5,
+    "lng": 177.07
+  },
+  "place": "Île de Rotuma (dépendance des Fidji), à environ 640 km au nord de l'archipel principal",
+  "country": {
+    "fr": "Fidji",
+    "en": "Fiji"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Saison du « fara » du 1er décembre au 1er janvier ; tournées chaque soir, jours précis selon les villages.",
+  "name": {
+    "fr": "Le fara de Rotuma, un mois de Noël",
+    "en": "Rotuman fara, a month-long Christmas"
+  },
+  "description": {
+    "fr": "Sur cette île volcanique isolée, Noël dure un mois : chaque soir, des groupes de chanteurs et danseurs vont de maison en maison avec guitares, ukulélés et tambours, invitant les hôtes à danser le tautoga. En échange, ceux-ci les aspergent de parfum et de talc et offrent à boire et à manger ; la diaspora revient exprès pour la saison.",
+    "en": "On this remote volcanic island, Christmas lasts a month: every evening, groups of singers and dancers go house to house with guitars, ukuleles and drums, inviting hosts to dance the tautoga. In return, hosts sprinkle them with perfume and talc and offer food and drink; the diaspora flies back especially for the season."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Fidschi Inseln Rotuma.JPG",
+      "caption": {
+        "fr": "L'île de Rotuma"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "I64w7vdO9Sg"
+    },
+    {
+      "id": "QsVBYqJsSW0"
+    },
+    {
+      "id": "HEZFpPZRB4k"
+    },
+    {
+      "id": "-kTDStlC5jY"
+    }
+  ],
+  "sources": [
+    "https://pmn.co.nz/read/summer/summer-rotuma-s-month-long-christmas-the-island-where-the-festive-season-runs-from-1-december-to-1-january",
+    "https://en.wikipedia.org/wiki/Fara_(Rotuman_festivity)",
+    "https://www.fbcnews.com.fj/news/rotumans-observe-fara-in-suva"
+  ],
+  "featured": true,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

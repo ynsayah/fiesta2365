@@ -1,0 +1,86 @@
+{
+  "slug": "marshfield-paper-boys",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 51.463,
+    "lng": -2.317
+  },
+  "place": "Marshfield, Gloucestershire du Sud (près de Bath)",
+  "country": {
+    "fr": "Royaume-Uni",
+    "en": "United Kingdom"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Chaque 26 décembre (Boxing Day), en fin de matinée, plusieurs représentations le long de la grand-rue.",
+  "name": {
+    "fr": "Les Paper Boys de Marshfield",
+    "en": "Marshfield Paper Boys mummers' play",
+    "es": "Los Paper Boys de Marshfield",
+    "pt": "Os Paper Boys de Marshfield",
+    "de": "Die Paper Boys von Marshfield",
+    "ru": "«Бумажные парни» Маршфилда",
+    "zh": "马什菲尔德纸人哑剧",
+    "hi": "मार्शफ़ील्ड के पेपर बॉयज़",
+    "ar": "فتيان الورق في مارشفيلد",
+    "bn": "মার্শফিল্ডের পেপার বয়েজ"
+  },
+  "description": {
+    "fr": "Le lendemain de Noël, sept hommes entièrement couverts de lanières de papier journal jouent en pleine rue un « mummers' play » transmis depuis des siècles : Saint Georges (ici le roi William), le Turc, le docteur charlatan et Father Christmas. Ressuscitée en 1931 à partir des souvenirs des anciens, la pièce se joue sans décor, au milieu des villageois.",
+    "en": "On Boxing Day, seven men covered head to toe in strips of newspaper perform a centuries-old mummers' play in the street: King William, the Turkish knight, the quack doctor and Father Christmas. Revived in 1931 from the memories of elderly villagers, the play is performed without scenery among the crowd.",
+    "es": "El día después de Navidad, siete hombres cubiertos de tiras de periódico representan en plena calle una antigua obra de mummers con el rey Guillermo, el caballero turco, el doctor charlatán y Papá Noel. Recuperada en 1931, se representa sin decorado entre los vecinos.",
+    "pt": "No dia seguinte ao Natal, sete homens cobertos de tiras de jornal representam na rua uma antiga peça de mummers com o rei Guilherme, o cavaleiro turco, o médico charlatão e o Pai Natal. Recuperada em 1931, é encenada sem cenário entre os aldeões.",
+    "de": "Am zweiten Weihnachtstag spielen sieben über und über mit Zeitungsstreifen bedeckte Männer auf der Straße ein jahrhundertealtes Mummers' Play mit König William, dem türkischen Ritter, dem Quacksalber und Father Christmas. 1931 aus Erinnerungen wiederbelebt, wird es ohne Kulisse gespielt.",
+    "ru": "На следующий день после Рождества семь мужчин, с головы до ног покрытых полосками газет, разыгрывают на улице старинную пьесу ряженых: король Вильгельм, турецкий рыцарь, лекарь-шарлатан и Отец Рождество. Возрождённая в 1931 году, она идёт без декораций среди зрителей.",
+    "zh": "节礼日，七名全身挂满报纸条的男子在街头上演流传数百年的哑剧：威廉国王、土耳其骑士、江湖郎中和圣诞老人。这出戏于1931年根据老人回忆复兴，不用布景，在村民中间演出。",
+    "hi": "क्रिसमस के अगले दिन अख़बार की पट्टियों से ढके सात पुरुष सड़क पर सदियों पुराना ममर्स नाटक खेलते हैं: राजा विलियम, तुर्की योद्धा, नीम-हकीम और फ़ादर क्रिसमस। 1931 में बुज़ुर्गों की यादों से पुनर्जीवित यह नाटक बिना मंच-सज्जा के खेला जाता है।",
+    "ar": "في يوم الصناديق، يؤدي سبعة رجال مغطّين بشرائط الجرائد مسرحية شعبية عمرها قرون في الشارع: الملك ويليام والفارس التركي والطبيب الدجال وبابا نويل. أُحييت عام 1931 من ذاكرة كبار السن، وتُؤدّى بلا ديكور وسط الجمهور.",
+    "bn": "বক্সিং ডে-তে খবরের কাগজের ফালিতে মোড়া সাতজন পুরুষ রাস্তায় শতাব্দী-প্রাচীন মামার্স নাটক মঞ্চস্থ করেন: রাজা উইলিয়াম, তুর্কি নাইট, হাতুড়ে ডাক্তার ও ফাদার ক্রিসমাস। ১৯৩১ সালে প্রবীণদের স্মৃতি থেকে পুনরুজ্জীবিত নাটকটি কোনো মঞ্চসজ্জা ছাড়াই অভিনীত হয়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Antrobus Soul Cakers.jpg",
+      "caption": {
+        "fr": "Une autre troupe de mummers anglais (Antrobus Soul Cakers)"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "e7B1jAW6yWw"
+    },
+    {
+      "id": "jm-Z7KiWWQw"
+    },
+    {
+      "id": "yZT_Yj0K2-0"
+    }
+  ],
+  "sources": [
+    "https://mastermummers.org/articles/marshfield2007.htm",
+    "https://www.mastermummers.org/events/index.php?etID=2392"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}

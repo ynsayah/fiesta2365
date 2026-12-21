@@ -1,0 +1,97 @@
+{
+  "slug": "locos-de-la-vela",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 11.457,
+    "lng": -69.57
+  },
+  "place": "La Vela de Coro, municipe Colina (État de Falcón)",
+  "country": {
+    "fr": "Venezuela",
+    "en": "Venezuela"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-28",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Chaque 28 décembre, jour des Saints Innocents ; programme de la 11e édition 2026 à confirmer.",
+  "name": {
+    "fr": "Les Fous de La Vela",
+    "en": "Locos de La Vela (Madmen of La Vela)",
+    "es": "Locos de La Vela",
+    "pt": "Os Loucos de La Vela",
+    "de": "Die Narren von La Vela",
+    "ru": "Безумцы Ла-Велы",
+    "zh": "拉韦拉的疯人节",
+    "hi": "ला वेला के पागल",
+    "ar": "مجانين لا فيلا",
+    "bn": "লা ভেলার পাগলেরা"
+  },
+  "description": {
+    "fr": "Le jour des Saints Innocents, des centaines de « locos » masqués, travestis et vêtus de haillons multicolores envahissent ce petit port caribéen face à Coro, dansant au son du tambour et réclamant une obole aux passants. Promesse faite aux saints, mascarade et satire sociale se mêlent jusqu'à la nuit.",
+    "en": "On Holy Innocents' Day, hundreds of masked 'locos', cross-dressed and clad in multicoloured rags, take over this small Caribbean port near Coro, dancing to drums and begging coins from passers-by. Vows to the saints, masquerade and social satire mix until nightfall.",
+    "es": "El día de los Santos Inocentes, cientos de «locos» enmascarados y vestidos con harapos multicolores toman este pequeño puerto caribeño frente a Coro, bailando al son del tambor. Promesa, mascarada y sátira se mezclan hasta la noche.",
+    "pt": "No dia dos Santos Inocentes, centenas de «loucos» mascarados e vestidos de trapos multicoloridos tomam este pequeno porto caribenho perto de Coro, dançando ao som do tambor. Promessa, mascarada e sátira misturam-se até à noite.",
+    "de": "Am Tag der Unschuldigen Kinder erobern Hunderte maskierte „Locos“ in bunten Lumpen diesen kleinen Karibikhafen bei Coro und tanzen zur Trommel. Gelübde, Maskerade und Satire vermischen sich bis in die Nacht.",
+    "ru": "В День святых младенцев сотни ряженых «безумцев» в масках и разноцветных лохмотьях заполняют маленький карибский порт у Коро, танцуя под барабаны. Обеты святым, маскарад и сатира длятся до ночи.",
+    "zh": "无辜婴孩节这天，数百名戴面具、身穿彩色破衣的“疯人”涌入科罗附近这座加勒比小港，随鼓声起舞。还愿、化装与社会讽刺交织到深夜。",
+    "hi": "पवित्र निर्दोष दिवस पर सैकड़ों नक़ाबपोश, रंग-बिरंगे चीथड़ों वाले 'लोकोस' कोरो के पास इस छोटे कैरेबियाई बंदरगाह पर ढोल की थाप पर नाचते हैं। मन्नत, स्वांग और सामाजिक व्यंग्य रात तक चलता है।",
+    "ar": "في يوم الأبرياء القديسين، يجتاح مئات «المجانين» المقنّعين بأسمالهم الملوّنة هذا الميناء الكاريبي الصغير قرب كورو، راقصين على قرع الطبول. ويمتزج النذر والتنكر والسخرية الاجتماعية حتى الليل.",
+    "bn": "পবিত্র নিরপরাধ দিবসে শত শত মুখোশধারী, রঙিন ছেঁড়া পোশাকের 'লোকোস' কোরোর কাছে এই ছোট ক্যারিবীয় বন্দরে ঢোলের তালে নাচেন। মানত, ছদ্মবেশ আর সামাজিক ব্যঙ্গ রাত পর্যন্ত চলে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Locos de la Vela - Edo. Falcon.jpg",
+      "caption": {
+        "fr": "Les Locos de La Vela (Falcón)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Puesta de sol en la Playa de la Vela de Coro.JPG",
+      "caption": {
+        "fr": "Coucher de soleil sur la plage de La Vela de Coro"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "zZlxUNt2udE"
+    },
+    {
+      "id": "taKFIzZnm1Q"
+    },
+    {
+      "id": "AHxF0JIV84k"
+    },
+    {
+      "id": "GT9hOwiRV6o"
+    }
+  ],
+  "sources": [
+    "https://lapatilla.com/2024/12/28/los-falconianos-brillaron-al-ritmo-de-los-locos-de-la-vela/",
+    "https://prensamercosur.org/2026/10/16/xi-edicion-de-la-fiesta-de-los-santos-inocentes-esta-locos-por-la-vela/"
+  ],
+  "featured": false,
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "by": "agent"
+}
