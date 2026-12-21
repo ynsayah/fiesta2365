@@ -33,8 +33,8 @@
     "bn": "আনকোস, তাকোরাদির মুখোশ কার্নিভাল"
   },
   "description": {
-    "fr": "À Noël, des dizaines de troupes de « masqueraders » en costumes bouffants, masques peints et chaussettes rayées envahissent les rues de Takoradi au son des fanfares de cuivres. Né des fêtes de Noël coloniales et réinventé par les quartiers fanti, l'Ankos (aujourd'hui Westside Carnival) culmine le 26 décembre par un défilé et un concours de danse « atwimu ».",
-    "en": "At Christmas, dozens of masquerade troupes in puffy costumes, painted masks and striped socks take over Takoradi's streets to brass-band music. Born from colonial-era Christmas revels and reinvented by Fante neighbourhoods, Ankos (now the Westside Carnival) peaks on 26 December with a parade and an 'atwimu' dance contest.",
+    "fr": "À Noël, plus de trente troupes de « masqueraders » en costumes colorés et masques peints envahissent les rues de Takoradi au son des fanfares de cuivres. Héritier des mascarades « fancy dress » de la côte ghanéenne, l'Ankos (aujourd'hui Westside Carnival) culmine le 26 décembre par un grand défilé et un concours où chaque troupe danse le highlife puis l'« atwimu ».",
+    "en": "At Christmas, more than thirty masquerade troupes in colourful costumes and painted masks take over Takoradi's streets to brass-band music. Heir to the 'fancy dress' masquerades of Ghana's coast, Ankos (now the Westside Carnival) peaks on 26 December with a grand parade and a contest in which each troupe dances highlife, then 'atwimu'.",
     "es": "En Navidad, decenas de comparsas de enmascarados con trajes abullonados, máscaras pintadas y calcetines a rayas toman las calles de Takoradi al son de bandas de metales. El Ankos culmina el 26 de diciembre con un gran desfile.",
     "pt": "No Natal, dezenas de grupos de mascarados com fatos volumosos, máscaras pintadas e meias listradas tomam as ruas de Takoradi ao som de bandas de metais. O Ankos culmina a 26 de dezembro com um grande desfile.",
     "de": "Zu Weihnachten erobern Dutzende Maskengruppen in bauschigen Kostümen, bemalten Masken und gestreiften Socken zu Blechbläsermusik die Straßen von Takoradi. Höhepunkt des Ankos ist der Umzug am 26. Dezember.",
@@ -97,10 +97,99 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Ankos_Festival",
     "https://www.myjoyonline.com/the-masqueraders-summoned-and-the-people-obeyed-during-takoradi-xmas-street-festival/",
-    "https://www.ghanaweb.com/GhanaHomePage/entertainment/TadiFest-2024-A-spectacle-of-culture-color-and-unity-at-Sekondi-Takoradi-1965498?audio=1"
+    "https://www.ghanaweb.com/GhanaHomePage/entertainment/TadiFest-2024-A-spectacle-of-culture-color-and-unity-at-Sekondi-Takoradi-1965498?audio=1",
+    "https://gna.org.gh/2025/12/taadi-bronya-annual-ankos-festival-shakes-principal-streets-of-takoradi/",
+    "https://gna.org.gh/2025/12/westside-carnival-our-pride-our-heritage/",
+    "https://www.modernghana.com/news/825160/takoradi-holds-colourful-christmas-carnival.html",
+    "https://newscenta.com/how-ankos-unites-culture-faith-and-community-in-takoradi",
+    "https://cssah.famu.edu/departments-and-centers/visual-arts-humanities-and-theatre/visual-arts/pdf/micots-courtnay-pdfs/Micots%20Courtnay%20-%20Carnival%20in%20Ghana%20-.pdf",
+    "https://www.youtube.com/watch?v=cwA9Nwd1KuA",
+    "https://www.youtube.com/watch?v=QAPNFn0m6ao",
+    "https://www.youtube.com/watch?v=fHrh2mFvDv8",
+    "https://www.youtube.com/watch?v=B7E_e0yRCAY",
+    "https://www.youtube.com/watch?v=K0Vze_CdyWA",
+    "https://www.youtube.com/watch?v=s4kTZ8e1TJQ"
   ],
   "featured": false,
   "added": "2026-12-21",
   "updated": "2026-12-21",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "ankos-takoradi.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "Le 26 décembre, sur Liberation Road, une troupe de masqueraders en costumes amples et masques peints danse l'atwimu derrière une fanfare de cuivres, sous les yeux de la foule massée sur les trottoirs, les toits et les balcons."
+    },
+    "palette": [
+      "#E8DCC4",
+      "#D62828",
+      "#F4C430",
+      "#1D7A46",
+      "#2B2D42"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Chaque 26 décembre, plus de trente troupes masquées et leurs fanfares prennent d'assaut le centre de Takoradi, devant des foules venues de tout le Ghana et de la diaspora.",
+      "type": "Carnaval de rue de Noël (mascarades « fancy dress », fanfares et concours de danse)",
+      "lieu": {
+        "ville": "Sekondi-Takoradi",
+        "region": "Région Ouest",
+        "pays": "Ghana",
+        "contexte": "Ville portuaire et pétrolière du golfe de Guinée, à environ 230 km à l'ouest d'Accra ; fin décembre, saison sèche et harmattan : chaleur humide, ciel souvent voilé de brume de poussière, soleil blanc."
+      },
+      "dates": {
+        "texte": "Vendredi 25 et surtout samedi 26 décembre 2026 (défilé principal), sorties de troupes possibles jusqu'au 1er janvier 2027 ; même rythme fin 2027. Programme officiel à confirmer.",
+        "regle": "Dates fixes autour de Noël : selon les sources, 24-26 ou 25-26 décembre, avec le grand défilé le 26 (Boxing Day), et parfois une reprise le jour de l'An."
+      },
+      "resume": "L'Ankos, aussi appelé Westside Carnival, « Fancy Dress » ou carnaval des masques de Takoradi, réunit chaque Noël plus de trente troupes de masqueraders, enfants comme adultes, dont certaines comptent des milliers de membres. Chaque club (Ankos, Cosmos, Supreme, Holy Cities, Nyanta Boys, USA, Millionaires…) défile dans le quartier d'affaires derrière sa fanfare de cuivres, danse sur un air de highlife puis sur l'atwimu, un style local, et concourt devant un jury pour la musique et la danse. Le carnaval puise dans la tradition des mascarades « fancy dress » de la côte ghanéenne, apparue après la Première Guerre mondiale, et dans des coutumes de masques de l'Ouest du pays. Le club Ankos, qui a donné son nom à la fête, existerait depuis une soixantaine d'années, et la diaspora revient chaque année pour y défiler.",
+      "moment": "Le 26 décembre, sur Liberation Road, une troupe de masqueraders en costumes amples et masques peints danse l'atwimu derrière une fanfare de cuivres, sous les yeux de la foule massée sur les trottoirs, les toits et les balcons.",
+      "moments": [
+        {
+          "quand": "24-25 décembre",
+          "titre": "Les troupes sortent",
+          "texte": "Après les offices de Noël, les clubs de masqueraders commencent à parcourir leurs quartiers avec leurs fanfares (déroulé variable selon les années)."
+        },
+        {
+          "quand": "26 décembre, en journée",
+          "titre": "Le grand défilé",
+          "texte": "Les troupes convergent vers les rues principales du centre et Liberation Road : costumes, masques, cuivres et foules sur les toits et balcons."
+        },
+        {
+          "quand": "26 décembre, après-midi",
+          "titre": "Highlife puis atwimu",
+          "texte": "Chaque troupe danse d'abord sur un air de highlife joué par sa fanfare, puis enchaîne l'atwimu ; un jury note la musique, la danse et la créativité."
+        },
+        {
+          "quand": "Soir du 26 décembre",
+          "titre": "Concerts",
+          "texte": "Le carnaval se prolonge en concerts d'artistes ghanéens (en 2022 : Kwabena Kwabena, Obrafour, Lasmid…) ; programme de l'année à confirmer."
+        },
+        {
+          "quand": "1er janvier",
+          "titre": "Le jour de l'An",
+          "texte": "Certaines sources signalent une nouvelle sortie des mascarades pour le Nouvel An ; à confirmer localement."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Takoradi est à 4-5 h de route d'Accra (bus STC et VIP) et dispose d'un aéroport avec vols intérieurs depuis Accra. Les hôtels sont pris d'assaut à Noël par la diaspora : réservez très tôt."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 26 décembre : arrivez en fin de matinée et placez-vous le long de Liberation Road ou près de Market Circle et d'Amanful, où une scène a déjà accueilli le jury. Les routes du centre sont fermées : venez à pied."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête populaire ouverte à tous et à toutes les confessions ; ne touchez pas aux masques et costumes des danseurs. Demandez avant de photographier de près et laissez passer les fanfares."
+        },
+        {
+          "titre": "Sécurité et tenue",
+          "texte": "Foule de plusieurs centaines de milliers de personnes selon la presse locale : peu d'objets de valeur, rendez-vous fixé avec vos proches, eau, chapeau et vêtements légers contre la chaleur."
+        }
+      ],
+      "le_saviez_vous": "Le carnaval a son hymne : « Made in Tadi », un morceau de highlife du chanteur Kofi Kinaata qui raconte Noël à Takoradi et cite plusieurs clubs de masqueraders."
+    }
+  }
 }

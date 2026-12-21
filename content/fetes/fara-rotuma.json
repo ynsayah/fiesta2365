@@ -25,8 +25,8 @@
     "en": "Rotuman fara, a month-long Christmas"
   },
   "description": {
-    "fr": "Sur cette île volcanique isolée, Noël dure un mois : chaque soir, des groupes de chanteurs et danseurs vont de maison en maison avec guitares, ukulélés et tambours, invitant les hôtes à danser le tautoga. En échange, ceux-ci les aspergent de parfum et de talc et offrent à boire et à manger ; la diaspora revient exprès pour la saison.",
-    "en": "On this remote volcanic island, Christmas lasts a month: every evening, groups of singers and dancers go house to house with guitars, ukuleles and drums, inviting hosts to dance the tautoga. In return, hosts sprinkle them with perfume and talc and offer food and drink; the diaspora flies back especially for the season."
+    "fr": "Sur cette île volcanique isolée, Noël dure un mois : chaque soir, souvent tard dans la nuit, des groupes de chanteurs et danseurs vont de maison en maison avec guitares, ukulélés et tambours, invitant les hôtes à danser avec eux. En échange, ceux-ci les aspergent de parfum et de talc et offrent à boire et à manger ; la diaspora revient exprès pour la saison.",
+    "en": "On this remote volcanic island, Christmas lasts a month: every evening, often late at night, groups of singers and dancers go house to house with guitars, ukuleles and drums, inviting hosts to dance with them. In return, hosts sprinkle them with perfume and talc and offer food and drink; the diaspora flies back especially for the season."
   },
   "translations_machine": [],
   "photos": [
@@ -56,10 +56,98 @@
   "sources": [
     "https://pmn.co.nz/read/summer/summer-rotuma-s-month-long-christmas-the-island-where-the-festive-season-runs-from-1-december-to-1-january",
     "https://en.wikipedia.org/wiki/Fara_(Rotuman_festivity)",
-    "https://www.fbcnews.com.fj/news/rotumans-observe-fara-in-suva"
+    "https://www.fbcnews.com.fj/news/rotumans-observe-fara-in-suva",
+    "https://www.rotuma.net/music/fara2010.htm",
+    "https://pmn.co.nz/read/summer/summer-how-to-celebrate-christmas-the-rotuman-way",
+    "https://rove.me/to/fiji/fara-rotuman-festivity",
+    "https://aeroroutes.com/eng/221010-fjoct22rta",
+    "https://www.fijivillage.com/t/Rotuma-ready-to-welcome-home-stay-tourists-to-their-island-krs259/",
+    "https://www.youtube.com/watch?v=y0YFcBemEHw",
+    "https://www.youtube.com/watch?v=I64w7vdO9Sg",
+    "https://www.youtube.com/watch?v=QsVBYqJsSW0",
+    "https://www.youtube.com/watch?v=HEZFpPZRB4k",
+    "https://www.youtube.com/watch?v=uKgHz7vdG1U"
   ],
   "featured": true,
   "added": "2026-12-21",
   "updated": "2026-12-21",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "fara-rotuma.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "Vers minuit, un groupe de fara chante et danse au pied d'une véranda éclairée, guitares et ukulélés en main, tandis que les hôtes descendent les asperger de talc et de parfum."
+    },
+    "palette": [
+      "#0E1B3A",
+      "#F2B94B",
+      "#F4F1EA",
+      "#2F6B3F",
+      "#D9473B"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Rotuma, Noël dure un mois entier : chaque nuit, des groupes de chanteurs surgissent devant les maisons, guitares et ukulélés en main, et repartent couverts de talc et de parfum.",
+      "type": "saison festive de Noël et du Nouvel An, tournées chantées et dansées de maison en maison (fara)",
+      "lieu": {
+        "ville": "Villages de l'île de Rotuma",
+        "region": "Dépendance de Rotuma",
+        "pays": "Fidji",
+        "contexte": "Petite île volcanique polynésienne isolée, à environ 640 km au nord-ouest de l'archipel principal des Fidji, couverte de cocotiers et de jardins autour de villages côtiers ; un peu plus de 1 500 habitants permanents. En décembre, c'est l'été austral : chaud, humide, saison des pluies et des cyclones."
+      },
+      "dates": {
+        "texte": "Du mardi 1er décembre 2026 au vendredi 1er janvier 2027 ; puis du 1er décembre 2027 au 1er janvier 2028. Certaines sources signalent des fara jusqu'à la mi-janvier.",
+        "regle": "Dates fixes : la saison festive (av' manea, « temps de fête ») court du 1er décembre au 1er janvier ; les tournées ont lieu chaque soir, selon l'initiative des villages et des groupes, sans programme public."
+      },
+      "resume": "Le fara, du mot rotuman qui signifie « demander », est le cœur de l'av' manea, la saison de fête qui transforme décembre en un mois de chants, de danses et de retrouvailles. Des groupes de jeunes, parfois tout un village ou un district, vont de maison en maison avec guitares, ukulélés et tambours, souvent tard dans la nuit et sans prévenir, et invitent les hôtes à danser avec eux. En retour, la famille les asperge de talc et de parfum, le geste du nau te (autrefois du curcuma), et leur offre fruits, sirops ou biscuits. C'est le grand moment de l'année pour la diaspora rotumienne : on dit que la population de l'île double à cette période.",
+      "moment": "Vers minuit, un groupe de fara chante et danse au pied d'une véranda éclairée, guitares et ukulélés en main, tandis que les hôtes descendent les asperger de talc et de parfum.",
+      "moments": [
+        {
+          "quand": "1er décembre",
+          "titre": "Ouverture de l'av' manea",
+          "texte": "La saison de fête commence : les familles se préparent, la diaspora arrive de Suva, de Nouvelle-Zélande ou d'Australie, et les groupes de fara se forment."
+        },
+        {
+          "quand": "Chaque nuit, souvent vers minuit",
+          "titre": "L'arrivée du fara",
+          "texte": "Le groupe se masse sur la pelouse ou la véranda et réveille la maison par les chants, les claquements de mains et les instruments ; selon la coutume, on ne refuse pas d'ouvrir."
+        },
+        {
+          "quand": "Pendant la visite",
+          "titre": "Danse et nau te",
+          "texte": "Les hôtes sont invités à danser ; ils couvrent les chanteurs de talc et de parfum, puis servent à boire et à manger. Des vidéos montrent aussi le tautoga, danse traditionnelle rotumienne, exécuté pendant le fara."
+        },
+        {
+          "quand": "Au fil du mois",
+          "titre": "Fuaki et festins",
+          "texte": "Un foyer peut « retenir » le groupe (coutume du fuaki) jusqu'à ce que son village apporte de quoi manger, parfois un repas cuit au four enterré (lovo). On pêche et on festoie, autour du kava."
+        },
+        {
+          "quand": "1er janvier",
+          "titre": "Fin de la saison",
+          "texte": "Le Nouvel An clôt la saison festive selon la presse du Pacifique ; on se souhaite « Fau Fo'ou 'Oaf'ofa » (bonne année) avant le retour de la diaspora."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Rotuma se rejoint depuis Suva par un petit vol de Fiji Airways (environ 1 h 35, un vol hebdomadaire lors de la reprise de 2022, fréquence actuelle à confirmer) ou par bateau. Il n'y a quasiment pas d'hôtel : l'accueil se fait chez l'habitant, à organiser à l'avance. En décembre, vols et places sont pris d'assaut par la diaspora."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Mi-décembre jusqu'au Nouvel An, quand les familles sont revenues et que les tournées sont les plus nombreuses. Les fara passent la nuit, souvent vers minuit ou 1 h : être hébergé dans un village est la seule vraie façon d'y assister."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le fara est une fête communautaire et familiale, pas un spectacle : un visiteur n'y assiste que s'il est invité ou hébergé par une famille. Demandez avant de filmer, acceptez de danser si on vous y invite, et respectez les règles de la chefferie et des Églises, très présentes sur l'île."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers mais couvrants (épaules et genoux), qui ne craignent ni le talc ni le parfum ; prévoyez une tenue correcte pour l'église et de quoi vous protéger de la pluie et des moustiques."
+        }
+      ],
+      "le_saviez_vous": "Selon les sources rotumiennes, le fara serait né pour remplacer les anciennes fêtes de plage (manea' hune'ele), que les familles et l'Église méthodiste jugeaient trop libres : il offrait aux jeunes un cadre plus convenable pour se faire la cour."
+    }
+  }
 }

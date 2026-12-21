@@ -25,8 +25,8 @@
     "en": "Cochin Carnival"
   },
   "description": {
-    "fr": "Dans les ruelles coloniales de Fort Kochi, la fin d'année tourne au carnaval : régates, courses de vélo, matchs de football sur la plage, défilé costumé, et un immense Pappanji, effigie du vieil homme de l'année, brûlé à minuit sur le Parade Ground. Une fête héritée des Portugais, devenue le grand rendez-vous du Nouvel An au Kerala.",
-    "en": "In the colonial lanes of Fort Kochi, the year's end turns into a carnival: boat races, cycle races, beach football, a costume parade and a huge Pappanji, the effigy of the old year, burned at midnight on the Parade Ground. A festival inherited from the Portuguese, now Kerala's big New Year gathering."
+    "fr": "Dans les ruelles coloniales de Fort Kochi, la fin d'année tourne au carnaval : courses de vélo, football sur la plage, kayak, concours et concerts, puis un immense Pappanji, effigie du vieil homme de l'année, brûlé à minuit le 31 décembre, en 2026 sur deux terrains (Veli Ground et Parade Ground), avant le grand défilé du 1er janvier. Né en 1984 autour d'une coutume que l'on rattache à l'héritage portugais, c'est le grand rendez-vous du Nouvel An au Kerala.",
+    "en": "In the colonial lanes of Fort Kochi, the year's end turns into a carnival: cycle races, beach football, kayaking, contests and concerts, then a huge Pappanji, the effigy of the old year, burned at midnight on 31 December, in 2026 at two grounds (Veli Ground and Parade Ground), before the big New Year's Day parade. Founded in 1984 around a custom often traced to the Portuguese legacy, it is Kerala's big New Year gathering."
   },
   "translations_machine": [],
   "photos": [
@@ -61,10 +61,95 @@
   "sources": [
     "https://www.onmanorama.com/travel/kerala/2026/12/07/cochin-carnival-2026-till-january-1-main-events-safety-precautions-and-more.html",
     "https://www.onmanorama.com/travel/travel-news/2026/12/17/pappanji-burning-on-new-year-s-eve-at-two-venues-in-fort-kochi.html",
-    "https://www.keralatourism.org/event/cochin-carnival/114/"
+    "https://www.keralatourism.org/event/cochin-carnival/114/",
+    "https://en.wikipedia.org/wiki/Pappanji",
+    "https://en.wikipedia.org/wiki/Cochin_Carnival",
+    "https://www.onmanorama.com/travel/travel-news/2026/12/17/pappanji-burning-on-new-year-s-eve-at-two-venues-in-fort-kochi.amp.html",
+    "https://www.onmanorama.com/travel/kerala/2026/12/07/cochin-carnival-2026-till-january-1-main-events-safety-precautions-and-more.amp.html",
+    "https://findinkochi.com/blogs/cochin-carnival-2026-fort-kochi",
+    "https://www.abadhotels.com/blogs/cochin-carnival.html",
+    "https://keralatourism.org/kerala-article/cochin-carnival/697",
+    "https://www.youtube.com/watch?v=onGTTci-EqI",
+    "https://www.youtube.com/watch?v=mnUwZzoYRZk",
+    "https://www.youtube.com/watch?v=g1T8R4k3tRg",
+    "https://www.youtube.com/watch?v=IR4kRnK7_0U",
+    "https://www.youtube.com/shorts/tvX2S9n0z9U"
   ],
   "featured": false,
   "added": "2026-12-21",
   "updated": "2026-12-21",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "cochin-carnival.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "À minuit le 31 décembre, sur un terrain de Fort Kochi, le Pappanji géant, un vieil homme en manteau et chapeau, s'embrase devant des milliers de spectateurs qui saluent la nouvelle année."
+    },
+    "palette": [
+      "#0B1026",
+      "#F2792B",
+      "#FFD27A",
+      "#7A2E1F",
+      "#E9E4D8"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Fort Kochi, la dernière seconde de l'année s'éteint dans les flammes : à minuit, un vieil homme de paille haut comme une maison de trois étages part en fumée sous les vivats.",
+      "type": "carnaval de fin d'année et crémation de l'effigie du Nouvel An (Pappanji)",
+      "lieu": {
+        "ville": "Fort Kochi",
+        "region": "District d'Ernakulam, Kerala",
+        "pays": "Inde",
+        "contexte": "Quartier historique de Kochi, au bout d'une presqu'île entre la mer d'Arabie et les backwaters : ruelles bordées de maisons portugaises, néerlandaises et britanniques, églises, grands carrelets dits « filets chinois » sur le rivage, plage et pelouses de parade. Fin décembre, saison sèche après la mousson, journées chaudes (environ 30 °C) et nuits douces."
+      },
+      "dates": {
+        "texte": "Programme 2026 lancé dès la mi-décembre (cérémonie de la paix le 13, lever du drapeau le 20 décembre) ; temps forts du 23 décembre 2026 au 1er janvier 2027, crémation du Pappanji dans la nuit du jeudi 31 décembre. Édition 2027 : mêmes périodes attendues, à confirmer.",
+        "regle": "Dates fixes : le carnaval culmine du lever du drapeau, place Vasco da Gama, jusqu'au défilé du 1er janvier ; le Pappanji est brûlé à minuit le 31 décembre. Ouverture le deuxième dimanche de décembre selon certaines sources, à confirmer chaque année."
+      },
+      "resume": "Lancé en 1984 par trois jeunes de Kochi pour l'Année internationale de la jeunesse de l'ONU (1985), le carnaval de Cochin est devenu le grand rendez-vous du Nouvel An au Kerala, avec plus de 90 clubs participants. Deux semaines durant, Fort Kochi s'anime de courses cyclistes, de football de plage, de kayak, de concours de rangoli, de concerts et de marchés, sous des guirlandes de papier blanc, couleur de la paix. Le point d'orgue est la crémation à minuit du Pappanji, effigie d'un vieil homme européen qui incarne l'année écoulée, coutume que l'on rattache souvent à l'héritage portugais du quartier (l'origine exacte reste discutée). En 2026, pour mieux répartir la foule, le Pappanji brûle sur deux terrains : Veli Ground (municipalité) et Parade Ground (comité du carnaval).",
+      "moment": "À minuit le 31 décembre, sur un terrain de Fort Kochi, le Pappanji géant, un vieil homme en manteau et chapeau, s'embrase devant des milliers de spectateurs qui saluent la nouvelle année.",
+      "moments": [
+        {
+          "quand": "Mi-décembre",
+          "titre": "Cérémonie de la paix et lever du drapeau",
+          "texte": "Le carnaval s'ouvre au mémorial de guerre, puis le drapeau est hissé place Vasco da Gama ; en 2026, la course cycliste cross-country est partie le 20 décembre à 6 h."
+        },
+        {
+          "quand": "Fin décembre",
+          "titre": "Jeux de plage et concours",
+          "texte": "Football et volley sur la plage, natation, kayak, courses de vélo et de motos, concours de kolam et de rangoli, illuminations de K. B. Jacob Road et stands de rue, pour la plupart gratuits."
+        },
+        {
+          "quand": "31 décembre, minuit",
+          "titre": "La crémation du Pappanji",
+          "texte": "Sur Veli Ground et sur Parade Ground, l'effigie géante (environ 10 m selon Kerala Tourism) est enflammée pour brûler l'année passée ; musique et danse continuent ensuite jusqu'au petit matin."
+        },
+        {
+          "quand": "1er janvier",
+          "titre": "Le grand défilé",
+          "texte": "Chars décorés, troupes folkloriques, fanfares, percussions et arts martiaux traversent Fort Kochi, traditionnellement emmenés par des éléphants caparaçonnés (présence des éléphants à confirmer selon les années) ; concert de clôture le soir."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "L'aéroport international de Cochin est à environ 40 km de Fort Kochi (compter 1 h à 1 h 30 de route) ; depuis la gare d'Ernakulam Junction, des ferries publics traversent vers Fort Kochi. Hébergement en maisons d'hôtes et hôtels patrimoniaux, à réserver très tôt pour le 31."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 31 décembre : arrivez dès l'après-midi, car les routes sont fermées et barrées en fin de journée et les itinéraires peuvent changer au dernier moment. Le 1er janvier pour le défilé, plus familial."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le Pappanji est une figure du Nouvel An, pas un Père Noël : les organisateurs refusent cette assimilation. Fort Kochi est un quartier habité, mêlant chrétiens, hindous et musulmans ; une bousculade a fait des blessés en 2023 : restez près des sorties et suivez la police."
+        },
+        {
+          "titre": "Tenue et précautions",
+          "texte": "Tenue légère couvrant épaules et genoux, chaussures fermées dans la cohue, peu d'objets de valeur ; fixez à l'avance un point de rendez-vous et prévoyez du temps pour le retour après minuit."
+        }
+      ],
+      "le_saviez_vous": "Le premier carnaval s'est achevé le 1er janvier 1985 par un défilé d'éléphants caparaçonnés au son du panchavadyam, l'orchestre de temple du Kerala ; ses fondateurs l'avaient d'abord pensé comme une simple fête de plage pour la jeunesse."
+    }
+  }
 }

@@ -33,8 +33,8 @@
     "bn": "শিমাই-তেনজিন, কিতানোতে বছরের শেষ বাজার"
   },
   "description": {
-    "fr": "Chaque 25 décembre, plus d'un millier d'étals envahissent les allées du sanctuaire dédié à Sugawara no Michizane : kimonos anciens, céramiques, outils, mochi et décorations du Nouvel An. Les Kyotoïtes y font leurs dernières emplettes avant les fêtes, sous les pruniers encore nus.",
-    "en": "Every 25 December, over a thousand stalls fill the grounds of the shrine dedicated to Sugawara no Michizane: antique kimono, ceramics, tools, mochi and New Year decorations. Kyoto locals come for their last shopping before the holidays under the still-bare plum trees.",
+    "fr": "Chaque 25 décembre, environ un millier d'étals envahissent les allées du sanctuaire dédié à Sugawara no Michizane : antiquités, vieux kimonos, plantes, et surtout les achats du Nouvel An, choux d'ornement, décorations de paille shimekazari, saumons salés. Les Kyotoïtes y font leurs dernières emplettes de l'année et reçoivent les prunes porte-bonheur Daifuku-ume, sous les pruniers encore nus.",
+    "en": "Every 25 December, around a thousand stalls fill the grounds of the shrine dedicated to Sugawara no Michizane: antiques, old kimono, plants and, above all, New Year shopping — ornamental kale, straw shimekazari decorations, salted salmon. Kyoto locals do their last shopping of the year and collect the shrine's lucky Daifuku-ume plums under the still-bare plum trees.",
     "es": "Cada 25 de diciembre, cientos de puestos llenan el santuario dedicado a Sugawara no Michizane: kimonos antiguos, cerámica, mochi y adornos de Año Nuevo. Los vecinos de Kioto hacen allí sus últimas compras del año.",
     "pt": "Todo 25 de dezembro, centenas de bancas ocupam o santuário dedicado a Sugawara no Michizane: quimonos antigos, cerâmica, mochi e enfeites de Ano Novo. Os moradores de Quioto fazem ali as últimas compras do ano.",
     "de": "Jeden 25. Dezember füllen Hunderte Stände den Schrein Sugawara no Michizanes: alte Kimonos, Keramik, Mochi und Neujahrsschmuck. Die Kyotoer erledigen hier ihre letzten Einkäufe des Jahres.",
@@ -86,10 +86,96 @@
   "sources": [
     "https://www.discoverkyoto.com/event-calendar/december/shimai-tenjin-kitano-tenmangu/",
     "https://ja.kyoto.travel/event/single.php?event_id=2338",
-    "https://insidekyoto.com/kyoto-events-december"
+    "https://insidekyoto.com/kyoto-events-december",
+    "https://japan-culture-lab.com/festival/kitano-shimai-tenjin-2026/",
+    "https://kyotounlocked.substack.com/p/toji-or-kitano-how-to-choose-between",
+    "https://kinabal.co.jp/gokyoto/spot/kitanotenmanguu-shimaitenjin/",
+    "https://www.youtube.com/watch?v=5LU_Ssww-NI",
+    "https://www.youtube.com/watch?v=0pzGxr-VyoU",
+    "https://www.youtube.com/watch?v=2akp7qr-gZc",
+    "https://www.youtube.com/watch?v=VVIMMBF14w8",
+    "https://www.youtube.com/watch?v=er3oy-9l0HY"
   ],
   "featured": false,
   "added": "2026-12-21",
   "updated": "2026-12-21",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "shimai-tenjin-kitano.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "Le matin du 25 décembre sur l'allée d'accès de Kitano Tenmangū : une foule emmitouflée avance entre les étals de bâches et de tréteaux chargés de choux d'ornement, de décorations de paille shimekazari et de saumons salés, vers la grande porte du sanctuaire, sous les pruniers encore nus."
+    },
+    "palette": [
+      "#C8402B",
+      "#2F5D8A",
+      "#E8DCC0",
+      "#8A6F9E",
+      "#2B2622"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le 25 décembre, pendant que d'autres fêtent Noël, Kyoto fait ses dernières courses de l'année au sanctuaire de Kitano : un millier d'étals de brocante, de saumons salés et de décorations de paille pour accueillir le Nouvel An.",
+      "type": "marché de sanctuaire shintô (ennichi), dernier marché mensuel de Tenjin de l'année",
+      "lieu": {
+        "ville": "Kyoto",
+        "region": "Arrondissement de Kamigyō, préfecture de Kyoto",
+        "pays": "Japon",
+        "contexte": "Grand sanctuaire du nord-ouest de Kyoto, consacré à Sugawara no Michizane divinisé sous le nom de Tenjin, patron des études ; ses jardins comptent de nombreux pruniers, encore nus fin décembre. Hiver sec et froid : matins proches de 0-3 °C, journées autour de 8-10 °C, lumière basse et claire."
+      },
+      "dates": {
+        "texte": "Vendredi 25 décembre 2026, d'environ 6 h 30 jusqu'au soir (horaires selon les étals) ; prochaine édition samedi 25 décembre 2027. Le marché a aussi lieu le 25 de chaque mois, le premier de 2027 (Hatsu-Tenjin) étant le lundi 25 janvier 2027.",
+        "regle": "Le 25 de chaque mois, jour consacré à Tenjin : la tradition fait naître Michizane un 25 juin et mourir un 25 février ; celui de décembre, dernier de l'année, s'appelle Shimai-Tenjin (« Tenjin de clôture »). Il se tient qu'il pleuve ou non, sauf annonce contraire du sanctuaire."
+      },
+      "resume": "Chaque 25 du mois, le sanctuaire Kitano Tenmangū accueille le Tenjin-ichi, l'un des deux grands marchés de sanctuaire de Kyoto avec celui de Kōbō-san au Tō-ji le 21. En décembre, le Shimai-Tenjin prend une couleur particulière : aux antiquités, vieux kimonos, outils anciens et plantes s'ajoutent les achats du Nouvel An, choux d'ornement (habotan), décorations de paille shimekazari, baguettes de fête, saumons salés aramaki, œufs de hareng et légumes saumurés suguki. Environ un millier d'étals s'étirent du premier torii jusque dans l'enceinte et les rues voisines, et l'on vient aussi remercier Tenjin pour l'année écoulée. Beaucoup en profitent pour recevoir les Daifuku-ume, prunes du sanctuaire salées et séchées au soleil, que l'on met dans le premier thé du 1er janvier pour souhaiter une année sans malheur.",
+      "moment": "Le matin du 25 décembre sur l'allée d'accès de Kitano Tenmangū : une foule emmitouflée avance entre les étals de bâches et de tréteaux chargés de choux d'ornement, de décorations de paille shimekazari et de saumons salés, vers la grande porte du sanctuaire, sous les pruniers encore nus.",
+      "moments": [
+        {
+          "quand": "Dès 6 h 30",
+          "titre": "L'installation des étals",
+          "texte": "Les marchands déballent à l'aube ; la plupart sont prêts vers 9 h. C'est l'heure des chineurs aguerris, avant la foule."
+        },
+        {
+          "quand": "Matinée",
+          "titre": "Les courses du Nouvel An",
+          "texte": "Les habitants viennent chercher shimekazari, habotan, saumons salés et ingrédients des plats du Nouvel An (osechi), entre stands de brocante, de céramique et de vieux tissus."
+        },
+        {
+          "quand": "Toute la journée (jusqu'à épuisement)",
+          "titre": "Les Daifuku-ume",
+          "texte": "Le sanctuaire remet depuis le 13 décembre ses prunes porte-bonheur, récoltées dans l'enceinte (environ 700 yens le sachet d'environ six prunes en 2026) ; le 25, il n'en reste parfois plus."
+        },
+        {
+          "quand": "Environ 11 h – 15 h",
+          "titre": "Le cœur de la foule",
+          "texte": "Les allées sont au plus dense ; on prie au pavillon principal, on caresse les statues de bœufs couchés, animal associé à Michizane, et l'on goûte aux douceurs comme les mochi de la maison Chōgorō, ouverte les jours de Tenjin."
+        },
+        {
+          "quand": "Après le coucher du soleil",
+          "titre": "L'enceinte illuminée",
+          "texte": "Le 25 de chaque mois, l'enceinte est éclairée à la tombée de la nuit ; les étals remballent peu à peu, ambiance plus calme et photogénique (heure de fin 2026 à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Bus municipal 50 (ou 101) depuis la gare de Kyoto jusqu'à « Kitano Tenmangū-mae », environ 35 min ; bus 55 depuis Nijō ; ou tram Randen jusqu'à Kitano-Hakubaichō, puis 5 à 10 min à pied. Le parking du sanctuaire est fermé aux voitures le 25 : venez en transports."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Avant 9 h pour chiner et circuler, ou après 17 h pour l'ambiance des lumières ; entre 11 h et 15 h, foule maximale. L'entrée du marché est gratuite."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le marchandage est toléré, sans excès. Demandez avant de photographier les marchands et leurs objets, ne mangez pas en marchant dans la foule et saluez avant de franchir le torii. Ce n'est pas un marché de Noël mais un vrai marché de fin d'année : laissez passer ceux qui font leurs courses."
+        },
+        {
+          "titre": "Argent et tenue",
+          "texte": "Prévoyez des espèces en petites coupures, beaucoup d'étals n'acceptant pas la carte, un sac pour les achats et des vêtements chauds pour les heures du matin. Attention : plantes et certains aliments peuvent être interdits à l'importation dans votre pays."
+        }
+      ],
+      "le_saviez_vous": "Les Daifuku-ume vendus en décembre viennent des pruniers mêmes du sanctuaire : les fruits, cueillis au début de l'été, sont salés puis séchés au soleil dans l'enceinte, et l'on en glisse un dans le premier thé ou la première eau chaude du 1er janvier pour souhaiter une année en bonne santé."
+    }
+  }
 }

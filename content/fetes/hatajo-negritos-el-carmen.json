@@ -25,8 +25,8 @@
     "en": "Hatajo de Negritos of El Carmen"
   },
   "description": {
-    "fr": "Berceau de la culture afro-péruvienne, El Carmen voit ses « negritos » en blanc, rubans croisés et clochettes, faire claquer le zapateo devant les crèches au son du violon, accompagnés des « pallitas ». Chants hérités des esclaves des haciendas et dévotion à l'Enfant Jésus se mêlent dans ce Noël inscrit au patrimoine immatériel de l'UNESCO.",
-    "en": "The cradle of Afro-Peruvian culture, El Carmen sees its 'negritos' in white, with crossed ribbons and bells, tap out the zapateo before nativity scenes to the violin, joined by the 'pallitas'. Songs inherited from hacienda slaves and devotion to the Child Jesus blend in this Christmas inscribed by UNESCO."
+    "fr": "Haut lieu de la culture afro-péruvienne, El Carmen voit ses « negritos » en blanc, bandes colorées croisées et clochettes, faire claquer le zapateo devant les crèches au son du violon, aux côtés des « pallitas » en voiles de tulle. Héritages afro-descendant, andin et espagnol et dévotion à l'Enfant Jésus se mêlent dans ce Noël, inscrit en 2019 au patrimoine immatériel de l'UNESCO.",
+    "en": "A stronghold of Afro-Peruvian culture, El Carmen sees its 'negritos' in white, with crossed coloured bands and bells, tap out the zapateo before nativity scenes to the violin, alongside the tulle-veiled 'pallitas'. Afro-descendant, Andean and Spanish heritage and devotion to the Child Jesus blend in this Christmas, inscribed by UNESCO in 2019."
   },
   "translations_machine": [],
   "photos": [
@@ -51,10 +51,96 @@
     }
   ],
   "sources": [
-    "https://andina.pe/agencia/noticia-navidad-peru-asi-se-celebra-jubilo-provincias-nacimiento-jesus-967498.aspx"
+    "https://andina.pe/agencia/noticia-navidad-peru-asi-se-celebra-jubilo-provincias-nacimiento-jesus-967498.aspx",
+    "https://ich.unesco.org/en/RL/hatajo-de-negritos-and-hatajo-de-pallitas-from-the-peruvian-south-central-coastline-01309",
+    "https://andina.pe/agencia/noticia-asi-celebra-chincha-fiesta-hatajo-negritos-y-las-pallitas-779911.aspx",
+    "https://andina.pe/agencia/noticia-chincha-celebra-navidad-al-ritmo-de-danza-hatajo-negritos-737026.aspx",
+    "https://andina.pe/agencia/noticia-hatajo-negritos-danza-afroperuana-celebra-navidad-693620.aspx",
+    "https://peru21.pe/cultura/chincha-el-legado-ballumbrosio/",
+    "https://diariocorreo.pe/edicion/ica/ica-cuadrillas-de-negritos-danzaron-en-templos-para-adorar-al-nino-jesus-noticia/",
+    "https://peru.info/en-us/tourism/blogperu/3/46/discover-5-peruvian-regions-where-traditional-christmas-is-celebrated",
+    "https://www.youtube.com/watch?v=M6Mrv-zWMHw",
+    "https://www.youtube.com/watch?v=4K1qNcX0adI",
+    "https://www.youtube.com/watch?v=cKkhH2lIliA",
+    "https://www.youtube.com/watch?v=VE_6BwvKBQo",
+    "https://www.youtube.com/watch?v=QBAJUcvxkUY",
+    "https://www.youtube.com/watch?v=EFmQke_m_ek"
   ],
   "featured": false,
   "added": "2026-12-21",
   "updated": "2026-12-21",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "hatajo-negritos-el-carmen.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "La nuit de Noël, devant une crèche dressée sur le seuil d'une maison d'El Carmen, un hatajo de negritos tout de blanc, bandes colorées croisées sur la poitrine, frappe le zapateo et agite ses clochettes au son d'un violon."
+    },
+    "palette": [
+      "#F7F3EA",
+      "#14213D",
+      "#E3A63B",
+      "#C0392B",
+      "#2E8B57"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À El Carmen, haut lieu de la culture afro-péruvienne, des dizaines de danseurs en blanc vont de crèche en crèche du 24 au 27 décembre, faisant claquer le zapateo au son du violon devant l'Enfant Jésus.",
+      "type": "Noël afro-péruvien (danses de dévotion devant les crèches, patrimoine immatériel UNESCO)",
+      "lieu": {
+        "ville": "El Carmen",
+        "region": "Province de Chincha, région d'Ica",
+        "pays": "Pérou",
+        "contexte": "Bourg agricole de la vallée de Chincha, sur la côte désertique du sud de Lima, entre champs irrigués, anciennes haciendas et collines de sable ; fin décembre, c'est l'été austral : soleil fort, chaleur sèche, soirées douces."
+      },
+      "dates": {
+        "texte": "Du jeudi 24 au dimanche 27 décembre 2026, puis mercredi 6 janvier 2027 (Pascua de Reyes) ; mêmes dates fin 2027 - début 2028.",
+        "regle": "Dates fixes : de la veille de Noël au 27 décembre, puis reprise le 6 janvier, jour des Rois, qui clôt le temps de Noël."
+      },
+      "resume": "À Noël, les hatajos (troupes) de negritos parcourent les rues et les hameaux d'El Carmen, menés par un caporal, pour rendre hommage à l'Enfant Jésus et à la Vierge du Carmel. Vêtus de blanc, bandes et contre-bandes colorées croisées sur la poitrine, clochette et chicotillo à grelots en main, ils chantent des versos et enchaînent le zapateo au son d'un violon, tandis que les pallitas, en robes claires et voiles de tulle, dansent et chantent leurs villancicos avec leurs bâtons fleuris. Ils représentent les bergers venus visiter le nouveau-né : on les reçoit devant les crèches des maisons, où les familles leur offrent à manger et à boire. Mêlant héritages afro-descendant, andin et espagnol, ces danses sont inscrites depuis 2019 sur la Liste représentative du patrimoine culturel immatériel de l'UNESCO.",
+      "moment": "La nuit de Noël, devant une crèche dressée sur le seuil d'une maison d'El Carmen, un hatajo de negritos tout de blanc, bandes colorées croisées sur la poitrine, frappe le zapateo et agite ses clochettes au son d'un violon.",
+      "moments": [
+        {
+          "quand": "24 décembre au soir",
+          "titre": "Nochebuena",
+          "texte": "Les hatajos dansent pour la naissance de l'Enfant Jésus, dans les rues, sur la place et devant les crèches ; c'est aussi le moment où le caporal « baptise » à l'eau bénite les nouveaux danseurs."
+        },
+        {
+          "quand": "25-26 décembre",
+          "titre": "De crèche en crèche",
+          "texte": "Les troupes vont de maison en maison, chantant et zapateando devant chaque crèche familiale, et sont reçues avec repas et boissons."
+        },
+        {
+          "quand": "27 décembre",
+          "titre": "Le grand jour d'El Carmen",
+          "texte": "Dernier jour de la première série de danses ; des vidéos montrent ce jour-là le hatajo de la famille Ballumbrosio dans les rues du bourg (programme exact à confirmer)."
+        },
+        {
+          "quand": "6 janvier",
+          "titre": "Pascua de Reyes",
+          "texte": "Selon Perú21, le hatajo danse ce jour-là de 8 h du matin jusqu'à 2 h du matin, de maison en maison, à Chincha puis à El Carmen ; c'est la fin du temps de Noël, lorsque les crèches sont défaites."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Chincha Alta est à environ 200 km au sud de Lima par la Panaméricaine Sud (bus fréquents, environ 3 h hors bouchons de fêtes) ; El Carmen est à une quinzaine de minutes de Chincha en taxi ou combi. Hébergements à Chincha, plus rares et vite complets à El Carmen."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La soirée du 24 et la journée du 27 décembre, puis le 6 janvier pour une journée entière de danses. Visiter aussi le Centre culturel Amador Ballumbrosio, qui fait vivre l'héritage de la famille de musiciens."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les danses devant les crèches se font chez des particuliers : regardez depuis la rue, n'entrez que si l'on vous invite et ne gênez pas la troupe. C'est une dévotion, pas un spectacle ; demandez avant de photographier de près, surtout les enfants, nombreux dans les hatajos."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers et clairs, chapeau et eau : il fait chaud et sec en journée. Chaussures confortables pour suivre les troupes à pied."
+        }
+      ],
+      "le_saviez_vous": "Les enfants entrent très tôt dans les hatajos : l'UNESCO souligne que les aînés les encouragent dès la petite enfance à apprendre villancicos, rythmes de zapateo et enchaînements comme un acte de dévotion, et qu'un hatajo peut réunir jusqu'à cinquante personnes."
+    }
+  }
 }

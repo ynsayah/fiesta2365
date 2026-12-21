@@ -33,8 +33,8 @@
     "bn": "ওয়ানারাগুয়া (জানকুনু), গারিফুনা বড়দিনের নৃত্য"
   },
   "description": {
-    "fr": "Masques de grillage peints en rose aux traits européens, couronnes à plumes et coquillages cousus aux genoux : les danseurs garifunas vont de maison en maison, frappant le sol au rythme des tambours segunda et primero. Satire des maîtres coloniaux britanniques, le Wanaragua est inscrit au patrimoine immatériel de l'UNESCO avec la culture garifuna.",
-    "en": "Pink-painted wire masks with European features, feathered crowns and shells sewn at the knees: Garifuna dancers go house to house, stamping to the beat of the segunda and primero drums. A satire of British colonial masters, Wanaragua is part of the Garifuna culture inscribed by UNESCO.",
+    "fr": "Masques de grillage peints en rose aux traits européens et à fine moustache, couronnes de carton ornées de plumes et de miroirs, cauris noués aux genoux : les danseurs garifunas vont de maison en maison, frappant le sol au rythme des tambours primero et segunda, accompagnés par les chanteuses gayusas. Satire des maîtres coloniaux britanniques, la Wanaragua fait partie de la culture garifuna (langue, danse et musique) reconnue par l'UNESCO.",
+    "en": "Pink-painted wire masks with European features and thin moustaches, cardboard crowns decked with feathers and mirrors, cowrie shells tied at the knees: Garifuna dancers go house to house, stamping to the beat of the primero and segunda drums as gayusa women sing. A satire of British colonial masters, Wanaragua is part of the Garifuna language, dance and music recognised by UNESCO.",
     "es": "Con máscaras de malla pintadas de rosa, coronas de plumas y conchas en las rodillas, los danzantes garífunas van de casa en casa al ritmo de los tambores. Sátira de los amos coloniales británicos, forma parte de la cultura garífuna inscrita por la UNESCO.",
     "pt": "Com máscaras de rede pintadas de rosa, coroas de penas e conchas nos joelhos, os dançarinos garífunas vão de casa em casa ao ritmo dos tambores. Sátira dos senhores coloniais britânicos, integra a cultura garífuna inscrita pela UNESCO.",
     "de": "Mit rosa bemalten Drahtmasken, Federkronen und Muscheln an den Knien ziehen Garifuna-Tänzer von Haus zu Haus, im Takt der Trommeln. Als Satire auf die britischen Kolonialherren gehört der Tanz zum UNESCO-Kulturerbe der Garifuna.",
@@ -89,10 +89,100 @@
   "sources": [
     "https://www.travelbelize.org/blog/wanaragua-a-garifuna-christmas-dance-tradition",
     "https://www.unicef.org/belize/stories/preserving-garifuna-culture-and-engaging-youth-through-dance-known-wanaragua-belize",
-    "https://islandexpeditions.com/belize-vacations-blog/jankunu-and-charikanari-celebrating-holidays-dangriga-belize"
+    "https://islandexpeditions.com/belize-vacations-blog/jankunu-and-charikanari-celebrating-holidays-dangriga-belize",
+    "https://www.travelbelize.org/blog/wanaragua-a-garifuna-christmas-dance-tradition/",
+    "https://www.pelicanbeachbelize.com/dangriga/wanaragua-shells-drums-and-the-spirit-of-garifuna-christmas",
+    "https://www.islandexpeditions.com/belize-vacations-blog/celebrating-holidays-belize-story-behind-jankunu-costumes/",
+    "https://constell8cr.com/issue-4/wanaragua-performance-of-resistance-recognition-and-resilience/",
+    "https://www.unicef.org/belize/stories/protecting-youth-violence-through-cultural-dance",
+    "https://edition.channel5belize.com/archives/123062",
+    "https://www.youtube.com/watch?v=d31enU6lq3s",
+    "https://www.youtube.com/watch?v=-QvVz-FUB2w",
+    "https://www.youtube.com/watch?v=2wP-O7-cF_I",
+    "https://www.youtube.com/watch?v=DUKe1afS9PM",
+    "https://www.youtube.com/watch?v=_hHDrgFyEuI",
+    "https://www.youtube.com/watch?v=Q55awlLMyqA"
   ],
   "featured": false,
   "added": "2026-12-21",
   "updated": "2026-12-21",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "wanaragua-dangriga.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "Le soir de Noël dans une rue de Dangriga : un danseur masqué de rose, couronne à plumes et miroirs sur la tête, frappe le sol devant une maison sur pilotis tandis que les tambours primero et segunda et les chanteuses gayusas l'accompagnent."
+    },
+    "palette": [
+      "#F2A7A0",
+      "#1FA3A8",
+      "#F2C14E",
+      "#C8372D",
+      "#2A1E1A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Noël, dans les rues de Dangriga, des danseurs aux masques roses moustachus et aux couronnes de plumes martèlent le sol au rythme des tambours : la Wanaragua garifuna se moque, depuis plus de deux siècles, des anciens maîtres coloniaux.",
+      "type": "danse masquée garifuna de la saison de Noël (Jankunu, John Canoe), de maison en maison et en concours",
+      "lieu": {
+        "ville": "Dangriga",
+        "region": "District de Stann Creek (et villages garifunas de Hopkins, Seine Bight, Punta Gorda)",
+        "pays": "Belize",
+        "contexte": "Petite ville côtière de la mer des Caraïbes, capitale culturelle des Garifunas du Belize : maisons de bois colorées, souvent sur pilotis, cocotiers, rivière et plage ; fin décembre, saison sèche qui s'installe, chaleur douce (environ 25-28 °C) et averses encore possibles."
+      },
+      "dates": {
+        "texte": "Saison de Noël 2026 : du jeudi 24 décembre 2026 au mercredi 6 janvier 2027, avec des sorties de rue surtout le 25 décembre et le 1er janvier 2027 ; concours Habinahan Wanaragua à Dangriga fin décembre, date 2026 à confirmer.",
+        "regle": "Fixe dans le calendrier chrétien : la danse appartient au temps de Noël et du Nouvel An ; les jours et horaires des sorties varient selon les groupes (« camps ») et les villages, et le concours Habinahan n'a pas de date fixe (fin décembre, parfois janvier)."
+      },
+      "resume": "« Wanaragua » signifie « masque » en garifuna : c'est la forme bélizienne du Jankunu (John Canoe), dansée par les Garinagu, descendants d'Africains et d'Amérindiens caraïbes exilés de l'île de Saint-Vincent par les Britanniques à la fin du XVIIIe siècle. Les danseurs portent un masque de grillage peint en rose ou en blanc aux traits européens, souvent orné d'une fine moustache, une haute couronne de carton couverte de papier crépon, de miroirs et de plumes, une chemise blanche barrée de rubans et des coquillages cauris noués aux genoux qui crépitent à chaque pas. Menés par le tambour primero, plus petit, et soutenus par la grosse segunda, ils enchaînent des frappes de pieds rapides et puissantes, bras tendus vers l'avant, pendant que les femmes, les gayusas, chantent. Satire des maîtres coloniaux devenue fierté identitaire, la danse s'inscrit dans la culture garifuna (langue, danse et musique) proclamée chef-d'œuvre du patrimoine immatériel par l'UNESCO en 2001.",
+      "moment": "Le soir de Noël dans une rue de Dangriga : un danseur masqué de rose, couronne à plumes et miroirs sur la tête, frappe le sol devant une maison sur pilotis tandis que les tambours primero et segunda et les chanteuses gayusas l'accompagnent.",
+      "moments": [
+        {
+          "quand": "Fin décembre (date 2026 à confirmer)",
+          "titre": "Le concours Habinahan Wanaragua",
+          "texte": "Créé en 2010 par des militants garifunas pour relancer les « camps » de danseurs, ce concours réunit à Dangriga, à l'auditorium en plein air de l'Ecumenical High School, groupes de jeunes et d'aînés, danseurs, tambourinaires et gayusas venus de tout le Belize."
+        },
+        {
+          "quand": "24 et 25 décembre",
+          "titre": "De maison en maison",
+          "texte": "Les groupes parcourent les quartiers et dansent devant les cours et les vérandas ; les familles regardent après le repas de fête et remettent traditionnellement une petite contribution aux danseurs."
+        },
+        {
+          "quand": "Pendant les sorties",
+          "titre": "Le dialogue du danseur et du primero",
+          "texte": "C'est le danseur qui « mène » : le joueur de primero suit chacun de ses pas, et la segunda tient la pulsation ; les cauris des genoux ponctuent les frappes de pieds."
+        },
+        {
+          "quand": "Autour du Nouvel An",
+          "titre": "Le Charikanari, la « vache à deux pattes »",
+          "texte": "Danse comique jouée à côté de la Wanaragua : un danseur au masque de vache, affublé d'un postérieur exagéré, poursuit et fait rire la foule ; on le voit notamment à Dangriga le 1er janvier."
+        },
+        {
+          "quand": "1er janvier",
+          "titre": "Jankunu du Jour de l'An",
+          "texte": "Nouvelle tournée des danseurs dans les rues de Dangriga et des villages comme Seine Bight, d'après les vidéos tournées ces jours-là ; horaires variables, à confirmer sur place."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Dangriga est à environ 2 h de route de Belize City (Hummingbird Highway) et dispose d'une petite piste desservie par des vols intérieurs ; Hopkins et Seine Bight sont plus au sud sur la côte. Il n'existe pas de programme officiel des sorties de rue : demandez à votre hébergement ou aux habitants où passent les groupes."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 25 décembre et le 1er janvier, de l'après-midi au soir, pour la danse de rue ; le concours Habinahan, fin décembre, pour voir de nombreux groupes réunis en un seul lieu (date et éventuel droit d'entrée à confirmer localement)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une tradition communautaire vivante, pas un spectacle touristique : laissez de l'espace aux danseurs et aux tambours, demandez avant de photographier de près et n'essayez jamais de toucher ou d'ôter un masque. Si un groupe danse pour vous ou devant votre hébergement, une petite contribution en dollars béliziens est d'usage."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Vêtements légers, chapeau et anti-moustique pour la journée, petite laine ou imperméable léger pour les soirées et les averses ; prévoyez des petites coupures pour les contributions."
+        }
+      ],
+      "le_saviez_vous": "Selon une tradition orale rapportée au Belize, la danse rappellerait une ruse des guerriers garifunas de Saint-Vincent qui se seraient déguisés en femmes pour tromper les soldats britanniques : d'où, dans certains costumes, les robes ou les rubans qui les évoquent, et les rubans croisés sur la poitrine, rappel possible des baudriers des uniformes anglais."
+    }
+  }
 }

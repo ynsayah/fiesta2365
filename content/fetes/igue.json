@@ -25,8 +25,8 @@
     "en": "Ugie Erhoba, opening of the Igue festival"
   },
   "description": {
-    "fr": "L'Oba du royaume du Bénin ouvre la saison de l'Igue par une danse cérémonielle avec l'eben, l'épée d'apparat, devant les chefs parés de corail. Suivent les rites de purification et, pour finir, l'Ugie Ewere où l'on distribue les feuilles porte-bonheur.",
-    "en": "The Oba of the Kingdom of Benin opens the Igue season with a ceremonial dance with the eben, the ceremonial sword, before chiefs adorned with coral. Purification rites follow and, to close, the Ugie Ewere, when lucky leaves are handed out."
+    "fr": "Au palais de l'Oba de Benin City, les chefs ouvrent la saison de l'Igue par une danse cérémonielle avec l'eben, l'épée d'apparat, après les rites aux autels des ancêtres royaux. Suivent les rites de purification et, pour finir, l'Ugie Ewere, quand les feuilles d'ewere, symbole de paix, sont offertes au souverain puis portées dans les foyers.",
+    "en": "At the Oba's palace in Benin City, the chiefs open the Igue season with a ceremonial dance with the eben, the ceremonial sword, after rites at the altars of the royal ancestors. Purification rites follow and, to close, the Ugie Ewere, when ewere leaves, a symbol of peace, are presented to the king and then carried into homes."
   },
   "translations_machine": [],
   "photos": [
@@ -54,10 +54,104 @@
     }
   ],
   "sources": [
-    "https://gazettengr.com/oba-of-benin-announces-ugie-festival-timetable/"
+    "https://gazettengr.com/oba-of-benin-announces-ugie-festival-timetable/",
+    "https://gazettengr.com/igue-festival-oba-of-benin-performs-ugierhoba-rite/",
+    "https://gazettengr.com/ugie-emobo-rite-benin-monarch-leads-spiritual-purification-against-evil-forces/",
+    "https://gazettengr.com/oba-of-benin-performs-ewere-rite-for-natives-nigerians/",
+    "https://guardian.ng/?p=819155",
+    "https://dailytrust.com/igue-festival-a-unique-benin-celebration",
+    "https://dailytrust.com/igue-benins-new-year-festival/",
+    "https://tribuneonlineng.com/how-2025-igue-festival-in-benin-ended/",
+    "https://en.wikipedia.org/wiki/Igue_festival",
+    "https://edoworld.net/History of Igue Festival.html",
+    "https://www.youtube.com/watch?v=3IWn_Bxuc7w",
+    "https://www.youtube.com/watch?v=t2-LaONbAn0",
+    "https://www.youtube.com/watch?v=bFv9IIbzfK4",
+    "https://www.youtube.com/watch?v=q0WbNN8BG_k",
+    "https://www.youtube.com/watch?v=42wh42tH168",
+    "https://www.youtube.com/watch?v=p7lOWvTgdD4",
+    "https://www.youtube.com/watch?v=0Yl7BajYfZY"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-21",
+  "by": "agent",
+  "illustration": {
+    "file": "igue.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "L'Ugie Erhoba vu des gradins du palais de Benin City : les chefs en pagnes blancs, parés de perles de corail, dansent en levant l'eben, l'épée d'apparat en éventail, au rythme de l'orchestre du palais, le souverain restant au loin, à peine visible sous l'ombre d'un dais."
+    },
+    "palette": [
+      "#B3261E",
+      "#E8722C",
+      "#F3EEE3",
+      "#8A4B2A",
+      "#2A1A14"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Chaque décembre, au palais de l'Oba de Benin City, les chefs du plus ancien royaume du Nigeria font tournoyer l'eben, l'épée d'apparat qui ne doit jamais tomber, pour ouvrir l'Igue, la grande fête de fin d'année du peuple edo.",
+      "type": "cycle de rites royaux et ancestraux de fin d'année (action de grâce, purification, bénédiction)",
+      "lieu": {
+        "ville": "Benin City",
+        "region": "État d'Edo",
+        "pays": "Nigeria",
+        "contexte": "Capitale historique du royaume du Bénin (à ne pas confondre avec la République du Bénin), dans la zone forestière du sud du Nigeria ; le palais de l'Oba, au centre-ville, abrite les autels des ancêtres royaux. En décembre, saison sèche et harmattan : chaleur, ciel souvent voilé de poussière, lumière laiteuse."
+      },
+      "dates": {
+        "texte": "2026 : Ugie Erhoba le 13 décembre (14 h), Ugie Iron le 16, Otue Igue le 17, nouvelle danse des chefs avec l'eben le 19, Emobo le 23, Igue Edohia (rites familiaux) le 27 et Ugie Ewere le 28 décembre (15 h). En 2027 : mi à fin décembre, programme à confirmer par le Conseil traditionnel du Bénin.",
+        "regle": "Le calendrier est fixé chaque année par l'Oba et publié par le Conseil traditionnel du Bénin quelques semaines à l'avance ; la fête se tient en décembre, entre la mi-décembre et le Nouvel An."
+      },
+      "resume": "L'Igue (ou Ugie) remonte selon la tradition à l'Oba Ewuare, au XVe siècle, et à son mariage avec Ewere, dont l'anniversaire est devenu l'Ugie Ewere. Pendant plusieurs semaines de décembre, l'Oba rend hommage aux Obas défunts, prie pour son peuple et renouvelle les forces spirituelles du royaume, entouré de ses chefs, de la famille royale et des groupes de prêtres et de serviteurs du palais. L'Ugie Erhoba ouvre le cycle : rites aux autels des ancêtres royaux, puis procession et danse des chefs éligibles avec l'eben ; viennent ensuite l'Emobo, rite de purification contre les forces du mal à l'entrée du palais, puis l'Ugie Ewere, quand les feuilles d'ewere, symbole de paix, sont offertes au souverain et portées dans les foyers. Une partie des rites est réservée au palais et à la famille royale ; pendant la période de l'Igue, les funérailles sont suspendues dans le royaume.",
+      "moment": "L'Ugie Erhoba vu des gradins du palais de Benin City : les chefs en pagnes blancs, parés de perles de corail, dansent en levant l'eben, l'épée d'apparat en éventail, au rythme de l'orchestre du palais, le souverain restant au loin, à peine visible sous l'ombre d'un dais.",
+      "moments": [
+        {
+          "quand": "Ouverture (11 décembre en 2026)",
+          "titre": "Otue Ugierhoba",
+          "texte": "Les chefs viennent saluer l'Oba au palais : c'est le coup d'envoi officiel de la saison de l'Igue."
+        },
+        {
+          "quand": "13 décembre 2026, 14 h",
+          "titre": "Ugie Erhoba",
+          "texte": "Après les hommages aux ancêtres royaux, procession au son de l'orchestre du palais et danse des chefs éligibles avec l'eben, devant les autels des Obas défunts. Des places assises sont prévues pour les visiteurs."
+        },
+        {
+          "quand": "23 décembre 2026",
+          "titre": "Emobo",
+          "texte": "Rite de purification à l'entrée du palais, qui rappelle la victoire du futur Oba Esigie sur le géant Idubor : danses au son des tambours, gong d'ivoire frappé par le souverain sous les acclamations, prières pour chasser les esprits mauvais."
+        },
+        {
+          "quand": "27 décembre 2026",
+          "titre": "Igue Edohia",
+          "texte": "Chaque famille edo célèbre l'Igue chez elle : le chef de famille rend grâce pour l'année écoulée et prie pour la suivante. Rite domestique, privé."
+        },
+        {
+          "quand": "28 décembre 2026, 15 h",
+          "titre": "Ugie Ewere",
+          "texte": "Les feuilles d'ewere, symbole de paix et de bon augure, sont apportées au souverain en procession dansée et chantée ; des groupes les distribuent ensuite de maison en maison dans Benin City."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Benin City a un aéroport intérieur relié à Lagos et Abuja, et se trouve à environ 5-6 heures de route de Lagos. Renseignez-vous sur la situation sécuritaire et les conseils aux voyageurs avant de partir ; un contact local ou un guide est vivement recommandé."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les trois cérémonies où le Conseil traditionnel prévoit des places pour les visiteurs : l'Ugie Erhoba (13 décembre en 2026), la seconde danse avec l'eben (19 décembre) et l'Ugie Ewere (28 décembre). Les horaires annoncés (14 h-15 h) sont à confirmer sur place."
+        },
+        {
+          "titre": "Ce qui n'est pas ouvert au public",
+          "texte": "Les rites d'autel, les sacrifices et les rites de la famille royale se déroulent à l'intérieur du palais, sans public ; selon plusieurs sources, l'Oba ne doit pas se trouver en présence de non-natifs pendant certains rites de l'Igue. L'Igue Edohia est familial. Ne cherchez pas à entrer dans les cours réservées."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Demandez l'autorisation avant toute photo et respectez les interdictions des officiers du palais ; tenue correcte et discrète. Pendant la saison de l'Igue, les funérailles sont interdites dans le royaume : la consigne vaut aussi pour les célébrations privées."
+        }
+      ],
+      "le_saviez_vous": "Pendant la danse de l'Ugie, l'eben, l'épée d'apparat ajourée en forme d'éventail, ne doit jamais tomber, et chaque chef ne peut porter que la tenue que l'Oba lui a accordée : le costume dit le rang de celui qui danse."
+    }
+  }
 }

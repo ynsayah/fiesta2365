@@ -25,8 +25,8 @@
     "en": "International Gita Mahotsav"
   },
   "description": {
-    "fr": "Au bord de l'immense bassin sacré de Brahma Sarovar, là où la tradition situe l'enseignement de la Bhagavad-Gita, artisans de toute l'Inde, troupes folkloriques et grand aarti de lampes chaque soir pendant trois semaines.",
-    "en": "On the shores of the vast sacred tank of Brahma Sarovar, where tradition places the teaching of the Bhagavad Gita, artisans from all over India, folk troupes and a great lamp aarti every evening for three weeks."
+    "fr": "À Kurukshetra, où la tradition situe l'enseignement de la Bhagavad-Gita, l'immense bassin sacré de Brahma Sarovar accueille pendant trois semaines artisans de toute l'Inde et troupes folkloriques, avec des aartis de lampes au bord de l'eau jusqu'à Gita Jayanti.",
+    "en": "In Kurukshetra, where tradition places the teaching of the Bhagavad Gita, the vast sacred tank of Brahma Sarovar hosts artisans from all over India and folk troupes for three weeks, with lamp aartis by the water up to Gita Jayanti."
   },
   "translations_machine": [],
   "photos": [
@@ -70,10 +70,105 @@
     }
   ],
   "sources": [
-    "https://www.drishtiias.com/state-pcs-current-affairs/haryana-cm-invites-global-indian-diaspora-to-international-gita-mahotsav"
+    "https://www.drishtiias.com/state-pcs-current-affairs/haryana-cm-invites-global-indian-diaspora-to-international-gita-mahotsav",
+    "https://www.drishtiias.com/state-pcs-current-affairs/haryana-to-host-international-gita-jayanti-celebrations-in-kurukshetra",
+    "https://ddnews.gov.in/en/cultural-programmes-at-jyotisar-to-be-key-attraction-in-this-years-gita-festival-in-kurukshetra/",
+    "https://www.freepressjournal.in/lifestyle/kurukshetras-brahma-sarovar-comes-alive-as-gita-mahotsav-celebrations-begin",
+    "https://www.gktoday.in/international-gita-mahotsav-2026-begins-in-kurukshetra/",
+    "https://newsonair.gov.in/mauritius-president-to-inaugurate-main-events-of-international-gita-mahotsav-in-haryana/",
+    "https://www.uniindia.com/north-india/culture-haryana-kurukshetra-gita-mahotsav/255708",
+    "https://theprint.in/india/kurukshetras-brahma-sarovar-comes-alive-with-rhythms-of-folk-music-at-international-gita-mahotsav/3119988/",
+    "https://www.tribuneindia.com/news/haryana/international-gita-mahotsav-concludes-with-spiritual-fervour-at-brahma-sarovar",
+    "https://www.tribuneindia.com/news/haryana/with-gita-mahotsav-on-brahma-sarovar-in-kurukshetra-immersed-in-festivities",
+    "https://www.bhaktibharat.com/amp/en/festival/international-gita-mahotsav",
+    "https://www.incredibleindia.gov.in/en/haryana/kurukshetra/brahma-sarovar",
+    "https://www.prokerala.com/festivals/gita-jayanti.html",
+    "https://www.drikpanchang.com/festivals/gita-jayanti/gita-jayanti-date-time.html?year=2027",
+    "https://www.youtube.com/watch?v=eWznBK5SOUk",
+    "https://www.youtube.com/watch?v=gdR1aBCS2lQ",
+    "https://www.youtube.com/watch?v=zfLaFBvIWOw",
+    "https://www.youtube.com/watch?v=jYSfDkUwlAM"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-21",
+  "by": "agent",
+  "illustration": {
+    "file": "gita-mahotsav.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "Le soir du Maha Aarti au bord de Brahma Sarovar : des prêtres lèvent les grandes lampes à flammes multiples face à l'eau, des milliers de petites lampes flottent sur le bassin et le char de pierre de Krishna et Arjuna se découpe sur l'île au crépuscule."
+    },
+    "palette": [
+      "#F2A541",
+      "#C8501E",
+      "#2A2F5B",
+      "#E9DCC0",
+      "#16131F"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Kurukshetra, là où la tradition hindoue place le dialogue de Krishna et d'Arjuna, l'immense bassin de Brahma Sarovar se couvre de lampes, d'échoppes d'artisans et de musiques de toute l'Inde pendant trois semaines.",
+      "type": "festival religieux et culturel (Gita Jayanti) doublé d'une grande foire d'artisanat",
+      "lieu": {
+        "ville": "Kurukshetra",
+        "region": "Haryana",
+        "pays": "Inde",
+        "contexte": "Ville sainte de la plaine du nord de l'Inde, à environ 160 km au nord de Delhi, autour du bassin sacré de Brahma Sarovar (environ 1,1 km sur 450 m) et de son île reliée par un pont ; en décembre, saison sèche et fraîche, journées douces, nuits froides et brumes matinales fréquentes."
+      },
+      "dates": {
+        "texte": "Du 5 au 25 décembre 2026, avec les grands événements du 14 au 20 décembre et Gita Jayanti le dimanche 20 décembre 2026 ; en 2027, Gita Jayanti tombe le jeudi 9 décembre, les dates du festival restent à confirmer par le gouvernement du Haryana.",
+        "regle": "Gita Jayanti est fixée au calendrier lunaire hindou : le 11e jour de la quinzaine claire du mois de Margashirsha (Mokshada Ekadashi). Le gouvernement du Haryana arrête chaque année la durée du festival et sa foire d'artisanat (environ 21 jours, autour de cette date)."
+      },
+      "resume": "Depuis 2016, le Haryana a fait de Gita Jayanti, l'anniversaire de la Bhagavad-Gita, un « festival international » centré sur Brahma Sarovar, l'un des plus grands bassins sacrés d'Asie. Pendant trois semaines, environ 700 stands d'artisans, de tisserands et de cuisines régionales bordent les ghats (Saras Mela et Shilp Mela), tandis que des troupes folkloriques de nombreux États jouent de la musique et dansent sur les rives. La semaine des grands événements réunit séminaires, rassemblement de sages, récitation collective de la Gita, spectacles et, pour la première fois en 2026, des programmes culturels à Jyotisar, le lieu même où la tradition situe l'enseignement de Krishna. Le soir, aartis, offrandes de lampes (deep daan) et illuminations transforment le bassin en miroir de flammes.",
+      "moment": "Le soir du Maha Aarti au bord de Brahma Sarovar : des prêtres lèvent les grandes lampes à flammes multiples face à l'eau, des milliers de petites lampes flottent sur le bassin et le char de pierre de Krishna et Arjuna se découpe sur l'île au crépuscule.",
+      "moments": [
+        {
+          "quand": "Toute la durée du festival, en journée",
+          "titre": "La foire des artisans",
+          "texte": "Saras Mela et Shilp Mela : des centaines de stands d'artisanat, de textiles et de spécialités régionales le long des rives, avec des artisans venus de toute l'Inde et de plusieurs pays étrangers."
+        },
+        {
+          "quand": "Après-midi, sur les rives",
+          "titre": "Musiques et danses populaires",
+          "texte": "Troupes en turbans colorés, danse haryanvie et rajasthanie, Kachhi Ghodi (danse du cheval factice), timbales nagada, flûtes et been, la flûte des charmeurs de serpents."
+        },
+        {
+          "quand": "14-20 décembre 2026",
+          "titre": "La semaine des grands événements",
+          "texte": "Inauguration officielle (en 2026 par le président de Maurice), séminaire international sur la Gita, conférence des sages, procession de la Gita, salon du livre, spectacle son et lumière, et soirées culturelles retransmises depuis Jyotisar."
+        },
+        {
+          "quand": "Au crépuscule",
+          "titre": "Maha Aarti et deep daan",
+          "texte": "Au son des conques et des hymnes, les grandes lampes sont élevées face au bassin et des lampes de terre sont offertes à l'eau ; les vidéos des éditions passées montrent un Deepotsav où les rives entières s'illuminent."
+        },
+        {
+          "quand": "Gita Jayanti, 20 décembre 2026",
+          "titre": "L'anniversaire de la Gita",
+          "texte": "Jour de Mokshada Ekadashi : récitations de la Bhagavad-Gita, pujas et affluence de pèlerins sur les ghats et à Jyotisar."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Kurukshetra est à environ 2 h 30-3 h de route ou de train de Delhi ; la gare de Kurukshetra Junction est la plus proche, l'aéroport le plus proche est Chandigarh. Jyotisar se trouve à une dizaine de kilomètres de Brahma Sarovar (distance à vérifier sur place)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La semaine des grands événements (14-20 décembre en 2026) et la fin d'après-midi : on flâne dans la foire, puis on s'installe tôt sur les ghats pour l'aarti du soir. Les week-ends et Gita Jayanti sont très fréquentés."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Brahma Sarovar est un lieu de bain et de prière : retirez vos chaussures sur les ghats et dans les temples, ne photographiez pas les fidèles en plein rite sans leur accord et laissez la place aux officiants pendant l'aarti. Alcool et viande sont mal venus autour du bassin."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements couvrant épaules et jambes, chaussures faciles à retirer et une bonne couche chaude : les soirées de décembre sont froides au bord de l'eau et le brouillard peut perturber trains et routes."
+        }
+      ],
+      "le_saviez_vous": "Sur l'île de Brahma Sarovar se dresse un grand char de pierre noire montrant Krishna conduisant Arjuna, et la tradition locale attribue le creusement du bassin au roi Kuru, l'ancêtre qui a donné son nom à Kurukshetra et aux Kauravas du Mahabharata."
+    }
+  }
 }

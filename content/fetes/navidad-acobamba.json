@@ -77,10 +77,97 @@
   ],
   "sources": [
     "https://andina.pe/agencia/noticia-navidad-peru-asi-se-celebra-jubilo-provincias-nacimiento-jesus-967498.aspx",
-    "https://andina.pe/agencia/noticia-navidad-peru-conoce-las-festividades-regionales-celebran-nacimiento-jesus-922539.aspx"
+    "https://andina.pe/agencia/noticia-navidad-peru-conoce-las-festividades-regionales-celebran-nacimiento-jesus-922539.aspx",
+    "https://diariocorreo.pe/edicion/huancavelica/huancavelica-celebran-la-navidad-en-acobamba-el-corazon-de-los-andes-noticia/",
+    "https://vlex.com.pe/vid/resolucion-vice-ministerial-n-576660794",
+    "https://www.youtube.com/watch?v=VM-QzWF02w0",
+    "https://www.youtube.com/watch?v=EsJj6zrRwZ0",
+    "https://www.youtube.com/watch?v=AFrRSOSh5Sc",
+    "https://www.youtube.com/watch?v=KrQipLvBYTQ",
+    "https://www.youtube.com/watch?v=8_jtw60vxds",
+    "https://www.youtube.com/watch?v=P3YLN08brEU",
+    "https://www.youtube.com/watch?v=YkH6f6yHrdM"
   ],
   "featured": false,
   "added": "2026-12-21",
   "updated": "2026-12-21",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "navidad-acobamba.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "Sur la place, devant l'église coloniale Saint-Jean-Baptiste, l'Enfant Jésus d'un des deux quartiers sort en procession, escorté par les comparsas de caporales, de negritos masqués et de chutos, au son d'une fanfare."
+    },
+    "palette": [
+      "#2F6B3A",
+      "#C8A15A",
+      "#B8322A",
+      "#F3EBDD",
+      "#2A2420"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À 3 200 mètres d'altitude, deux quartiers d'Acobamba se disputent pendant une semaine l'honneur de fêter le mieux leur Enfant Jésus, en dansant le souvenir des muletiers qui reliaient jadis la côte, la sierra et la forêt.",
+      "type": "Noël andin (fête religieuse et rivalité de quartiers, danses de comparsas)",
+      "lieu": {
+        "ville": "Acobamba",
+        "region": "Province d'Acobamba, région de Huancavelica",
+        "pays": "Pérou",
+        "contexte": "Chef-lieu de province perché vers 3 200 m dans les Andes centrales, entre collines cultivées et vallées profondes ; fin décembre, c'est la saison des pluies : averses l'après-midi, campagne verte, nuits fraîches et soleil vif en altitude."
+      },
+      "dates": {
+        "texte": "Du mardi 22 au mardi 29 décembre 2026 (programme à confirmer auprès de la municipalité) ; même période en décembre 2027.",
+        "regle": "Date fixe : semaine de Noël, du 22 au 29 décembre ; la fête est « lancée » dès la fin septembre par les quartiers organisateurs."
+      },
+      "resume": "Chaque Noël, Acobamba se partage entre deux barrios rivaux : Santos, autour de l'église mère Saint-Jean-Baptiste et de la place Sucre, et Ccollo, dit Pueblo Viejo, autour de l'église de la place José Olaya. Chacun, par ses mayordomos, vénère sa propre image de l'Enfant Jésus et rivalise pour organiser la plus belle fête. Les comparsas font revivre l'arriería, ce commerce à dos de mule qui reliait la côte, les Andes et l'Amazonie : caporal, retaguardia, quitacaporal, negrito, chuto ou chuti, chacota et latamacho y ont chacun leur rôle et leur chorégraphie. Le Ministère de la Culture l'a déclarée Patrimoine culturel de la Nation en 2015.",
+      "moment": "Sur la place, devant l'église coloniale Saint-Jean-Baptiste, l'Enfant Jésus d'un des deux quartiers sort en procession, escorté par les comparsas de caporales, de negritos masqués et de chutos, au son d'une fanfare.",
+      "moments": [
+        {
+          "quand": "Fin septembre",
+          "titre": "Le lancement",
+          "texte": "Les quartiers annoncent officiellement la Navidad plusieurs mois à l'avance, signe de l'ampleur de la préparation (mayordomos, costumes, fanfares)."
+        },
+        {
+          "quand": "23-24 décembre",
+          "titre": "Veille de Noël et processions",
+          "texte": "Les Enfants Jésus de Santos et de Pueblo Viejo sont portés en procession dans les rues, entourés des danseurs et des fanfares ; messe de la Nativité (horaires à confirmer)."
+        },
+        {
+          "quand": "Autour du 25 décembre",
+          "titre": "L'atipanacuy des caporales",
+          "texte": "Les caporales des deux barrios s'affrontent en danses et chorégraphies : un défi d'endurance et d'élégance où chaque quartier défend son honneur."
+        },
+        {
+          "quand": "Vers le 27 décembre",
+          "titre": "Concours de chutos et de fanfares",
+          "texte": "Des vidéos de 2015 montrent ce jour-là un concours de chutos maniant le fouet et un concours de fanfares ; le jour exact peut varier d'une année à l'autre."
+        },
+        {
+          "quand": "28-29 décembre",
+          "titre": "Derniers jours",
+          "texte": "Les festivités se poursuivent jusqu'au 29 décembre avec danses de quartier et passation des charges (déroulé précis à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Acobamba est desservie par la route depuis Huancavelica et Huancayo, par des pistes de montagne : comptez plusieurs heures (durées à vérifier sur place). Hébergement très limité : réservez tôt ou logez dans une ville voisine."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les journées autour du 24-25 décembre pour les processions des deux Enfants Jésus et l'atipanacuy des caporales ; vers le 27 pour les concours de chutos et de fanfares."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une fête de dévotion : restez discret pendant les messes et les processions, demandez avant de photographier les danseurs de près et ne vous glissez pas dans les comparsas sans y être invité. Les fouets des chutos claquent fort : gardez vos distances."
+        },
+        {
+          "titre": "Tenue et santé",
+          "texte": "Altitude d'environ 3 200 m : acclimatez-vous un ou deux jours avant. Couches chaudes pour les soirées, imperméable pour les averses de décembre, crème solaire et chapeau."
+        }
+      ],
+      "le_saviez_vous": "Selon l'historien Francisco Navarro, cité par le Diario Correo, la Navidad d'Acobamba est née de l'arriería et du troc : les danseurs ont pris la place des muletiers d'origine et les habitants ont peu à peu inventé leurs pas, leurs costumes et leurs répertoires."
+    }
+  }
 }

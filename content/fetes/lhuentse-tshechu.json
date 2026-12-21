@@ -41,10 +41,93 @@
   ],
   "videos": [],
   "sources": [
-    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf"
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf",
+    "https://a.storyblok.com/f/171618/x/882184a9e7/tentative_festival_dates_2027-1.pdf",
+    "https://windhorsetours.com/festival/lhuentse-tsechu",
+    "https://littlebhutan.com/travel-guide/festival-calendar/",
+    "https://www.bookmytour.bt/bhutan-events/lhuentse-tshechu",
+    "https://mybhutan.com/explorer/festivals/lhuentse-festival",
+    "https://en.wikipedia.org/wiki/Lhuntse_Dzong",
+    "https://en.wikivoyage.org/wiki/Lhuentse",
+    "https://www.youtube.com/watch?v=oGddHbdlecM",
+    "https://www.youtube.com/watch?v=IFJAsDyixXQ",
+    "https://www.youtube.com/watch?v=-4clmv8GOT0"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-21",
+  "by": "agent",
+  "illustration": {
+    "file": "lhuentse-tshechu.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "Au petit matin du dernier jour, dans la cour du Lhuentse Dzong perché sur son éperon, le grand thongdrel est déroulé sur la façade blanchie tandis que les danseurs masqués tournent dans la cour devant les villageoises en kushüthara."
+    },
+    "palette": [
+      "#7A1F2B",
+      "#E3A72F",
+      "#F4F1EA",
+      "#2F5D50",
+      "#1C2433"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au bout d'une vallée étroite de l'est du Bhoutan, dans le berceau de la dynastie royale, le dzong de Lhuentse danse cinq jours durant pour Guru Rinpoché, devant des familles parées des plus beaux tissages du pays.",
+      "type": "tshechu, fête bouddhique de danses masquées (cham) en l'honneur de Guru Rinpoché",
+      "lieu": {
+        "ville": "Lhuentse",
+        "region": "District (dzongkhag) de Lhuentse, Kurtoe, est du Bhoutan",
+        "pays": "Bhoutan",
+        "contexte": "Forteresse-monastère dressée sur un éperon au-dessus de la rivière Kuri Chhu, au fond d'une vallée encaissée et boisée, à environ 3 heures de route (74 km) au nord de Mongar ; en décembre, ciel sec et lumineux, journées fraîches et nuits froides, après la récolte du riz."
+      },
+      "dates": {
+        "texte": "Du 17 au 21 décembre 2026, thongdrel le 21 ; prochaine édition annoncée du 5 au 9 janvier 2028, avec thongdrel le 9 (aucune édition dans l'année civile 2027). Dates indicatives, à reconfirmer.",
+        "regle": "Calendrier lunaire bhoutanais : dates fixées par le dzong et l'administration du district, publiées environ un an à l'avance dans la liste indicative de l'Association des voyagistes du Bhoutan (ABTO) ; la fête se décale donc chaque année, de décembre à janvier."
+      },
+      "resume": "Le Lhuentse Dzong, fondé comme monastère en 1543 par Kuenga Wangpo, fils du saint Pema Lingpa, puis érigé en forteresse en 1654, garde une région chère au Bhoutan : c'est la terre ancestrale de la maison royale des Wangchuck, et les tisserandes du village de Khoma y produisent la kushüthara, brocart de soie réputé le plus beau du pays. Pendant cinq jours, moines et laïcs exécutent dans la cour les danses masquées du tshechu, accompagnées de chants et de danses populaires propres à la région, et les reliques sacrées du dzong sont exposées aux fidèles. Assister aux cham est réputé purifier et apporter des mérites : les familles viennent des villages alentour dans leurs plus beaux habits, avec pique-niques et provisions. Le dernier jour à l'aube, un grand thongdrel, tenture sacrée appliquée, est déroulé pour quelques heures : le voir, dit-on, libère par la seule vue.",
+      "moment": "Au petit matin du dernier jour, dans la cour du Lhuentse Dzong perché sur son éperon, le grand thongdrel est déroulé sur la façade blanchie tandis que les danseurs masqués tournent dans la cour devant les villageoises en kushüthara.",
+      "moments": [
+        {
+          "quand": "Veille et premiers jours",
+          "titre": "Les premières danses dans la cour",
+          "texte": "Les cham commencent dans la cour du dzong ; le détail du programme propre à Lhuentse n'est pas publié et reste à confirmer sur place."
+        },
+        {
+          "quand": "Chaque jour",
+          "titre": "Danses masquées et atsaras",
+          "texte": "Danseurs aux masques de divinités et d'animaux, jupes de brocart tournoyantes, cymbales, longues trompes et tambours ; entre deux danses, les atsaras, bouffons masqués, font rire l'assistance."
+        },
+        {
+          "quand": "Chaque jour",
+          "titre": "Chants et danses de Kurtoe",
+          "texte": "Les sources touristiques soulignent des chants et danses populaires propres à la région, exécutés par les habitants entre les cham."
+        },
+        {
+          "quand": "Dernier jour, à l'aube (21 décembre 2026)",
+          "titre": "Le thongdrel",
+          "texte": "La grande tenture sacrée est déroulée avant le lever du soleil et repliée dans la matinée : c'est le moment où l'affluence est la plus forte et où les fidèles reçoivent les bénédictions."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Le Bhoutan se visite avec un voyagiste agréé et un guide, en acquittant la taxe de développement durable. Comptez environ 3 heures de route de montagne depuis Mongar, elle-même à une longue journée de route de Bumthang ; hébergement très simple à Lhuentse, réservez par votre agence."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le dernier jour, dès l'aube, pour le thongdrel ; les jours précédents, moins fréquentés, permettent de voir les danses de près et de visiter Khoma, le village des tisserandes."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le tshechu est une cérémonie religieuse : ne traversez jamais l'aire des danses, ne vous asseyez pas devant les fidèles, pas de drone ni de flash, et demandez à votre guide où la photo est permise ; la photographie est en général interdite à l'intérieur des temples du dzong."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue correcte couvrant bras et jambes, et une écharpe de cérémonie si votre guide vous en procure une pour entrer dans le dzong ; couches chaudes indispensables, l'aube de décembre est glaciale."
+        }
+      ],
+      "le_saviez_vous": "Dasho Jigme Namgyal, père du premier roi du Bhoutan, est né près de Lhuentse en 1825 : c'est pourquoi ce district reculé est considéré comme le berceau de la dynastie Wangchuck."
+    }
+  }
 }

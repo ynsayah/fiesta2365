@@ -94,10 +94,94 @@
   "sources": [
     "https://www.lapresse.tn/2026/12/11/tozeur-se-prepare-a-une-forte-affluence-touristique-durant-les-vacances-dhiver/",
     "https://www.discovertunisia.com/en/evenements/43rd-edition-international-festival-oases-tozeur",
-    "https://www.smithsonianmag.com/blogs/smithsonian-center-folklife-cultural-heritage/2023/05/11/international-oasis-festival-tozeur-tunisia/"
+    "https://www.smithsonianmag.com/blogs/smithsonian-center-folklife-cultural-heritage/2023/05/11/international-oasis-festival-tozeur-tunisia/",
+    "https://kapitalis.com/tunisie/2026/11/28/tozeur-se-prepare-pour-son-festival-des-oasis/",
+    "https://realites.com.tn/fr/tozeur-accueille-la-47e-edition-du-festival-international-oasis/",
+    "https://kapitalis.com/tunisie/2024/12/31/le-djerid-vibre-aux-rythmes-du-festival-des-oasis-de-tozeur/",
+    "https://folklife.si.edu/magazine/international-oasis-festival-tozeur-tunisia",
+    "https://tunis.events/en/festivals-tunisie/festival-des-oasis",
+    "https://www.webdo.tn/fr/actualite/evenement/tunisie-festival-international-des-oasis-de-tozeur-decembre/180655/",
+    "https://www.youtube.com/watch?v=wDeeqfo9Yfw",
+    "https://www.youtube.com/watch?v=RSijemIjy3Q",
+    "https://www.youtube.com/watch?v=Q4uVq0keTIc",
+    "https://www.youtube.com/watch?v=14P03C6xHAM",
+    "https://www.youtube.com/watch?v=79dwNRfJa40"
   ],
   "featured": false,
   "added": "2026-12-21",
   "updated": "2026-12-21",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "festival-oasis-tozeur.svg",
+    "added": "2026-12-21",
+    "alt": {
+      "fr": "Le grand défilé traverse Tozeur en fin d'après-midi : cavaliers sur des chevaux parés, tambours en tuniques blanches et caravane de mariage avancent entre les façades de brique ocre, la palmeraie en toile de fond."
+    },
+    "palette": [
+      "#C8833F",
+      "#E9C27A",
+      "#2E5E3A",
+      "#B3262E",
+      "#F3EDE0"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Fin décembre, au bord du chott el-Djérid, Tozeur ouvre ses palmeraies à la fête : chevaux parés, tambours, caravanes de mariage et chants soufis célèbrent la saison des dattes depuis 1938.",
+      "type": "festival populaire et folklorique de l'oasis, autour de la récolte des dattes",
+      "lieu": {
+        "ville": "Tozeur",
+        "region": "Djérid, gouvernorat de Tozeur",
+        "pays": "Tunisie",
+        "contexte": "Grande oasis du sud-ouest tunisien, ancienne étape caravanière entre la Méditerranée et le Sahara, avec sa médina de brique ocre aux motifs géométriques (quartier d'Ouled el-Hadef) et sa vaste palmeraie de dattiers, au bord du chott el-Djérid, immense lac salé. Fin décembre, ciel sec et lumineux, journées douces (autour de 18-20 °C), nuits fraîches."
+      },
+      "dates": {
+        "texte": "47e édition du mardi 22 au samedi 26 décembre 2026 ; édition 2027 attendue fin décembre, dates à confirmer.",
+        "regle": "Chaque année fin décembre, pendant les vacances scolaires d'hiver ; les dates sont fixées par le ministère des Affaires culturelles et la délégation régionale (21-23 décembre en 2023, 27-30 en 2024, 26-29 en 2025)."
+      },
+      "resume": "Né en 1938 sous le nom de Fête du palmier-dattier, le Festival international des Oasis de Tozeur est l'un des plus anciens de Tunisie ; il en est à sa 47e édition en 2026, après plusieurs interruptions. Il ouvre sur un carnaval et un grand spectacle qui raconte l'histoire de l'oasis, de la Thusuros antique à Biled al-Jerid, « la terre des palmes », avec cavaliers sur chevaux décorés et un personnage-guide, « l'Esprit de Tozeur ». Défilés de fanfares et de troupes venues de Tunisie et des pays voisins, courses de chevaux et de dromadaires, musiques soufies (stambali, aïssaouia), foire aux dattes et marché de l'artisanat du Djérid occupent la ville. Le soir, des concerts gratuits réunissent des milliers de spectateurs sur la grande scène de l'oasis.",
+      "moment": "Le grand défilé traverse Tozeur en fin d'après-midi : cavaliers sur des chevaux parés, tambours en tuniques blanches et caravane de mariage avancent entre les façades de brique ocre, la palmeraie en toile de fond.",
+      "moments": [
+        {
+          "quand": "Premier jour",
+          "titre": "Carnaval et spectacle d'ouverture",
+          "texte": "Un cortège festif lance le festival, suivi d'un grand spectacle historique mêlant cavaliers, costumes de Romains aux épées de bois et figures de l'histoire de l'oasis."
+        },
+        {
+          "quand": "En journée",
+          "titre": "Défilés dans la ville",
+          "texte": "Fanfares, joueurs de tambour en longues tuniques blanches, calèches, caravanes de mariage aux tenues chatoyantes : le public suit et la procession finit souvent en cercle de danse."
+        },
+        {
+          "quand": "Pendant le festival",
+          "titre": "Courses et palmeraie",
+          "texte": "Courses de chevaux et de dromadaires, fête des « Palmes » liée à la récolte des dattes, foire aux dattes, ateliers et expositions, animations dans la médina et à Dar Ben Azouz."
+        },
+        {
+          "quand": "Chaque soir",
+          "titre": "Concerts sous les palmiers",
+          "texte": "Chanteurs tunisiens, maghrébins et africains, musiciens soufis et groupes contemporains se succèdent sur la grande scène de la place Semaira, dans l'oasis, ou au stade municipal."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Tozeur a un aéroport international (Tozeur-Nefta), mais les vols réguliers sont rares : beaucoup viennent en voiture ou en louage depuis Tunis (environ 450 km) ou Gafsa. Réservez tôt, la ville est pleine pendant les vacances d'hiver, d'autant que le festival du Sahara de Douz (23-26 décembre 2026) a lieu au même moment, à environ 2 h de route."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le jour d'ouverture pour le carnaval et le grand spectacle ; l'après-midi pour les défilés dans la lumière rasante ; le soir pour les concerts, gratuits pour la plupart. Programme détaillé 2026 à confirmer auprès de la délégation régionale à la Culture."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La Tunisie est un pays musulman : demandez avant de photographier les femmes, les familles et les troupes de stambali, dont la musique a une dimension spirituelle. Les caravanes de mariage du défilé sont des reconstitutions ouvertes au public, mais une vraie noce reste une fête privée."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue couvrant épaules et genoux, chaussures fermées pour la palmeraie, et une bonne veste : les nuits de décembre sont froides dans le désert. Chapeau et lunettes pour la journée."
+        }
+      ],
+      "le_saviez_vous": "Le Djérid tire son nom du mot arabe qui désigne la palme ; Tozeur s'appelait jadis Biled al-Jerid, « la terre des palmes », et le festival y est né en 1938 comme une fête consacrée au palmier-dattier."
+    }
+  }
 }
