@@ -1,0 +1,81 @@
+{
+  "slug": "charangas-bejucal",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 22.9325,
+    "lng": -82.3867
+  },
+  "place": "Bejucal, Mayabeque",
+  "country": {
+    "fr": "Cuba",
+    "en": "Cuba"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Autour de Noël, nuit principale le 24 décembre ; programme exact à confirmer chaque année.",
+  "name": {
+    "fr": "Les Charangas de Bejucal",
+    "en": "The Charangas of Bejucal",
+    "es": "Charangas de Bejucal",
+    "pt": "Charangas de Bejucal",
+    "de": "Charangas von Bejucal",
+    "ru": "Чаранги Бехукаля",
+    "zh": "贝胡卡尔的查兰加节",
+    "hi": "बेहुकाल की चारांगास",
+    "ar": "شارانغاس بيخوكال",
+    "bn": "বেহুকালের চারাঙ্গাস"
+  },
+  "description": {
+    "fr": "Depuis plus de deux siècles, ce bourg colonial de Mayabeque se coupe en deux camps à Noël : La Ceiba de Plata contre l'Espina de Oro. Chars géants dévoilés au dernier moment, congas de tambours, trompettes et cencerros, feux d'artifice et costumes rivalisent toute la nuit autour de la place centrale.",
+    "en": "For more than two centuries this colonial town in Mayabeque has split into two camps at Christmas: La Ceiba de Plata versus the Espina de Oro. Giant floats unveiled at the last minute, congas of drums, trumpets and cowbells, fireworks and costumes compete all night around the main square.",
+    "es": "Fiesta navideña cubana donde dos bandos, La Ceiba de Plata y la Espina de Oro, compiten con carrozas, congas y fuegos artificiales.",
+    "pt": "Festa natalícia cubana em que dois grupos, La Ceiba de Plata e Espina de Oro, competem com carros alegóricos, congas e fogos.",
+    "de": "Kubanisches Weihnachtsfest, bei dem zwei Lager, La Ceiba de Plata und Espina de Oro, mit Festwagen, Congas und Feuerwerk wetteifern.",
+    "ru": "Кубинский рождественский праздник: два лагеря, «Серебряная сейба» и «Золотой шип», соревнуются платформами, конгами и фейерверками.",
+    "zh": "古巴圣诞节庆：“银木棉”与“金刺”两派以花车、康加鼓队和烟火一较高下。",
+    "hi": "क्यूबा का क्रिसमस उत्सव जिसमें दो दल झाँकियों, कोंगा और आतिशबाज़ी से होड़ करते हैं।",
+    "ar": "احتفال كوبي بالميلاد يتنافس فيه فريقان بالعربات المزيّنة وطبول الكونغا والألعاب النارية.",
+    "bn": "কিউবার বড়দিনের উৎসব, যেখানে দুই দল সজ্জিত গাড়ি, কোঙ্গা ও আতশবাজিতে প্রতিযোগিতা করে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "Om_E9XJchME"
+    },
+    {
+      "id": "39oKji-fc1A"
+    },
+    {
+      "id": "SgLdNam613U"
+    },
+    {
+      "id": "rdS1OIYYmAo"
+    }
+  ],
+  "sources": [
+    "https://www.salsavida.com/event/cuba/bejucal/charangas-de-bejucal/",
+    "https://oncubanews.com/cuba/sociedad-cuba/tradiciones/regresa-la-tradicion-charangas-de-bejucal",
+    "https://www.diariolasamericas.com/las-fiestas-charangas-bejucal-son-declaradas-patrimonio-cultural-cuba-n3531889"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

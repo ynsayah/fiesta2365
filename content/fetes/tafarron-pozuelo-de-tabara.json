@@ -1,0 +1,67 @@
+{
+  "slug": "tafarron-pozuelo-de-tabara",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 41.7836,
+    "lng": -5.9008
+  },
+  "place": "Pozuelo de Tábara, Zamora (Castille-et-León)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "Fixe : du 24 au 27 décembre (vêpres chantées en latin le 25, quête et messe le 26, courses et tirage au sort le 27).",
+  "name": {
+    "fr": "Le Tafarrón et la Madama de Pozuelo de Tábara",
+    "en": "The Tafarrón and the Madama of Pozuelo de Tábara",
+    "es": "El Tafarrón y la Madama de Pozuelo de Tábara",
+    "pt": "O Tafarrón e a Madama de Pozuelo de Tábara",
+    "de": "Tafarrón und Madama von Pozuelo de Tábara",
+    "ru": "Тафаррон и Мадама из Посуэло-де-Табара",
+    "zh": "波苏埃洛-德塔瓦拉的塔法龙与夫人",
+    "hi": "पोसुएलो दे ताबारा का ताफ़ारोन और मदामा",
+    "ar": "تافارون ومادام بوثويلو دي تابارا",
+    "bn": "পোসুয়েলো দে তাবারার তাফারোন ও মাদামা"
+  },
+  "description": {
+    "fr": "Mascarade d'hiver classée bien d'intérêt culturel : le Tafarrón, couvert de sonnailles et armé d'une balle, saute et court dans le village, quête l'aguinaldo de maison en maison et poursuit ceux qui le provoquent, accompagné de la Madama et d'une dizaine de personnages. Il ne porte son masque qu'une fois, pour s'incliner devant saint Étienne pendant la procession ; le 27, on tire au sort les rôles de l'année suivante.",
+    "en": "A winter masquerade listed as intangible cultural heritage: the Tafarrón, hung with cowbells and carrying a ball, leaps and runs through the village, collects the aguinaldo from house to house and chases anyone who teases him, with the Madama and a dozen other characters. He wears his mask only once, to bow to St Stephen in the procession; on the 27th next year's roles are drawn by lot.",
+    "es": "Mascarada navideña de Zamora: el Tafarrón, con cencerros, corre, pide el aguinaldo y se inclina ante San Esteban.",
+    "pt": "Mascarada natalícia de Zamora: o Tafarrón, com chocalhos, corre, pede o aguinaldo e inclina-se perante Santo Estêvão.",
+    "de": "Weihnachtlicher Maskenbrauch in Zamora: der Tafarrón mit Kuhglocken rennt, sammelt Gaben und verneigt sich vor dem heiligen Stephan.",
+    "ru": "Рождественский маскарад в Саморе: Тафаррон с колокольцами бегает, собирает подарки и кланяется святому Стефану.",
+    "zh": "萨莫拉的圣诞面具节：身挂牛铃的塔法龙奔跑讨礼，并向圣斯德望鞠躬。",
+    "hi": "सामोरा का क्रिसमस मुखौटा उत्सव: घंटियों से लदा ताफ़ारोन दौड़ता है, उपहार माँगता है और संत स्टीफ़न को नमन करता है।",
+    "ar": "تنكّر الميلاد في سامورا: التافارون المعلّق بالأجراس يركض ويجمع العطايا وينحني أمام القديس إسطفانوس.",
+    "bn": "সামোরার বড়দিনের মুখোশ উৎসব: ঘণ্টা-ঝোলানো তাফারোন দৌড়ায়, উপহার চায় ও সেন্ট স্টিফেনকে প্রণাম করে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/el-tafarron-y-la-madama-de-pozuelo-de-tabara-pozuelo-de-tabara",
+    "https://www.jcyl.es/jcyl/patrimoniocultural/mascaradas/fichas/zamora/25%20ZA%20pozuelo%20tabara.pdf"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

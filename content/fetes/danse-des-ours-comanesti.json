@@ -1,0 +1,97 @@
+{
+  "slug": "danse-des-ours-comanesti",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 46.4167,
+    "lng": 26.4333
+  },
+  "place": "Comănești et vallée du Trotuș (Bacău, Moldavie roumaine)",
+  "country": {
+    "fr": "Roumanie",
+    "en": "Romania"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-27",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Entre Noël et le 31 décembre ; grand défilé à Comănești vers le 30 décembre (le 30 en 2024), date 2026 à confirmer.",
+  "name": {
+    "fr": "La danse des ours de Comănești",
+    "en": "Bear Dance of Comănești",
+    "es": "La danza de los osos de Comănești",
+    "pt": "A dança dos ursos de Comănești",
+    "de": "Der Bärentanz von Comănești",
+    "ru": "Танец медведей в Комэнешти",
+    "zh": "科默内什蒂的熊舞",
+    "hi": "कोमानेश्ती का भालू नृत्य",
+    "ar": "رقصة الدببة في كومانيشتي",
+    "bn": "কোমানেশতির ভালুক নৃত্য"
+  },
+  "description": {
+    "fr": "Entre Noël et le Nouvel An, des troupes vêtues de véritables peaux d'ours, parfois lourdes de 50 kg, descendent la vallée du Trotuș au son des tambours et des fifres pour chasser le mal de l'année finissante. Dans le jeu rituel, l'ours s'effondre, l'ursar le « soigne » et il se relève, symbole du renouveau ; le grand défilé de Comănești rassemble des dizaines de groupes.",
+    "en": "Between Christmas and New Year, troupes dressed in real bear skins, some weighing 50 kg, come down the Trotuș valley to drums and fifes to chase away the evil of the dying year. In the ritual play the bear collapses, the ursar 'heals' him and he rises again, a symbol of renewal; the big parade in Comănești gathers dozens of groups.",
+    "es": "Entre Navidad y Año Nuevo, grupos con pieles de oso auténticas bailan al son de tambores para ahuyentar el mal del año viejo.",
+    "pt": "Entre o Natal e o Ano Novo, grupos com peles de urso verdadeiras dançam ao som de tambores para afastar o mal do ano velho.",
+    "de": "Zwischen Weihnachten und Neujahr tanzen Gruppen in echten Bärenfellen zu Trommeln, um das Böse des alten Jahres zu vertreiben.",
+    "ru": "Между Рождеством и Новым годом группы в настоящих медвежьих шкурах танцуют под барабаны, изгоняя зло уходящего года.",
+    "zh": "圣诞至新年间，身披真熊皮的队伍随鼓声起舞，驱走旧年的邪祟。",
+    "hi": "क्रिसमस और नए साल के बीच असली भालू की खाल पहने टोलियाँ ढोल पर नाचकर पुराने साल की बुराई भगाती हैं।",
+    "ar": "بين الميلاد ورأس السنة ترقص فرق ترتدي جلود دببة حقيقية على قرع الطبول لطرد شرّ العام المنصرم.",
+    "bn": "বড়দিন ও নববর্ষের মাঝে আসল ভালুকের চামড়া পরা দলগুলো ঢোলের তালে নেচে পুরোনো বছরের অশুভ তাড়ায়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "People dressed in bear skins, marching (2).jpg",
+      "caption": {
+        "fr": "Défilé d'hommes en peaux d'ours"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Member of the Bears from Comănești, called ursar playing a whistle- Botoșani 2022.jpg",
+      "caption": {
+        "fr": "Ursar des ours de Comănești jouant du fifre"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "7baW1sATh0o"
+    },
+    {
+      "id": "4P4AHAJfpaw"
+    },
+    {
+      "id": "jgcHhGNPHlY"
+    },
+    {
+      "id": "dKDlt5Bcg78"
+    }
+  ],
+  "sources": [
+    "https://rove.me/to/romania/new-year-bears",
+    "https://www.aljazeera.com/gallery/2023/12/30/photos-romanias-annual-dancing-bears-festival-to-ward-off-evil-spirits"
+  ],
+  "featured": true,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

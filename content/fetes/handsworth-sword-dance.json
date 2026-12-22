@@ -1,0 +1,51 @@
+{
+  "slug": "handsworth-sword-dance",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 53.3697,
+    "lng": -1.3889
+  },
+  "place": "Handsworth et Woodhouse, Sheffield (Yorkshire du Sud, Angleterre)",
+  "country": {
+    "fr": "Royaume-Uni",
+    "en": "United Kingdom"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Fixe : 26 décembre (11 h à Woodhouse, midi à Handsworth).",
+  "name": {
+    "fr": "Danse des épées de Handsworth et Woodhouse",
+    "en": "Handsworth and Woodhouse Sword Dance"
+  },
+  "description": {
+    "fr": "Huit danseurs en uniformes d'allure militaire, armés d'épées d'un mètre, dansent à 11 h sur la place du marché de Woodhouse puis à midi devant l'église St Mary de Handsworth. La danse d'une dizaine de minutes se termine quand le capitaine brandit le « lock », l'étoile des épées entrelacées ; suivent une pièce de mummers et des carols du Yorkshire.",
+    "en": "Eight dancers in military-style uniforms with metre-long swords perform at 11 am in Woodhouse market square, then at noon outside St Mary's Church, Handsworth. The ten-minute dance ends with the captain holding aloft the 'lock', a star of interlaced swords; a mummers' play and Yorkshire carols follow."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "O0mf5hInPTA"
+    },
+    {
+      "id": "7FiksJgDRvc"
+    },
+    {
+      "id": "h_X1_Gr7NvU"
+    }
+  ],
+  "sources": [
+    "https://calendarcustoms.com/articles/handsworth-sword-dance/"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

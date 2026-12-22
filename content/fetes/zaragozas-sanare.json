@@ -1,0 +1,105 @@
+{
+  "slug": "zaragozas-sanare",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 9.7547,
+    "lng": -69.6528
+  },
+  "place": "Sanare, municipio Andrés Eloy Blanco (Lara)",
+  "country": {
+    "fr": "Venezuela",
+    "en": "Venezuela"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-28",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Fixe : 28 décembre (Saints-Innocents).",
+  "name": {
+    "fr": "Les Zaragozas de Sanare",
+    "en": "The Zaragozas of Sanare",
+    "es": "Las Zaragozas de Sanare",
+    "pt": "As Zaragozas de Sanare",
+    "de": "Die Zaragozas von Sanare",
+    "ru": "Сарагосы Санаре",
+    "zh": "萨纳雷的萨拉戈萨舞",
+    "hi": "सानारे की सारागोसा",
+    "ar": "زاراغوزات سانار",
+    "bn": "সানারের সারাগোসা"
+  },
+  "description": {
+    "fr": "Le jour des Saints-Innocents, des centaines de danseurs masqués, couverts de costumes bariolés et de grelots, avancent lentement dans les rues de ce bourg paysan des Andes du Lara en criant « ¡Ay Zaragoza! ». Partis à l'aube de la maison de la défunte capitaine María Valeria González, ils entendent la messe de 6 h à l'église San Isidro avant de danser toute la journée.",
+    "en": "On Holy Innocents' Day hundreds of masked dancers in motley costumes and jingle bells move slowly through the streets of this farming town in the Lara Andes, crying '¡Ay Zaragoza!'. Setting out at dawn from the house of the late captain María Valeria González, they hear 6 am mass at San Isidro church before dancing all day.",
+    "es": "Día de los Santos Inocentes en Lara: cientos de enmascarados con cascabeles bailan gritando «¡Ay Zaragoza!».",
+    "pt": "Dia dos Santos Inocentes em Lara: centenas de mascarados com guizos dançam gritando «Ay Zaragoza!».",
+    "de": "Tag der Unschuldigen Kinder in Lara: Hunderte Maskierte mit Schellen tanzen und rufen „¡Ay Zaragoza!“.",
+    "ru": "День святых младенцев в Ларе: сотни ряженых с бубенцами танцуют с криком «Ай, Сарагоса!».",
+    "zh": "委内瑞拉拉腊州的诸圣婴孩节：数百名戴面具挂铃铛的舞者高喊“哎，萨拉戈萨！”起舞。",
+    "hi": "लारा में पवित्र निर्दोषों का दिन: घुँघरू पहने सैकड़ों नक़ाबपोश “आय सारागोसा!” चिल्लाते हुए नाचते हैं।",
+    "ar": "يوم الأبرياء القديسين في لارا: مئات المقنّعين بالأجراس يرقصون صائحين «آي ثاراغوثا!».",
+    "bn": "লারায় পবিত্র নিষ্পাপদের দিন: ঘুঙুর পরা শত শত মুখোশধারী «আই সারাগোসা!» বলে নাচে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Zaragoza de Sanare.jpg",
+      "caption": {
+        "fr": "Une Zaragoza de Sanare"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Vamos a bailar en la Zaragozas.jpg",
+      "caption": {
+        "fr": "Danse des Zaragozas"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Monumento a La Zaragoza. Sanare, estado Lara. Venezuela..JPG",
+      "caption": {
+        "fr": "Monument à la Zaragoza, Sanare"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "sXOugnWDgA4"
+    },
+    {
+      "id": "brZdZWZq4cA"
+    },
+    {
+      "id": "FHu5rRQvFW8"
+    },
+    {
+      "id": "IhdMQLhc8x8"
+    }
+  ],
+  "sources": [
+    "https://lapatilla.com/2020/12/28/ay-zaragoza-sanare-celebra-dia-de-santos-inocentes-pese-a-la-pandemia/",
+    "https://www.aporrea.org/cultura/n336213.html"
+  ],
+  "featured": true,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

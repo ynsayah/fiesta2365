@@ -1,0 +1,45 @@
+{
+  "slug": "ninos-jesus-pucara",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -15.045,
+    "lng": -70.37
+  },
+  "place": "Pucará, province de Lampa (Puno)",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Procession le 25 décembre au matin, concours de danses l'après-midi ; fête de huit jours (programme 2026 à confirmer).",
+  "name": {
+    "fr": "Fête des Enfants Jésus de Pucará",
+    "en": "Feast of the Christ Children of Pucará"
+  },
+  "description": {
+    "fr": "Dans ce bourg de l'Altiplano célèbre pour ses taureaux de céramique, les Enfants Jésus des familles sortent en procession le matin de Noël, puis l'après-midi est livré à un grand concours de danses folkloriques. La fête dure huit jours, au pied de l'église et du site préinca de Pucará.",
+    "en": "In this Altiplano town famous for its ceramic bulls, families' Christ Child figures go out in procession on Christmas morning, and the afternoon is given over to a big folk-dance contest. The feast lasts eight days, beneath the church and the pre-Inca site of Pucará."
+  },
+  "translations_machine": [],
+  "photos": [],
+  "videos": [
+    {
+      "id": "SDeiHBqo2s4"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-navidad-asi-se-celebra-esta-fiesta-religiosa-provincias-736786.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

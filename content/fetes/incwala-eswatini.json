@@ -16,10 +16,10 @@
     {
       "year": 2026,
       "start": "2026-12-01",
-      "end": "2026-12-07"
+      "end": "2026-12-28"
     }
   ],
-  "rule": "Début décembre, date à confirmer : le calendrier dépend de la lune et des astrologues royaux.",
+  "rule": "Lunaire : petite Incwala début décembre, grande Incwala jusqu'au jour principal, 4e jour après la pleine lune la plus proche du 21 décembre (Incwala Day férié le 28 décembre 2026).",
   "name": {
     "fr": "Incwala (début du cycle)",
     "en": "Incwala (start of the cycle)"
@@ -39,13 +39,17 @@
     },
     {
       "id": "Db9-VeIz0Mc"
+    },
+    {
+      "id": "Ck-myVE0bqc"
     }
   ],
   "sources": [
-    "https://gov.sz/index.php/component/content/article/127-home-affairs/2369-the-annual-incwala-ceremony-begins?Itemid=799"
+    "https://gov.sz/index.php/component/content/article/127-home-affairs/2369-the-annual-incwala-ceremony-begins?Itemid=799",
+    "https://www.officeholidays.com/holidays/swaziland/incwala-day"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "by": "agent"
 }

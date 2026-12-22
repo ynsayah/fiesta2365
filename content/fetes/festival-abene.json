@@ -1,0 +1,79 @@
+{
+  "slug": "festival-abene",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 12.99,
+    "lng": -16.72
+  },
+  "place": "Abéné, Kafountine, Basse-Casamance (Ziguinchor)",
+  "country": {
+    "fr": "Sénégal",
+    "en": "Senegal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Habituellement du 26 décembre au 2 janvier (31e édition en 2025-2026) ; dates 2026-2027 à confirmer.",
+  "name": {
+    "fr": "Festival d'Abéné",
+    "en": "Abéné Festival",
+    "es": "Festival de Abéné",
+    "pt": "Festival de Abéné",
+    "de": "Abéné-Festival",
+    "ru": "Фестиваль в Абене",
+    "zh": "阿贝内节",
+    "hi": "अबेने उत्सव",
+    "ar": "مهرجان أبيني",
+    "bn": "আবেনে উৎসব"
+  },
+  "description": {
+    "fr": "Chaque fin d'année depuis une trentaine d'éditions, ce village de pêcheurs de Basse-Casamance devient la scène des percussions et danses diola, mandingues, balantes et karones, avec des troupes venues de Gambie et de Guinée-Bissau. Les ballets se succèdent sur la place et au bord de l'océan, du lendemain de Noël au 2 janvier.",
+    "en": "Every year-end, for some thirty editions, this fishing village in Lower Casamance becomes a stage for Diola, Mandinka, Balanta and Karone drumming and dance, with troupes from The Gambia and Guinea-Bissau. Ballets follow one another on the square and by the ocean from Boxing Day to 2 January.",
+    "es": "Fin de año en Casamance: tambores y danzas diola, mandinga y balanta junto al océano, del 26 de diciembre al 2 de enero.",
+    "pt": "Fim de ano em Casamance: tambores e danças diola, mandinga e balanta junto ao oceano, de 26 de dezembro a 2 de janeiro.",
+    "de": "Jahresende in der Casamance: Trommeln und Tänze der Diola, Mandinka und Balanta am Ozean, vom 26. Dezember bis 2. Januar.",
+    "ru": "Конец года в Казамансе: барабаны и танцы диола, мандинка и баланта у океана, с 26 декабря по 2 января.",
+    "zh": "塞内加尔卡萨芒斯的年末盛会：迪奥拉、曼丁卡和巴兰塔族的鼓乐舞蹈在海边上演，12月26日至1月2日。",
+    "hi": "कासामांस में साल का अंत: समुद्र किनारे दिओला, मंडिंका और बलांता ढोल व नृत्य, 26 दिसंबर से 2 जनवरी तक।",
+    "ar": "نهاية العام في كازامانس: طبول ورقصات الديولا والماندينغ والبالانتا قرب المحيط من 26 ديسمبر إلى 2 يناير.",
+    "bn": "কাসামান্সে বছরের শেষ: সমুদ্রতীরে দিওলা, মান্দিঙ্কা ও বালান্তা ঢোল ও নাচ, ২৬ ডিসেম্বর থেকে ২ জানুয়ারি।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "DrU73mXY9wQ"
+    },
+    {
+      "id": "D_7KzCpWhjI"
+    },
+    {
+      "id": "m_uACgd_2xw"
+    },
+    {
+      "id": "F3ScGJp7FSg"
+    }
+  ],
+  "sources": [
+    "https://au-senegal.com/festival-d-abene,17672.html"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

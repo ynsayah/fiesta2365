@@ -1,0 +1,80 @@
+{
+  "slug": "huaylia-antabamba",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -14.365,
+    "lng": -72.877
+  },
+  "place": "Antabamba et Grau (Apurímac), et communauté apurimeña de Cusco",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-22",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "Fixe : entrée de la Navidad le 22 décembre, jour principal le 25, jusqu'au 27 décembre.",
+  "name": {
+    "fr": "La Huaylía d'Antabamba",
+    "en": "The Huaylía of Antabamba",
+    "es": "La Huaylía de Antabamba",
+    "pt": "A Huaylía de Antabamba",
+    "de": "Die Huaylía von Antabamba",
+    "ru": "Уайлия в Антабамбе",
+    "zh": "安塔班巴的瓦伊利亚",
+    "hi": "अंताबाम्बा की हुआइलिया",
+    "ar": "هوايليا أنتابامبا",
+    "bn": "আন্তাবাম্বার হুয়াইলিয়া"
+  },
+  "description": {
+    "fr": "Dans les hautes provinces d'Apurímac, des comparsas menées par le carguyoq portent un Enfant Jésus dans son berceau en chantant et dansant au son de la harpe et du violon, sur le refrain « huaylía, huaylijía ». À Antabamba ce sont les hommes qui chantent, à Grau seulement les femmes ; chaque huaylía dure jusqu'à une heure et certaines comptent 33 pas.",
+    "en": "In the highland provinces of Apurímac, comparsas led by the carguyoq carry a Christ Child in his cradle while singing and dancing to harp and violin, with the chorus 'huaylía, huaylijía'. In Antabamba the men sing, in Grau only the women; each huaylía can last an hour and some have 33 steps.",
+    "es": "Navidad andina de Apurímac: comparsas cantan y bailan con arpa y violín llevando al Niño Jesús en su cuna.",
+    "pt": "Natal andino de Apurímac: grupos cantam e dançam com harpa e violino levando o Menino Jesus no berço.",
+    "de": "Andine Weihnacht in Apurímac: Gruppen singen und tanzen zu Harfe und Geige und tragen das Jesuskind in der Wiege.",
+    "ru": "Андское Рождество в Апуримаке: группы поют и танцуют под арфу и скрипку, неся Младенца Иисуса в колыбели.",
+    "zh": "秘鲁阿普里马克的安第斯圣诞：队伍伴着竖琴和小提琴载歌载舞，抬着摇篮中的圣婴。",
+    "hi": "आपुरीमाक का एंडियन क्रिसमस: टोलियाँ वीणा और वायलिन पर गाती-नाचती हुई पालने में बाल यीशु को ले जाती हैं।",
+    "ar": "ميلاد أنديزي في أبوريماك: فرق تغني وترقص على أنغام القيثارة والكمان حاملةً الطفل يسوع في مهده.",
+    "bn": "আপুরিমাকের আন্দিজ বড়দিন: দলগুলো বীণা ও বেহালার সুরে নেচে-গেয়ে দোলনায় শিশু যিশুকে বহন করে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "imBJTFGRDLw"
+    },
+    {
+      "id": "AUwbqr2jVT8"
+    },
+    {
+      "id": "Flc5Or8HVYQ"
+    },
+    {
+      "id": "vBPnuvLeGQg"
+    }
+  ],
+  "sources": [
+    "https://larepublica.pe/sociedad/2019/12/26/huaylia-adoracion-de-todas-las-sangres-al-nino-jesus-lrsd",
+    "https://andina.pe/agencia/noticia-navidad-asi-se-celebra-esta-fiesta-religiosa-provincias-736786.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "grenoside-sword-dance",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 53.443,
+    "lng": -1.492
+  },
+  "place": "Grenoside, Sheffield (Yorkshire du Sud, Angleterre)",
+  "country": {
+    "fr": "Royaume-Uni",
+    "en": "United Kingdom"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Fixe : 26 décembre à 11 h (reporté au 27 si le 26 tombe un dimanche).",
+  "name": {
+    "fr": "Danse des épées de Grenoside",
+    "en": "Grenoside Sword Dance"
+  },
+  "description": {
+    "fr": "Le jour de la Saint-Étienne à 11 h, devant l'auberge Old Harrow, six danseurs en sabots et leur capitaine entrelacent de longues épées en une chaîne sans fin. Le moment saisissant est la « décapitation » rituelle du capitaine, encerclé par le nœud des lames, avant que tout le monde aille chanter les vieux carols du Yorkshire au pub.",
+    "en": "On Boxing Day at 11 am outside the Old Harrow Inn, six clog-wearing dancers and their captain link long swords into an unbroken chain. The striking moment is the ritual 'beheading' of the captain inside the knot of blades, before everyone heads into the pub to sing old Yorkshire carols."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Grenoside Sword Dance final figure.jpg",
+      "caption": {
+        "fr": "Figure finale de la danse des épées de Grenoside"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Grenoside1.JPG",
+      "caption": {
+        "fr": "Les danseurs de Grenoside"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "27n38vFDBcw"
+    },
+    {
+      "id": "7xSpIMZg9Ao"
+    },
+    {
+      "id": "34HUQEPyDeA"
+    },
+    {
+      "id": "_4lToCtXC8E"
+    }
+  ],
+  "sources": [
+    "https://calendarcustoms.com/articles/grenoside-sword-dance/"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

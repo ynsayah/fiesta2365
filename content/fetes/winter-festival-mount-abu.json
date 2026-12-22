@@ -1,0 +1,55 @@
+{
+  "slug": "winter-festival-mount-abu",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 24.5926,
+    "lng": 72.7156
+  },
+  "place": "Mount Abu, district de Sirohi (Rajasthan)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-29",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Fixe : du 29 au 31 décembre (programme du Tourist Reception Center à confirmer).",
+  "name": {
+    "fr": "Festival d'hiver de Mount Abu",
+    "en": "Mount Abu Winter Festival"
+  },
+  "description": {
+    "fr": "Dans la seule station d'altitude du Rajasthan, trois jours de musique et de danses populaires, de processions, de démonstrations de chameaux et d'artisanat marquent la fin de l'année. Le décor fait le charme : le lac Nakki, les collines des Aravalli et les temples jaïns de Dilwara tout proches.",
+    "en": "In Rajasthan's only hill station, three days of folk music and dance, processions, camel displays and crafts mark the end of the year. The setting is the charm: Nakki Lake, the Aravalli hills and the nearby Jain temples of Dilwara."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Shooting Point, Mount Abu.jpg",
+      "caption": {
+        "fr": "Point de vue de Mount Abu"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Lt1ChgUCHv0"
+    }
+  ],
+  "sources": [
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/rajasthan/winter-festival",
+    "https://en.wikipedia.org/wiki/Winter_Festival_at_Mount_Abu,_Rajasthan"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

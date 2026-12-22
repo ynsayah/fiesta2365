@@ -1,0 +1,93 @@
+{
+  "slug": "dhanu-thiruvathira-kerala",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 10.5243,
+    "lng": 76.2144
+  },
+  "place": "Tout le Kerala, notamment temple de Vadakkunnathan (Thrissur)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Mobile : nakshatra Thiruvathira du mois malayalam de Dhanu (24 décembre en 2026).",
+  "name": {
+    "fr": "Dhanu Thiruvathira au Kerala",
+    "en": "Dhanu Thiruvathira in Kerala",
+    "es": "Dhanu Thiruvathira en Kerala",
+    "pt": "Dhanu Thiruvathira em Kerala",
+    "de": "Dhanu Thiruvathira in Kerala",
+    "ru": "Дхану Тирувадира в Керале",
+    "zh": "喀拉拉邦的达努提鲁瓦蒂拉节",
+    "hi": "केरल में धनु तिरुवातिरा",
+    "ar": "دهانو تيروفاتيرا في كيرالا",
+    "bn": "কেরালায় ধনু তিরুবাতিরা"
+  },
+  "description": {
+    "fr": "La nuit de l'astérisme Thiruvathira du mois de Dhanu, les femmes du Kerala honorent Shiva : en cercle autour d'une lampe de bronze, elles dansent le Thiruvathirakali en frappant des mains sur les chants Thiruvathira pattu, puis se parent de fleurs à minuit (pathirapoochoodal). La première Thiruvathira après le mariage, la Poothiruvathira, est fêtée avec un soin particulier.",
+    "en": "On the night of the Thiruvathira asterism in the month of Dhanu, Kerala women honour Shiva: circling a bronze lamp, they dance the Thiruvathirakali, clapping to Thiruvathira pattu songs, then adorn themselves with flowers at midnight (pathirapoochoodal). The first Thiruvathira after marriage, the Poothiruvathira, is celebrated with special care.",
+    "es": "Noche dedicada a Shiva: las mujeres de Kerala bailan en círculo el Thiruvathirakali alrededor de una lámpara de bronce.",
+    "pt": "Noite dedicada a Shiva: as mulheres de Kerala dançam em círculo o Thiruvathirakali em torno de uma lamparina de bronze.",
+    "de": "Shiva geweihte Nacht: Frauen in Kerala tanzen im Kreis den Thiruvathirakali um eine Bronzelampe.",
+    "ru": "Ночь Шивы: женщины Кералы танцуют по кругу тирувадиракали вокруг бронзовой лампы.",
+    "zh": "献给湿婆的夜晚：喀拉拉邦妇女围着铜灯跳圆圈舞“提鲁瓦蒂拉卡利”。",
+    "hi": "शिव को समर्पित रात: केरल की महिलाएँ काँसे के दीपक के चारों ओर तिरुवातिराकली नृत्य करती हैं।",
+    "ar": "ليلة مكرّسة لشيفا: نساء كيرالا يرقصن رقصة تيروفاتيراكالي في دائرة حول مصباح برونزي.",
+    "bn": "শিবকে উৎসর্গিত রাত: কেরালার নারীরা পিতলের প্রদীপ ঘিরে বৃত্তাকারে তিরুবাতিরাকলি নাচেন।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Thiruvathirakali kerala.jpg",
+      "caption": {
+        "fr": "Thiruvathirakali au Kerala"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Thiruvathira dance.jpg",
+      "caption": {
+        "fr": "Danse de Thiruvathira"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "FZadZJoo9Ig"
+    },
+    {
+      "id": "Fj0h826Td-g"
+    },
+    {
+      "id": "-35OpndFt7A"
+    }
+  ],
+  "sources": [
+    "https://hindupad.com/thiruvathira-festival-2012-thiruvathirai-in-dhanu-month-in-kerala/"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

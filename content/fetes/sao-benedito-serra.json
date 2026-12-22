@@ -1,0 +1,96 @@
+{
+  "slug": "sao-benedito-serra",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": -20.1286,
+    "lng": -40.3078
+  },
+  "place": "Serra Sede, Serra (Espírito Santo)",
+  "country": {
+    "fr": "Brésil",
+    "en": "Brazil"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "Fixe : du 24 au 27 décembre (Puxada do navio le 25, Puxada et Fincada do mastro le 26).",
+  "name": {
+    "fr": "Fête de São Benedito de Serra",
+    "en": "Feast of São Benedito in Serra",
+    "es": "Fiesta de São Benedito de Serra",
+    "pt": "Festa de São Benedito da Serra",
+    "de": "Fest des São Benedito in Serra",
+    "ru": "Праздник Сан-Бенедиту в Серре",
+    "zh": "塞拉的圣本笃节",
+    "hi": "सेहा का साओ बेनेदितो उत्सव",
+    "ar": "عيد ساو بينيديتو في سيرا",
+    "bn": "সেহার সাঁউ বেনেদিতো উৎসব"
+  },
+  "description": {
+    "fr": "Depuis 181 ans, les bandes de congo capixaba — tambours, casacas et chants — honorent saint Benoît le More à Serra Sede. Le 25 au soir, on tire à la corde le navire Palermo ; le 26, le mât du saint est halé dans les rues puis planté dans un feu d'artifice, en souvenir de naufragés sauvés qui auraient remercié São Benedito.",
+    "en": "For 181 years the congo bands of Espírito Santo — drums, casacas and songs — have honoured St Benedict the Moor in Serra Sede. On the evening of the 25th the ship Palermo is hauled through town; on the 26th the saint's mast is pulled through the streets and planted amid fireworks, recalling shipwrecked sailors said to have thanked São Benedito.",
+    "es": "Las bandas de congo del Espírito Santo arrastran un barco y plantan el mástil del santo entre fuegos artificiales.",
+    "pt": "As bandas de congo capixabas puxam o navio e fincam o mastro do santo entre fogos de artifício.",
+    "de": "Congo-Bands aus Espírito Santo ziehen ein Schiff und richten unter Feuerwerk den Mast des Heiligen auf.",
+    "ru": "Оркестры конго из Эспириту-Санту тянут корабль и под фейерверк водружают мачту святого.",
+    "zh": "圣埃斯皮里图州的刚果乐队拖曳船只，在烟火中竖起圣人的旗杆。",
+    "hi": "एस्पिरितो सांतो के कोंगो बैंड जहाज़ खींचते हैं और आतिशबाज़ी के बीच संत का मस्तूल गाड़ते हैं।",
+    "ar": "فرق الكونغو في إسبيريتو سانتو تجرّ سفينة وتنصب سارية القديس وسط الألعاب النارية.",
+    "bn": "এস্পিরিতো সান্তোর কঙ্গো দল জাহাজ টানে এবং আতশবাজির মাঝে সাধুর মাস্তুল পোঁতে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Festa de congo.jpg",
+      "caption": {
+        "fr": "Bande de congo capixaba"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Congo Capixaba (4381581171).jpg",
+      "caption": {
+        "fr": "Congo capixaba"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "P373LSQH2Is"
+    },
+    {
+      "id": "S-9AK25DEoM"
+    },
+    {
+      "id": "pPwlBQ1ais0"
+    },
+    {
+      "id": "Q3OfVi3KGek"
+    }
+  ],
+  "sources": [
+    "https://www.es.gov.br/festa-de-sao-benedito-celebra-181-anos-de-fe-e-tradicao-na-serra-sede"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

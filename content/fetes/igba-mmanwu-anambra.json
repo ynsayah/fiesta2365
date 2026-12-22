@@ -1,0 +1,69 @@
+{
+  "slug": "igba-mmanwu-anambra",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 6.21,
+    "lng": 7.07
+  },
+  "place": "Awka, Onitsha, Nnewi et Ekwulobia (État d'Anambra)",
+  "country": {
+    "fr": "Nigeria",
+    "en": "Nigeria"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Du 26 décembre (Boxing Day) au dimanche suivant en 2025 ; dates 2026 à confirmer, sorties de masques tout au long de la période des fêtes.",
+  "name": {
+    "fr": "Igba Mmanwu, les mascarades de décembre en Anambra",
+    "en": "Igba Mmanwu, the December masquerades of Anambra"
+  },
+  "description": {
+    "fr": "Pendant « Onwa Dezemba », quand la diaspora igbo rentre au village, les sociétés de masques sortent à Awka, Onitsha, Nnewi et Ekwulobia : esprits ancestraux aux costumes de raphia, de tissus et de miroirs, dont l'immense Ijele reconnu par l'UNESCO. Danses, poursuites et musique d'ogene remplissent les places entre Noël et le Nouvel An.",
+    "en": "During 'Onwa Dezemba', when the Igbo diaspora returns home, masquerade societies come out in Awka, Onitsha, Nnewi and Ekwulobia: ancestral spirits in raffia, cloth and mirrors, including the towering UNESCO-listed Ijele. Dances, chases and ogene music fill the squares between Christmas and New Year."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Ijele masquerade from Anambra State.jpg",
+      "caption": {
+        "fr": "Mascarade Ijele de l'État d'Anambra"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Igbo Cultural Masquerade.jpg",
+      "caption": {
+        "fr": "Mascarade igbo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "oAlDwL7G7OM"
+    },
+    {
+      "id": "KhxbQVRcFFo"
+    },
+    {
+      "id": "-r9dTSK9cp8"
+    }
+  ],
+  "sources": [
+    "https://thearthubng.com/onwa-dezemba-through-masquerade-theatres-anambra-unveils-core-values-to-the-world/",
+    "https://ozikoro.com/traditional-festivals-and-masquerades-how-they-connect-to-christmas-in-eastern-nigeria/"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

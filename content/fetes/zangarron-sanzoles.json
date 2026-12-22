@@ -1,0 +1,88 @@
+{
+  "slug": "zangarron-sanzoles",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 41.4337,
+    "lng": -5.5617
+  },
+  "place": "Sanzoles, Tierra del Vino, Zamora (Castille-et-León)",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Fixe : vêpres le 25 décembre, fête principale le 26 décembre (Saint-Étienne).",
+  "name": {
+    "fr": "Le Zangarrón de Sanzoles",
+    "en": "The Zangarrón of Sanzoles",
+    "es": "El Zangarrón de Sanzoles",
+    "pt": "O Zangarrón de Sanzoles",
+    "de": "Der Zangarrón von Sanzoles",
+    "ru": "Сангаррон из Сансолеса",
+    "zh": "桑索莱斯的赞加龙",
+    "hi": "सान्सोलेस का सांगारोन",
+    "ar": "زانغارون سانسوليس",
+    "bn": "সানসোলেসের সাংগারোন"
+  },
+  "description": {
+    "fr": "Le lendemain de Noël, un jeune masqué de cuir et de chiffons multicolores, le Zangarrón, court les rues de ce village viticole de Zamora en cognant les passants avec des vessies gonflées. Il n'a pas le droit de parler de toute la journée ; après la procession de saint Étienne, les quintos partagent la « Comida del Mutis », un banquet où chaque mot prononcé coûte une amende.",
+    "en": "On the day after Christmas a young man in a leather mask and multicoloured rags, the Zangarrón, runs through this Zamora wine village striking passers-by with inflated bladders. He may not speak all day; after the procession of St Stephen the quintos share the 'Comida del Mutis', a banquet where every spoken word is fined.",
+    "es": "Mascarada de San Esteban en Zamora: un enmascarado mudo persigue a los vecinos con vejigas y los quintos celebran una comida en silencio.",
+    "pt": "Mascarada de Santo Estêvão em Zamora: um mascarado mudo persegue os moradores com bexigas e os rapazes celebram um banquete em silêncio.",
+    "de": "Maskenbrauch am Stephanstag in Zamora: ein stummer Maskierter jagt die Leute mit Schweinsblasen, die Burschen halten ein schweigendes Festmahl.",
+    "ru": "Маскарад в день святого Стефана в Саморе: немой ряженый гоняется за людьми с бычьими пузырями, а молодёжь устраивает пир в полном молчании.",
+    "zh": "萨莫拉圣斯德望节的面具习俗：一位不许说话的蒙面人挥舞充气膀胱追赶村民，青年们随后举行禁言宴席。",
+    "hi": "सामोरा में संत स्टीफ़न दिवस का मुखौटा उत्सव: एक मौन नक़ाबपोश फूले मूत्राशयों से लोगों का पीछा करता है और युवा मौन भोज करते हैं।",
+    "ar": "تنكّر يوم القديس إسطفانوس في سامورا: مقنّع صامت يطارد الناس بمثانات منفوخة، ويقيم الشبان مأدبة صامتة.",
+    "bn": "সামোরার সেন্ট স্টিফেন দিবসের মুখোশ উৎসব: এক নীরব মুখোশধারী ফোলানো মূত্রাশয় দিয়ে লোকদের তাড়া করে, তরুণেরা নীরব ভোজ করে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "El Zangarrón, Sanzoles.jpg",
+      "caption": {
+        "fr": "Le Zangarrón de Sanzoles"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "FcwBhwsCQ5s"
+    },
+    {
+      "id": "AOZiGyveQRs"
+    },
+    {
+      "id": "8qwRLdwNLf8"
+    },
+    {
+      "id": "BJC9TCnVXDY"
+    }
+  ],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/el-zangarron-de-sanzoles-sanzoles"
+  ],
+  "featured": true,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}

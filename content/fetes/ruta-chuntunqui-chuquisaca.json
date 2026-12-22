@@ -1,0 +1,90 @@
+{
+  "slug": "ruta-chuntunqui-chuquisaca",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -19.182,
+    "lng": -64.915
+  },
+  "place": "Tarabuco, Zudáñez, Villa Serrano et Sopachuy (Chuquisaca)",
+  "country": {
+    "fr": "Bolivie",
+    "en": "Bolivia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-23",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Route du 23 au 26 décembre 2026 ; marathon de danse à Sucre jusqu'au 30 décembre.",
+  "name": {
+    "fr": "Route du Chuntunqui de Chuquisaca",
+    "en": "Chuntunqui Route of Chuquisaca",
+    "es": "Ruta del Chuntunqui de Chuquisaca",
+    "pt": "Rota do Chuntunqui de Chuquisaca",
+    "de": "Chuntunqui-Route von Chuquisaca",
+    "ru": "Маршрут чунтунки в Чукисаке",
+    "zh": "丘基萨卡的春通基之路",
+    "hi": "चुकीसाका का चुंतुंकी मार्ग",
+    "ar": "طريق التشونتونكي في تشوكيساكا",
+    "bn": "চুকিসাকার চুনতুনকি পথ"
+  },
+  "description": {
+    "fr": "À Noël, Sucre et les bourgs de Chuquisaca dansent le chuntunqui, ronde joyeuse rythmée par charangos et clochettes autour des crèches. Après un mois de marathon de danse sur la place du 25 Mai, la « Route du Chuntunqui » relie Tarabuco, Zudáñez, Villa Serrano et Sopachuy pendant quatre jours, avec picantes et k'irusilla ; la région en prépare la candidature à l'UNESCO.",
+    "en": "At Christmas, Sucre and the towns of Chuquisaca dance the chuntunqui, a joyful round to charangos and little bells around the nativity scenes. After a month-long dance marathon on Plaza 25 de Mayo, the 'Chuntunqui Route' links Tarabuco, Zudáñez, Villa Serrano and Sopachuy for four days, with spicy dishes and k'irusilla; the region is preparing a UNESCO bid.",
+    "es": "Navidad en Chuquisaca: cuatro días de chuntunqui con charangos y cascabeles entre Tarabuco, Zudáñez, Villa Serrano y Sopachuy.",
+    "pt": "Natal em Chuquisaca: quatro dias de chuntunqui com charangos e guizos entre Tarabuco, Zudáñez, Villa Serrano e Sopachuy.",
+    "de": "Weihnachten in Chuquisaca: vier Tage Chuntunqui mit Charangos und Glöckchen zwischen Tarabuco, Zudáñez, Villa Serrano und Sopachuy.",
+    "ru": "Рождество в Чукисаке: четыре дня чунтунки с чаранго и бубенцами в Тарабуко, Сударьесе, Вилья-Серрано и Сопачуе.",
+    "zh": "玻利维亚丘基萨卡的圣诞：在塔拉布科等四镇，人们伴着恰朗戈琴与铃铛跳四天春通基舞。",
+    "hi": "चुकीसाका में क्रिसमस: तराबुको से सोपाचुय तक चारांगो और घंटियों के साथ चार दिन चुंतुंकी नृत्य।",
+    "ar": "الميلاد في تشوكيساكا: أربعة أيام من رقص التشونتونكي على أنغام الشارانغو والأجراس بين تارابوكو وسوباتشوي.",
+    "bn": "চুকিসাকায় বড়দিন: তারাবুকো থেকে সোপাচুয় পর্যন্ত চারাঙ্গো ও ঘুঙুরে চার দিনের চুনতুনকি নাচ।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Músicos con vestimenta tradicional durante la Gran Pukara de Tarabuco.jpg",
+      "caption": {
+        "fr": "Musiciens de Tarabuco en habit traditionnel"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "VTlwXxtKwIg"
+    },
+    {
+      "id": "n8XfjhZrNIg"
+    },
+    {
+      "id": "mO1KLTioLhg"
+    },
+    {
+      "id": "-Bb-Id7_5So"
+    }
+  ],
+  "sources": [
+    "https://correodelsur.com/local/20261202/el-chuntunqui-busca-el-reconocimiento-como-patrimonio-de-la-humanidad-ante-la-unesco.html",
+    "https://correodelsur.com/local/20261202/el-ritmo-de-los-chuntunquis-zumbara-durante-30-dias.html",
+    "https://correodelsur.com/local/20261202/zudanez-presenta-su-agenda-para-este-mes.html"
+  ],
+  "featured": false,
+  "added": "2026-12-22",
+  "updated": "2026-12-22",
+  "by": "agent"
+}
