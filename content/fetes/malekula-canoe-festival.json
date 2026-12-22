@@ -25,8 +25,8 @@
     "en": "Malekula Canoe Festival"
   },
   "description": {
-    "fr": "Sur un îlot de Malekula, les villages lancent leurs pirogues à balancier taillées et peintes à la main pour des courses et des démonstrations de navigation, au son des tambours et danses kastom.",
-    "en": "On an islet off Malekula, villages launch their hand-carved and hand-painted outrigger canoes for races and sailing displays, to the sound of drums and kastom dances."
+    "fr": "Sur l'îlot d'Atchin, au large de Malekula, un festival récent réunit courses de pirogues traditionnelles, danses kastom, cuisine et artisanat locaux ; annoncé du 22 au 24 décembre 2026, programme à confirmer.",
+    "en": "On Atchin islet off Malekula, a recent festival brings together traditional canoe races, kastom dances, local food and crafts; announced for 22–24 December 2026, programme to be confirmed."
   },
   "translations_machine": [],
   "photos": [
@@ -48,10 +48,94 @@
     }
   ],
   "sources": [
-    "https://www.vanuatu.travel/things-to-do/events/event/79-malekula-canoe-festival"
+    "https://www.vanuatu.travel/things-to-do/events/event/79-malekula-canoe-festival",
+    "https://www.vanuatu.travel/en/about-vanuatu/provinces/tafea/tanna/events-and-festivals-in-tanna/event/79-malekula-canoe-festival",
+    "https://tourism.gov.vu/en/news/general-updates/maskelynes-canoe-race-festival-2026-brings-yachts-and-visitors-to-south-malekula",
+    "https://www.getlostmagazine.com/?p=53711",
+    "https://southpacificislands.travel/be-part-of-malekulas-adventure/",
+    "https://ehrafworldcultures.yale.edu/cultures/oo12/documents/002",
+    "https://digitalpasifik.org/items/459857"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-22",
+  "by": "agent",
+  "illustration": {
+    "file": "malekula-canoe-festival.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "Une ligne de pirogues à balancier s'élance sur le lagon turquoise d'Atchin, pagaies levées, devant les villageois rassemblés sur la plage."
+    },
+    "palette": [
+      "#1fa6a0",
+      "#79b4d6",
+      "#2f6b3a",
+      "#1b2a3a",
+      "#e0563a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Juste avant Noël, sur le petit îlot d'Atchin au large de Malekula, les pirogues à balancier filent sur le lagon pour la première grande fête de la mer annoncée au nord-est de l'île.",
+      "type": "festival communautaire de pirogues et de culture kastom",
+      "lieu": {
+        "ville": "Île d'Atchin (Small Islands du nord-est de Malekula)",
+        "region": "Province de Malampa",
+        "pays": "Vanuatu",
+        "contexte": "Îlot corallien plat et boisé, au large de la côte nord-est de Malekula, deuxième île du Vanuatu ; en décembre, saison chaude et humide, averses tropicales et risque de cyclone, mer parfois agitée."
+      },
+      "dates": {
+        "texte": "Annoncé du mardi 22 au mercredi 23 décembre 2026, ou jusqu'au jeudi 24 selon le texte de l'annonce ; dates 2027 non publiées (à confirmer).",
+        "regle": "Pas de date traditionnelle connue : événement fixé par les organisateurs locaux et listé par l'Office du tourisme du Vanuatu ; les courses dépendent de la mer et des marées."
+      },
+      "resume": "Le Malekula Canoe Festival est un événement récent, annoncé par l'Office du tourisme du Vanuatu et le département du Tourisme pour le 22 au 24 décembre 2026 sur l'île d'Atchin. Il doit mettre en valeur les courses de pirogues traditionnelles, les danses et spectacles kastom, la cuisine locale et l'artisanat, avec l'identité maritime de Malekula comme fil conducteur. Les habitants des Small Islands (Atchin, Vao, Wala…) ont une longue culture de la pirogue, documentée dès 1914-1915 par l'anthropologue John Layard. Le programme détaillé n'est pas publié : à vérifier avant tout déplacement.",
+      "moment": "Au départ d'une course, une ligne de pirogues à balancier creusées dans un tronc s'élance sur le lagon turquoise d'Atchin, pagaies levées, sous les cris des villageois massés sur la plage.",
+      "moments": [
+        {
+          "quand": "Arrivée",
+          "titre": "Accueil au village",
+          "texte": "Accueil des visiteurs par la communauté d'Atchin ; le déroulé exact n'est pas publié (à confirmer)."
+        },
+        {
+          "quand": "Selon la marée",
+          "titre": "Courses de pirogues",
+          "texte": "Cœur du festival : courses de pirogues traditionnelles sur le lagon, organisées par catégories selon la pratique des festivals de pirogues de Malekula (à confirmer pour Atchin)."
+        },
+        {
+          "quand": "Journée",
+          "titre": "Artisanat et cuisine",
+          "texte": "Démonstrations d'artisanat, stands de produits locaux et repas traditionnels, souvent cuits au four de pierres (laplap)."
+        },
+        {
+          "quand": "Fin de journée",
+          "titre": "Danses kastom",
+          "texte": "Chants et danses coutumières sur la place de danse, selon le programme annoncé de spectacles culturels."
+        },
+        {
+          "quand": "24 décembre",
+          "titre": "Veille de Noël",
+          "texte": "Troisième journée possible selon l'annonce, à la veille de Noël, fête très suivie au Vanuatu (à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Vols intérieurs depuis Port-Vila ou Luganville vers le nord-est de Malekula (aéroport de Norsup, près de Lakatoro), puis traversée en bateau vers Atchin à organiser localement. Contacter l'organisateur ou le bureau du tourisme de Malampa avant de partir."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les courses, programmées selon la marée et la météo ; prévoir une marge, car la mer peut retarder les départs comme lors d'autres festivals de pirogues de la région."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Demander l'autorisation avant de photographier les personnes et les danses ; certaines danses et lieux coutumiers (nakamal) peuvent être réservés ou payants. Une contribution ou un droit d'entrée peut être demandé (non précisé)."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Chaleur humide et averses : vêtements légers mais couvrants (épaules et genoux couverts au village), protection solaire, chaussures d'eau et sac étanche pour les traversées."
+        }
+      ],
+      "le_saviez_vous": "L'anthropologue britannique John Layard a vécu sur Atchin en 1914-1915 : ses notes sur les grandes pirogues de l'îlot servent encore aujourd'hui de base aux études sur la navigation traditionnelle des Small Islands de Malekula."
+    }
+  }
 }

@@ -52,10 +52,96 @@
   ],
   "sources": [
     "https://www.officeholidays.com/amp/holidays/macau/dongzhi",
-    "https://en.wikipedia.org/wiki/Dongzhi"
+    "https://en.wikipedia.org/wiki/Dongzhi",
+    "https://www.ihchina.cn/project_details/15063.html",
+    "https://www.ihchina.cn/solarzx_details/18391.html",
+    "https://www.ihchina.cn/solar_terms.html",
+    "https://news.sina.cn/znl/2024-12-21/detail-ineafrrr1422920.d.html?vt=4",
+    "https://regional.chinadaily.com.cn/ezhejiang/etaizhou/2018-11/27/c_294256.htm",
+    "https://asianews.network/a-winters-tale/",
+    "https://ich.unesco.org/en/RL/the-twenty-four-solar-terms-the-knowledge-of-time-and-practices-observed-in-china-for-calculation-of-the-terms-00647",
+    "https://www.youtube.com/watch?v=eyYtcJGeS8Q"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-22",
+  "by": "agent",
+  "illustration": {
+    "file": "dongji-sanmen.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "Avant l'aube, dans le temple ancestral des Yang à Sanmen, l'officiant présente les offrandes devant les tablettes des ancêtres à la lueur des bougies rouges, le clan prosterné derrière lui."
+    },
+    "palette": [
+      "#100b0a",
+      "#301e16",
+      "#5c3522",
+      "#a06937",
+      "#9a2416"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Avant l'aube du solstice, dans le temple ancestral des Yang éclairé de bougies rouges, tout un clan se prosterne devant ses aïeux, comme il le fait depuis plus de sept siècles.",
+      "type": "fête du solstice d'hiver et rite clanique aux ancêtres",
+      "lieu": {
+        "ville": "Village de Yangjia, bourg de Tingpang, comté de Sanmen (Taizhou)",
+        "region": "Zhejiang",
+        "pays": "Chine",
+        "contexte": "Comté côtier au bord de la baie de Sanmen, entre collines et rizières ; fin décembre, nuits fraîches et humides, le rite se déroulant dans le noir avant le lever du jour. Ailleurs en Chine, Dongzhi se fête surtout en famille, autour de tangyuan ou de raviolis."
+      },
+      "dates": {
+        "texte": "Mardi 22 décembre 2026 (solstice à 4 h 50 heure de Pékin), cérémonie à l'aube ; en 2027, mercredi 22 décembre (date astronomique, horaire du rite à confirmer).",
+        "regle": "Jour du terme solaire Dongzhi (solstice d'hiver), l'un des 24 termes solaires du calendrier chinois ; à Sanmen le rite commence traditionnellement à l'heure du tigre (vers 3 h-5 h)."
+      },
+      "resume": "Dongzhi, le « sommet de l'hiver », est l'un des 24 termes solaires chinois : on y honore les ancêtres et l'on partage des boulettes de riz gluant (tangyuan) ou des raviolis. À Sanmen, le clan Yang perpétue depuis plus de 700 ans, selon ses généalogies, un grand sacrifice d'hiver (« Sanmen jidong ») dans son temple ancestral fondé sous les Ming. Plus d'un millier de Yang venus d'une vingtaine de villages y participent : puisage d'eau de source, prière au Ciel, trois offrandes et prosternations dans l'ordre généalogique, opéra et banquet des anciens. Le rite, inscrit au patrimoine immatériel national chinois en 2014 comme extension des 24 termes solaires, est rattaché à l'élément inscrit par l'UNESCO en 2016.",
+      "moment": "Vers 4 h 40, à la lueur des bougies rouges, l'officiant principal présente les trois offrandes devant les tablettes des ancêtres Yang tandis que le clan se prosterne.",
+      "moments": [
+        {
+          "quand": "Quinze jours avant",
+          "titre": "Préparatifs",
+          "texte": "Choix des officiants selon les règles du clan, nettoyage du temple, préparation des offrandes et des sculptures culinaires ; purification et jeûne des officiants."
+        },
+        {
+          "quand": "Avant l'aube",
+          "titre": "L'eau de source",
+          "texte": "On puise une eau vive à une source courante, première étape du rite ; pétards et tambours résonnent vers 4 h."
+        },
+        {
+          "quand": "Vers 4 h 40",
+          "titre": "Prière au Ciel et culte des ancêtres",
+          "texte": "Sous la direction d'un maître de cérémonie, l'officiant principal accomplit les neuf prosternations et les trois offrandes, puis lit la prière ; les membres du clan se prosternent par ordre de génération."
+        },
+        {
+          "quand": "Matinée",
+          "titre": "Opéra d'anniversaire",
+          "texte": "Une représentation théâtrale, offerte pour honorer les aînés, suit le sacrifice."
+        },
+        {
+          "quand": "Midi",
+          "titre": "Banquet des anciens",
+          "texte": "Le clan rend hommage aux aînés autour d'un grand repas ; dans les foyers, on partage les boulettes de riz gluant du solstice."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Sanmen se trouve dans la préfecture de Taizhou, sur la côte du Zhejiang ; Yangjia est dans le bourg de Tingpang. Il faut être sur place la veille, le rite commençant avant le jour."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le petit matin du jour du solstice, pour l'eau de source et les trois offrandes au temple des Yang."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un rite familial et clanique, réglé par les règles du lignage : les visiteurs ne sont qu'observateurs. L'accès des non-membres et les règles de photographie ne sont pas documentés : se renseigner localement, rester en retrait de l'espace des prosternations et ne pas utiliser de flash."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Nuit froide et humide en décembre : manteau chaud, tenue sobre et couvrante, chaussures adaptées à la cour du temple."
+        }
+      ],
+      "le_saviez_vous": "Lors du sacrifice, les « cinq animaux » rituels sont figurés par des sculptures culinaires : une tête de dragon taillée dans un pied de porc, un poulet entier représentant le sage Jiang Taigong pêchant, un tigre en estomac d'agneau et un bœuf couché en poumon de porc."
+    }
+  }
 }

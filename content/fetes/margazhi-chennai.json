@@ -25,8 +25,8 @@
     "en": "Margazhi, the Chennai music season"
   },
   "description": {
-    "fr": "Au début du mois sacré de Margazhi, les femmes tracent des kolams géants devant les maisons avant l'aube et chantent la Tiruppavai, tandis que des centaines de sabhas enchaînent concerts carnatiques et récitals de bharatanatyam, souvent gratuits le matin.",
-    "en": "At the start of the sacred month of Margazhi, women draw giant kolams in front of their houses before dawn and sing the Tiruppavai, while hundreds of sabhas host back-to-back Carnatic concerts and bharatanatyam recitals, often free in the morning."
+    "fr": "Pendant le mois sacré de Margazhi, les femmes tracent des kolams géants devant les maisons avant l'aube et l'on chante la Tiruppavai, tandis que des centaines de sabhas enchaînent concerts carnatiques et récitals de bharatanatyam, souvent gratuits en journée.",
+    "en": "During the sacred month of Margazhi, women draw giant kolams in front of their houses before dawn and the Tiruppavai is sung, while hundreds of sabhas host back-to-back Carnatic concerts and bharatanatyam recitals, often free during the day."
   },
   "translations_machine": [],
   "photos": [],
@@ -39,10 +39,105 @@
     }
   ],
   "sources": [
-    "https://hindutone.com/festivals/margazhi-2026-tamil-month-festivals/"
+    "https://hindutone.com/festivals/margazhi-2026-tamil-month-festivals/",
+    "https://www.mylaporetimes.com/2025/12/as-margazhi-dawns-bhajan-groups-start-doing-their-rounds-on-mada-veedhis-of-mylapore",
+    "https://www.mylaporetimes.com/2012/12/margazhi-dawns-bhajans-and-kolams-dominate-inner-mylapore/",
+    "https://freepressjournal.in/lifestyle/margazhi-2026-chennai-wakes-up-to-devotional-hymns-and-temple-processions-know-the-significance",
+    "https://www.gktoday.in/music-academy-opens-its-100th-annual-conference-in-chennai/",
+    "https://theprint.in/india/veena-player-jayanthi-kumaresh-to-receive-music-academys-sangita-kalanidhi-award/2879705",
+    "https://en.wikipedia.org/wiki/Madras_Music_Academy",
+    "https://en.wikipedia.org/wiki/Kolam",
+    "https://www.dtnext.in/news/chennai/why-the-mylapore-festival-matters",
+    "https://www.dtnext.in/amp/news/chennai/margazhi-special-rasikas-ragas-revelry-856816",
+    "https://thefederal.com/category/the-eighth-column/why-mylapore-is-getting-carpeted-with-kolams-164410",
+    "https://www.tamilnadutourism.tn.gov.in/events/music-dance-festival-chennai",
+    "https://www.outlookindia.com/traveller/ot-getaway-guides/tamil_nadu_chennai_music_season/",
+    "https://www.prokerala.com/festivals/vaikuntha-ekadashi.html?amp=1",
+    "https://www.youtube.com/watch?v=5pbtrQsmYHE",
+    "https://www.youtube.com/watch?v=gvzPU_RUqSU",
+    "https://www.youtube.com/watch?v=mT8WwODZmkc",
+    "https://www.youtube.com/watch?v=qrtXsjmCmsk"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-22",
+  "by": "agent",
+  "illustration": {
+    "file": "margazhi-chennai.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "À l'aube dans une rue de Mylapore, une femme en sari trace un grand kolam blanc à la farine de riz pendant qu'un groupe de bhajan passe en chantant, devant le gopuram du temple de Kapaleeshwarar."
+    },
+    "palette": [
+      "#1f212c",
+      "#827f82",
+      "#d9c6c6",
+      "#f6efe6",
+      "#b8326a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Avant l'aube, à Mylapore, les seuils se couvrent de kolams de farine de riz pendant que des chœurs de quartier chantent dans la brume. Le soir, des centaines de concerts carnatiques font de Chennai la capitale de la musique classique du Sud de l'Inde.",
+      "type": "mois sacré tamoul et festival de musique et de danse classiques",
+      "lieu": {
+        "ville": "Chennai (Madras), surtout Mylapore et les quartiers des sabhas (T. Nagar, Alwarpet…)",
+        "region": "Tamil Nadu",
+        "pays": "Inde",
+        "contexte": "Grande ville côtière au bord du golfe du Bengale. Mylapore, vieux quartier, s'organise autour du temple de Kapaleeshwarar, de son gopuram peint et des « mada veedhis », les rues qui en font le tour. En décembre-janvier, la chaleur moite du reste de l'année laisse place à un temps doux et agréable, avec une brume légère au petit matin."
+      },
+      "dates": {
+        "texte": "Mois de Margazhi : du 16 décembre 2026 au 14 janvier 2027 (le 17 décembre selon certaines sources). 100e conférence et concerts de la Music Academy : du 15 décembre 2026 au 1er janvier 2027. Festival de danse de la Music Academy à partir du 3 janvier 2027. Les concerts des sabhas commencent dès fin novembre et culminent pendant les deux dernières semaines de décembre.",
+        "regle": "Margazhi est le 9e mois du calendrier solaire tamoul. Il commence quand le soleil entre dans le Sagittaire (Dhanu) et s'achève à Bhogi, la veille de Thai Pongal. La saison musicale est calée sur cette période depuis le premier festival de décembre, en 1927."
+      },
+      "resume": "Margazhi est considéré comme le mois le plus propice à la dévotion. Les vishnouites récitent chaque matin les 30 strophes de la Tiruppavai d'Andal, les shivaïtes la Tiruvempavai de Manikkavasagar. Dans les rues, on balaie et on asperge d'eau le seuil des maisons, puis les femmes y tracent de grands kolams à la farine de riz. Des groupes de « veedhi bhajans » font le tour du temple de Mylapore en chantant. Depuis le festival de 1927, qui a donné naissance à la Music Academy, décembre est aussi la « Madras Music Season » : plus de 300 concerts selon l'office de tourisme du Tamil Nadu (plusieurs milliers de représentations selon d'autres estimations), du chant carnatique, de la vina, du bharatanatyam, et des cantines de sabha réputées pour leur café filtre.",
+      "moment": "À l'aube dans une rue de Mylapore, une femme termine un grand kolam blanc à la farine de riz devant sa porte pendant qu'un groupe de bhajan passe en chantant, avec le gopuram du temple de Kapaleeshwarar dans la brume.",
+      "moments": [
+        {
+          "quand": "Avant le lever du soleil, chaque jour",
+          "titre": "Les kolams de Margazhi",
+          "texte": "On balaie et on mouille le seuil, puis on trace un grand kolam autour d'une grille de points (pulli) à la farine de riz. Pendant Margazhi, certains motifs couvrent toute la largeur de la rue."
+        },
+        {
+          "quand": "Vers 5 h 30 – 7 h 30",
+          "titre": "Veedhi bhajans autour du temple",
+          "texte": "Des groupes chantent en faisant le tour des mada veedhis du temple de Kapali (Kapaleeshwarar), à Mylapore. Les femmes sont en saris de soie, les hommes ont souvent un bonnet contre la fraîcheur. Tout le monde peut se joindre au cortège."
+        },
+        {
+          "quand": "Journée",
+          "titre": "Concerts dans les sabhas",
+          "texte": "Chaque sabha (Music Academy, Narada Gana Sabha, Sri Krishna Gana Sabha, Mudra…) donne de deux à cinq concerts par jour. Les créneaux de journée, souvent réservés aux jeunes artistes, sont en général gratuits. On passe d'une salle à l'autre, avec une halte à la cantine pour un dosa ou un café filtre."
+        },
+        {
+          "quand": "Soir, du 15 décembre 2026 au 1er janvier 2027",
+          "titre": "La 100e saison de la Music Academy",
+          "texte": "Les concerts du soir des grands artistes sont payants, et les abonnements des grandes salles partent vite. Le 1er janvier 2027, la Sadas remet le titre de Sangita Kalanidhi à la joueuse de vina Jayanthi Kumaresh."
+        },
+        {
+          "quand": "Début janvier (dates 2027 à confirmer)",
+          "titre": "Concours de kolams du Mylapore Festival",
+          "texte": "Ce festival de quartier, né d'un concours de kolams à la fin des années 1990, couvre les rues de motifs autour du temple. La saison se termine avec Bhogi et Thai Pongal, vers le 14-15 janvier."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Aéroport international de Chennai, à environ 15 km du centre. Mylapore et les principales sabhas (TTK Road, T. Nagar) se rejoignent en taxi ou en auto-rickshaw : négociez le prix avant de partir. Les programmes changent souvent : consultez ceux de chaque sabha ou une appli dédiée."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Du 18 au 31 décembre, pour les concerts les plus attendus. Pour les kolams et les bhajans, levez-vous avant 6 h et allez marcher autour du temple de Kapaleeshwarar."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ne marchez pas sur les kolams. Ne photographiez pas une personne qui trace ou qui prie sans lui demander, et ne coupez pas la file d'un cortège de bhajan. Au concert : téléphone éteint, et on ne sort pas au milieu d'un morceau. Au temple : on se déchausse, et l'accès au sanctuaire intérieur est réservé aux hindous (à vérifier sur place). La photo y est en général limitée."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Il fait doux, avec des matins frais et parfois brumeux. Prévoyez une petite laine pour l'aube et des tenues couvrant épaules et genoux. Beaucoup de spectateurs viennent en sari de Kanchipuram ou en veshti, sans que ce soit obligatoire."
+        }
+      ],
+      "le_saviez_vous": "On trace traditionnellement les kolams en farine de riz grossière pour nourrir les fourmis, les oiseaux et les petites bêtes, comme un geste d'hospitalité dès le seuil de la maison."
+    }
+  }
 }

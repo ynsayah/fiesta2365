@@ -58,10 +58,92 @@
   "videos": [],
   "sources": [
     "https://www.festivalesdeespana.com/festival/el-tafarron-y-la-madama-de-pozuelo-de-tabara-pozuelo-de-tabara",
-    "https://www.jcyl.es/jcyl/patrimoniocultural/mascaradas/fichas/zamora/25%20ZA%20pozuelo%20tabara.pdf"
+    "https://www.jcyl.es/jcyl/patrimoniocultural/mascaradas/fichas/zamora/25%20ZA%20pozuelo%20tabara.pdf",
+    "https://www.terranostrum.es/calendario-castilla-y-leon/detalle/calendario-zamora/el-tafarron-y-la-madama",
+    "https://www.boe.es/boe/dias/2023/03/17/pdfs/BOE-A-2023-7051.pdf",
+    "https://elmirondesoria.es/cyl/junta-de-castilla-y-leon/las-mascaradas-bic-de-caracter-inmaterial/amp",
+    "https://www.youtube.com/watch?v=OWStiggflDE"
   ],
   "featured": false,
   "added": "2026-12-22",
   "updated": "2026-12-22",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "tafarron-pozuelo-de-tabara.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "Pendant la procession du 26 décembre, le Tafarrón, masque noir cornu sur le visage et costume de joncs hérissé de sonnailles, s'élance avec la Madama en robe fleurie pour saluer la statue de saint Étienne portée par quatre jeunes."
+    },
+    "palette": [
+      "#221c19",
+      "#c0c0b7",
+      "#847261",
+      "#ddbd72",
+      "#2f6db0"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au lendemain de Noël, dans un village de la Tierra de Tábara, un être de joncs couvert de sonnailles court, saute et frappe de sa balle… avant de coiffer son masque cornu pour s'incliner, une seule fois, devant saint Étienne.",
+      "type": "mascarade d'hiver (fête de saint Étienne, confrérie et institution des jeunes)",
+      "lieu": {
+        "ville": "Pozuelo de Tábara",
+        "region": "Tierra de Tábara, province de Zamora (Castille-et-León)",
+        "pays": "Espagne",
+        "contexte": "Petit village de la meseta au nord-ouest de Zamora, entre champs céréaliers et chênaies basses ; fin décembre, journées courtes, froid sec ou brumeux, gelées fréquentes le matin."
+      },
+      "dates": {
+        "texte": "Du jeudi 24 au dimanche 27 décembre 2026 (jour principal : samedi 26, Saint-Étienne) ; en 2027, du 24 au 27 décembre (déduit de la règle). Annonces au son des sonnailles les week-ends précédents, dès le 7 décembre.",
+        "regle": "Dates fixes liées à Noël : vigiles chantées en latin le 25 au soir, quête, messe et procession de saint Étienne le 26, courses et tirage au sort des rôles le 27 (Saint-Jean de Noël)."
+      },
+      "resume": "Le Tafarrón est l'une des mascarades d'hiver de la province de Zamora, inscrites au catalogue de la Junta de Castilla y León, dont l'ensemble a été déclaré bien d'intérêt culturel immatériel en 2023. Vêtu d'un costume de joncs écrasés cousus à la main, ceint de huit sonnailles, armé d'un bâton à balle et d'une longue louche à crochet pour l'aguinaldo, il parcourt le village avec la Madama, jeune homme en robe fleurie qui joue des castagnettes. Autour d'eux, deux alcaldes, quatre mayordomos et quatre entrantes font vivre un rituel où se mêlent quête de maison en maison, poursuites, messe et procession. La confrérie de saint Étienne est mentionnée dès une visite pastorale de 1707 ; les origines plus anciennes (rite d'hiver de fertilité, purification) restent des hypothèses de chercheurs.",
+      "moment": "Le 26 décembre, pendant la procession, le Tafarrón coiffe pour l'unique fois son masque noir à cornes et oreilles de lièvre et court par trois fois avec la Madama pour saluer saint Étienne porté par les entrantes.",
+      "moments": [
+        {
+          "quand": "25 décembre, soir",
+          "titre": "Vigiles en latin",
+          "texte": "Les alcaldes réunissent les jeunes et désignent les entrantes, les mayordomos descendent saint Étienne de l'autel ; vigiles chantées en latin (19 h selon le programme relayé par Festivales de España), puis le Tafarrón et la Madama surgissent sur la place et la compagnie se rend chez l'alcalde pour les « vivas »."
+        },
+        {
+          "quand": "26 décembre, à l'aube",
+          "titre": "Le réveil aux sonnailles et la quête",
+          "texte": "Les entrantes, qui n'ont pas dormi, réveillent les personnages ; dès le matin, l'aguinaldo est quêté de maison en maison, le Tafarrón et la Madama ne devant jamais se trouver dans la même maison que les alcaldes."
+        },
+        {
+          "quand": "26 décembre, mi-journée",
+          "titre": "Procession et messe de saint Étienne",
+          "texte": "Saint Étienne sort sur les épaules des entrantes ; le Tafarrón, masqué pour l'unique fois, et la Madama font trois courses devant lui. À la messe, la Madama présente le dernier nouveau-né du village et le Tafarrón, agenouillé, reçoit les « cadeaux » des hommes, souvent des farces."
+        },
+        {
+          "quand": "26 décembre, après-midi",
+          "titre": "Enchères du ramo et « votaciones »",
+          "texte": "Vente aux enchères du ramo de pommes et d'oranges et du bollo maimón, puis les « votaciones » : les jeunes alignés en deux rangs s'enfuient quand on crie « je vote pour le Tafarrón », qui les pourchasse ; chocolat chaud et bal le soir."
+        },
+        {
+          "quand": "27 décembre, avant le repas",
+          "titre": "Le tirage au sort",
+          "texte": "Près de l'église, les bulletins sont tirés du chapeau de la Madama pour désigner les rôles de l'année suivante ; les nouveaux Tafarrones font le tour du village dans les habits des anciens, puis le « baile fiao » clôt la fête."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "En voiture depuis Zamora, par la route de Tábara (une quarantaine de minutes, à vérifier) ; pas de transport régulier pratique les jours fériés. Les actes sont annoncés comme gratuits et ouverts au public ; programme horaire à confirmer auprès de la mairie ou de l'association Tafarrón y Madama."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 26 décembre, de la fin de matinée (procession et messe vers midi) à la fin d'après-midi (votaciones) ; le 27 pour l'émotion du tirage au sort."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ne pas se moquer du Tafarrón ni tenter de lui prendre sa balle ou sa louche : il frappe ceux qui le provoquent. Rester discret pendant la messe, où seuls les hommes du village offrent quelque chose au Tafarrón. Les coups de balle font partie du jeu entre villageois : le visiteur garde ses distances."
+        },
+        {
+          "titre": "Tenue / climat",
+          "texte": "Manteau chaud, bonnet et chaussures fermées pour les rues froides et parfois boueuses ; prévoir de quoi courir un peu quand le Tafarrón charge la foule."
+        }
+      ],
+      "le_saviez_vous": "Le costume du Tafarrón, fait de joncs écrasés et cousus à la main (autrefois de paille de seigle), pèse environ 20 kg, et son masque de métal reste presque toute la fête accroché dans son dos : il ne le met qu'une fois, pour se prosterner devant le saint."
+    }
+  }
 }

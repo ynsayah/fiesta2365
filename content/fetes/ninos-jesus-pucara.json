@@ -25,8 +25,8 @@
     "en": "Feast of the Christ Children of Pucará"
   },
   "description": {
-    "fr": "Dans ce bourg de l'Altiplano célèbre pour ses taureaux de céramique, les Enfants Jésus des familles sortent en procession le matin de Noël, puis l'après-midi est livré à un grand concours de danses folkloriques. La fête dure huit jours, au pied de l'église et du site préinca de Pucará.",
-    "en": "In this Altiplano town famous for its ceramic bulls, families' Christ Child figures go out in procession on Christmas morning, and the afternoon is given over to a big folk-dance contest. The feast lasts eight days, beneath the church and the pre-Inca site of Pucará."
+    "fr": "Dans ce bourg de l'Altiplano célèbre pour ses taureaux de céramique, l'image de l'Enfant Jésus fait le tour de la place en procession le matin de Noël, puis fanfares et danseurs folkloriques s'affrontent en concours. La fête dure huit jours, au pied de l'église et du site préinca de Pucará.",
+    "en": "In this Altiplano town famous for its ceramic bulls, the image of the Christ Child is carried in procession around the square on Christmas morning, then brass bands and folk dancers compete. The feast lasts eight days, beneath the church and the pre-Inca site of Pucará."
   },
   "translations_machine": [],
   "photos": [],
@@ -36,10 +36,94 @@
     }
   ],
   "sources": [
-    "https://andina.pe/agencia/noticia-navidad-asi-se-celebra-esta-fiesta-religiosa-provincias-736786.aspx"
+    "https://andina.pe/agencia/noticia-navidad-asi-se-celebra-esta-fiesta-religiosa-provincias-736786.aspx",
+    "https://rpp.pe/peru/actualidad/puno-la-festividad-del-nino-jesus-en-pucara-noticia-430449",
+    "https://diariocorreo.pe/peru/pucara-la-ciudad-donde-se-hacen-los-nacimientos-641245/",
+    "https://en.wikipedia.org/wiki/Pucar%C3%A1,_Puno",
+    "https://www.peru.travel/en/masperu/toritos-de-pucara-simbols-protection-prosperity",
+    "https://www.youtube.com/watch?v=SDeiHBqo2s4",
+    "https://www.youtube.com/watch?v=aBq2b3UPXXI"
   ],
   "featured": false,
   "added": "2026-12-22",
   "updated": "2026-12-22",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "ninos-jesus-pucara.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "Le matin de Noël, l'image de l'Enfant Jésus portée en procession fait le tour de la place d'Armes de Pucará, entre autels fleuris, fanfares et danseurs en costumes brodés, sous le ciel de l'Altiplano."
+    },
+    "palette": [
+      "#2b5fa8",
+      "#d7b48a",
+      "#c0392b",
+      "#e2a72e",
+      "#1a1216"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À près de 3 900 mètres, au pays des petits taureaux de terre cuite, le matin de Noël s'ouvre sur la procession de l'Enfant Jésus autour de la place, avant que fanfares et danseurs de morenada et de diablada ne s'emparent de Pucará pour une semaine.",
+      "type": "fête religieuse de Noël (fête patronale de l'Enfant Jésus, avec concours de bandes et de danses)",
+      "lieu": {
+        "ville": "Pucará",
+        "region": "province de Lampa, département de Puno",
+        "pays": "Pérou",
+        "contexte": "Bourg de l'Altiplano à environ 3 877 m d'altitude, au nord-ouest du lac Titicaca, au pied des falaises rouges qui dominent le site archéologique de la culture Pukara ; fin décembre, saison des pluies : matinées souvent claires et froides, averses ou orages l'après-midi, soleil très fort en altitude."
+      },
+      "dates": {
+        "texte": "Autour du 25 décembre 2026 : procession le vendredi 25 au matin, fête d'environ huit jours ; selon une description de 2011, festivités du 23 décembre à l'octave début janvier. Programme 2026 et dates 2027 à confirmer.",
+        "regle": "Calée sur Noël : procession de l'Enfant Jésus le matin du 25 décembre, fête prolongée environ huit jours jusqu'à l'octave ; organisée chaque année par des alferados (parrains-donateurs)."
+      },
+      "resume": "Pucará, bourg de la province de Lampa célèbre pour ses « toritos » de céramique et pour son site préinca de la culture Pukara, fête Noël en l'honneur de l'Enfant Jésus. Selon la presse péruvienne (Andina, RPP), le matin du 25 décembre l'image de l'Enfant Jésus est portée en procession autour de la place d'Armes, où des autels sont dressés aux angles, avec la participation des troupes de danseurs. La fête est financée par des alferados et rythmée par des fanfares installées autour de la place, certaines venues de Bolivie ; concours de bandes, puis danses comme la morenada, la diablada ou la waca waca. Les sources décrivent une fête d'environ huit jours, avec courses de chevaux et corridas selon les années (programme à confirmer).",
+      "moment": "Le matin du 25 décembre, l'image de l'Enfant Jésus fait le tour de la place d'Armes de Pucará, saluée aux autels dressés à chaque angle, entourée des troupes de danseurs et des fanfares.",
+      "moments": [
+        {
+          "quand": "23-24 décembre",
+          "titre": "Ouverture et cadeaux",
+          "texte": "Selon RPP (2011), distribution de jouets aux enfants des communautés éloignées le 23, puis courses de chevaux le 24, suivies d'un bouillon d'agneau offert par les alferados (à confirmer pour 2026)."
+        },
+        {
+          "quand": "25 décembre, matin",
+          "titre": "Procession de l'Enfant Jésus",
+          "texte": "L'image de l'Enfant Jésus fait le tour de la place d'Armes ; aux quatre coins, des autels dressés par les « tenientes » reçoivent sa bénédiction."
+        },
+        {
+          "quand": "25 décembre, après-midi",
+          "titre": "Concours de bandes et de danses",
+          "texte": "Les fanfares s'affrontent sur des estrades autour de la place ; Andina signale un concours de danses l'après-midi."
+        },
+        {
+          "quand": "26 décembre",
+          "titre": "Grande parade folklorique",
+          "texte": "Troupes de morenada, diablada, waca waca et autres danses de l'Altiplano défilent ; des vidéos titrent « Gran parada folklórica, día central »."
+        },
+        {
+          "quand": "Jusqu'à l'octave (début janvier)",
+          "titre": "Octave de l'Enfant Jésus",
+          "texte": "La fête se prolonge environ huit jours, avec bals, musique et parfois corridas, jusqu'à l'octave (dates exactes à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Pucará se trouve sur la route entre Juliaca et Cusco (environ une heure de Juliaca, à vérifier) ; bus et colectivos depuis Juliaca. Prévoir une nuit d'acclimatation à l'altitude avant la fête."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 25 au matin pour la procession, puis l'après-midi et le 26 pour les fanfares et la parade ; profiter d'une matinée pour le site archéologique (musée lithique) et les ateliers de céramique."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La procession est un acte de foi : ne pas couper le cortège, retirer son chapeau devant l'image, demander avant de photographier de près danseurs et familles. Les danseurs et alferados engagent de fortes dépenses : on ne s'invite pas à leurs tables sans y être convié."
+        },
+        {
+          "titre": "Tenue / climat",
+          "texte": "Couches chaudes, imperméable, chapeau et crème solaire : soleil brûlant le matin, pluie ou grêle possibles l'après-midi, nuits proches de zéro."
+        }
+      ],
+      "le_saviez_vous": "Les toritos de Pucará, ces taureaux de terre cuite qui ont rendu le bourg célèbre, se posent traditionnellement par paires sur les toits ou au-dessus des portes des maisons andines comme symboles de protection et de prospérité."
+    }
+  }
 }

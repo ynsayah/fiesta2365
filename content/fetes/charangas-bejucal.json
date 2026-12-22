@@ -72,10 +72,99 @@
   "sources": [
     "https://www.salsavida.com/event/cuba/bejucal/charangas-de-bejucal/",
     "https://oncubanews.com/cuba/sociedad-cuba/tradiciones/regresa-la-tradicion-charangas-de-bejucal",
-    "https://www.diariolasamericas.com/las-fiestas-charangas-bejucal-son-declaradas-patrimonio-cultural-cuba-n3531889"
+    "https://www.diariolasamericas.com/las-fiestas-charangas-bejucal-son-declaradas-patrimonio-cultural-cuba-n3531889",
+    "https://www.cubaplusmagazine.com/es/noticias/charangas-bejucal-como-signo-turismo-cuba.html",
+    "https://www.lovecuba.com/blog/everything-you-need-to-know-about-charangas-de-bejucal-in-cuba/",
+    "https://www.dimecuba.com/revista/turismo-cuba/carnavales-de-cuba-charangas-de-bejucal/",
+    "https://www.todocuba.org/charangas-bejucal-las-reglas-una-tradicion/",
+    "https://www.cubanet.org/bejucal-rompe-una-tradicion-de-dos-siglos/",
+    "https://en.wikipedia.org/wiki/Bejucal",
+    "https://www.youtube.com/watch?v=Om_E9XJchME",
+    "https://www.youtube.com/watch?v=39oKji-fc1A",
+    "https://www.youtube.com/watch?v=SgLdNam613U",
+    "https://www.youtube.com/watch?v=deMqs6kNUCE",
+    "https://www.youtube.com/watch?v=geiS3OpYazY"
   ],
   "featured": false,
   "added": "2026-12-22",
   "updated": "2026-12-22",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "charangas-bejucal.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "Peu après minuit, sur la place centrale de Bejucal, la carroza géante du bando bleu du Scorpion s'illumine face à la foule et au camp rouge du Coq."
+    },
+    "palette": [
+      "#0d1026",
+      "#1f4fa8",
+      "#e8eef7",
+      "#f4c542",
+      "#c62828"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "La nuit de Noël, après la messe de minuit, le Scorpion bleu et le Coq rouge de Bejucal dévoilent enfin leurs chars géants, gardés secrets toute l'année, dans un fracas de congas et de feux d'artifice.",
+      "type": "fête populaire de Noël, rivalité de quartiers (« charangas » ou parrandas)",
+      "lieu": {
+        "ville": "Bejucal",
+        "region": "Province de Mayabeque",
+        "pays": "Cuba",
+        "contexte": "Petite ville coloniale fondée en 1713, au sud de La Havane (environ 45 minutes de route selon les guides), avec sa place centrale, son église paroissiale et le palais des marquis de San Felipe y Santiago. Fin décembre, c'est la saison sèche : nuits douces et sèches, idéales pour une fête de plein air jusqu'à l'aube."
+      },
+      "dates": {
+        "texte": "Nuit principale du jeudi 24 décembre 2026, festivités annoncées jusqu'au 26 décembre (horaires à confirmer auprès de la municipalité) ; même schéma attendu fin décembre 2027.",
+        "regle": "Chaque année la nuit du 24 décembre : la fête démarre à la fin de la Misa del Gallo (messe de minuit) ; selon certaines sources, des animations se prolongent les 25-26 décembre et le 1er janvier."
+      },
+      "resume": "Les Charangas de Bejucal seraient nées dans la première moitié du XIXe siècle, quand les maîtres accordaient aux esclaves une nuit de fête le 24 décembre : après la messe de minuit, ils sortaient en conga devant l'église, et les Espagnols formèrent bientôt leur propre camp. Deux bandos s'affrontent depuis : La Ceiba de Plata (bleu, emblème du scorpion), héritière de « La Musicanga » des créoles et esclaves, et La Espina de Oro (rouge, emblème du coq), héritière des « Malayos » espagnols. Chacun construit en secret une carroza, char-scène lumineux pouvant atteindre une vingtaine de mètres, dévoilé seulement la nuit de la fête sur la place, au milieu des comparsas, des personnages comme la Macorina et des feux d'artifice. La fête a été déclarée Patrimoine culturel de la nation cubaine en 2015.",
+      "moment": "Peu après minuit, sur la place centrale de Bejucal, la carroza géante du bando bleu du Scorpion s'illumine d'un coup face à la foule et au camp rouge du Coq.",
+      "moments": [
+        {
+          "quand": "Soir du 24 décembre",
+          "titre": "La ville se partage en deux",
+          "texte": "Dès la soirée, la foule gagne le parc central ; drapeaux bleus des Alacranes d'un côté, rouges des Gallos de l'autre."
+        },
+        {
+          "quand": "Pendant la messe de minuit",
+          "titre": "Les chars attendent dans l'ombre",
+          "texte": "Selon DimeCuba, le char du Scorpion patiente près du cinéma-théâtre José Martí et celui du Coq près du restaurant « Bodegón Gallo », à l'abri des regards."
+        },
+        {
+          "quand": "Après la Misa del Gallo",
+          "titre": "La sortie des congas",
+          "texte": "Tambours, matracas et cris des deux camps : les comparsas dansent la conga dans les rues jusqu'à la place, avec la Macorina, la Bollera ou le Yerbero."
+        },
+        {
+          "quand": "Vers le cœur de la nuit",
+          "titre": "Le dévoilement des carrozas",
+          "texte": "Chaque bando révèle son char, véritable scène illuminée mêlant décor, danse, musique et théâtre sur un thème tenu secret ; feux d'artifice à l'appui."
+        },
+        {
+          "quand": "Jusqu'à l'aube",
+          "titre": "Le verdict du public",
+          "texte": "Le camp vainqueur est désigné par les applaudissements de la foule ; la fête de rue se prolonge les jours suivants."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Depuis La Havane, environ 45 minutes en taxi ou voiture ; les transports publics sont rares et bondés ce soir-là. Prévoir le retour, la fête dure jusqu'au petit matin."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver dans la soirée du 24 pour trouver une place près du parc central, et rester après minuit pour le dévoilement des chars. Le programme varie selon les années et la situation du pays : à vérifier sur place (en 2016, la fête fut annulée pour la première fois, pour le deuil de Fidel Castro)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Choisir un camp fait partie du jeu, mais la rivalité reste fraternelle ; ne pas gêner le passage des chars et des comparsas, rester à distance des feux d'artifice. Avoir des pesos en liquide pour les stands (pan con lechón, churros)."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Saison sèche : t-shirt et pantalon léger, petite veste pour la fin de nuit, chaussures fermées pour la foule ; porter du bleu ou du rouge pour afficher son camp."
+        }
+      ],
+      "le_saviez_vous": "Selon l'historienne Aisnara Perera, la victoire d'un bando n'était autrefois complète que si le camp rival reconnaissait lui-même la supériorité de ses adversaires."
+    }
+  }
 }

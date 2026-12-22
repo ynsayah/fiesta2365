@@ -46,10 +46,100 @@
   ],
   "sources": [
     "https://gov.sz/index.php/component/content/article/127-home-affairs/2369-the-annual-incwala-ceremony-begins?Itemid=799",
-    "https://www.officeholidays.com/holidays/swaziland/incwala-day"
+    "https://www.officeholidays.com/holidays/swaziland/incwala-day",
+    "https://gov.sz/index.php/component/content/article/127-home-affairs/2380-emaswati-join-their-majesties-to-dance-main-incwala-ludzidzini-royal-residence?Itemid=799",
+    "https://en.wikipedia.org/wiki/Incwala",
+    "https://en.wikipedia.org/wiki/2026_in_Eswatini",
+    "https://entc.org.sz/incwala-ceremony/?v=7dabf5c198b0",
+    "https://www.thekingdomofeswatini.com/news-blogs/incwala-festival-main-day-confirmed-3/",
+    "https://www.thekingdomofeswatini.com/news-blogs/sacred-incwala-festival-underway-in-eswatini/",
+    "https://eswatiniobserver.com/king-blesses-tuesday-as-official-incwala-holiday/",
+    "https://times.co.sz/50228/news/little-incwala-begins-as-regiments-march-to-ludzidzini/",
+    "https://www.youtube.com/watch?v=Ck-myVE0bqc",
+    "https://www.youtube.com/watch?v=V8QotdllWEw",
+    "https://www.youtube.com/watch?v=QYE-0_1z9Jc",
+    "https://www.youtube.com/watch?v=RhR_1BD3vyw"
   ],
   "featured": false,
   "added": "2026-12-18",
   "updated": "2026-12-22",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "incwala-eswatini.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "Dans l'enclos royal de Ludzidzini, les régiments swazis en capes de queues de vache, plumes blanches et noires et peaux de léopard dansent en rangs serrés le jour principal de l'Incwala."
+    },
+    "palette": [
+      "#f5f1e8",
+      "#1c1a18",
+      "#a87650",
+      "#5e6676",
+      "#c62828"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Sous le soleil de l'été austral, des milliers de guerriers en peaux de léopard et plumes noires et blanches dansent avec leur roi dans l'enclos royal de Ludzidzini pour ouvrir la nouvelle année swazie.",
+      "type": "cérémonie royale des prémices (rite de royauté et de renouveau)",
+      "lieu": {
+        "ville": "Ludzidzini, Lobamba",
+        "region": "vallée d'Ezulwini, région de Hhohho",
+        "pays": "Eswatini",
+        "contexte": "Résidence royale de la reine mère, au cœur de la vallée d'Ezulwini, entre collines verdoyantes et montagnes ; en décembre-janvier, c'est l'été austral : chaleur, herbe haute et orages fréquents en fin de journée."
+      },
+      "dates": {
+        "texte": "Cycle 2026-2027 : petite Incwala à partir de la nouvelle lune de décembre 2026, jour principal annoncé au 28 décembre 2026 par les calendriers de jours fériés (le 27 selon d'autres listes, à confirmer : le ministère de l'Intérieur le confirme peu avant). Le cycle précédent s'était achevé le 6 janvier 2026 ; la date de fin 2027 reste à annoncer.",
+        "regle": "Calendrier lunaire fixé par les astrologues royaux : les Bemanti partent puiser l'eau à la pleine lune de novembre, la petite Incwala suit leur retour à la nouvelle lune de décembre, et la grande Incwala commence environ quatorze jours plus tard ; le jour principal tombe le quatrième jour après la pleine lune la plus proche du solstice du 21 décembre, en décembre ou en janvier."
+      },
+      "resume": "L'Incwala est la plus sacrée des cérémonies swazies : elle célèbre la royauté, la récolte des premiers fruits et le passage à une nouvelle année, et elle ne peut avoir lieu qu'avec un roi, aujourd'hui Mswati III, aux côtés de la reine mère. Le cycle commence avec les Bemanti, « hommes de l'eau », partis puiser l'eau de mer près de Maputo et l'eau des grandes rivières, puis la petite Incwala rassemble les régiments qui chantent devant le roi. La grande Incwala dure six jours : les jeunes gens coupent de nuit les branches sacrées de lusekwane pour bâtir l'inhlambelo, le sanctuaire du roi, puis vient le jour principal où les régiments en tenue de guerre dansent dans l'enclos royal et où le roi goûte les prémices. Une grande partie du rite reste secrète : les chants, danses et gestes accomplis dans l'enclos sacré ne doivent être ni enregistrés ni décrits.",
+      "moment": "Le jour principal, dans l'enclos à bétail de Ludzidzini, les régiments en tenue de guerre — capes de queues de vache, plumes blanches et noires, peaux de léopard, bâtons à la main — dansent et chantent en rangs serrés tandis que le roi les rejoint.",
+      "moments": [
+        {
+          "quand": "Pleine lune de novembre",
+          "titre": "Le départ des Bemanti",
+          "texte": "Les « hommes de l'eau » quittent la résidence de la reine mère pour puiser l'eau de mer à KaTembe, près de Maputo, et l'eau des rivières Lusutfu, Komati et Mbuluzi."
+        },
+        {
+          "quand": "Nouvelle lune de décembre",
+          "titre": "La petite Incwala",
+          "texte": "Au retour des Bemanti, les régiments des quatre régions convergent vers Ludzidzini et chantent les hymnes sacrés avec le roi, qui se rend ensuite dans d'autres résidences royales."
+        },
+        {
+          "quand": "Grande Incwala, jours 1 à 3",
+          "titre": "La coupe du lusekwane",
+          "texte": "Des dizaines de milliers de jeunes gens (Ingatja) marchent de nuit, à la pleine lune, pour couper les branches de l'arbuste sacré et les rapporter au roi ; elles servent à bâtir l'inhlambelo, son sanctuaire privé."
+        },
+        {
+          "quand": "Jour 4, l'après-midi",
+          "titre": "Le jour principal",
+          "texte": "Dans l'enclos à bétail de Ludzidzini, les régiments dansent en tenue de guerre ; le roi les passe en revue puis entre dans la danse. Il goûte ensuite les prémices dans le sanctuaire, à l'abri des regards."
+        },
+        {
+          "quand": "Jours 5 et 6",
+          "titre": "Abstinence et grand feu",
+          "texte": "Journée de retrait et d'interdits, puis les régiments rapportent du bois pour un grand feu où l'on brûle des objets rituels : l'année ancienne s'achève."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Ludzidzini est à Lobamba, dans la vallée d'Ezulwini, à une vingtaine de minutes de Mbabane et de Manzini. Les visiteurs sont admis aux parties publiques, surtout le jour principal ; la date exacte n'est annoncée que peu avant, suivez les annonces officielles."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le jour principal, dans l'après-midi (la danse a commencé vers 15 h lors d'éditions récentes) ; le retour des Ingatja avec le lusekwane, la veille au matin, est aussi spectaculaire."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un rite sacré : les chants, danses et rituels de l'enclos royal ne doivent être ni enregistrés ni décrits, et il est interdit de photographier l'inhlambelo, le sanctuaire du roi. Demandez toujours avant de photographier et suivez les consignes des organisateurs."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Tenue correcte exigée : jupe pour les femmes, pas de chapeau pour les hommes sauf coiffe traditionnelle. Chaleur d'été et orages : eau, protection solaire et vêtement de pluie léger."
+        }
+      ],
+      "le_saviez_vous": "Sans roi, pas d'Incwala : le roi est l'acteur central du rite, et en 2019 il a accompagné à pied les quelque 60 000 jeunes gens partis couper le lusekwane, sur un aller-retour de 18 km."
+    }
+  }
 }

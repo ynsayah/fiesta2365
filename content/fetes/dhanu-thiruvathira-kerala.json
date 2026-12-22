@@ -84,10 +84,101 @@
     }
   ],
   "sources": [
-    "https://hindupad.com/thiruvathira-festival-2012-thiruvathirai-in-dhanu-month-in-kerala/"
+    "https://hindupad.com/thiruvathira-festival-2012-thiruvathirai-in-dhanu-month-in-kerala/",
+    "https://www.keralatourism.org/artforms/thiruvathirakali/21",
+    "https://peppertrail.com/thiruvathira-a-celebration-of-celestial-love/",
+    "https://www.kerala.com/pages/thiruvathira",
+    "https://sreewadakkunathantemple.org/festivals",
+    "https://www.incredibleindia.gov.in/en/kerala/thrissur/the-vadakkumnathan-temple",
+    "https://wikiwand.com/en/Vadakkunathan",
+    "https://www.onmanorama.com/food/recipe/2025/01/10/thiruvathira-vrat-fasting-recipes-puzhukku-ettangadi-rituals.amp.html",
+    "https://www.onmanorama.com/travel/kerala/2023/01/05/thiruvathira-keralas-own-karva-chauth.html/1000",
+    "https://www.keralatourism.org/temples/ernakulam/thiruvairanikulam-mahadeva",
+    "https://templesofkerala.org/ernakulamfest/thiruvairanikulamnadathurappufestival.html",
+    "https://www.youtube.com/watch?v=FZadZJoo9Ig",
+    "https://www.youtube.com/watch?v=Fj0h826Td-g",
+    "https://www.youtube.com/watch?v=-35OpndFt7A"
   ],
   "featured": false,
   "added": "2026-12-22",
   "updated": "2026-12-22",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "dhanu-thiruvathira-kerala.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "La nuit de Thiruvathira, un cercle de femmes en sari kasavu blanc et or danse le Thiruvathirakali en frappant des mains autour d'une grande lampe de bronze allumée."
+    },
+    "palette": [
+      "#1b1a2e",
+      "#3a281e",
+      "#f3e9d2",
+      "#c9962b",
+      "#b3261e"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Une nuit de décembre, au Kerala, des femmes vêtues de blanc et d'or tournent en frappant des mains autour d'une lampe de bronze, avant de piquer des fleurs dans leurs cheveux à minuit, en l'honneur de Shiva et Parvati.",
+      "type": "fête religieuse hindoue (vœu des femmes, nuit de danse et de chants)",
+      "lieu": {
+        "ville": "Tout le Kerala ; temple de Vadakkunnathan à Thrissur",
+        "region": "Kerala",
+        "pays": "Inde",
+        "contexte": "Fin décembre, c'est la saison sèche sur la côte de Malabar : journées chaudes et ensoleillées, nuits plus douces. Les maisons traditionnelles, avec leur cour intérieure, et les bassins des temples entourés de cocotiers servent de cadre aux rites. À Thrissur, le temple de Vadakkunnathan occupe une colline au centre de la ville, dans une enceinte de pierre d'environ 9 acres entourée par le terrain du Thekkinkadu."
+      },
+      "dates": {
+        "texte": "Jeudi 24 décembre 2026 (la danse et les rites de minuit ont lieu la nuit qui précède ou celle du jour même, selon les familles et les temples : à confirmer localement). En 2027, la date dépend du calendrier malayalam (vers fin décembre ou début janvier, à confirmer).",
+        "regle": "Le jour où la lune passe dans l'astérisme Thiruvathira (Ardra, l'étoile de naissance de Shiva) pendant le mois malayalam de Dhanu (mi-décembre à mi-janvier). En Tamil Nadu, le même jour s'appelle Arudra Darshan."
+      },
+      "resume": "Au Kerala, Thiruvathira est d'abord une fête des femmes. Elle célèbre Shiva, dont c'est l'anniversaire selon la tradition, et son union avec Parvati, qui l'aurait obtenue après de longues pénitences. On la relie aussi au mythe de Kamadeva, le dieu de l'amour réduit en cendres par le troisième œil de Shiva puis rendu à la vie à la prière de son épouse Rati. Les femmes mariées jeûnent pour la santé de leur mari et de leurs enfants, les jeunes filles prient pour trouver un bon époux. On se baigne avant l'aube, on fait un repas sans riz (puzhukku de tubercules, koova payasam), puis vient la nuit : on danse le Thiruvathirakali en cercle autour d'une lampe allumée et, à minuit, on se pare de fleurs. La première Thiruvathira d'une jeune mariée (Poothiruvathira) est fêtée avec un éclat particulier.",
+      "moment": "À la nuit, dans une cour éclairée par une grande lampe de bronze, un cercle de femmes en sari blanc à liseré doré danse le Thiruvathirakali en frappant des mains sur les chants de Shiva et Parvati.",
+      "moments": [
+        {
+          "quand": "Avant l'aube",
+          "titre": "Le bain rituel",
+          "texte": "Les femmes se baignent dans le bassin du temple ou de la maison, en cercle et en chantant ; elles marquent le rythme en frappant l'eau du poing, puis vont prier au temple de Shiva."
+        },
+        {
+          "quand": "Journée",
+          "titre": "Jeûne, balançoire et bétel",
+          "texte": "Repas sans riz (puzhukku, ettangadi de tubercules grillés au feu de bois, koova payasam). On se balance sur l'oonjal en chantant et, selon une coutume rapportée par certaines sources, chaque femme mâche 108 feuilles de bétel, qui rougissent les lèvres."
+        },
+        {
+          "quand": "Soirée et nuit",
+          "titre": "Le Thiruvathirakali",
+          "texte": "Huit à dix femmes forment un cercle autour de la lampe à huile (nilavilakku). Elles frappent leurs mains et celles de leurs voisines sur des chants qui commencent par une louange à Ganesh et se terminent par une salutation (mangalam), avec une partie rapide, le kummi."
+        },
+        {
+          "quand": "Minuit",
+          "titre": "Pathirapoochoodal",
+          "texte": "Une image de Shiva est placée au centre de la cour et reçoit fleurs, bananes et jaggery. Les femmes dansent autour, puis piquent dans leurs cheveux les fleurs de l'offrande, dont les dix plantes sacrées (dashapushpam)."
+        },
+        {
+          "quand": "Le même jour, près d'Aluva",
+          "titre": "Ouverture du sanctuaire de Parvati",
+          "texte": "Au temple de Thiruvairanikulam, le sanctuaire de la déesse ouvre le jour de Thiruvathira, en 2026 du 24 décembre au 4 janvier 2027 selon le calendrier du temple. De longues files de fidèles s'y forment."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Thrissur se trouve à environ 1 h 30 de route de l'aéroport international de Kochi et possède sa propre gare. Dans de nombreux temples de Shiva, des troupes de femmes dansent le Thiruvathirakali le soir. Au Vadakkunnathan, c'est l'Aathirotsavam (vidéos de danse dans l'enceinte). Les horaires de 2026 sont à demander au temple."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le soir et la nuit, pour la danse autour de la lampe. L'aube, pour l'ambiance des bains et des prières. Le temple de Vadakkunnathan ouvre de 4 h à 11 h et de 16 h 30 à 20 h 20 (horaires ordinaires, qui peuvent changer le jour de la fête)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un vœu religieux et familial : une bonne part des rites (jeûne, minuit, bain) se déroule à la maison, entre femmes, et ne se regarde pas sans y être invité. Dans les temples, on se déchausse et certaines zones sont réservées aux fidèles hindous. Le site officiel Incredible India dit que les visiteurs de toutes confessions sont accueillis, mais les règles d'accès au sanctuaire sont à vérifier sur place. Demandez avant de photographier les danseuses."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Temps sec et chaud le jour (souvent au-delà de 30 °C), plus doux la nuit. Tenue couvrant épaules et jambes pour les temples, chaussures faciles à retirer, et une petite lampe pour les cours mal éclairées."
+        }
+      ],
+      "le_saviez_vous": "Au temple de Thiruvairanikulam, près d'Aluva, le sanctuaire de Parvati n'ouvre que 12 jours par an. Ces 12 jours commencent justement le jour de Thiruvathira du mois de Dhanu, l'anniversaire de Shiva."
+    }
+  }
 }

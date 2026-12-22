@@ -33,8 +33,8 @@
     "bn": "চুকিসাকার চুনতুনকি পথ"
   },
   "description": {
-    "fr": "À Noël, Sucre et les bourgs de Chuquisaca dansent le chuntunqui, ronde joyeuse rythmée par charangos et clochettes autour des crèches. Après un mois de marathon de danse sur la place du 25 Mai, la « Route du Chuntunqui » relie Tarabuco, Zudáñez, Villa Serrano et Sopachuy pendant quatre jours, avec picantes et k'irusilla ; la région en prépare la candidature à l'UNESCO.",
-    "en": "At Christmas, Sucre and the towns of Chuquisaca dance the chuntunqui, a joyful round to charangos and little bells around the nativity scenes. After a month-long dance marathon on Plaza 25 de Mayo, the 'Chuntunqui Route' links Tarabuco, Zudáñez, Villa Serrano and Sopachuy for four days, with spicy dishes and k'irusilla; the region is preparing a UNESCO bid.",
+    "fr": "À Noël, Sucre et les bourgs de Chuquisaca dansent le chuntunqui devant les crèches : sauts, tours et zapateo au son des harmonicas, sonnailles et requeque. Après un marathon de danse chaque soir de décembre à la Gobernación de Sucre, la « Route du Chuntunqui » relie Tarabuco, Zudáñez, Villa Serrano et Sopachuy du 23 au 26 décembre ; la région prépare une candidature à l'UNESCO.",
+    "en": "At Christmas, Sucre and the towns of Chuquisaca dance the chuntunqui before nativity scenes: hops, spins and footwork to harmonicas, rattles and the requeque. After a nightly December dance marathon at Sucre's Gobernación, the 'Chuntunqui Route' links Tarabuco, Zudáñez, Villa Serrano and Sopachuy from 23 to 26 December; the region is preparing a UNESCO bid.",
     "es": "Navidad en Chuquisaca: cuatro días de chuntunqui con charangos y cascabeles entre Tarabuco, Zudáñez, Villa Serrano y Sopachuy.",
     "pt": "Natal em Chuquisaca: quatro dias de chuntunqui com charangos e guizos entre Tarabuco, Zudáñez, Villa Serrano e Sopachuy.",
     "de": "Weihnachten in Chuquisaca: vier Tage Chuntunqui mit Charangos und Glöckchen zwischen Tarabuco, Zudáñez, Villa Serrano und Sopachuy.",
@@ -81,10 +81,103 @@
   "sources": [
     "https://correodelsur.com/local/20261202/el-chuntunqui-busca-el-reconocimiento-como-patrimonio-de-la-humanidad-ante-la-unesco.html",
     "https://correodelsur.com/local/20261202/el-ritmo-de-los-chuntunquis-zumbara-durante-30-dias.html",
-    "https://correodelsur.com/local/20261202/zudanez-presenta-su-agenda-para-este-mes.html"
+    "https://correodelsur.com/local/20261202/zudanez-presenta-su-agenda-para-este-mes.html",
+    "https://rtvu.uto.edu.bo/2026/12/02/chuquisaca-impulsa-el-reconocimiento-internacional-del-chuntunqui-ante-la-unesco/",
+    "https://abi.bo/chuquisaca-se-alista-para-bailar-chuntunqui-y-llevar-su-tradicion-a-los-municipios/",
+    "https://abyayala.tv.bo/gobernacion-de-chuquisaca-alista-un-diciembre-de-chuntunqui-y-busca-su-postulacion-ante-la-unesco/",
+    "https://eldeber.com.bo/pais/chuquisaca-inicia-navidad-tradicional-chuntunqui-sera-postulado-patrimonio-humanidad_1796172306",
+    "https://correodelsur.com/local/20261203/invitan-a-recorrer-la-ruta-del-chuntunqui.html",
+    "https://correodelsur.com/ecos/20191215/chuntunqui-los-pasos-de-la-navidad.html",
+    "https://correodelsur.com/ecos/20181216/la-ruta-turistica-del-chuntunqui-chuquisaqueno.html",
+    "https://www.bolivia.com/entretenimiento/musica/de-donde-viene-el-ritmo-chuntunqui-438376",
+    "https://abyayala.tv.bo/navidad-ritmo-chuntunqui/",
+    "https://www.youtube.com/watch?v=VTlwXxtKwIg",
+    "https://www.youtube.com/watch?v=mO1KLTioLhg",
+    "https://www.youtube.com/watch?v=-Bb-Id7_5So",
+    "https://www.youtube.com/watch?v=m3rwyyGPWsc",
+    "https://www.youtube.com/watch?v=NLEA9tiKl8U",
+    "https://www.youtube.com/watch?v=2cCp42R78rY"
   ],
   "featured": false,
   "added": "2026-12-22",
   "updated": "2026-12-22",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "ruta-chuntunqui-chuquisaca.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "Devant une crèche familiale illuminée de Chuquisaca, un couple de danseurs exécute le « volteo » du chuntunqui au son de l'harmonica et des sonnailles."
+    },
+    "palette": [
+      "#c8352e",
+      "#2f8f5b",
+      "#ffd27a",
+      "#7a5242",
+      "#140a12"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Noël, dans les vallées de Chuquisaca, enfants et couples sautent, tournent et lèvent le genou devant des crèches qui montent parfois jusqu'au plafond, au son des harmonicas et des sonnailles.",
+      "type": "danse de Noël d'adoration de l'Enfant Jésus (tradition populaire catholique)",
+      "lieu": {
+        "ville": "Tarabuco, Zudáñez, Villa Serrano et Sopachuy (départ depuis Sucre)",
+        "region": "Département de Chuquisaca",
+        "pays": "Bolivie",
+        "contexte": "Bourgs andins et vallées tempérées à l'est de Sucre, ville blanche à environ 2 800 m d'altitude. Décembre correspond à la saison des pluies : journées douces, averses ou orages en fin de journée, collines vertes, nuits fraîches en altitude."
+      },
+      "dates": {
+        "texte": "Marathon du chuntunqui à Sucre chaque soir du 1er au 30 décembre 2026 ; « Route du Chuntunqui » dans les municipios du 23 au 26 décembre 2026. Dates 2027 à confirmer (même période attendue).",
+        "regle": "Calendrier de Noël : la danse accompagne l'Avent et surtout la nuit de Noël et les jours qui suivent ; les dates du marathon et de la route sont fixées chaque année par la Gobernación de Chuquisaca."
+      },
+      "resume": "Le chuntunqui est la version créole et dansée du villancico, le chant de Noël apporté par les Espagnols : on le chante et le danse hors des églises, devant les crèches des maisons et des paroisses, pour adorer le Niño Dios. Seul ou en couple, on enchaîne petits sauts, tours (« volteos »), révérences et zapateo, avec des variantes d'un bourg à l'autre. En 2026, la Gobernación de Chuquisaca a lancé le 1er décembre un marathon de trente soirées à Sucre et organise du 23 au 26 décembre une route vers Tarabuco, Zudáñez, Villa Serrano et Sopachuy, avec concours de crèches et de façades. Elle prépare aussi un dossier de candidature au patrimoine immatériel de l'UNESCO, encore au stade de la préparation.",
+      "moment": "Devant une crèche familiale illuminée, un couple de danseurs exécute le « volteo », le tour tant attendu, au son de l'harmonica et des sonnailles.",
+      "moments": [
+        {
+          "quand": "Chaque soir de décembre, Sucre",
+          "titre": "Le marathon du chuntunqui",
+          "texte": "Ouvert le 1er décembre 2026 par la délégation de Zudáñez, avec l'allumage des lumières de Noël de Sucre : musiciens et danseurs des municipios se relaient chaque soir dans la cour de la Gobernación, avec des cours gratuits."
+        },
+        {
+          "quand": "23 au 26 décembre",
+          "titre": "La Route du Chuntunqui",
+          "texte": "Étapes à Tarabuco, Zudáñez, Villa Serrano et Sopachuy pour découvrir la manière propre à chaque bourg de danser ; l'ordre et les horaires des étapes sont à confirmer auprès de la Gobernación."
+        },
+        {
+          "quand": "Nuit de Noël",
+          "titre": "L'adoration devant la crèche",
+          "texte": "Dans les maisons et les paroisses, on danse devant le Niño Dios ; à Tarabuco, les crèches peuvent aller du sol au plafond et les enfants dansent dès quatre ans."
+        },
+        {
+          "quand": "Pendant les fêtes",
+          "titre": "Zudáñez, le chuntunqui le plus réputé",
+          "texte": "Une danse vigoureuse, sans zapateo, où les danseurs ne tournent jamais le dos à la crèche ; à Villa Serrano, on la danse au contraire avec zapateo et pirouettes."
+        },
+        {
+          "quand": "Après la danse",
+          "titre": "Chocolat et buñuelos",
+          "texte": "On partage chocolat chaud et beignets (buñuelos), et, selon les familles, cochon de lait, canard ou dinde créole au four."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Sucre est la base : de là, Tarabuco (environ 65 km, bourg connu pour son marché dominical) et les autres bourgs se rejoignent en minibus ou en voiture ; routes de montagne, temps de trajet à prévoir large en saison des pluies."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les soirées du marathon à Sucre pour voir plusieurs styles réunis ; la nuit du 24 et les jours de la route (23-26) pour la danse devant les crèches des bourgs."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une dévotion familiale autant qu'un spectacle : on demande avant de photographier une crèche privée ou des enfants, on ne passe pas devant les danseurs face au Niño Dios. À Tarabuco, beaucoup d'habitants sont quechuas yampara : demander l'autorisation avant tout portrait."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Veste chaude pour les soirées en altitude (Tarabuco est plus haut que Sucre), imperméable pour les averses de décembre, protection solaire forte en journée, chaussures fermées."
+        }
+      ],
+      "le_saviez_vous": "Personne ne sait vraiment ce que veut dire « chuntunqui » : le mot, propre à Chuquisaca, serait une onomatopée imitant le rythme sautillant de la musique."
+    }
+  }
 }

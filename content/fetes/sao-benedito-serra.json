@@ -87,10 +87,98 @@
     }
   ],
   "sources": [
-    "https://www.es.gov.br/festa-de-sao-benedito-celebra-181-anos-de-fe-e-tradicao-na-serra-sede"
+    "https://www.es.gov.br/festa-de-sao-benedito-celebra-181-anos-de-fe-e-tradicao-na-serra-sede",
+    "https://www.es.gov.br/Noticia/tradicional-festa-de-sao-benedito-em-serra-sede-comeca-nesta-terca-feira-24",
+    "https://www.es.gov.br/Noticia/cortada-do-mastro-abre-tradicional-festa-de-sao-benedito-no-proximo-domingo-15-em-serra-sede",
+    "https://www.es.gov.br/Noticia/sabado-21-tem-desfile-das-bandas-de-congo-mirim-em-serra-sede",
+    "https://tribunaonline.com.br/coluna/religiao/festa-de-sao-benedito-na-serra/",
+    "https://esbrasil.com.br/sao-benedito-e-celebrado-na-serra-e-em-vitoria/",
+    "https://eshoje.com.br/?p=911131",
+    "https://ijsn.es.gov.br/Media/IJSN/PublicacoesAnexos/Sínteses/IJSN%20Especial%20-%20Congo%20Capixaba.pdf",
+    "https://www.youtube.com/watch?v=S-9AK25DEoM",
+    "https://www.youtube.com/watch?v=Q3OfVi3KGek",
+    "https://www.youtube.com/watch?v=pmNsvlvpMbQ"
   ],
   "featured": false,
   "added": "2026-12-22",
   "updated": "2026-12-22",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "sao-benedito-serra.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "Le soir du 26 décembre, devant l'église matriz de Serra, le mât de São Benedito orné de fleurs se dresse au son des tambours du congo, sous les feux d'artifice."
+    },
+    "palette": [
+      "#14213d",
+      "#0b0b12",
+      "#f2a541",
+      "#d2c2aa",
+      "#c0392b"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Serra, entre Noël et le 27 décembre, des milliers de fidèles tirent à la corde un navire puis un tronc géant au son des tambours du congo, jusqu'à planter le mât de São Benedito sous les feux d'artifice.",
+      "type": "fête religieuse et populaire afro-brésilienne (congo capixaba), cycle du mât de saint Benoît le More",
+      "lieu": {
+        "ville": "Serra Sede (centre historique de la commune de Serra)",
+        "region": "Espírito Santo, Grand Vitória",
+        "pays": "Brésil",
+        "contexte": "Vieux centre de Serra, au nord de Vitória, au pied du massif du Mestre Álvaro, avec l'église matriz Nossa Senhora da Conceição pour point d'arrivée. Fin décembre, c'est le plein été austral : soirées chaudes et humides, averses d'orage possibles."
+      },
+      "dates": {
+        "texte": "Du jeudi 24 au dimanche 27 décembre 2026 : puxada du navire Palermo le 25 au soir, puxada et fincada du mât le 26. Le cycle s'ouvre mi-décembre avec la cortada (coupe) du mât et se termine à Pâques, le 28 mars 2027, avec la derrubada (abattage du mât). Le programme 2026 détaillé est à confirmer ; les horaires ci-dessous sont ceux de 2024 et 2025.",
+        "regle": "Dates fixes, du 24 au 27 décembre. La cortada a lieu un dimanche de mi-décembre (le 15 en 2024) et la derrubada le dimanche de Pâques."
+      },
+      "resume": "Selon les anciens de Serra, un navire négrier, le Palermo, aurait fait naufrage au large de l'Espírito Santo. Des captifs africains, accrochés à son mât, auraient atteint la plage en priant saint Benoît le More, saint noir mort à Palerme. En remerciement, ils auraient promis de l'honorer chaque année. La fête, organisée avec l'association des bandes de congo de Serra (ABC-Serra), célèbre sa 181e édition en 2026 selon le gouvernement de l'État. Les bandes de congo, avec leurs tambours, leurs casacas et leurs chanteuses, mènent les cortèges ; la fête réunit aussi des messes à l'église matriz et des concerts gratuits. En 2024, on attendait environ 50 000 personnes.",
+      "moment": "Le soir du 26 décembre, devant l'église matriz, le mât de São Benedito orné de fleurs et de rubans se dresse au son des tambours du congo, sous les feux d'artifice.",
+      "moments": [
+        {
+          "quand": "Mi-décembre, dimanche 17 h",
+          "titre": "Cortada do mastro",
+          "texte": "Un tronc de guanandi, tiré par trois paires de bœufs ornés de fleurs de flamboyant, part du quartier São Domingos et rejoint l'église matriz, accompagné par les bandes de congo et des cavaliers."
+        },
+        {
+          "quand": "24 décembre, 5 h et 20 h",
+          "titre": "Alvorada et messe de Noël",
+          "texte": "Une aubade de congo réveille Serra Sede au petit matin. Le soir, messe de Noël à l'église matriz."
+        },
+        {
+          "quand": "25 décembre, vers 20 h",
+          "titre": "Puxada do navio Palermo",
+          "texte": "Après la messe et la procession de 17 h, les fidèles vont chercher la réplique du navire négrier dans le quartier de Caçaroca et la tirent à la corde dans les rues du centre. Beaucoup accomplissent ainsi une promesse faite au saint."
+        },
+        {
+          "quand": "26 décembre, 18 h 30 puis 21 h",
+          "titre": "Puxada et fincada do mastro",
+          "texte": "Des milliers de dévots halent le mât dans les rues principales avec les bandes de congo. Vers 21 h, le mât est dressé et planté devant l'église matriz sous les feux d'artifice : c'est le point culminant de la fête."
+        },
+        {
+          "quand": "27 décembre, 19 h",
+          "titre": "Défilé des bandes de congo",
+          "texte": "Dernier soir : défilé des bandes de congo, messe à 19 h 30 et concerts jusque tard."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Serra Sede se trouve à environ 30 km au nord du centre de Vitória (aéroport de Vitória), à rejoindre en voiture ou en bus urbain du Grand Vitória. Les rues du centre sont fermées pendant les cortèges : mieux vaut se garer loin et finir à pied."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 26 décembre en début de soirée pour suivre la puxada, puis vers 21 h devant l'église matriz pour la fincada. Arrivez tôt : la place se remplit vite."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La fête est ouverte et gratuite, mais c'est d'abord une dévotion. Tirer la corde est souvent une promesse au saint : demandez avant de vous joindre et ne gênez pas les porteurs. Les bandes de congo honorent une mémoire liée à l'esclavage, à aborder avec respect. Demandez l'accord des congueiros avant un portrait en gros plan."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Chaleur humide d'été et averses possibles : vêtements légers, chaussures fermées pour la foule, eau et protection contre la pluie. Tenue correcte pour les messes."
+        }
+      ],
+      "le_saviez_vous": "Le 24 novembre 2026, le Conseil de l'Iphan a inscrit le congo capixaba au Patrimoine culturel du Brésil. Sa casaca, un racloir en bois au bout sculpté d'une tête, est jouée avec une baguette de bois."
+    }
+  }
 }

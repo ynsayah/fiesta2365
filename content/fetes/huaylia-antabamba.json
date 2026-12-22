@@ -33,8 +33,8 @@
     "bn": "আন্তাবাম্বার হুয়াইলিয়া"
   },
   "description": {
-    "fr": "Dans les hautes provinces d'Apurímac, des comparsas menées par le carguyoq portent un Enfant Jésus dans son berceau en chantant et dansant au son de la harpe et du violon, sur le refrain « huaylía, huaylijía ». À Antabamba ce sont les hommes qui chantent, à Grau seulement les femmes ; chaque huaylía dure jusqu'à une heure et certaines comptent 33 pas.",
-    "en": "In the highland provinces of Apurímac, comparsas led by the carguyoq carry a Christ Child in his cradle while singing and dancing to harp and violin, with the chorus 'huaylía, huaylijía'. In Antabamba the men sing, in Grau only the women; each huaylía can last an hour and some have 33 steps.",
+    "fr": "Dans la province d'Antabamba (Apurímac), des comparsas menées par un couple de mayordomos portent l'Enfant Jésus dans son berceau en chantant « huaylía » en quechua et en espagnol. Guiadores et guiadoras lancent le chant au son des matracas et des sonajas ; les danseurs masqués, chapeaux à plumes de paon, martèlent le sol de leurs bottes.",
+    "en": "In Antabamba province (Apurímac), comparsas led by a couple of mayordomos carry the Christ Child in his cradle, singing 'huaylía' in Quechua and Spanish. Male and female guiadores lead the song with matracas and rattles; masked dancers in peacock-feather hats stamp the ground with their boots.",
     "es": "Navidad andina de Apurímac: comparsas cantan y bailan con arpa y violín llevando al Niño Jesús en su cuna.",
     "pt": "Natal andino de Apurímac: grupos cantam e dançam com harpa e violino levando o Menino Jesus no berço.",
     "de": "Andine Weihnacht in Apurímac: Gruppen singen und tanzen zu Harfe und Geige und tragen das Jesuskind in der Wiege.",
@@ -71,10 +71,99 @@
   ],
   "sources": [
     "https://larepublica.pe/sociedad/2019/12/26/huaylia-adoracion-de-todas-las-sangres-al-nino-jesus-lrsd",
-    "https://andina.pe/agencia/noticia-navidad-asi-se-celebra-esta-fiesta-religiosa-provincias-736786.aspx"
+    "https://andina.pe/agencia/noticia-navidad-asi-se-celebra-esta-fiesta-religiosa-provincias-736786.aspx",
+    "https://andina.pe/agencia/noticia-navidad-peru-asi-se-celebra-jubilo-provincias-nacimiento-jesus-967498.aspx",
+    "https://www.infobae.com/america/peru/2022/12/25/huaylia-la-navidad-en-antabamba-y-chumbivilcas-es-con-danzas-canto-y-takanakuy/",
+    "https://rpp.pe/lima/actualidad/huaylia-los-antabambinos-celebran-la-navidad-con-danza-canto-y-peleas-noticia-924924",
+    "https://www.costumbres.org/danza-la-huaylia",
+    "https://www.turismoperuano.com/huaylia-apurimac",
+    "https://alicia.concytec.gob.pe/vufind/Record/UNMB_5b7805376c328ab76d431aa53f48db3e",
+    "https://en.wikipedia.org/wiki/Antabamba_District",
+    "https://www.youtube.com/watch?v=3JQ2t5aaTLg",
+    "https://www.youtube.com/watch?v=vBPnuvLeGQg",
+    "https://www.youtube.com/watch?v=9JLINUYtnr8",
+    "https://www.youtube.com/watch?v=b17naubKY-k"
   ],
   "featured": false,
   "added": "2026-12-22",
   "updated": "2026-12-22",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "huaylia-antabamba.svg",
+    "added": "2026-12-22",
+    "alt": {
+      "fr": "Le 25 décembre à Antabamba, le couple de mayordomos porte l'Enfant Jésus dans son berceau entre deux rangées de danseurs masqués coiffés de chapeaux à plumes de paon."
+    },
+    "palette": [
+      "#3f86c4",
+      "#b8936a",
+      "#2a2230",
+      "#d6336c",
+      "#2f6b3a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À près de 3 800 m d'altitude, des centaines de danseurs masqués, coiffés de chapeaux à plumes de paon, frappent le sol de leurs bottes pour chanter « huaylía » à l'Enfant Jésus.",
+      "type": "Noël andin : danse-prière chantée en comparsas (Patrimoine culturel de la Nation, Pérou)",
+      "lieu": {
+        "ville": "Antabamba (et les districts et annexes de la province)",
+        "region": "Apurímac",
+        "pays": "Pérou",
+        "contexte": "Petite ville des hautes Andes du sud péruvien, vers 3 600-3 800 m, entourée des sommets de la cordillère du Wansu ; fin décembre, c'est la saison des pluies : matins frais, averses fréquentes l'après-midi, nuits froides et soleil d'altitude très fort."
+      },
+      "dates": {
+        "texte": "Du 22 ou 23 au 27 décembre 2026 selon les sources (jusqu'au 28-29 dans certains villages), avec le jour fort le 25 ; même calendrier attendu en décembre 2027 (à confirmer).",
+        "regle": "Dates fixes liées à Noël : arrivée des comparsas autour du 23, adoration de l'Enfant Jésus le 25, visites et défis entre comparsas les jours suivants ; chaque année un couple de mayordomos (ou carguyoq) prend la fête en charge."
+      },
+      "resume": "La huaylía est la façon dont la province d'Antabamba fête la naissance de l'Enfant Jésus, le « Niño Manuelito » : une prière qui se danse et se chante, en quechua et en espagnol. Chaque comparsa est menée par un couple de mayordomos qui porte la statue de l'Enfant dans son berceau, suivi de guiadores et guiadoras qui lancent le chant au son des matracas (crécelles) et des sonajas, puis de deux longues rangées de danseurs. Les hommes portent le costume du « misti », le maître espagnol ou métis : masque de fin grillage aux yeux bleus et moustache blonde, chapeau de paille à plumes de paon, foulard de soie dans le dos, bottes et fouet ; les paroles et le martèlement des pieds sont souvent lus comme une moquerie et une résistance face à l'ancien oppresseur. La huaylía d'Antabamba a été déclarée Patrimoine culturel de la Nation en 2004.",
+      "moment": "Le 25 décembre, le couple de mayordomos avance sur la place d'Antabamba en portant l'Enfant Jésus dans son berceau, entre deux rangées de danseurs masqués aux chapeaux à plumes de paon qui chantent et martèlent le sol.",
+      "moments": [
+        {
+          "quand": "Vers le 23 décembre",
+          "titre": "Les comparsas se forment",
+          "texte": "Chez les mayordomos, on prépare costumes, repas et chants ; les comparsas commencent à parcourir les rues (l'entrée est annoncée dès le 22 dans certaines sources, à confirmer sur place)."
+        },
+        {
+          "quand": "25 décembre, au petit matin",
+          "titre": "L'adoration de l'Enfant Jésus",
+          "texte": "Les guiadores et guiadoras chantent en quechua devant l'Enfant ; le mayordomo et son épouse portent la statue dans son berceau."
+        },
+        {
+          "quand": "25 décembre, journée",
+          "titre": "La huaylía sur la place",
+          "texte": "Les comparsas dansent sur la place principale en deux rangées qui se répondent, avec jusqu'à une vingtaine de pas différents selon les sources ; l'après-midi, les bergers rendent visite aux autres mayordomos."
+        },
+        {
+          "quand": "26-27 décembre",
+          "titre": "Junta et défis chantés",
+          "texte": "Les groupes se défient en chantant (la « Sara tinka » selon un inventaire touristique) ; le 27, dernier jour, a lieu le takanakuy, des combats encadrés à mains nues entre volontaires."
+        },
+        {
+          "quand": "Le 25 à Lima",
+          "titre": "La huaylía des migrants",
+          "texte": "La communauté antabambina de Lima fête aussi la huaylía avec une messe à San Francisco et un défilé dans le centre historique."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Antabamba est isolée : on y accède par la route depuis Abancay ou Cusco, plusieurs heures de trajet sur des routes de montagne ; renseignez-vous sur les transports et l'hébergement, très limités pendant la fête. Montez progressivement pour vous habituer à l'altitude."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 25 décembre, de l'aube à l'après-midi, pour l'adoration puis les danses sur la place principale."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une dévotion : ne coupez pas les rangées, demandez avant de photographier les mayordomos et les fidèles, laissez la priorité à l'Enfant Jésus et à ceux qui le portent. Le takanakuy du 27 est un combat réel : restez à distance et suivez les consignes des autorités."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Saison des pluies en altitude : coupe-vent imperméable, couches chaudes pour le soir, chapeau et crème solaire contre le soleil des Andes, chaussures solides."
+        }
+      ],
+      "le_saviez_vous": "Le masque des danseurs, en fin grillage métallique, montre un visage à la peau claire, aux yeux bleus et à la moustache blonde : en chantant pour l'Enfant Jésus, les Antabambinos revêtent le costume de l'ancien maître pour mieux s'en moquer."
+    }
+  }
 }
