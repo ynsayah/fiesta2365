@@ -57,10 +57,96 @@
   "photos": [],
   "videos": [],
   "sources": [
-    "https://www.fratmat.info/article/2645209/culture/fete-des-ignames-arrah-celebre-son-pilier-culturel-fin-decembre"
+    "https://www.fratmat.info/article/2645209/culture/fete-des-ignames-arrah-celebre-son-pilier-culturel-fin-decembre",
+    "https://fr.allafrica.com/stories/202610150561.html",
+    "https://www.lepointsur.com/article/bedielouo-2026-fete-des-ignames-arrah-mise-sur-son-patrimoine-culturel-pour-attirer-les-visiteurs",
+    "https://voiedefemme.net/loisir-et-culture/fete-de-ligname-en-cote-divoire-une-fete-vieille-de-300-ans/",
+    "https://ande-paysdor.org/index.php/actualites/65-culture-et-religion/1459-culture-le-peuple-ahua-au-coeur-de-la-celebration-de-l-igname-dans-le-moronou",
+    "https://ande-paysdor.org/index.php/actualites/65-culture-et-religion/656-la-fete-des-ignames-2018-a-arrah-chef-lieu-de-la-tribu-ahua",
+    "https://mehielinfo.net/arrah-fete-des-ignames-du-peuple-agni-ahua-la-ministre-arlette-badou-exhorte-les-fils-du-departement-a-sapproprier-cet-evenement-culturel/",
+    "https://www.youtube.com/watch?v=GSDSjtkQCcE",
+    "https://www.youtube.com/watch?v=clINB3G7KOo"
   ],
   "featured": false,
   "added": "2026-12-23",
   "updated": "2026-12-23",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "bedielouo-arrah.svg",
+    "added": "2026-12-23",
+    "alt": {
+      "fr": "Le passage du roi : le chef de la tribu ahua traverse Arrah en parade royale, abrité sous un grand parasol, entouré de dignitaires drapés de pagnes et de joueurs de tambour, devant la foule en habits de fête."
+    },
+    "palette": [
+      "#B5532A",
+      "#E3B23C",
+      "#3F6B2A",
+      "#F4EFE3",
+      "#1E1A16"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Fin décembre, à Arrah, les Agni ahua fêtent la nouvelle igname comme on fête un nouvel an : on remercie les ancêtres, on se retrouve en famille, et le roi traverse la ville au son des tambours.",
+      "type": "fête des ignames et nouvel an traditionnel akan (agni ahua), avec rites réservés aux initiés et volet festif public",
+      "lieu": {
+        "ville": "Arrah",
+        "region": "Région du Moronou (pays agni ahua, l'Ahuanou)",
+        "pays": "Côte d'Ivoire",
+        "contexte": "Chef-lieu de département au centre-est ivoirien, en zone de forêt et de plantations (cacao, igname, banane plantain), aux pistes de latérite rouge ; en décembre, saison sèche et premiers souffles d'harmattan, ciel souvent voilé, chaleur dans la journée et matins plus frais."
+      },
+      "dates": {
+        "texte": "Du mercredi 23 au dimanche 27 décembre 2026 ; édition 2027 à confirmer (attendue en décembre).",
+        "regle": "Date fixée chaque année par l'autorité coutumière de la tribu ahua et le comité d'organisation, après la récolte, en décembre : les éditions passées se sont tenues les 15-16 décembre 2017, du 10 au 12 décembre 2020, le 24 décembre 2021 ou le 16 décembre 2022. Elle est annoncée publiquement par le porte-parole du chef de tribu."
+      },
+      "resume": "Le Bédiélouo, nom de la fête des ignames en langue agni, marque chez les Ahua du Moronou le passage à la nouvelle année et la fin d'une récolte abondante : les vivants y rendent grâce aux ancêtres et aux esprits pour leur protection et demandent leur bénédiction pour l'année qui vient. Selon les récits recueillis par la presse, les initiés se retirent d'abord environ une semaine dans la forêt sacrée pour demander l'autorisation de commencer, puis purifient le village avant qu'un tam-tam sacré n'annonce l'ouverture des festivités sur la place publique. L'édition 2026, placée sous l'autorité de Sa Majesté Nanan Koffi Kpli II, chef de la tribu ahua, a pour thème « Bédiélouo, facteur de brassage culturel et de cohésion sociale » et promet parade royale, repas en famille, animations publiques et concours culinaires. Nouveauté annoncée : un « Espace Akwaba » consacré à l'artisanat, aux expositions et aux moments de détente.",
+      "moment": "Le passage du roi : le chef de la tribu ahua traverse Arrah en parade royale, abrité sous un grand parasol, entouré de dignitaires drapés de pagnes et de joueurs de tambour, devant la foule en habits de fête.",
+      "moments": [
+        {
+          "quand": "Les jours précédant la fête",
+          "titre": "La retraite des initiés",
+          "texte": "Les initiés se retirent environ une semaine dans la forêt sacrée pour demander aux ancêtres et aux esprits l'autorisation d'ouvrir la fête. Ce temps est strictement réservé aux initiés."
+        },
+        {
+          "quand": "Veille ou début de la fête (horaire à confirmer)",
+          "titre": "La purification aux flambeaux",
+          "texte": "Une fois l'accord obtenu, les initiés font trois fois le tour du village avec des flambeaux, accompagnés d'une danse sacrée, pour purifier les lieux ; un tam-tam sacré annonce ensuite l'ouverture des festivités. Rite coutumier : on observe de loin, sans photographier, si l'on y est autorisé."
+        },
+        {
+          "quand": "Pendant la fête",
+          "titre": "La parade royale",
+          "texte": "Le passage du roi dans la ville est décrit comme le moment le plus marquant : dignitaires, notables et population accompagnent le chef de la tribu ahua au son des tambours."
+        },
+        {
+          "quand": "Journée officielle",
+          "titre": "La cérémonie sur la place Bédiélouo",
+          "texte": "Discours, messages du chef de tribu portés par son porte-parole, prestations d'artistes du Moronou et annonce de la date de l'édition suivante se tiennent sur la place Bédiélouo d'Arrah."
+        },
+        {
+          "quand": "Tout au long de la fête",
+          "titre": "Repas en famille et Espace Akwaba",
+          "texte": "On partage la nouvelle igname en famille, des concours culinaires sont organisés, et l'Espace Akwaba, nouveauté de 2026, accueille expositions artisanales et activités commerciales."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Arrah se trouve dans le centre-est de la Côte d'Ivoire, à plusieurs heures de route d'Abidjan (environ quatre heures, à confirmer selon l'état des routes), via la région du Moronou. L'hébergement sur place est limité : renseignez-vous auprès de la mairie d'Arrah ou de Côte d'Ivoire Tourisme, partenaire de l'édition 2026."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La journée de la parade royale et de la cérémonie officielle, dont l'horaire précis n'est pas publié : informez-vous sur place la veille. Le programme jour par jour de l'édition 2026 reste à confirmer."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La retraite en forêt sacrée et les rites des initiés ne sont pas ouverts au public ; n'entrez pas dans les espaces sacrés et ne photographiez pas les rites sans l'accord explicite des responsables coutumiers. On salue les chefs avant de les photographier, et l'on ne passe pas devant le cortège royal."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Les habitants revêtent leurs plus beaux pagnes : une tenue soignée et couvrante est appréciée. Prévoyez des vêtements légers pour la chaleur de la journée, une protection contre la poussière d'harmattan et de l'eau."
+        }
+      ],
+      "le_saviez_vous": "Selon un reportage sur les fêtes d'ignames ivoiriennes, pendant la retraite des initiés d'Arrah dans la forêt sacrée, il est interdit de pleurer un décès ou de creuser la terre pour une inhumation : la vie du village se suspend en attendant l'accord des ancêtres."
+    }
+  }
 }

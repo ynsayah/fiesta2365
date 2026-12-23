@@ -55,10 +55,98 @@
   ],
   "sources": [
     "https://www.gov.vc/index.php/nine-mornings",
-    "https://discoversvg.com/?p=3047"
+    "https://discoversvg.com/?p=3047",
+    "https://www.iwnsvg.com/2026/12/05/we-going-unesco-with-nine-mornings/",
+    "https://www.iwnsvg.com/2013/06/03/svgs-unique-tradition-turns-100-years/",
+    "https://www.caribbeanlifenews.com/nine-mornings-before-christmas-unique-to-svg/",
+    "https://www.searchlight.vc/editorial/2025/12/16/keep-cherish-develop-nine-mornings/",
+    "https://searchlight.vc/searchlight/front-page/2014/12/19/hundreds-turn-out-to-the-first-morning-of-the-nine-mornings-festival",
+    "https://www.bajanthings.com/nine-mornings-st-vincent-and-grenadines-christmas-tradition/",
+    "https://www.endlesscaribbean.com/nine-mornings-festival-st-vincent-and-the-grenadines/",
+    "https://www.youtube.com/watch?v=x4BmFTSndX8",
+    "https://www.youtube.com/watch?v=NEfcPpcUvv8",
+    "https://www.youtube.com/watch?v=0OBBFw6HAIs"
   ],
   "featured": false,
   "added": "2026-12-23",
   "updated": "2026-12-23",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "nine-mornings-saint-vincent.svg",
+    "added": "2026-12-23",
+    "alt": {
+      "fr": "Avant l'aube, dans une rue de Kingstown illuminée de guirlandes de Noël, un steel band joue tandis que les habitants dansent, certains à vélo, et que la baie commence à pâlir derrière les collines."
+    },
+    "palette": [
+      "#0F1E3D",
+      "#FFC857",
+      "#C9CED6",
+      "#C8102E",
+      "#24533A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Saint-Vincent, les neuf jours avant Noël, on se lève vers 3 ou 4 heures du matin pour danser dans la rue, écouter les steel bands et, autrefois, se baigner dans la mer avant le lever du soleil.",
+      "type": "festival populaire de Noël, propre à Saint-Vincent-et-les-Grenadines, mêlant héritage religieux, musique de rue et fêtes de quartier",
+      "lieu": {
+        "ville": "Kingstown et villages de l'île",
+        "region": "Saint-Vincent et les Grenadines (Bequia notamment)",
+        "pays": "Saint-Vincent-et-les-Grenadines",
+        "contexte": "Île volcanique et montagneuse des Petites Antilles, au relief vert et escarpé ; la capitale Kingstown s'étage autour de sa baie. En décembre, début de la saison sèche, nuits douces vers 23-25 °C et journées chaudes rafraîchies par les alizés."
+      },
+      "dates": {
+        "texte": "Du mercredi 16 au jeudi 24 décembre 2026 au petit matin ; du 16 au 24 décembre 2027 l'an prochain.",
+        "regle": "Date fixe : les neuf matins précédant Noël, du 16 au 24 décembre ; le lancement officiel a lieu quelques jours avant, à Kingstown (le 14 décembre en 2025)."
+      },
+      "resume": "Nine Mornings, « les neuf matins », est une tradition de Noël que les Vincentais disent unique dans la Caraïbe : pendant neuf jours, les festivités commencent bien avant l'aube. Son origine reste discutée : la version la plus répandue la rattache vers 1913 aux messes matinales de la neuvaine catholique de Noël, dont les fidèles prolongeaient le retour en promenades, bains de mer et danses ; d'autres historiens la font remonter à l'esclavage ou à l'après-émancipation. Aux tambours « boom drum » des débuts se sont ajoutés les steel bands, les vendeurs de boisson au gingembre et d'oseille de Guinée, les chanteurs de cantiques de maison en maison, les courses de vélos décorés et illuminés et les concours bon enfant. Organisé depuis 1999 par un comité national, le festival vit aujourd'hui surtout dans les villages ; en 2026, son comité prépare une candidature au patrimoine culturel immatériel de l'Unesco.",
+      "moment": "Avant l'aube, dans une rue de Kingstown illuminée de guirlandes de Noël, un steel band joue tandis que les habitants dansent, certains à vélo, et que la baie commence à pâlir derrière les collines.",
+      "moments": [
+        {
+          "quand": "Quelques jours avant le 16 décembre (date 2026 à confirmer)",
+          "titre": "Le lancement et l'illumination",
+          "texte": "Le festival est lancé officiellement à Kingstown, souvent sur Heritage Square, tandis que villes, églises et maisons s'illuminent pour Noël."
+        },
+        {
+          "quand": "Chaque matin du 16 au 24 décembre, vers 3 h-4 h",
+          "titre": "Les « mornings » de quartier",
+          "texte": "Dévotions, steel bands, groupes de gospel, danse, aérobic de rue et concours bon enfant (boire de la ginger beer, éplucher des mandarines…) réunissent les habitants de tous âges jusqu'au lever du jour."
+        },
+        {
+          "quand": "À l'aube",
+          "titre": "Le bain de mer",
+          "texte": "Le bain froid avant le lever du soleil fait partie de la tradition ; à Kingstown, on se baignait devant le front de mer jusqu'à la fin des années 1960 ou le début des années 1970."
+        },
+        {
+          "quand": "Au fil des neuf jours",
+          "titre": "Vélos illuminés et sérénades",
+          "texte": "Courses et parades de vélos décorés et éclairés, chanteurs de cantiques de porte en porte, files d'attente devant les boulangeries pour le pain chaud."
+        },
+        {
+          "quand": "24 décembre, au lever du soleil",
+          "titre": "Le neuvième matin",
+          "texte": "Dans les campagnes, le dernier matin s'achève traditionnellement par un « jump-up » au son du steel band, au lever du soleil. En 2026, Chateaubelair, Georgetown, Barrouallie, Layou et Bequia annonçaient des activités."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "L'aéroport international d'Argyle, sur la côte est, est relié à Kingstown en une demi-heure environ ; les vols passent souvent par la Barbade, Sainte-Lucie ou Trinité. Les minibus colorés circulent en journée, mais prévoyez un taxi ou un hébergement proche pour les sorties avant l'aube."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Entre 4 h et le lever du soleil (vers 6 h 15) ; le 24 décembre pour le dernier matin et ses jump-ups. Le programme des communautés est publié au jour le jour par le comité national et la presse locale (iWitness News, Searchlight, NBC Radio)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Certaines matinées s'ouvrent par des dévotions ou des prières : restez discret pendant ces moments. On fête dans des quartiers résidentiels au petit matin : soyez attentif au voisinage, et prudent si vous vous baignez dans l'obscurité."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers, chaussures fermées pour danser dans la rue, une petite veste pour la fraîcheur d'avant l'aube, et une tenue de bain si vous tentez la baignade traditionnelle."
+        }
+      ],
+      "le_saviez_vous": "Jusqu'à la fin des années 1960, les habitants de Kingstown allaient se baigner avant le jour juste devant le quartier général de la police et l'ancienne école anglicane, sur le front de mer de la capitale."
+    }
+  }
 }

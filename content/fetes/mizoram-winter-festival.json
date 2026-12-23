@@ -19,14 +19,14 @@
       "end": "2026-12-23"
     }
   ],
-  "rule": "",
+  "rule": "Fixé chaque année par le département du Tourisme : environ 9 jours à la mi-décembre, clôture le 23 décembre avec la parade de Noël.",
   "name": {
     "fr": "Festival d'hiver du Mizoram",
     "en": "Mizoram Winter Festival"
   },
   "description": {
-    "fr": "Danse des bambous cheraw, gongs darkhuang et smoked pork vawksa rep à Aizawl, tandis qu'au bord de la Tut Lui le village de Dapchhuah organise la Nghakuai Chiah Runpui, une pêche collective traditionnelle.",
-    "en": "Cheraw bamboo dance, darkhuang gongs and smoked pork vawksa rep in Aizawl, while on the banks of the Tut Lui the village of Dapchhuah holds the Nghakuai Chiah Runpui, a traditional communal fishing event."
+    "fr": "Pendant neuf jours avant Noël, la place de Lammual à Aizawl accueille concerts, chorales, chants de Noël, cuisine et artisanat mizo, avec en 2026 un premier spectacle de drones et des événements associés comme la fête de la pêche Nghakuai Chiah Runpui à Dapchhuah. Le festival se clôt le 23 décembre par une parade de Noël qui rejoint Lammual, suivie d'un concert de chants de Noël.",
+    "en": "For nine days before Christmas, Lammual ground in Aizawl hosts concerts, choirs, carols, Mizo food and crafts, with a first drone show in 2026 and related events such as the Nghakuai Chiah Runpui fishing festival in Dapchhuah. The festival closes on 23 December with a Christmas parade into Lammual, followed by a carol concert."
   },
   "translations_machine": [],
   "photos": [
@@ -45,10 +45,98 @@
     }
   ],
   "sources": [
-    "https://www.outlooktraveller.com/destinations/india/mizoram-winter-festival-2026-discover-the-state-through-its-music-food-and-traditions"
+    "https://www.outlooktraveller.com/destinations/india/mizoram-winter-festival-2026-discover-the-state-through-its-music-food-and-traditions",
+    "https://www.outlooktraveller.com/amp/story/destinations/india/mizoram-winter-festival-2026-discover-the-state-through-its-music-food-and-traditions",
+    "https://www.sentinelassam.com/breakingnews/mizoram-winter-festival-2026-begins-in-aizawl-christmas-parade-set-for-23rd-december",
+    "https://nenow.in/north-east-news/mizoram/mizoram-winter-festival-2026-opens-in-aizawl-with-first-ever-drone-show.html",
+    "https://freepressjournal.in/lifestyle/christmas-2026-inside-mizorams-celebration-of-music-food-and-community",
+    "https://eastmojo.com/mizoram/2025/12/17/mizorams-most-awaited-winter-festival-kicks-off-at-lammual/",
+    "https://newsable.asianetnews.com/india/mizoram-cm-lalduhoma-leads-vibrant-christmas-parade-celebration-in-aizawl-articleshow-03f86gk",
+    "https://www.devdiscourse.com/article/headlines/3740109-mizoram-celebrates-a-spectacular-christmas-parade",
+    "https://en.wikipedia.org/wiki/Cheraw_(dance)",
+    "https://www.youtube.com/watch?v=Gefhg3_agY0",
+    "https://www.youtube.com/watch?v=pgHt776k3XI"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-23",
+  "by": "agent",
+  "illustration": {
+    "file": "mizoram-winter-festival.svg",
+    "added": "2026-12-23",
+    "alt": {
+      "fr": "À la tombée du jour, le 23 décembre, la parade de Noël arrive sur la place de Lammual, au cœur d'Aizawl : une fanfare d'église ouvre la marche, suivie d'étudiants en costume traditionnel mizo (puanchei rayés rouge, noir, vert et blanc) et d'un couple figurant Marie et Joseph, sous les guirlandes lumineuses et devant le grand sapin illuminé, avec la ville étagée sur les collines en arrière-plan."
+    },
+    "palette": [
+      "#2B2F5C",
+      "#FFC857",
+      "#1F5E3B",
+      "#B0202E",
+      "#F5F1E8"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pendant neuf jours avant Noël, la grande place de Lammual, au sommet d'Aizawl, devient le cœur battant du Mizoram : chorales, concerts, stands de cuisine mizo, puis une parade de Noël qui clôt le festival le 23 décembre.",
+      "type": "festival culturel et touristique d'hiver, organisé par le département du Tourisme du Mizoram, autour de Noël",
+      "lieu": {
+        "ville": "Aizawl (place de Lammual) ; événements associés à Dapchhuah, Phuaibuang, Sihphir et Darzo",
+        "region": "Mizoram, nord-est de l'Inde",
+        "pays": "Inde",
+        "contexte": "Capitale perchée sur une crête, à environ 1 100 m d'altitude, avec ses maisons étagées sur des pentes très raides et ses collines boisées souvent noyées de brume au matin ; en décembre, saison sèche, journées douces et ensoleillées, soirées fraîches. Le Mizoram est majoritairement chrétien et Noël y est la grande fête de l'année : les rues d'Aizawl se couvrent de guirlandes lumineuses."
+      },
+      "dates": {
+        "texte": "Du 15 au 23 décembre 2026 à Lammual (Aizawl), avec la parade de Noël le 23 décembre ; événements associés jusqu'au 2 janvier 2027. Édition 2027 : dates à confirmer (vraisemblablement mi-décembre jusqu'au 23 décembre).",
+        "regle": "Pas de règle calendaire officielle : le département du Tourisme fixe chaque année une période d'environ huit à neuf jours à la mi-décembre, qui s'achève le 23 décembre avec la parade de Noël (16-23 décembre en 2025, 15-23 décembre en 2026)."
+      },
+      "resume": "Organisé par le département du Tourisme du Mizoram avec le ministère indien du Tourisme, le Festival d'hiver réunit pendant neuf jours, sur la place de Lammual à Aizawl, concerts, chorales et chants de Noël, stands de cuisine et d'artisanat mizo, café du festival et manèges pour enfants. L'édition 2026 s'est ouverte avec l'illumination d'un grand sapin et le tout premier spectacle de drones de l'État. Des événements ont lieu aussi hors de la capitale : la floraison des cerisiers himalayens à Phuaibuang, la fête de la pêche Nghakuai Chiah Runpui sur la rivière Tut à Dapchhuah, le coucher de soleil de Sakawrhmuituai à Sihphir et, le 2 janvier 2027, le centenaire de la procession masquée Chepa Nun Chan à Darzo. Le festival se clôt le 23 décembre par une parade de Noël qui rejoint Lammual, suivie d'un concert de chants de Noël.",
+      "moment": "À la tombée du jour, le 23 décembre, la parade de Noël arrive sur la place de Lammual, au cœur d'Aizawl : une fanfare d'église ouvre la marche, suivie d'étudiants en costume traditionnel mizo (puanchei rayés rouge, noir, vert et blanc) et d'un couple figurant Marie et Joseph, sous les guirlandes lumineuses et devant le grand sapin illuminé, avec la ville étagée sur les collines en arrière-plan.",
+      "moments": [
+        {
+          "quand": "15 décembre, soir",
+          "titre": "L'ouverture à Lammual",
+          "texte": "Illumination d'un grand sapin de Noël, chorales et musique live ; en 2026, premier spectacle de drones jamais organisé au Mizoram."
+        },
+        {
+          "quand": "Tous les jours, après-midi et soir",
+          "titre": "Concerts et stands",
+          "texte": "Groupes et chorales se succèdent sur scène ; on goûte la cuisine mizo, comme le bai (légumes et pousses de bambou), le sawhchiar (riz et viande) ou le vawksa rep (porc fumé)."
+        },
+        {
+          "quand": "17-19 décembre",
+          "titre": "Nghakuai Chiah Runpui à Dapchhuah",
+          "texte": "Fête de la pêche à la ligne sur la rivière Tut, l'un des événements « de destination » du festival, hors d'Aizawl."
+        },
+        {
+          "quand": "23 décembre",
+          "titre": "La parade de Noël",
+          "texte": "En 2025, le cortège est parti du quartier de Chanmari (carrefour de Zarkawt) pour rejoindre Lammual à pied : fanfare d'église, étudiants en tenue traditionnelle, costumés, puis concert de chants de Noël et clôture du festival."
+        },
+        {
+          "quand": "30 décembre-2 janvier",
+          "titre": "Les prolongations",
+          "texte": "Coucher de soleil de Sakawrhmuituai à Sihphir les 30 et 31 décembre, puis procession masquée Chepa Nun Chan à Darzo le 2 janvier 2027 pour son centenaire."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "L'aéroport de Lengpui, à environ 30 km d'Aizawl, est relié notamment à Calcutta, Guwahati et Delhi. Les visiteurs étrangers doivent s'enregistrer auprès des autorités à l'arrivée (règles d'entrée à vérifier avant le départ, elles évoluent). Lammual est en plein centre-ville ; les rues sont très pentues."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les soirées, quand la place et la ville s'illuminent et que les concerts commencent ; et le 23 décembre pour la parade (horaire de départ à confirmer auprès du département du Tourisme)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Noël est d'abord une fête religieuse pour la grande majorité des Mizos : les offices et les veillées de chants (zaikhawm) dans les églises sont des moments de prière, où l'on entre discrètement et sans filmer sans y être invité. Demandez avant de photographier les personnes. La vente d'alcool est encadrée au Mizoram : ne pas compter sur des bars."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Couches chaudes pour les soirées fraîches en altitude, chaussures qui tiennent bien dans les montées ; une tenue soignée si vous assistez à un office."
+        }
+      ],
+      "le_saviez_vous": "Le cheraw, la danse des bambous mizo, détient un record Guinness : en 2010, plus de 10 700 danseurs l'ont exécutée ensemble pendant huit minutes sur trois kilomètres de rue à Aizawl."
+    }
+  }
 }

@@ -76,10 +76,95 @@
     }
   ],
   "sources": [
-    "https://www.vanguardia.com/santander/2026/12/21/macaravita-se-prepara-para-vivir-tres-dias-de-ferias-tradicion-y-musica/"
+    "https://www.vanguardia.com/santander/2026/12/21/macaravita-se-prepara-para-vivir-tres-dias-de-ferias-tradicion-y-musica/",
+    "https://co.headtopics.com/news/ferias-y-fiestas-de-macaravita-2026-90941622",
+    "https://www.vanguardia.com/entretenimiento/turismo/2025/12/26/macaravita-valle-de-san-jose-y-contratacion-despiden-el-2025-con-sus-ferias-y-fiestas-en-santander/",
+    "https://en.wikipedia.org/wiki/Macaravita",
+    "https://www.vanguardia.com/santander/region/macaravita-santander-unico-para-la-observacion-de-las-estrellas-IC8015138",
+    "https://kids.kiddle.co/Macaravita",
+    "https://www.youtube.com/watch?v=5_YU5l45tRo",
+    "https://www.youtube.com/watch?v=bxU8RJOc-qM"
   ],
   "featured": false,
   "added": "2026-12-23",
   "updated": "2026-12-23",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "ferias-macaravita.svg",
+    "added": "2026-12-23",
+    "alt": {
+      "fr": "En fin de matinée, la grande cavalcade des fêtes de Macaravita avance sur un chemin de montagne de la vereda El Juncal : cavaliers en chapeau et ruana, chevaux harnachés, familles au bord de la route, sous les versants verts des Andes de García Rovira."
+    },
+    "palette": [
+      "#4E7A3A",
+      "#8C5A3C",
+      "#F2E6C9",
+      "#D93A2B",
+      "#7FA7C9"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le dernier week-end de l'année, Macaravita, petite commune andine aux confins de Santander et de Boyacá, fête ses paysans : réveil en musique à 5 heures du matin, cavalcades dans les veredas, élection de la reine et soirées de carranga.",
+      "type": "ferias y fiestas municipales (fête paysanne et populaire : cavalcades, foire au bétail, reine, concerts)",
+      "lieu": {
+        "ville": "Macaravita",
+        "region": "Province de García Rovira, département de Santander",
+        "pays": "Colombie",
+        "contexte": "Village de la cordillère Orientale des Andes, au sud-est de García Rovira, voisin de Capitanejo et de la frontière avec Boyacá, à environ 217 km de Bucaramanga ; collines et vallées agricoles (maïs, café, fruits), ciels très purs la nuit. Décembre ouvre en général la saison plus sèche dans cette partie des Andes (à confirmer selon les années)."
+      },
+      "dates": {
+        "texte": "Du samedi 26 au lundi 28 décembre 2026 ; le programme détaillé des 27 et 28 décembre est à confirmer auprès de la mairie de Macaravita.",
+        "regle": "Fêtes municipales fixées chaque année par la mairie lors du dernier week-end de décembre, entre Noël et le Nouvel An (du 27 au 29 décembre en 2025, du 26 au 28 décembre en 2026)."
+      },
+      "resume": "Fondée en 1857 selon les sources encyclopédiques, Macaravita est une commune rurale de García Rovira qui célèbre chaque fin d'année ses ferias y fiestas, dédiées en 2025 au « campesino macaravitense ». En 2026, la fête s'ouvre le samedi 26 décembre par l'« Alegre Despertar Macaravitense » à 5 heures, une cavalcade des enfants à 9 heures, la lecture des actes d'ouverture et la remise des écharpes aux candidates au titre de reine sur le parc principal, puis la grande cavalcade à 11 heures dans la vereda El Juncal. Le programme annoncé comprend aussi des rencontres d'éleveurs, des traditions religieuses, des concerts, une foire commerciale et des tournois de microfútbol. En 2025, les soirées avaient accueilli des groupes de carranga et de musique populaire, la musique paysanne des Andes de Boyacá et de Santander.",
+      "moment": "En fin de matinée, la grande cavalcade des fêtes de Macaravita avance sur un chemin de montagne de la vereda El Juncal : cavaliers en chapeau et ruana, chevaux harnachés, familles au bord de la route, sous les versants verts des Andes de García Rovira.",
+      "moments": [
+        {
+          "quand": "Samedi 26 décembre, 5 h",
+          "titre": "L'Alegre Despertar",
+          "texte": "Le réveil en musique de la commune, avec départ vers El Juncal, ouvre les trois jours de fête."
+        },
+        {
+          "quand": "Samedi 26 décembre, 9 h",
+          "titre": "La cavalcade des enfants",
+          "texte": "Les plus jeunes cavaliers partent en direction de La Bricha."
+        },
+        {
+          "quand": "Samedi 26 décembre, 9 h 30",
+          "titre": "Ouverture officielle et candidates",
+          "texte": "Sur le parc principal, lecture des actes d'ouverture des fêtes et remise des écharpes aux candidates au titre de reine ; en 2025, l'élection désignait la « Srta. Macaravita »."
+        },
+        {
+          "quand": "Samedi 26 décembre, 11 h",
+          "titre": "La grande cavalcade",
+          "texte": "Départ de la finca La Juaniza pour un parcours dans la vereda El Juncal, temps fort de la journée."
+        },
+        {
+          "quand": "27 et 28 décembre (à confirmer)",
+          "titre": "Bétail, musique et traditions",
+          "texte": "Rencontres d'éleveurs, célébrations religieuses, foire commerciale, microfútbol et concerts le soir ; en 2025, la fête comptait aussi un carnaval de comparsas, un tournoi de bolo criollo et une journée du Paysan en clôture."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Macaravita se trouve à environ 217 km de Bucaramanga par des routes de montagne, via la province de García Rovira ; comptez une longue journée de route et renseignez-vous sur l'état des chaussées. L'hébergement est rare sur place : réservez ou cherchez dans les communes voisines comme Capitanejo."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le samedi 26 décembre, dès le matin, pour l'ouverture et les cavalcades ; les soirées concerts suivent sur le parc principal."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une fête de la communauté paysanne : demandez avant de photographier les familles et les candidates, laissez le passage aux chevaux et ne vous approchez pas des animaux sans y être invité. Pendant les cérémonies religieuses, discrétion de mise."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Couches chaudes pour les matins et les nuits d'altitude, protection solaire en journée, chaussures fermées pour les chemins de terre ; un poncho imperméable peut servir."
+        }
+      ],
+      "le_saviez_vous": "Une étude menée vers 2019 a classé Macaravita en tête de huit sites colombiens pour l'observation astronomique, grâce à sa faible pollution lumineuse et à son air sec ; le site retenu, « El Plan del Cielo », se trouve dans la vereda Ilarguta."
+    }
+  }
 }

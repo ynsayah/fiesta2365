@@ -63,10 +63,98 @@
   ],
   "sources": [
     "https://www.oliberal.com/para/chegada-do-santo-da-praia-abre-programacao-de-sao-benedito-em-braganca-1.1202385",
-    "https://www.oliberal.com/estudio/braganca-se-prepara-para-um-mes-de-festas-tradicao-e-grandes-atracoes-1.1203414"
+    "https://www.oliberal.com/estudio/braganca-se-prepara-para-um-mes-de-festas-tradicao-e-grandes-atracoes-1.1203414",
+    "https://pt.wikipedia.org/wiki/Marujada_de_S%C3%A3o_Benedito",
+    "https://www.oliberal.com/cultura/tambores-de-sao-benedito-engrandecem-a-marujada-de-braganca-1.1201519",
+    "https://www.oliberal.com/belem/braganca-celebra-procissao-fluvial-em-honra-a-sao-benedito-no-rio-caete-1.1059687",
+    "https://diariodopara.com.br/para/marujada-completa-225-anos-de-tradicao-e-deve-atrair-120-mil-pessoas/",
+    "https://diariodopara.com.br/entretenimento/voce/braganca-celebra-sao-benedito-e-a-marujada-nesta-quinta-26/",
+    "https://dol.com.br/noticias/para/noticia-265804-sao-benedito-levou-fies-a-praia-em-braganca.html",
+    "https://lunetas.com.br/marujada-de-braganca/",
+    "https://www.youtube.com/watch?v=q8EAhDMhYdg",
+    "https://www.youtube.com/watch?v=lMLHmkuvrkU",
+    "https://www.youtube.com/watch?v=B4Eash_NccE"
   ],
   "featured": false,
   "added": "2026-12-18",
   "updated": "2026-12-23",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "marujada-braganca.svg",
+    "added": "2026-12-23",
+    "alt": {
+      "fr": "Le 26 décembre en fin d'après-midi, dans les rues de Bragança, des marujas en blouse blanche et longue jupe rouge, coiffées de chapeaux à plumes et à rubans, accompagnent l'andor fleuri de São Benedito au son des tambours."
+    },
+    "palette": [
+      "#C1121F",
+      "#F7F4EC",
+      "#D4A62A",
+      "#2F7D4A",
+      "#5B3A29"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Depuis 1798, chaque fin décembre, Bragança se pare de rouge et de blanc pour São Benedito, le saint noir que des personnes réduites en esclavage choisirent pour patron et que les marujas honorent en dansant.",
+      "type": "fête religieuse catholique et populaire afro-brésilienne (festividade de São Benedito et danse de la Marujada), patrimoine culturel immatériel du Brésil",
+      "lieu": {
+        "ville": "Bragança",
+        "region": "Nord-est de l'État du Pará, Amazonie orientale",
+        "pays": "Brésil",
+        "contexte": "Ville historique au bord du rio Caeté, près de l'Atlantique et des mangroves de la côte amazonienne ; fin décembre, chaleur humide d'environ 30 °C et début de la saison des pluies, avec des averses fréquentes l'après-midi."
+      },
+      "dates": {
+        "texte": "Du vendredi 18 au samedi 26 décembre 2026, avec une dernière Marujada le 1er janvier 2027 ; du 18 au 26 décembre 2027 l'an prochain.",
+        "regle": "Dates fixes : la festividade s'ouvre chaque 18 décembre à l'aube et culmine le 26 décembre, jour de São Benedito à Bragança ; elle est préparée dès avril par les comitivas qui parcourent la région."
+      },
+      "resume": "La Marujada de São Benedito est née à la fin du XVIIIe siècle, quand des personnes noires réduites en esclavage, affranchies et libres fondèrent en 1798 l'Irmandade do Glorioso São Benedito de Bragança ; la fête est aujourd'hui décrite comme « un cri de résistance à l'esclavage ». Dès avril, trois comitivas (des plages, des campos et des colonies) partent avec une image du saint visiter les familles et recueillir des dons, puis reviennent à Bragança début décembre, celle des plages par bateau sur le rio Caeté. Du 18 au 26 décembre se succèdent messes, neuvaines, ventes aux enchères, repas offerts par les juízes et danses de la Marujada, menées surtout par des femmes sur les rythmes du retumbão, du xote bragantino ou de la mazurca. Le 26, une procession d'environ 4 à 5 km emmène l'image de São Benedito à travers la ville devant plus de 100 000 personnes selon les estimations récentes ; les Marujadas du Pará sont inscrites au patrimoine culturel immatériel du Brésil par l'Iphan depuis 2024.",
+      "moment": "Le 26 décembre en fin d'après-midi, dans les rues de Bragança, des marujas en blouse blanche et longue jupe rouge, coiffées de chapeaux à plumes et à rubans, accompagnent l'andor fleuri de São Benedito au son des tambours.",
+      "moments": [
+        {
+          "quand": "Début décembre",
+          "titre": "Le retour des comitivas",
+          "texte": "Après des mois de pèlerinage, les comitivas rentrent à Bragança ; celle des plages arrive par le rio Caeté sur un bateau décoré jusqu'au trapiche municipal, accueillie par les marujas et les tambours."
+        },
+        {
+          "quand": "18 décembre, 5 h",
+          "titre": "Les cloches de l'aube",
+          "texte": "La festividade s'ouvre au son des cloches du sanctuaire, dans le centre historique, avec une danse de la Marujada autour de l'église et un petit-déjeuner communautaire."
+        },
+        {
+          "quand": "19 décembre 2026, 17 h",
+          "titre": "Le cortège des tambours",
+          "texte": "Premier « cortejo » des Tambores de São Benedito, du Musée de la Marujada au Largo de São Benedito, avec un concert du chanteur Toni Soares."
+        },
+        {
+          "quand": "25 décembre",
+          "titre": "La Marujada en bleu et blanc",
+          "texte": "Pour Noël, marujas et marujos dansent vêtus de bleu et de blanc, en hommage à la naissance de Jésus."
+        },
+        {
+          "quand": "26 décembre, à partir de 16 h environ",
+          "titre": "La grande procession",
+          "texte": "Après la messe solennelle, la vente aux enchères et le repas, la procession emmène l'image du saint sur environ 4,7 km ; elle s'achève par une messe en plein air et une dernière Marujada au Teatro da Marujada (horaire 2026 à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Bragança se rejoint en bus ou en voiture depuis Belém, capitale du Pará (environ 210 km, comptez trois à quatre heures, à confirmer). Les hébergements sont rares et pris d'assaut fin décembre : réservez tôt, ou logez sur la plage d'Ajuruteua, à quelques dizaines de kilomètres (distance à vérifier)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 26 décembre, de la messe du matin jusqu'à la procession de l'après-midi ; le 18 à l'aube pour une ambiance plus intime et l'ouverture aux cloches."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête de foi : beaucoup de participants accomplissent une promesse, certains pieds nus. Ne coupez pas la procession, ne franchissez pas le cordon formé par les marujas, et gardez une attitude recueillie pendant les messes et au passage de l'image du saint."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers et couvrants, chapeau, eau et petit parapluie contre le soleil comme contre les averses. Le 26, beaucoup de fidèles portent du rouge et du blanc."
+        }
+      ],
+      "le_saviez_vous": "Malgré son nom tiré des marins (« marujos »), la Marujada de Bragança est surtout dansée par des femmes et dirigée par une maruja choisie parmi elles : les chercheurs y voient une fête de caractère matriarcal. Ses tambours de base étaient traditionnellement creusés dans un tronc d'avocatier."
+    }
+  }
 }

@@ -62,10 +62,100 @@
     }
   ],
   "sources": [
-    "https://houseofsaud.com/winter-at-tantora-2026-alula-opening-week/"
+    "https://houseofsaud.com/winter-at-tantora-2026-alula-opening-week/",
+    "https://english.aawsat.com/node/5355314",
+    "https://english.aawsat.com/culture/5221652-alula-revives-tantora-ceremony-annual-cultural-tradition",
+    "https://www.arabnews.pk/node/2627044",
+    "https://www.thenationalnews.com/arts-culture/2022/12/23/tantora-celebration-begins-in-alula-as-part-of-ancient-winter-traditions",
+    "https://www.experiencealula.com/en/media/winter-at-tantora-2026",
+    "https://www.al-monitor.com/newsletter/2025-12-24/winter-tantoura-heritage-meets-desert-spectacle",
+    "https://luxtionary.com/places/hotels-holidays/winter-at-tantora-guide/",
+    "https://thesaudiatlas.com/alula-events-2026-27/",
+    "https://en.wikipedia.org/wiki/Winter_at_Tantora_Festival",
+    "https://www.tourmag.com/Winter-at-Tantora-AlUla-lance-son-grand-festival-d-hiver-une-opportunite-pour-les-voyagistes-francais_a129538.html",
+    "https://www.youtube.com/watch?v=4wKImaMlkbc",
+    "https://www.youtube.com/watch?v=llkFBUyYg3Q"
   ],
   "featured": false,
   "added": "2026-12-23",
   "updated": "2026-12-23",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "winter-at-tantora-alula.svg",
+    "added": "2026-12-23",
+    "alt": {
+      "fr": "Sur une place de la vieille ville en pisé d'AlUla, habitants et visiteurs regardent l'ombre de la tantora, haute pyramide de pierre et de terre, toucher la pierre qui annonce le début d'Al-Marbaʿaniyah, la saison des semailles d'hiver."
+    },
+    "palette": [
+      "#B9875A",
+      "#7A4E2D",
+      "#F2D9A6",
+      "#3E6B3A",
+      "#8FB3CF"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À AlUla, une pyramide de terre et de pierre haute d'environ neuf mètres a longtemps servi de calendrier : le jour où son ombre touche une pierre précise de la place, l'hiver agricole commence, et c'est ce jour-là que la vieille ville en pisé fait la fête.",
+      "type": "festival culturel d'hiver (patrimoine, concerts, carnaval) autour d'une cérémonie agricole ancienne",
+      "lieu": {
+        "ville": "AlUla",
+        "region": "Province de Médine, nord-ouest de l'Arabie saoudite",
+        "pays": "Arabie saoudite",
+        "contexte": "Oasis de palmiers dattiers et d'agrumes au creux d'une vallée bordée de falaises de grès ocre ; la vieille ville, faite de maisons de pierre et de briques de terre crue, domine la palmeraie. En décembre-janvier, journées douces et ensoleillées, nuits fraîches, parfois froides dans le désert."
+      },
+      "dates": {
+        "texte": "Du jeudi 17 décembre 2026 au samedi 9 janvier 2027 (24 soirées) ; la date exacte de la cérémonie de la tantora en 2026 est à confirmer auprès d'Experience AlUla.",
+        "regle": "Le festival, organisé par la Commission royale pour AlUla depuis 2018, est calé chaque année sur le solstice d'hiver et le début d'Al-Marbaʿaniyah, période de quarante jours que les habitants repéraient grâce à l'ombre de la tantora ; le programme détaillé et les dates de concerts sont publiés par Experience AlUla avant chaque édition."
+      },
+      "resume": "La tantora est un cadran solaire monumental de la vieille ville d'AlUla : une pyramide d'environ 8,5 à 9 mètres, bâtie contre le mur d'une maison en pierre et en terre mêlée de paille, vieille de plusieurs siècles. Une fois par an, l'ombre de sa pointe, appelée « shakhis », atteint une pierre précise de la place : c'est le signal d'Al-Marbaʿaniyah, quarante jours propices aux semailles de blé et d'orge, et l'ombre servait aussi à répartir l'eau d'irrigation entre les familles. Le festival « Hiver à Tantora », lancé en 2018, s'est construit autour de ce repère : cérémonie de l'ombre avec les habitants, soirées dans la vieille ville, carnaval d'AlManshiyah le week-end et grands concerts dans la salle Maraya, dans la vallée d'Ashar. Depuis décembre 2025, la Commission royale pour AlUla organise de nouveau chaque année une cérémonie publique au pied de la tantora, avec musiciens, artisans et conteurs.",
+      "moment": "Sur une place de la vieille ville en pisé d'AlUla, habitants et visiteurs regardent l'ombre de la tantora, haute pyramide de pierre et de terre, toucher la pierre qui annonce le début d'Al-Marbaʿaniyah, la saison des semailles d'hiver.",
+      "moments": [
+        {
+          "quand": "Soirée d'ouverture, mi-décembre",
+          "titre": "Shorfat Tantora",
+          "texte": "Pour lancer la saison, des ensembles jouent depuis les toits et les balcons d'AlJadidah, le long de l'ancienne route de l'encens, en mêlant classiques saoudiens, opéra et musiques actuelles (format de l'édition 2025, à confirmer pour 2026)."
+        },
+        {
+          "quand": "Autour du solstice, en journée",
+          "titre": "La cérémonie de la tantora",
+          "texte": "Au pied du cadran solaire, des conteurs expliquent la lecture de l'ombre, les musiciens de l'AlUla Music Hub jouent, les artisans de Madrasat Addeera montrent leur savoir-faire et l'on évoque les anciens partages de l'eau."
+        },
+        {
+          "quand": "Les week-ends",
+          "titre": "Le carnaval d'AlManshiyah",
+          "texte": "Sur la place d'AlManshiyah, près de la vieille ville, artistes masqués et échassiers, musique, danses, jeux pour les familles et marché de producteurs."
+        },
+        {
+          "quand": "Le soir",
+          "titre": "Les nuits de la vieille ville",
+          "texte": "Dîners-spectacles au fort d'AlUla, parcours gourmand dans les ruelles, café saoudien servi dans des majlis et boutiques d'artisans."
+        },
+        {
+          "quand": "Dates annoncées au fil de la saison",
+          "titre": "Concerts à Maraya",
+          "texte": "La salle de concert couverte de miroirs de la vallée d'Ashar accueille les têtes d'affiche ; en 2025-2026, Wael Kfoury avait ouvert et Elissa clôturé la saison. La programmation 2026-2027 n'était pas encore publiée lors de notre recherche."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "L'aéroport international d'AlUla (ULH) est relié à Riyad, Djeddah et Dammam, avec des correspondances via Dubaï ou Doha ; Médine est à environ trois heures de route. Les billets s'achètent sur le site Experience AlUla ; les places à Maraya (environ 500 sièges) partent vite."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La semaine du solstice pour la cérémonie de la tantora (date à vérifier sur le programme officiel), un week-end pour le carnaval d'AlManshiyah. Les hôtels sont pleins à la semaine du Nouvel An : la troisième semaine de décembre est plus facile."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La vieille ville est un site patrimonial fragile : on reste sur les cheminements balisés et l'on ne grimpe pas sur les murs de terre crue. Demandez avant de photographier des personnes, en particulier les femmes. L'alcool est interdit en Arabie saoudite."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue couvrant épaules et genoux, pour les femmes comme pour les hommes ; une veste chaude pour les soirées, souvent froides, et de bonnes chaussures pour les ruelles de terre battue."
+        }
+      ],
+      "le_saviez_vous": "Le nom du festival vient du cadran solaire lui-même : les habitants d'AlUla s'en servaient non seulement pour fixer les semailles, mais aussi pour répartir l'eau des sources entre les familles selon des tours de temps, sur la place où l'on réglait aussi les litiges."
+    }
+  }
 }

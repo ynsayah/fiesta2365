@@ -19,7 +19,7 @@
       "end": "2026-12-28"
     }
   ],
-  "rule": "",
+  "rule": "S'ouvre le 7 Poush du calendrier bengali (vers le 23 décembre) ; foire de 3 jours officiellement, 6 jours ces dernières années (23-28 déc. en 2025 et 2026).",
   "name": {
     "fr": "Poush Mela",
     "en": "Poush Mela"
@@ -70,10 +70,98 @@
     }
   ],
   "sources": [
-    "https://www.outlooktraveller.com/experiences/heritage/santiniketan-poush-mela-2026-dates-history-how-to-reach-and-where-to-stay"
+    "https://www.outlooktraveller.com/experiences/heritage/santiniketan-poush-mela-2026-dates-history-how-to-reach-and-where-to-stay",
+    "https://www.outlooktraveller.com/amp/story/experiences/heritage/santiniketan-poush-mela-2026-dates-history-how-to-reach-and-where-to-stay",
+    "https://en.wikipedia.org/wiki/Poush_Mela",
+    "https://english.hindusthansamachar.in/Encyc/2025/12/23/Pouch-Mela-begins-at-Shantiniketan.php",
+    "https://www.millenniumpost.in/bengal/after-its-last-occurrence-in-2019-poush-mela-to-return-to-santiniketan-after-long-hiatus-586774",
+    "https://www.thestatesman.com/bengal/after-cm-prod-birbhum-gears-up-for-alternate-poush-mela-1503248395.html",
+    "https://www.thestatesman.com/tag/poush-mela",
+    "https://www.uniindia.com/east-india/security-wb-visva-bharati-poush-mela/244804",
+    "https://www.youtube.com/watch?v=yNCHY1umZ8A",
+    "https://www.youtube.com/watch?v=-mi7LmWpUHo",
+    "https://www.youtube.com/watch?v=Fu7yGlcx4Rc"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-23",
+  "by": "agent",
+  "illustration": {
+    "file": "poush-mela.svg",
+    "added": "2026-12-23",
+    "alt": {
+      "fr": "En fin d'après-midi sur le champ de Purbapalli, sous le soleil bas et poudreux de l'hiver bengali, un chanteur baul en robe ocre, ektara levé et grelots aux chevilles, chante et tourne au milieu d'un cercle de visiteurs, devant les étals de kantha, de terre cuite et de bronzes dokra."
+    },
+    "palette": [
+      "#D9822B",
+      "#A8482C",
+      "#EDE3C8",
+      "#6B7D4A",
+      "#B8202A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Chaque 7 Poush, Santiniketan, la ville universitaire fondée par la famille Tagore, ouvre sa grande foire d'hiver : chants des Bauls, artisanat du Bengale rural et prières à l'aube sous l'arbre chhatim.",
+      "type": "fête commémorative (Poush Utsav, d'origine brahmo) et grande foire rurale d'artisanat et de musique",
+      "lieu": {
+        "ville": "Santiniketan (Bolpur), champ de Purbapalli",
+        "region": "District de Birbhum, Bengale-Occidental",
+        "pays": "Inde",
+        "contexte": "Bourg verdoyant de la plaine bengalie, sur une terre de latérite rouge plantée de sals et d'arbres chhatim, autour de l'université Visva-Bharati fondée par Rabindranath Tagore et inscrite au patrimoine mondial de l'UNESCO ; fin décembre, saison sèche et fraîche, matins brumeux, journées ensoleillées et nuits froides."
+      },
+      "dates": {
+        "texte": "Foire du 23 au 28 décembre 2026 (cérémonies du Poush Utsav du 22 au 25 décembre) ; en 2027, à partir du 7 Poush, vers le 23 décembre, dates à confirmer.",
+        "regle": "La fête s'ouvre le 7 du mois de Poush du calendrier bengali, anniversaire de l'initiation de Debendranath Tagore au brahmoïsme (21 décembre 1843) ; ce jour tombe aujourd'hui vers le 23 décembre. La foire dure officiellement trois jours, prolongés à six ces dernières années."
+      },
+      "resume": "Le 7 Poush 1843, Debendranath Tagore, père de Rabindranath, embrassa le brahmoïsme avec une vingtaine de compagnons ; en 1891, un temple brahmo fut inauguré à Santiniketan ce même jour, et dès 1894 une petite foire se tint en face pour l'anniversaire. Elle est devenue l'une des grandes foires du Bengale : environ 1 700 emplacements en 2025, chanteurs bauls, musique de Rabindranath (Rabindra Sangeet), danses et artisanat rural, broderies kantha, bronzes dokra, terres cuites, cuir et tissages. Les cérémonies s'ouvrent par le chant de l'aube (Baitalik) et la prière sous l'arbre chhatim, où Debendranath aimait méditer. Après plusieurs années d'interruption (Covid, puis désaccords sur l'organisation entre l'université et l'administration du district), la foire a repris en 2024 sur le champ de Purbapalli, organisée par l'université Visva-Bharati et le Santiniketan Trust.",
+      "moment": "En fin d'après-midi sur le champ de Purbapalli, sous le soleil bas et poudreux de l'hiver bengali, un chanteur baul en robe ocre, ektara levé et grelots aux chevilles, chante et tourne au milieu d'un cercle de visiteurs, devant les étals de kantha, de terre cuite et de bronzes dokra.",
+      "moments": [
+        {
+          "quand": "22 décembre, 21 h",
+          "titre": "Baitalik",
+          "texte": "Procession chantée qui part de Gaura Prangana et parcourt l'ashram à la veille de l'ouverture (horaire 2026 selon Outlook Traveller)."
+        },
+        {
+          "quand": "23 décembre, 7 h 30",
+          "titre": "La prière de Chhatimtala",
+          "texte": "Prière (upasana) sous l'arbre chhatim, sur un sol orné d'alpanas peints par les étudiants de Kala Bhavana, précédée à l'aube de shehnaï ; ouverture officielle de la foire."
+        },
+        {
+          "quand": "23-28 décembre",
+          "titre": "La foire de Purbapalli",
+          "texte": "Étals d'artisanat rural, cuisine bengalie et douceurs au nolen gur (sucre de palme de saison) ; chanteurs bauls dans les allées et sur la scène culturelle (du 23 au 26)."
+        },
+        {
+          "quand": "24 décembre",
+          "titre": "La cérémonie de l'école",
+          "texte": "Cérémonie à Amrakunja, le bosquet de manguiers où se tenaient les classes en plein air voulues par Rabindranath."
+        },
+        {
+          "quand": "25 décembre, 18 h",
+          "titre": "Khristotsava",
+          "texte": "Célébration de Noël au temple de verre (Upasana Griha)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Gare de Bolpur Shantiniketan, à 146 km de Howrah (Calcutta) : de 1 h 30 à 3 h 30 de train ; 3 à 4 h de route depuis Calcutta. Aéroport international de Calcutta ; plus près mais moins desservi, l'aéroport Kazi Nazrul Islam d'Andal, à environ 50 km. Entrée libre."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 23 décembre au petit matin pour la prière de Chhatimtala, puis les fins d'après-midi à la foire, quand les Bauls chantent. Les hébergements (West Bengal Tourism, maisons d'hôtes vers Sonajhuri Haat) sont complets des semaines à l'avance."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les prières et cérémonies sont des moments de recueillement : silence, pas de flash, chaussures retirées là où c'est demandé. Les Bauls sont des chanteurs mystiques, pas des animateurs : écoutez, demandez avant de photographier de près, et une offrande est bienvenue. La foire est déclarée « verte » : ni sacs plastique ni polystyrène ; on n'y vend ni viande ni alcool."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Couches chaudes pour les matins et les nuits froides, chaussures fermées pour la poussière de latérite, foulard contre la poussière ; tenue sobre aux cérémonies."
+        }
+      ],
+      "le_saviez_vous": "La foire n'a été interrompue que rarement en plus de 130 ans : pendant la famine du Bengale de 1943, après les émeutes de 1946, pendant le Covid, puis encore plusieurs années à cause de différends sur son organisation, avant de reprendre en 2024."
+    }
+  }
 }

@@ -79,10 +79,95 @@
     }
   ],
   "sources": [
-    "https://www.festivalesdeespana.com/festival/el-zangarron-de-sanzoles-sanzoles"
+    "https://www.festivalesdeespana.com/festival/el-zangarron-de-sanzoles-sanzoles",
+    "https://www.jcyl.es/jcyl/patrimoniocultural/mascaradas/fichas/zamora/29 ZA Sanzoles.pdf",
+    "https://educa.jcyl.es/en/informacion/concursos-premios/curso-2013-2014/concurso-fiestas-historia.files/468701-9%20EL%20ZANGARRON.pdf",
+    "https://www.turismocastillayleon.com/es/patrimonio-cultura/zangarron",
+    "https://www.terranostrum.es/calendario-castilla-y-leon/eventos/detalle/calendario-zamora/el-zangarron",
+    "https://www.youtube.com/watch?v=AOZiGyveQRs",
+    "https://www.youtube.com/watch?v=FcwBhwsCQ5s",
+    "https://www.youtube.com/watch?v=8qwRLdwNLf8"
   ],
   "featured": false,
   "added": "2026-12-22",
-  "updated": "2026-12-22",
-  "by": "agent"
+  "updated": "2026-12-23",
+  "by": "agent",
+  "illustration": {
+    "file": "zangarron-sanzoles.svg",
+    "added": "2026-12-23",
+    "alt": {
+      "fr": "Sur la place de l'église de Sanzoles, le jour de la Saint-Étienne, le Zangarrón au masque de cuir noir à nez rouge et à panache de rubans, en habit à carreaux bruns et blancs, lève son bâton aux trois vessies devant la statue de saint Étienne, tandis que les jeunes du village dansent « El Niño » en file face au saint."
+    },
+    "palette": [
+      "#7A5A3C",
+      "#F1ECE2",
+      "#111111",
+      "#C62828",
+      "#8A9BA8"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le lendemain de Noël, à Sanzoles, un personnage muet au masque de cuir noir, chargé de cloches et armé de vessies gonflées, court après les jeunes du village… pour mieux protéger ceux qui dansent devant saint Étienne.",
+      "type": "mascarade d'hiver et fête patronale (procession de la Saint-Étienne), déclarée d'intérêt touristique de Castille-et-León",
+      "lieu": {
+        "ville": "Sanzoles",
+        "region": "Tierra del Vino, province de Zamora, Castille-et-León",
+        "pays": "Espagne",
+        "contexte": "Village agricole du plateau castillan au sud du Douro, entouré de vignes et de terres à céréales ; fin décembre, matins froids et souvent brumeux, gel possible, lumière basse d'hiver."
+      },
+      "dates": {
+        "texte": "Vendredi 25 décembre 2026 (après-midi et nuit) et samedi 26 décembre 2026, jour principal, de 7 h du matin jusqu'au milieu de l'après-midi (horaires à confirmer auprès de la mairie de Sanzoles).",
+        "regle": "Date fixe : la fête est liée à la Saint-Étienne (San Esteban), patron du village, le 26 décembre ; elle commence la veille au soir. Elle durait autrefois trois jours, jusqu'aux Saints-Innocents (28 décembre)."
+      },
+      "resume": "Le Zangarrón est le personnage central de la fête de la Saint-Étienne à Sanzoles : traditionnellement un des « quintos », les jeunes gens de l'année, il porte un masque de cuir noir au nez rouge, aux sourcils blancs et à la moustache en crins, surmonté d'un panache de rubans colorés, un habit à carreaux bruns et blancs qui imite les vieilles couvertures de mules, des bas l'un rouge, l'autre blanc, et trois sonnailles et deux clochettes dans le dos. Muet, il frappe et poursuit les jeunes qui le provoquent avec son bâton auquel pendent trois vessies gonflées, et sa mission est de garder l'ordre pour que les danseurs puissent danser. Le 26 décembre, après une tournée de quête dans tout le village au son du tambourin et du « pito » zamoran, la statue de saint Étienne sort en procession ; les danseurs dansent face au saint, puis exécutent « El Niño » sur la place, pendant que le Zangarrón leur ouvre l'espace. Selon les archives étudiées par les spécialistes des mascarades, la fête telle qu'on la connaît ne serait pas antérieure à la seconde moitié du XVIIIe siècle.",
+      "moment": "Sur la place de l'église de Sanzoles, le jour de la Saint-Étienne, le Zangarrón au masque de cuir noir à nez rouge et à panache de rubans, en habit à carreaux bruns et blancs, lève son bâton aux trois vessies devant la statue de saint Étienne, tandis que les jeunes du village dansent « El Niño » en file face au saint.",
+      "moments": [
+        {
+          "quand": "25 décembre, après-midi",
+          "titre": "La provocation",
+          "texte": "Les jeunes vont chercher le Zangarrón chez lui et le provoquent pour qu'il sorte les poursuivre ; un défilé dansé mène ensuite jusqu'aux Cuatro Calles, où l'on danse le « baile del Niño »."
+        },
+        {
+          "quand": "Nuit du 25 au 26",
+          "titre": "La nuit des sonnailles",
+          "texte": "Les quintos font sonner sans interruption de grosses sonnailles, montant la garde par paires pour qu'elles ne se taisent pas."
+        },
+        {
+          "quand": "26 décembre, dès 7 h",
+          "titre": "La quête de maison en maison",
+          "texte": "Le Zangarrón frappe aux portes avec ses vessies et tend sa besace ; les jeunes chantent la formule de demande et souhaitent de bonnes fêtes. Les « asadores » portent des épées où l'on piquait autrefois les dons de la matanza, aujourd'hui un morceau symbolique de chorizo ou de lard."
+        },
+        {
+          "quand": "Vers midi",
+          "titre": "Messe et procession de saint Étienne",
+          "texte": "Le Zangarrón reste hors de l'église pendant la messe ; puis la statue du saint fait le tour de l'église, les danseurs dansant face à elle, et rentre sans qu'ils lui tournent le dos."
+        },
+        {
+          "quand": "Après la procession",
+          "titre": "« El Niño » et les révérences",
+          "texte": "Sur la place, les danseurs dansent « El Niño » en une seule file devant le saint ; l'Asador Mayor salue trois fois avec le lourd étendard, et le Zangarrón l'imite en levant ses vessies. En fin de fête, à chacun de ses trois tours de l'église, il trace une croix avec son bâton et une vessie éclate."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Sanzoles se trouve dans la Tierra del Vino, au sud de Zamora ; une voiture est le plus simple. Un centre d'interprétation du Zangarrón, ouvert en 2018 à la mairie, se visite sur demande et une sculpture du masque se dresse sur la place de l'Église."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 26 décembre en fin de matinée, pour la messe, la procession et la danse sur la place ; les plus courageux suivent la quête dès 7 h du matin."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête à la fois religieuse et villageoise : on reste silencieux pendant la procession et l'on ne coupe pas la file des danseurs. Ne provoquez pas le Zangarrón si vous ne voulez pas recevoir de coups de vessie ; sa course est vive, gardez les enfants près de vous."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements chauds, bonnet et gants : le froid du plateau castillan est vif à l'aube, et l'on reste longtemps dehors."
+        }
+      ],
+      "le_saviez_vous": "Selon une légende locale, pendant une épidémie de peste, les habitants exaspérés auraient lapidé la statue de saint Étienne ; un personnage extravagant aurait détourné leur attention et sauvé le saint, et c'est lui que le Zangarrón rappellerait. Le masque actuel est l'œuvre de José Javier Sánchez, et un masque plus ancien, de plus d'un siècle, a été retrouvé."
+    }
+  }
 }

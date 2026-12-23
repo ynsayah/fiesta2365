@@ -63,10 +63,99 @@
   ],
   "sources": [
     "https://www.republicworld.com/travel/mamallapuram-bharatanatyam-festival-opens-in-chengalpattu-drawing-global-crowds-2026-12-19-143684",
-    "https://tamilnadutourism.tn.gov.in/events/indian-dance-festival"
+    "https://tamilnadutourism.tn.gov.in/events/indian-dance-festival",
+    "https://indiaartreview.com/stories/indian-dance-festival-2026-27-mamallapuram/",
+    "https://news.webindia123.com/news/Articles/Entertainment/20261219/4534918.html",
+    "https://tamilnadutourism.tn.gov.in/blogs/the-dance-of-history",
+    "https://utsav.gov.in/view-event/indian-dance-festival-2024-2025-mamallapuram-1",
+    "https://caleidoscope.in/art-culture/indian-dance-festival-at-mamallapuram",
+    "https://season.mylaporetimes.com/?p=848",
+    "https://www.outlooktraveller.com/explore/culture/mamallapuram-dance-festival",
+    "https://cultureatlas.in/festival/mamallapuram-dance-festival",
+    "https://www.youtube.com/watch?v=dFoBvB51xaE",
+    "https://www.youtube.com/watch?v=V8wlRGCnS4I",
+    "https://www.youtube.com/watch?v=Hl1elHuQNZ4"
   ],
   "featured": false,
   "added": "2026-12-23",
   "updated": "2026-12-23",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "festival-danse-mamallapuram.svg",
+    "added": "2026-12-23",
+    "alt": {
+      "fr": "À la nuit tombante, une danseuse de bharatanatyam en costume de soie et bijoux de temple danse sur la scène en plein air dressée sur la pelouse du Temple du Rivage, dont les deux tours de granit illuminées se découpent sur le ciel du golfe du Bengale."
+    },
+    "palette": [
+      "#14213D",
+      "#D9922E",
+      "#7A6A58",
+      "#B0124F",
+      "#E8C15A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pendant un mois, chaque soir, des danseurs venus de toute l'Inde se produisent en plein air à Mamallapuram, avec pour décor un temple de granit vieux de treize siècles posé au bord de la mer.",
+      "type": "festival de danse classique et populaire indienne en plein air, organisé par le département du Tourisme du Tamil Nadu",
+      "lieu": {
+        "ville": "Mamallapuram (Mahabalipuram)",
+        "region": "District de Chengalpattu, Tamil Nadu",
+        "pays": "Inde",
+        "contexte": "Petite ville de la côte de Coromandel, à une soixantaine de kilomètres au sud de Chennai, au bord du golfe du Bengale ; ensemble de monuments pallava inscrit au patrimoine mondial. En décembre-janvier, fin de la mousson du nord-est : soirées douces et brise de mer, quelques averses possibles en décembre."
+      },
+      "dates": {
+        "texte": "Tous les soirs du vendredi 18 décembre 2026 au dimanche 17 janvier 2027, de 17 h 30 à 20 h 30 ; dates de l'édition 2027-2028 à confirmer.",
+        "regle": "Dates fixées chaque année par le département du Tourisme du Tamil Nadu, sur environ un mois entre fin décembre et mi- ou fin janvier, pendant la saison culturelle de Margazhi (éditions précédentes : 22 décembre 2024-20 janvier 2025, 21 décembre 2025-19 janvier 2026)."
+      },
+      "resume": "Créé en 1992 sous le nom de Mamallapuram Dance Festival, devenu Indian Dance Festival, ce festival organisé par le Tourisme du Tamil Nadu propose chaque soir des spectacles gratuits en plein air. L'édition 2026-2027, inaugurée le 18 décembre par le ministre du Tourisme S. Rajesh Kumar, annonce 31 soirées et quelque 155 prestations, par tranches d'une demi-heure. Au programme, des danses classiques (bharatanatyam, kuchipudi, kathak, odissi, mohiniyattam) et des danses populaires du Tamil Nadu comme le karakattam, le mayilattam (danse du paon), le poikkal kuthirai (cheval factice), l'oyilattam, le thappattam ou le kavadi. Les sources officielles récentes situent la scène sur la pelouse devant le Temple du Rivage ; d'autres textes, plus anciens, la placent devant le grand bas-relief de la Descente du Gange (la « Pénitence d'Arjuna »), lieu historique du festival.",
+      "moment": "À la nuit tombante, une danseuse de bharatanatyam en costume de soie et bijoux de temple danse sur la scène en plein air dressée sur la pelouse du Temple du Rivage, dont les deux tours de granit illuminées se découpent sur le ciel du golfe du Bengale.",
+      "moments": [
+        {
+          "quand": "18 décembre 2026, en soirée",
+          "titre": "L'ouverture",
+          "texte": "Inauguration officielle par le ministre du Tourisme du Tamil Nadu, suivie des premières prestations de bharatanatyam."
+        },
+        {
+          "quand": "Chaque soir vers 17 h 30",
+          "titre": "La bascule du jour à la nuit",
+          "texte": "Les premiers spectacles commencent à la lumière dorée du couchant, puis le temple s'illumine et les projecteurs prennent le relais jusqu'à 20 h 30."
+        },
+        {
+          "quand": "Certains soirs (programme quotidien en ligne)",
+          "titre": "Les danses populaires du Tamil Nadu",
+          "texte": "Karakattam et ses pots en équilibre sur la tête, mayilattam en costume de paon, poikkal kuthirai et son cheval factice, au son des tambours thappu."
+        },
+        {
+          "quand": "Semaine de Noël et du Nouvel An",
+          "titre": "Les soirées les plus fréquentées",
+          "texte": "Touristes indiens et étrangers affluent : les places assises se remplissent tôt, surtout le week-end."
+        },
+        {
+          "quand": "17 janvier 2027",
+          "titre": "La dernière soirée",
+          "texte": "Clôture du festival, dans la période des fêtes de Pongal (mi-janvier) ; programme de clôture à confirmer."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Mamallapuram est à environ 57 km de Chennai par l'East Coast Road (une heure et demie de route environ, bus et taxis depuis Chennai). L'entrée aux spectacles est gratuite, sans réservation ; prévoir un contrôle des sacs à l'entrée. Ligne d'information du Tourisme du Tamil Nadu : 1800 4253 1111."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez avant 17 h 30 pour trouver une place et profiter du couchant sur le granit. Le programme jour par jour est publié progressivement sur le site du festival : vérifiez-le avant de venir en janvier."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le site est un monument protégé : restez sur les allées, ne touchez pas les sculptures et ne grimpez pas sur les rochers sculptés. Pendant les danses, gardez le silence et évitez le flash ; demandez l'accord avant de photographier les artistes de près."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue légère mais couvrant épaules et genoux, une petite laine ou un châle pour la brise du soir, et un répulsif anti-moustiques."
+        }
+      ],
+      "le_saviez_vous": "Le Temple du Rivage, construit au début du VIIIe siècle sous le roi pallava Narasimhavarman II, dit Rajasimha, compte parmi les plus anciens temples maçonnés en pierre du sud de l'Inde : avant lui, les sanctuaires de Mamallapuram étaient taillés directement dans le roc."
+    }
+  }
 }

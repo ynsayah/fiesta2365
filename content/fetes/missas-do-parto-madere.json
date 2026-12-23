@@ -15,18 +15,18 @@
   "dates": [
     {
       "year": 2026,
-      "start": "2026-12-16",
+      "start": "2026-12-15",
       "end": "2026-12-24"
     }
   ],
-  "rule": "",
+  "rule": "Neuvaine des 9 jours avant Noël : du 15 ou 16 au 23 ou 24 décembre selon les paroisses, messes le plus souvent entre 5 h et 7 h 30.",
   "name": {
     "fr": "Missas do Parto",
     "en": "Missas do Parto (dawn masses of Madeira)"
   },
   "description": {
-    "fr": "Neuf messes avant l’aube dans toutes les paroisses, suivies de cantiques, de liqueurs et de bolo do caco sur le parvis.",
-    "en": "Nine pre-dawn masses in every parish, followed by carols, liqueurs and bolo do caco on the church square."
+    "fr": "Neuvaine de messes célébrées avant l'aube dans toutes les paroisses de Madère pendant les neuf jours qui précèdent Noël (du 15 ou 16 au 23 ou 24 décembre selon les paroisses). À la sortie, le parvis s'anime de chants populaires, d'instruments traditionnels comme le rajão et la braguinha, et de douceurs partagées, cacao chaud et sandwichs de carne de vinha d'alhos.",
+    "en": "A novena of pre-dawn masses held in every parish of Madeira during the nine days before Christmas (from 15 or 16 to 23 or 24 December depending on the parish). Afterwards the church square comes alive with folk songs, traditional instruments such as the rajão and braguinha, and shared treats: hot cocoa and carne de vinha d'alhos sandwiches."
   },
   "translations_machine": [],
   "photos": [
@@ -48,10 +48,97 @@
     }
   ],
   "sources": [
-    "https://www.dnoticias.pt/2026/12/8/515616-as-missas-do-parto-so-recentemente-se-transformaram-em-arraiais/"
+    "https://www.dnoticias.pt/2026/12/8/515616-as-missas-do-parto-so-recentemente-se-transformaram-em-arraiais/",
+    "https://www.dnoticias.pt/2026/12/9/515710-paroquia-de-sao-martinho-alerta-para-excessos-nas-missas-do-parto/",
+    "https://www.dnoticias.pt/2026/12/10/515826-entidades-oficiais-voltam-a-marcar-presenca-nas-missas-do-parto/",
+    "https://www.dnoticias.pt/2021/12/15/288974-conheca-aqui-o-horario-das-missas-do-parto/",
+    "https://cultura.madeira.gov.pt/en/did-you-know-that-1/1131-the-tradition-of-“missas-do-parto”-on-madeira-island.html",
+    "https://en.wikipedia.org/wiki/Childbirth_Masses",
+    "https://www.madeiraislandnews.com/?p=84967",
+    "https://www.youtube.com/watch?v=a5-BltWLDos",
+    "https://www.youtube.com/watch?v=xRcZmBG4ric",
+    "https://www.youtube.com/watch?v=mXhzZQp_nmo"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-23",
+  "by": "agent",
+  "illustration": {
+    "file": "missas-do-parto-madere.svg",
+    "added": "2026-12-23",
+    "alt": {
+      "fr": "À l'aube, à la sortie d'une Missa do Parto, sur le parvis d'une église madérienne blanchie à la chaux et cerclée de basalte sombre, un groupe folklorique joue du rajão, de la braguinha et du bombo, tandis que les paroissiens partagent cacao chaud et sandwichs sous un ciel qui passe du bleu nuit au rose."
+    },
+    "palette": [
+      "#1F2A4D",
+      "#F2EDE2",
+      "#3A3532",
+      "#F4B04A",
+      "#B3262E"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Neuf matins de suite avant Noël, les Madériens se lèvent avant le jour pour la messe, puis la fête continue sur le parvis, au son du rajão et des castagnettes, une tasse de cacao chaud à la main.",
+      "type": "neuvaine catholique de l'Avent et tradition populaire (messes de l'aube suivies d'un convívio musical)",
+      "lieu": {
+        "ville": "Toutes les paroisses de l'île (Funchal, Santana, Câmara de Lobos, Camacha, Machico…)",
+        "region": "Région autonome de Madère",
+        "pays": "Portugal",
+        "contexte": "Île volcanique de l'Atlantique aux pentes abruptes couvertes de terrasses, d'églises blanches et de villages accrochés aux reliefs ; en décembre, l'hiver est doux (souvent autour de 15 à 20 °C le jour sur la côte sud), les nuits fraîches en altitude, et Funchal est déjà parée de ses illuminations de Noël."
+      },
+      "dates": {
+        "texte": "En 2026, du 15 ou 16 au 23 ou 24 décembre selon les paroisses (à la cathédrale du Funchal, du 15 au 23 décembre, chaque jour à 7 h 30) ; en 2027, même période, du 15 ou 16 au 23 ou 24 décembre, horaires à confirmer paroisse par paroisse.",
+        "regle": "Neuvaine des neuf jours qui précèdent Noël, en écho aux neuf mois de la grossesse de Marie ; chaque paroisse fixe son calendrier (début le 15 ou le 16 décembre) et son horaire, le plus souvent entre 5 h et 7 h 30 du matin, parfois en soirée."
+      },
+      "resume": "Les Missas do Parto (« messes de l'Accouchement ») sont une neuvaine célébrée dans toutes les paroisses de Madère pendant les neuf jours qui précèdent Noël, en l'honneur de Notre-Dame de l'Attente (Senhora do Ó). Elles sont documentées dans l'île au moins depuis la fin du XVIIe siècle (Ribeira Brava en 1685, São Vicente en 1688). La plupart se tiennent avant l'aube : en 2021, environ trois paroisses sur quatre célébraient entre 5 h et 8 h 30, quelques-unes, surtout autour du Funchal, en soirée. À la sortie, le parvis devient un lieu de fête : cantorias accompagnées du rajão, de la braguinha, du bombo et des castagnettes, cacao chaud, café, liqueurs, poncha, gâteaux de Noël et sandwichs de carne de vinha d'alhos.",
+      "moment": "À l'aube, à la sortie d'une Missa do Parto, sur le parvis d'une église madérienne blanchie à la chaux et cerclée de basalte sombre, un groupe folklorique joue du rajão, de la braguinha et du bombo, tandis que les paroissiens partagent cacao chaud et sandwichs sous un ciel qui passe du bleu nuit au rose.",
+      "moments": [
+        {
+          "quand": "Avant le jour (vers 5 h-6 h selon les paroisses)",
+          "titre": "Le réveil et la marche vers l'église",
+          "texte": "Autrefois, on était réveillé au son des conques (búzios) et des pétards ; aujourd'hui encore, des familles entières montent à pied vers l'église dans la nuit fraîche."
+        },
+        {
+          "quand": "Pendant la messe",
+          "titre": "Les chants de la neuvaine",
+          "texte": "Chœur et fidèles entonnent les chants propres à l'occasion, souvent accompagnés d'instruments traditionnels, devant la crèche ou la « lapinha » de la paroisse."
+        },
+        {
+          "quand": "À la sortie, à l'aube",
+          "titre": "Le convívio sur le parvis",
+          "texte": "Musique populaire, cacao chaud, café, liqueurs maison, bolo de mel et sandwichs de carne de vinha d'alhos, souvent préparés par les associations ou les entreprises qui « parrainent » la messe du jour."
+        },
+        {
+          "quand": "Chaque jour, une paroisse différente",
+          "titre": "Les messes parrainées",
+          "texte": "À la cathédrale du Funchal comme à Nazaré, chaque matin est associé à un groupe (administrations, écoles, militaires, hôpitaux, clubs), qui anime la messe et le partage qui suit."
+        },
+        {
+          "quand": "24 décembre au soir",
+          "titre": "La Missa do Galo",
+          "texte": "La neuvaine s'achève avec la messe de minuit, déjà mentionnée à la cathédrale du Funchal en 1582."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Madère est reliée par avion à Lisbonne, Porto et de nombreuses villes européennes (aéroport de Santa Catarina, près de Machico). Les horaires des messes varient d'une paroisse à l'autre : ils sont publiés chaque année par la presse locale (DNOTICIAS.PT) et affichés aux églises. Sans voiture, les églises du Funchal (cathédrale, Nazaré, Boa Nova…) sont les plus accessibles."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les messes de l'aube, dans les paroisses rurales ou de hauteur, gardent l'atmosphère la plus traditionnelle ; arrivez un peu avant l'heure, les églises se remplissent vite. Le parvis s'anime juste après la messe, quand le jour se lève."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ce sont d'abord des messes : on entre pour la célébration, pas seulement pour la fête. En 2026, la paroisse de São Martinho a mis en garde contre ceux qui sillonnent l'île à la recherche des messes « les plus animées » sans participer, et contre les excès d'alcool au convívio. Photos discrètes, sans flash pendant l'office."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue correcte pour l'église, une veste chaude pour l'aube (fraîche, surtout en altitude) et des chaussures adaptées aux rues pentues et parfois glissantes."
+        }
+      ],
+      "le_saviez_vous": "Les excès festifs des Missas do Parto ne datent pas d'hier : au XIXe siècle, les autorités ecclésiastiques en ont interdit la célébration dans certaines zones du diocèse à cause des abus liés à l'alcool, et dès 1610 un vicaire d'Estreito de Câmara de Lobos se plaignait du tapage après la messe de Noël."
+    }
+  }
 }
