@@ -1,0 +1,88 @@
+{
+  "slug": "marmatia-sighetu-marmatiei",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 47.93,
+    "lng": 23.887
+  },
+  "place": "Centre-ville de Sighetu Marmației, Maramureș",
+  "country": {
+    "fr": "Roumanie",
+    "en": "Romania"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-27",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "Traditionnellement le 27 décembre ; date 2026 à confirmer",
+  "name": {
+    "fr": "Festival des coutumes d'hiver « Marmația »",
+    "en": "'Marmația' Winter Customs Festival",
+    "es": "Festival de costumbres de invierno «Marmația»",
+    "pt": "Festival de costumes de inverno «Marmația»",
+    "de": "Winterbrauchtumsfestival „Marmația“",
+    "ru": "Фестиваль зимних обычаев «Мармация»",
+    "zh": "“马尔马齐亚”冬季民俗节",
+    "hi": "'मार्माट्सिया' शीतकालीन परंपरा उत्सव",
+    "ar": "مهرجان عادات الشتاء «مارماتسيا»",
+    "bn": "'মারমাৎসিয়া' শীতকালীন প্রথা উৎসব"
+  },
+  "description": {
+    "fr": "Le plus ancien festival de coutumes d'hiver de Roumanie, né il y a près de soixante ans : des dizaines de groupes du Maramureș, de toute la Roumanie et de Moldavie défilent dans le centre de Sighet avec chants de colinde, danses de la chèvre et de l'ours, masques en peau et vœux de semailles.",
+    "en": "Romania's oldest winter customs festival, started nearly sixty years ago: dozens of groups from Maramureș, the rest of Romania and Moldova parade through the centre of Sighet with colinde carols, goat and bear dances, fur masks and sowing blessings.",
+    "es": "El festival de costumbres de invierno más antiguo de Rumanía, nacido hace casi sesenta años: decenas de grupos de Maramureș, de toda Rumanía y de Moldavia desfilan por el centro de Sighet con villancicos colinde, danzas de la cabra y del oso, máscaras de piel y buenos deseos de siembra.",
+    "pt": "O mais antigo festival de costumes de inverno da Romênia, nascido há quase sessenta anos: dezenas de grupos do Maramureș, de toda a Romênia e da Moldávia desfilam pelo centro de Sighet com cantos colinde, danças da cabra e do urso, máscaras de pele e votos de semeadura.",
+    "de": "Rumäniens ältestes Winterbrauchtumsfestival, vor fast sechzig Jahren entstanden: Dutzende Gruppen aus der Maramureș, ganz Rumänien und Moldau ziehen mit Colinde-Liedern, Ziegen- und Bärentänzen, Fellmasken und Aussaat-Segenswünschen durch das Zentrum von Sighet.",
+    "ru": "Старейший в Румынии фестиваль зимних обычаев, возникший почти шестьдесят лет назад: десятки коллективов из Марамуреша, всей Румынии и Молдовы проходят по центру Сигета с колядками, танцами козы и медведя, меховыми масками и пожеланиями урожая.",
+    "zh": "罗马尼亚历史最悠久的冬季民俗节，已有近六十年：来自马拉穆列什、罗马尼亚各地和摩尔多瓦的数十支队伍在锡盖图市中心游行，唱颂歌、跳山羊舞和熊舞、戴毛皮面具、送播种祝福。",
+    "hi": "रोमानिया का सबसे पुराना शीतकालीन परंपरा उत्सव, जो लगभग साठ वर्ष पहले शुरू हुआ: मारामुरेश, पूरे रोमानिया और मोल्दोवा की दर्जनों टोलियाँ कोलिंदे गीतों, बकरी और भालू के नृत्यों, खाल के मुखौटों और बुवाई के आशीर्वादों के साथ सिगेत के केंद्र में परेड करती हैं।",
+    "ar": "أقدم مهرجان لعادات الشتاء في رومانيا، انطلق قبل نحو ستين عاماً: عشرات الفرق من ماراموريش ومن أنحاء رومانيا ومولدوفا تجوب وسط سيغيت بترانيم الكوليندا ورقصات الماعز والدب وأقنعة الفرو وأمنيات البذار.",
+    "bn": "রোমানিয়ার প্রাচীনতম শীতকালীন প্রথা উৎসব, প্রায় ষাট বছর আগে শুরু: মারামুরেশ, সারা রোমানিয়া ও মলদোভার কয়েক ডজন দল কোলিন্দে গান, ছাগল ও ভালুক নাচ, চামড়ার মুখোশ আর বপনের আশীর্বাদ নিয়ে সিগেতের কেন্দ্রে শোভাযাত্রা করে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Sighetu_Marmatiei_Centrul_istoric_(2).JPG",
+      "caption": {
+        "fr": "Centre historique de Sighetu Marmației"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "AZ9X-xccRCg"
+    },
+    {
+      "id": "Kq_aCuUnwCI"
+    },
+    {
+      "id": "XjA0qYJvA5k"
+    },
+    {
+      "id": "pOEGSd7z3C4"
+    }
+  ],
+  "sources": [
+    "https://tvrinfo.ro/traditii-vechi-de-zeci-de-ani-celebrate-la-sighetu-marmatiei-sunt-prezente-zeci-de-grupuri-din-tara-si-din-strainatate/"
+  ],
+  "featured": false,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

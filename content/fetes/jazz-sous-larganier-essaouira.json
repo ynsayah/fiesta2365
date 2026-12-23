@@ -1,0 +1,86 @@
+{
+  "slug": "jazz-sous-larganier-essaouira",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 31.5125,
+    "lng": -9.77
+  },
+  "place": "Essaouira (Bab Sbaâ, Dar Souiri)",
+  "country": {
+    "fr": "Maroc",
+    "en": "Morocco"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-27",
+      "end": "2026-12-29"
+    }
+  ],
+  "rule": "Annuel : 27-29 décembre (10e édition en 2026)",
+  "name": {
+    "fr": "Jazz sous l'Arganier",
+    "en": "Jazz under the Argan Tree",
+    "es": "Jazz bajo el Argán",
+    "pt": "Jazz sob a Argânia",
+    "de": "Jazz unter dem Arganbaum",
+    "ru": "Джаз под аргановым деревом",
+    "zh": "阿甘树下的爵士",
+    "hi": "आर्गन वृक्ष तले जैज़",
+    "ar": "الجاز تحت شجرة الأركان",
+    "bn": "আরগান গাছের নিচে জ্যাজ"
+  },
+  "description": {
+    "fr": "Chaque fin décembre, Essaouira ouvre son festival intime de jazz par une parade à Bab Sbaâ, puis des concerts à Dar Souiri suivis de jam-sessions gratuites après minuit. Pour sa 10e édition, le thème « Le Baobab et l'Arganier, de Tombouctou à Essaouira Mogador » fait dialoguer jazz, gnaoua et musiques du Sahel.",
+    "en": "Every late December, Essaouira opens its intimate jazz festival with a parade at Bab Sbaâ, followed by concerts at Dar Souiri and free jam sessions after midnight. For its 10th edition, the theme 'The Baobab and the Argan Tree, from Timbuktu to Essaouira Mogador' brings jazz, gnawa and Sahel music together.",
+    "es": "Cada final de diciembre, Esauira abre su íntimo festival de jazz con un desfile en Bab Sbaâ, seguido de conciertos en Dar Souiri y jam sessions gratuitas tras la medianoche. En su 10.ª edición, el tema «El Baobab y el Argán, de Tombuctú a Esauira Mogador» hace dialogar jazz, gnawa y músicas del Sahel.",
+    "pt": "Todo fim de dezembro, Essaouira abre o seu íntimo festival de jazz com um desfile em Bab Sbaâ, seguido de concertos em Dar Souiri e jam sessions gratuitas depois da meia-noite. Na 10.ª edição, o tema «O Baobá e a Argânia, de Tombuctu a Essaouira Mogador» faz dialogar jazz, gnawa e músicas do Sahel.",
+    "de": "Jedes Jahr Ende Dezember eröffnet Essaouira sein intimes Jazzfestival mit einer Parade am Bab Sbaâ, gefolgt von Konzerten im Dar Souiri und kostenlosen Jam-Sessions nach Mitternacht. Zur 10. Ausgabe bringt das Motto „Der Baobab und der Arganbaum, von Timbuktu bis Essaouira Mogador“ Jazz, Gnawa und Sahelmusik zusammen.",
+    "ru": "Каждый конец декабря Эс-Сувейра открывает свой камерный джазовый фестиваль парадом у ворот Баб-Сбаа, затем концертами в Дар-Суири и бесплатными джем-сейшнами после полуночи. В 10-м выпуске тема «Баобаб и арган, от Тимбукту до Эс-Сувейры» соединяет джаз, гнауа и музыку Сахеля.",
+    "zh": "每年十二月底，索维拉以巴布斯巴城门的巡游拉开小型爵士音乐节的序幕，随后在达尔苏伊里举行音乐会，午夜后还有免费即兴演奏。第十届的主题“猴面包树与阿甘树：从廷巴克图到索维拉”让爵士、格纳瓦与萨赫勒音乐交汇。",
+    "hi": "हर दिसंबर के अंत में एस्सौइरा अपने अंतरंग जैज़ उत्सव की शुरुआत बाब स्बा पर परेड से करता है, फिर दार सुइरी में संगीत समारोह और आधी रात के बाद मुफ़्त जैम सत्र होते हैं। 10वें संस्करण का विषय 'बाओबाब और आर्गन, टिम्बकटू से एस्सौइरा मोगाडोर तक' जैज़, ग्नावा और साहेल संगीत को मिलाता है।",
+    "ar": "في أواخر كل ديسمبر، تفتتح الصويرة مهرجانها الحميم للجاز بموكب عند باب السبع، ثم حفلات في دار الصويري تليها جلسات ارتجال مجانية بعد منتصف الليل. في دورته العاشرة يجمع شعار «الباوباب والأركان، من تمبكتو إلى الصويرة موغادور» بين الجاز والكناوة وموسيقى الساحل.",
+    "bn": "প্রতি ডিসেম্বরের শেষে এসাউইরা বাব স্বা-তে কুচকাওয়াজ দিয়ে তার ঘরোয়া জ্যাজ উৎসব শুরু করে, তারপর দার সুইরিতে কনসার্ট ও মধ্যরাতের পর বিনামূল্যে জ্যাম সেশন। দশম আসরের বিষয় 'বাওবাব ও আরগান, টিম্বাক্টু থেকে এসাউইরা মোগাদর' জ্যাজ, গনাওয়া ও সাহেলের সংগীতকে মেলায়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Seaward_Walls_of_the_Medina_of_Essaouira,_Morocco.jpg",
+      "caption": {
+        "fr": "Remparts de la médina d'Essaouira"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "y5c1UEavhsI"
+    },
+    {
+      "id": "tYB309szZhs"
+    },
+    {
+      "id": "ytMJt197slk"
+    }
+  ],
+  "sources": [
+    "https://lematin.ma/culture/le-festival-jazz-sous-larganier-revient-a-essaouira-du-27-au-29-decembre/382283",
+    "https://fr.le360.ma/culture/jazz-sous-larganier-fete-ses-dix-ans-et-son-centieme-concert-a-essaouira_ZCK6D3NB4FE5PDG2FDD7PKO3DY/"
+  ],
+  "featured": false,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

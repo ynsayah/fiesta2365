@@ -1,0 +1,66 @@
+{
+  "slug": "bedielouo-arrah",
+  "continent": "afrique",
+  "category": "recolte",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 6.673,
+    "lng": -3.97
+  },
+  "place": "Arrah, pays agni ahua, région du Moronou",
+  "country": {
+    "fr": "Côte d'Ivoire",
+    "en": "Ivory Coast"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-23",
+      "end": "2026-12-27"
+    }
+  ],
+  "rule": "Annuel en fin d'année, fixé par la chefferie (23-27 décembre en 2026)",
+  "name": {
+    "fr": "Bédiélouo, la fête des ignames d'Arrah",
+    "en": "Bédiélouo, the Yam Festival of Arrah",
+    "es": "Bédiélouo, la fiesta del ñame de Arrah",
+    "pt": "Bédiélouo, a festa do inhame de Arrah",
+    "de": "Bédiélouo, das Yamsfest von Arrah",
+    "ru": "Бедьелуо — праздник ямса в Арра",
+    "zh": "阿拉的贝迪耶卢奥山药节",
+    "hi": "बेदिएलुओ, आर्रा का रतालू उत्सव",
+    "ar": "بيدييلوو، عيد اليام في آرا",
+    "bn": "বেদিয়েলুও, আররার ইয়াম উৎসব"
+  },
+  "description": {
+    "fr": "Chez les Agni Ahua de l'est ivoirien, la fête des ignames marque le nouvel an traditionnel et la fin d'une bonne récolte. Sortie royale sous l'autorité du chef de tribu, repas en famille, concours culinaires et espace d'artisanat local rythment cinq jours de retrouvailles.",
+    "en": "Among the Agni Ahua of eastern Ivory Coast, the yam festival marks the traditional new year and the end of a good harvest. A royal procession led by the tribal chief, family meals, cooking contests and a local crafts space fill five days of reunions.",
+    "es": "Entre los agni ahua del este de Costa de Marfil, la fiesta del ñame marca el año nuevo tradicional y el fin de una buena cosecha. Desfile real bajo la autoridad del jefe de la tribu, comidas en familia, concursos culinarios y un espacio de artesanía local llenan cinco días de reencuentros.",
+    "pt": "Entre os agni ahua do leste da Costa do Marfim, a festa do inhame marca o ano-novo tradicional e o fim de uma boa colheita. Cortejo real sob a autoridade do chefe da tribo, refeições em família, concursos culinários e um espaço de artesanato local preenchem cinco dias de reencontros.",
+    "de": "Bei den Agni Ahua im Osten der Elfenbeinküste markiert das Yamsfest das traditionelle Neujahr und das Ende einer guten Ernte. Ein königlicher Umzug unter dem Stammeshäuptling, Familienessen, Kochwettbewerbe und ein Raum für lokales Handwerk prägen fünf Tage des Wiedersehens.",
+    "ru": "У агни ахуа на востоке Кот-д'Ивуара праздник ямса знаменует традиционный Новый год и конец хорошего урожая. Царское шествие во главе с вождём племени, семейные трапезы, кулинарные конкурсы и пространство местных ремёсел наполняют пять дней встреч.",
+    "zh": "在科特迪瓦东部的阿尼·阿瓦人中，山药节标志着传统新年和丰收的结束。部落首领主持的王室巡游、家庭聚餐、烹饪比赛和本地手工艺展区，构成五天的团聚时光。",
+    "hi": "पूर्वी कोत दिव्वार के आन्यी आहुआ लोगों में रतालू उत्सव पारंपरिक नववर्ष और अच्छी फ़सल के अंत का प्रतीक है। कबीले के मुखिया के नेतृत्व में शाही जुलूस, पारिवारिक भोज, पाक प्रतियोगिताएँ और स्थानीय शिल्प का स्थान पाँच दिनों के मिलन को भरते हैं।",
+    "ar": "لدى شعب الأنيي أهوا في شرق ساحل العاج، يرمز عيد اليام إلى رأس السنة التقليدي ونهاية موسم حصاد جيد. موكب ملكي بقيادة زعيم القبيلة، وولائم عائلية، ومسابقات طهي، وفضاء للحرف المحلية تملأ خمسة أيام من اللقاء.",
+    "bn": "পূর্ব আইভরি কোস্টের আনিয়ি আহুয়াদের মধ্যে ইয়াম উৎসব ঐতিহ্যবাহী নববর্ষ ও ভালো ফসলের সমাপ্তি চিহ্নিত করে। গোত্রপ্রধানের নেতৃত্বে রাজকীয় শোভাযাত্রা, পারিবারিক ভোজ, রান্নার প্রতিযোগিতা আর স্থানীয় কারুশিল্পের জায়গা পাঁচ দিনের পুনর্মিলন ভরিয়ে তোলে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.fratmat.info/article/2645209/culture/fete-des-ignames-arrah-celebre-son-pilier-culturel-fin-decembre"
+  ],
+  "featured": false,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

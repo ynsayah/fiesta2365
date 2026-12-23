@@ -1,0 +1,89 @@
+{
+  "slug": "mascaras-de-hatillo",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 18.4863,
+    "lng": -66.8254
+  },
+  "place": "Hatillo, côte nord",
+  "country": {
+    "fr": "Porto Rico",
+    "en": "Puerto Rico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-28",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Annuel : le 28 décembre, jour des Saints Innocents (fêtes du bourg dès le 26)",
+  "name": {
+    "fr": "Festival des Masques de Hatillo",
+    "en": "Hatillo Mask Festival",
+    "es": "Festival de las Máscaras de Hatillo",
+    "pt": "Festival das Máscaras de Hatillo",
+    "de": "Maskenfest von Hatillo",
+    "ru": "Фестиваль масок в Атильо",
+    "zh": "阿蒂略面具节",
+    "hi": "हातिय्यो मुखौटा उत्सव",
+    "ar": "مهرجان الأقنعة في أتيّو",
+    "bn": "হাতিয়ো মুখোশ উৎসব"
+  },
+  "description": {
+    "fr": "Le jour des Saints Innocents, des comparsas masquées aux costumes bariolés descendent des quartiers ruraux vers le centre de Hatillo, figurant les soldats d'Hérode à la recherche des nouveau-nés. Une tradition apportée par les colons canariens, devenue l'un des grands rendez-vous populaires de l'île.",
+    "en": "On Holy Innocents' Day, masked comparsas in brightly coloured costumes come down from the rural neighbourhoods to the centre of Hatillo, playing Herod's soldiers hunting for newborns. A custom brought by settlers from the Canary Islands that has become one of the island's great popular gatherings.",
+    "es": "El día de los Santos Inocentes, comparsas enmascaradas con trajes multicolores bajan de los barrios rurales al centro de Hatillo, encarnando a los soldados de Herodes en busca de los recién nacidos. Una tradición traída por colonos canarios, hoy una de las grandes citas populares de la isla.",
+    "pt": "No dia dos Santos Inocentes, comparsas mascaradas em trajes coloridos descem dos bairros rurais até o centro de Hatillo, encarnando os soldados de Herodes à procura dos recém-nascidos. Uma tradição trazida por colonos das Canárias, hoje um dos grandes encontros populares da ilha.",
+    "de": "Am Tag der Unschuldigen Kinder ziehen maskierte Comparsas in bunten Kostümen aus den ländlichen Vierteln ins Zentrum von Hatillo und spielen die Soldaten des Herodes auf der Suche nach Neugeborenen. Ein von kanarischen Siedlern mitgebrachter Brauch, heute eines der großen Volksfeste der Insel.",
+    "ru": "В День святых младенцев ряженые компарсы в пёстрых костюмах спускаются из сельских кварталов в центр Атильо, изображая воинов Ирода, ищущих новорождённых. Обычай, привезённый переселенцами с Канарских островов, стал одним из главных народных праздников острова.",
+    "zh": "在诸圣婴孩节这天，身着五彩服装、戴着面具的游行队伍从乡村街区涌入阿蒂略镇中心，扮演搜寻新生儿的希律王士兵。这一由加那利群岛移民带来的习俗，如今已成为全岛最热闹的民间盛会之一。",
+    "hi": "पवित्र निर्दोषों के दिवस पर रंग-बिरंगी पोशाकों में मुखौटाधारी टोलियाँ ग्रामीण बस्तियों से हातिय्यो के केंद्र तक उतरती हैं, नवजातों को खोजते हेरोद के सैनिकों का अभिनय करती हुई। कैनरी द्वीपों के बसने वालों की लाई यह परंपरा आज द्वीप के बड़े लोक आयोजनों में से है।",
+    "ar": "في عيد الأطفال القديسين الأبرياء، تنزل فرق مقنّعة بأزياء زاهية من الأحياء الريفية إلى وسط أتيّو، مجسدةً جنود هيرودس الباحثين عن المواليد. تقليد جلبه مستوطنون من جزر الكناري وأصبح من أكبر التجمعات الشعبية في الجزيرة.",
+    "bn": "পবিত্র নিষ্পাপ শিশু দিবসে রঙিন পোশাকে মুখোশধারী দলগুলো গ্রামীণ পাড়া থেকে হাতিয়োর কেন্দ্রে নেমে আসে, নবজাতকদের খুঁজে বেড়ানো হেরোদের সৈন্যদের রূপে। ক্যানারি দ্বীপের বসতিস্থাপকদের আনা এই প্রথা আজ দ্বীপের অন্যতম বড় লোক উৎসব।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Festival_de_las_Mascaras_en_Hatillo,_Puerto_Rico_fokuso.jpg",
+      "caption": {
+        "fr": "Masques du festival de Hatillo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "P8AXgriwA6I"
+    },
+    {
+      "id": "C8_eiEkdnFQ"
+    },
+    {
+      "id": "mwivcqS8guw"
+    },
+    {
+      "id": "9s77RCyMmGo"
+    }
+  ],
+  "sources": [
+    "https://www.metro.pr/entretenimiento/2026/12/07/hatillo-prepara-su-festival-de-mascaras/",
+    "https://rove.me/to/puerto-rico/festival-de-las-mascaras-de-hatillo"
+  ],
+  "featured": false,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

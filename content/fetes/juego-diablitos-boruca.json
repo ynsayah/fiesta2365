@@ -1,0 +1,105 @@
+{
+  "slug": "juego-diablitos-boruca",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 9.0007,
+    "lng": -83.3274
+  },
+  "place": "Boruca (territoire indigène brunca), Buenos Aires, Puntarenas",
+  "country": {
+    "fr": "Costa Rica",
+    "en": "Costa Rica"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Chaque année au passage de l'an, du 30 ou 31 décembre au 2 janvier (31 déc.–2 janv. lors de l'édition 2024-25) ; date 2026 à confirmer",
+  "name": {
+    "fr": "Le Jeu des Diablitos de Boruca",
+    "en": "The Little Devils' Game of Boruca",
+    "es": "Juego de los Diablitos de Boruca",
+    "pt": "O Jogo dos Diabinhos de Boruca",
+    "de": "Das Teufelchenspiel von Boruca",
+    "ru": "Игра чертенят в Боруке",
+    "zh": "博鲁卡“小魔鬼”之戏",
+    "hi": "बोरुका का नन्हे शैतानों का खेल",
+    "ar": "لعبة الشياطين الصغيرة في بوروكا",
+    "bn": "বোরুকার ছোট শয়তানদের খেলা"
+  },
+  "description": {
+    "fr": "Pendant trois jours, les Brunca coiffés de masques de balsa sculptés et vêtus de feuilles de bananier rejouent la résistance de leur peuple face aux conquistadors, incarnés par un taureau. Le dernier jour, le taureau est « tué » puis brûlé : les diablitos, autrement dit les Indigènes, l'emportent.",
+    "en": "For three days the Brunca, wearing carved balsa masks and banana-leaf costumes, re-enact their people's resistance to the Spanish conquerors, embodied by a bull. On the last day the bull is 'killed' and burned: the little devils — the Indigenous people — win.",
+    "es": "Durante tres días, los brunca, con máscaras talladas en balsa y trajes de hojas de banano, recrean la resistencia de su pueblo ante los conquistadores, encarnados por un toro. El último día el toro es «muerto» y quemado: ganan los diablitos, es decir, los indígenas.",
+    "pt": "Durante três dias, os brunca, com máscaras esculpidas em balsa e trajes de folhas de bananeira, encenam a resistência do seu povo aos conquistadores, encarnados por um touro. No último dia o touro é «morto» e queimado: vencem os diabinhos, ou seja, os indígenas.",
+    "de": "Drei Tage lang spielen die Brunca mit geschnitzten Balsamasken und Kostümen aus Bananenblättern den Widerstand ihres Volkes gegen die Konquistadoren nach, verkörpert von einem Stier. Am letzten Tag wird der Stier „getötet“ und verbrannt: Die Teufelchen, also die Indigenen, siegen.",
+    "ru": "Три дня брунка в резных масках из бальсы и костюмах из банановых листьев разыгрывают сопротивление своего народа конкистадорам, которых изображает бык. В последний день быка «убивают» и сжигают: побеждают чертенята, то есть индейцы.",
+    "zh": "布伦卡人戴着轻木雕刻的面具、身披香蕉叶，连续三天重演本民族抵抗西班牙征服者的历史，征服者由一头“公牛”扮演。最后一天公牛被“杀死”并焚烧：象征原住民的小魔鬼获胜。",
+    "hi": "तीन दिनों तक ब्रुनका लोग बाल्सा की नक्काशीदार मुखौटे और केले के पत्तों की पोशाक पहनकर स्पेनी विजेताओं के विरुद्ध अपने लोगों के प्रतिरोध का मंचन करते हैं, जिन्हें एक बैल दर्शाता है। अंतिम दिन बैल को 'मारकर' जला दिया जाता है: नन्हे शैतान, यानी आदिवासी, जीतते हैं।",
+    "ar": "على مدى ثلاثة أيام، يعيد شعب البرونكا بأقنعة منحوتة من خشب البلسا وأزياء من أوراق الموز تمثيل مقاومة أجدادهم للغزاة الإسبان الذين يجسدهم ثور. في اليوم الأخير يُ«قتل» الثور ويُحرق: ينتصر الشياطين الصغار، أي السكان الأصليون.",
+    "bn": "তিন দিন ধরে ব্রুনকারা বালসা কাঠের খোদাই করা মুখোশ আর কলাপাতার পোশাক পরে স্প্যানিশ বিজেতাদের বিরুদ্ধে তাদের জাতির প্রতিরোধ পুনরাভিনয় করে, যাদের প্রতিনিধি একটি ষাঁড়। শেষ দিনে ষাঁড়টিকে 'মেরে' পোড়ানো হয়: জয়ী হয় ছোট শয়তানেরা, অর্থাৎ আদিবাসীরা।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Boruca_Fiesta_de_los_Diablitos.jpg",
+      "caption": {
+        "fr": "Fête des Diablitos à Boruca"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Boruca_mask._Costa_Rica.jpg",
+      "caption": {
+        "fr": "Masque boruca sculpté"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Máscara_boruca._Costa_Rica_(2).jpg",
+      "caption": {
+        "fr": "Masque de diablito boruca"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "kf_EU8i5jlk"
+    },
+    {
+      "id": "5B0WevGAw-k"
+    },
+    {
+      "id": "qWb6ahrgKIg"
+    },
+    {
+      "id": "IMpdtJHDroc"
+    }
+  ],
+  "sources": [
+    "https://observador.cr/el-baile-de-los-diablitos-una-de-las-ceremonias-indigenas-mas-antiguas-en-costa-rica-que-reune-a-los-boruca-cada-inicio-de-ano/",
+    "https://ticotimes.net/2015/01/12/annual-little-devil-games-play-out-in-boruca"
+  ],
+  "featured": true,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

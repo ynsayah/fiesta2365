@@ -1,0 +1,74 @@
+{
+  "slug": "filandorra-ferreras-de-arriba",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 41.897,
+    "lng": -6.201
+  },
+  "place": "Ferreras de Arriba, Sierra de la Culebra, Zamora",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Annuel : le 26 décembre (Saint-Étienne)",
+  "name": {
+    "fr": "La Filandorra de Ferreras de Arriba",
+    "en": "La Filandorra of Ferreras de Arriba",
+    "es": "La Filandorra de Ferreras de Arriba",
+    "pt": "A Filandorra de Ferreras de Arriba",
+    "de": "Die Filandorra von Ferreras de Arriba",
+    "ru": "Филандорра в Феррерас-де-Арриба",
+    "zh": "费雷拉斯德阿里巴的菲兰多拉",
+    "hi": "फ़ेर्रेरास दे आर्रिबा की फ़िलांदोर्रा",
+    "ar": "الفيلاندورا في فيريراس دي أريبا",
+    "bn": "ফেররেরাস দে আরিবার ফিলান্দোরা"
+  },
+  "description": {
+    "fr": "Une des dernières mascarades d'hiver de Zamora : la Filandorra et le Diable, les « laids », affrontent le Galant et la Madame, les « beaux », en faisant la quête de maison en maison au son des castagnettes et des sonnailles. La Filandorra marque d'un tison noirci le visage de ceux qui donnent.",
+    "en": "One of Zamora's last winter masquerades: the Filandorra and the Devil, the 'ugly ones', face the Galán and the Madama, the 'handsome ones', going from house to house collecting gifts to the sound of castanets and cowbells. The Filandorra marks the faces of donors with a blackened firebrand.",
+    "es": "Una de las últimas mascaradas de invierno de Zamora: la Filandorra y el Diablo, los «feos», se enfrentan al Galán y la Madama, los «guapos», pidiendo el aguinaldo de casa en casa al son de castañuelas y cencerros. La Filandorra tizna con un tizón la cara de quienes dan.",
+    "pt": "Uma das últimas mascaradas de inverno de Zamora: a Filandorra e o Diabo, os «feios», enfrentam o Galã e a Madama, os «bonitos», pedindo de porta em porta ao som de castanholas e chocalhos. A Filandorra marca com um tição enegrecido o rosto de quem dá.",
+    "de": "Eine der letzten Wintermaskeraden Zamoras: Die Filandorra und der Teufel, die „Hässlichen“, treten gegen den Galán und die Madama, die „Schönen“, an und sammeln von Haus zu Haus Gaben zum Klang von Kastagnetten und Kuhglocken. Die Filandorra schwärzt den Spendern mit einem verkohlten Holzscheit das Gesicht.",
+    "ru": "Один из последних зимних маскарадов Саморы: Филандорра и Дьявол, «уродцы», противостоят Галану и Мадаме, «красавцам», обходя дома за подношениями под звук кастаньет и колокольчиков. Филандорра мажет лица дарителей обгоревшей головнёй.",
+    "zh": "这是萨莫拉最后的冬季假面戏之一：“丑角”菲兰多拉和魔鬼与“美角”绅士和夫人对峙，伴着响板与牛铃挨家挨户讨要礼物。菲兰多拉会用烧黑的柴棍在施舍者脸上抹一道黑印。",
+    "hi": "ज़ामोरा के अंतिम शीतकालीन मुखौटा-उत्सवों में से एक: फ़िलांदोर्रा और शैतान, यानी 'कुरूप', गालान और मादामा, यानी 'सुंदर', से भिड़ते हैं और कैस्टनेट व घंटियों की ध्वनि के साथ घर-घर भेंट माँगते हैं। फ़िलांदोर्रा दान देने वालों के चेहरे पर जली लकड़ी से कालिख लगाती है।",
+    "ar": "من آخر المواكب التنكرية الشتوية في سمورة: الفيلاندورا والشيطان، «القبيحان»، يواجهان الغالان والمادامة، «الجميلين»، وهم يطوفون البيوت لجمع العطايا على وقع الصنوج والأجراس. وتسم الفيلاندورا وجوه المتبرعين بجمرة مسودّة.",
+    "bn": "জামোরার শেষ শীতকালীন মুখোশ-উৎসবগুলোর একটি: 'কুৎসিত' ফিলান্দোরা ও শয়তান মুখোমুখি হয় 'সুন্দর' গালান ও মাদামার, ক্যাস্টানেট আর ঘণ্টার শব্দে বাড়ি বাড়ি উপহার চেয়ে বেড়ায়। দাতাদের মুখে ফিলান্দোরা পোড়া কাঠ দিয়ে কালো দাগ দেয়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "TMYIUGPIdik"
+    },
+    {
+      "id": "k_NgkZkoZww"
+    }
+  ],
+  "sources": [
+    "https://www.festivalesdeespana.com/festival/la-filandorra-de-ferreras-de-arriba-ferreras-de-abajo",
+    "https://www.jcyl.es/jcyl/patrimoniocultural/mascaradas/fichas/zamora/20%20ZA%20FERRERAS.pdf"
+  ],
+  "featured": true,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

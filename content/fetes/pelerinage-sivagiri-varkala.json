@@ -1,0 +1,86 @@
+{
+  "slug": "pelerinage-sivagiri-varkala",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 8.734,
+    "lng": 76.716
+  },
+  "place": "Colline de Sivagiri, Varkala, Kerala",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-30",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Annuel : du 30 décembre au 1er janvier (date de fin 2027 à confirmer)",
+  "name": {
+    "fr": "Pèlerinage de Sivagiri",
+    "en": "Sivagiri Pilgrimage",
+    "es": "Peregrinación de Sivagiri",
+    "pt": "Peregrinação de Sivagiri",
+    "de": "Pilgerfahrt nach Sivagiri",
+    "ru": "Паломничество в Шивагири",
+    "zh": "湿婆吉里朝圣",
+    "hi": "शिवगिरि तीर्थयात्रा",
+    "ar": "حج سيفاغيري",
+    "bn": "শিবগিরি তীর্থযাত্রা"
+  },
+  "description": {
+    "fr": "Des centaines de milliers de pèlerins vêtus de jaune convergent vers la colline de Sivagiri, où repose le réformateur Sree Narayana Guru, après dix jours d'abstinence. Voulu par le Guru lui-même comme un pèlerinage de connaissance — hygiène, agriculture, artisanat, éducation — il est ouvert à tous, sans distinction de caste ni de religion.",
+    "en": "Hundreds of thousands of pilgrims dressed in yellow converge on Sivagiri hill, resting place of the reformer Sree Narayana Guru, after ten days of abstinence. Conceived by the Guru himself as a pilgrimage of knowledge — hygiene, farming, crafts, education — it is open to all, regardless of caste or religion.",
+    "es": "Cientos de miles de peregrinos vestidos de amarillo llegan a la colina de Sivagiri, donde reposa el reformador Sree Narayana Guru, tras diez días de abstinencia. Concebida por el propio Guru como una peregrinación del conocimiento —higiene, agricultura, artesanía, educación—, está abierta a todos, sin distinción de casta ni religión.",
+    "pt": "Centenas de milhares de peregrinos vestidos de amarelo convergem para a colina de Sivagiri, onde repousa o reformador Sree Narayana Guru, após dez dias de abstinência. Idealizada pelo próprio Guru como uma peregrinação do conhecimento — higiene, agricultura, artesanato, educação —, é aberta a todos, sem distinção de casta ou religião.",
+    "de": "Hunderttausende gelb gekleidete Pilger strömen nach zehn Tagen Enthaltsamkeit zum Hügel von Sivagiri, der Ruhestätte des Reformers Sree Narayana Guru. Vom Guru selbst als Pilgerfahrt des Wissens gedacht – Hygiene, Landwirtschaft, Handwerk, Bildung –, steht sie allen offen, unabhängig von Kaste oder Religion.",
+    "ru": "Сотни тысяч паломников в жёлтом после десяти дней воздержания стекаются к холму Шивагири, где покоится реформатор Шри Нараяна Гуру. Задуманное самим Гуру как паломничество знаний — гигиена, земледелие, ремёсла, образование, — оно открыто всем, независимо от касты и религии.",
+    "zh": "数十万身着黄衣的朝圣者在十天斋戒后汇聚湿婆吉里山，这里安息着改革家室利·那罗延那·古鲁。古鲁本人将其设想为一场求知的朝圣——卫生、农业、手工艺与教育——不分种姓与宗教，向所有人开放。",
+    "hi": "दस दिनों के संयम के बाद पीले वस्त्रों में लाखों तीर्थयात्री शिवगिरि पहाड़ी पर पहुँचते हैं, जहाँ समाज सुधारक श्री नारायण गुरु की समाधि है। स्वयं गुरु ने इसे ज्ञान की तीर्थयात्रा के रूप में सोचा था — स्वच्छता, कृषि, शिल्प, शिक्षा — और यह जाति या धर्म के भेद के बिना सबके लिए खुली है।",
+    "ar": "يتوافد مئات الآلاف من الحجاج بثياب صفراء إلى تلة سيفاغيري، حيث يرقد المصلح سري نارايانا غورو، بعد عشرة أيام من الامتناع. أرادها الغورو نفسه حجاً للمعرفة — النظافة والزراعة والحرف والتعليم — وهي مفتوحة للجميع دون تمييز في الطبقة أو الدين.",
+    "bn": "দশ দিনের সংযমের পর হলুদ পোশাকে লক্ষ লক্ষ তীর্থযাত্রী শিবগিরি পাহাড়ে আসেন, যেখানে সংস্কারক শ্রী নারায়ণ গুরুর সমাধি। গুরু নিজেই একে জ্ঞানের তীর্থযাত্রা হিসেবে ভেবেছিলেন — স্বাস্থ্যবিধি, কৃষি, কারুশিল্প, শিক্ষা — এবং জাত বা ধর্ম নির্বিশেষে এটি সবার জন্য উন্মুক্ত।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Varkala_Sivagiri_Sree_Narayana_Guru_Samadhi.jpg",
+      "caption": {
+        "fr": "Samadhi de Sree Narayana Guru à Sivagiri"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Ownl7UZ-At0"
+    },
+    {
+      "id": "pIv6ViLC594"
+    },
+    {
+      "id": "eyjpyAR-Zsg"
+    }
+  ],
+  "sources": [
+    "https://www.keralakaumudi.com/en/kerala/general/sivagiri-pilgrimage-begins-in-10-days-1838689",
+    "https://templesofkerala.org/tvmfest/sivagiritheerthadanamvarkala.html"
+  ],
+  "featured": false,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

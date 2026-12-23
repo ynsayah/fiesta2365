@@ -1,0 +1,80 @@
+{
+  "slug": "momoeria-kozani",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 40.3007,
+    "lng": 21.7887
+  },
+  "place": "Kozani et huit villages de Macédoine occidentale (Alonakia, Ano et Kato Komi, Protochori, Tetralofo…)",
+  "country": {
+    "fr": "Grèce",
+    "en": "Greece"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Du 25 décembre au Nouvel An, le jour exact variant selon le village (date à confirmer pour chaque village)",
+  "name": {
+    "fr": "Momoeria, les Momogeroi de Kozani",
+    "en": "Momoeria, the Momogeroi of Kozani",
+    "es": "Momoeria, los momogeroi de Kozani",
+    "pt": "Momoeria, os momogeroi de Kozani",
+    "de": "Momoeria, die Momogeroi von Kozani",
+    "ru": "Момоэрия — момогеры Козани",
+    "zh": "科扎尼的莫莫耶里亚年节假面戏",
+    "hi": "मोमोएरिया, कोज़ानी के मोमोगेरोई",
+    "ar": "موموئيريا، موموغيروي كوزاني",
+    "bn": "মোমোয়েরিয়া, কোজানির মোমোগেরোই"
+  },
+  "description": {
+    "fr": "Venue des Grecs pontiques du bord de la mer Noire, cette mascarade de fin d'année, inscrite à l'UNESCO, fait danser dans les rues des troupes en masques et peaux de bêtes, coiffes de plumes et clochettes, qui jouent une saynète satirique pour chasser le mal et appeler la fertilité.",
+    "en": "Brought by Pontic Greeks from the Black Sea coast, this UNESCO-listed year-end masquerade sends troupes in masks, animal skins, feathered headdresses and bells dancing through the streets, performing a satirical sketch to drive away evil and call for fertility.",
+    "es": "Llegada de los griegos pónticos del mar Negro, esta mascarada de fin de año, inscrita en la UNESCO, hace bailar por las calles a grupos con máscaras, pieles de animales, tocados de plumas y cencerros, que representan una pieza satírica para ahuyentar el mal y atraer la fertilidad.",
+    "pt": "Trazida pelos gregos pônticos do mar Negro, esta mascarada de fim de ano, inscrita na UNESCO, leva às ruas grupos com máscaras, peles de animais, cocares de penas e sinetas, que encenam uma peça satírica para afastar o mal e pedir fertilidade.",
+    "de": "Diese von pontischen Griechen vom Schwarzen Meer mitgebrachte, von der UNESCO anerkannte Jahresend-Maskerade lässt Gruppen mit Masken, Tierfellen, Federkronen und Glocken durch die Straßen tanzen; sie spielen eine satirische Szene, um das Böse zu vertreiben und Fruchtbarkeit herbeizurufen.",
+    "ru": "Этот новогодний маскарад, привезённый понтийскими греками с берегов Чёрного моря и внесённый в список ЮНЕСКО, выводит на улицы труппы в масках, звериных шкурах, головных уборах с перьями и бубенцах; они разыгрывают сатирическую сценку, чтобы прогнать зло и призвать плодородие.",
+    "zh": "这项由黑海沿岸本都希腊人带来的年末假面舞会已列入联合国教科文组织名录：戴面具、披兽皮、头插羽毛、身挂铃铛的队伍在街头起舞，表演讽刺短剧以驱邪祈丰。",
+    "hi": "काला सागर तट के पोंटिक यूनानियों द्वारा लाया गया और यूनेस्को सूची में दर्ज यह वर्षांत मुखौटा-नृत्य गलियों में मुखौटे, पशु-खाल, पंखों के मुकुट और घंटियाँ पहने टोलियों को नचाता है, जो बुराई भगाने और उर्वरता बुलाने के लिए एक व्यंग्य नाटिका खेलती हैं।",
+    "ar": "هذا الموكب التنكري لنهاية العام، الذي حمله اليونانيون البونتيون من ساحل البحر الأسود وأدرجته اليونسكو، يُخرج إلى الشوارع فرقاً بأقنعة وجلود حيوانات وتيجان من الريش وأجراس، تؤدي مشهداً ساخراً لطرد الشر واستدعاء الخصب.",
+    "bn": "কৃষ্ণসাগর উপকূলের পন্টিক গ্রিকদের আনা, ইউনেস্কো-তালিকাভুক্ত এই বর্ষশেষের মুখোশ-নৃত্যে মুখোশ, পশুর চামড়া, পালকের মুকুট আর ঘণ্টা পরা দলগুলো রাস্তায় নাচে এবং অশুভ তাড়াতে ও উর্বরতা ডাকতে একটি ব্যঙ্গ নাটিকা মঞ্চস্থ করে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "FWtThtNANL4"
+    },
+    {
+      "id": "dO7umer1MWY"
+    },
+    {
+      "id": "KME4xjK3Fj4"
+    },
+    {
+      "id": "l6sHYPDcfCM"
+    }
+  ],
+  "sources": [
+    "https://ich.unesco.org/en/video/36428",
+    "https://visitwestmacedonia.gr/en/places-box/momogeroi-momoeria/"
+  ],
+  "featured": true,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "nine-mornings-saint-vincent",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 13.158,
+    "lng": -61.225
+  },
+  "place": "Kingstown et villages de Saint-Vincent",
+  "country": {
+    "fr": "Saint-Vincent-et-les-Grenadines",
+    "en": "Saint Vincent and the Grenadines"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-16",
+      "end": "2026-12-24"
+    }
+  ],
+  "rule": "Les neuf matins précédant Noël, du 16 au 24 décembre",
+  "name": {
+    "fr": "Nine Mornings, les neuf matins avant Noël",
+    "en": "Nine Mornings Festival"
+  },
+  "description": {
+    "fr": "Tradition propre à Saint-Vincent : pendant les neuf matins qui précèdent Noël, on se lève avant l'aube pour danser en pyjama dans les rues, jouer de la musique, se baigner et participer à des concours et fêtes de quartier jusqu'au lever du jour.",
+    "en": "A custom unique to Saint Vincent: on the nine mornings before Christmas, people get up before dawn to dance in the streets in pyjamas, play music, swim and join contests and neighbourhood parties until sunrise."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Kingstown_Saint_Vincent.jpg",
+      "caption": {
+        "fr": "Kingstown, Saint-Vincent"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "x4BmFTSndX8"
+    },
+    {
+      "id": "NEfcPpcUvv8"
+    },
+    {
+      "id": "oP-l1r3Vnz8"
+    },
+    {
+      "id": "d4db4Et7tDc"
+    }
+  ],
+  "sources": [
+    "https://www.gov.vc/index.php/nine-mornings",
+    "https://discoversvg.com/?p=3047"
+  ],
+  "featured": false,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

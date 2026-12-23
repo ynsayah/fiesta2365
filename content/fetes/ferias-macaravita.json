@@ -1,0 +1,85 @@
+{
+  "slug": "ferias-macaravita",
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 6.506,
+    "lng": -72.593
+  },
+  "place": "Macaravita, province de García Rovira, Santander",
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-26",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Annuel : trois jours de foire entre Noël et le Nouvel An (26-28 décembre en 2026)",
+  "name": {
+    "fr": "Ferias et fêtes de Macaravita",
+    "en": "Macaravita Fair and Festivities",
+    "es": "Ferias y Fiestas de Macaravita",
+    "pt": "Feiras e festas de Macaravita",
+    "de": "Markt- und Festtage von Macaravita",
+    "ru": "Ярмарка и праздники Макаравиты",
+    "zh": "马卡拉维塔集市与节庆",
+    "hi": "माकारावीता का मेला और उत्सव",
+    "ar": "معرض واحتفالات ماكارافيتا",
+    "bn": "মাকারাভিতার মেলা ও উৎসব"
+  },
+  "description": {
+    "fr": "Dans ce village de montagne isolé des Andes du Santander, la fin d'année commence avant l'aube par l'« Alegre Despertar », puis enchaîne grande cavalcade, foire au bétail, carnaval de comparsas, marché paysan et tournoi de bolo criollo. Les familles parties en ville reviennent pour l'occasion.",
+    "en": "In this remote mountain village in the Andes of Santander, the year-end festivities start before dawn with the 'Alegre Despertar', followed by a grand horseback parade, a cattle fair, a carnival of comparsas, a farmers' market and a bolo criollo tournament. Families who moved to the cities come home for it.",
+    "es": "En este aislado pueblo de montaña de los Andes santandereanos, las fiestas de fin de año comienzan antes del alba con el «Alegre Despertar» y siguen con la gran cabalgata, la feria ganadera, el carnaval de comparsas, el mercado campesino y el torneo de bolo criollo. Las familias que emigraron a la ciudad vuelven para la ocasión.",
+    "pt": "Nesta aldeia de montanha isolada dos Andes de Santander, as festas de fim de ano começam antes do amanhecer com o «Alegre Despertar», seguidas de grande cavalgada, feira de gado, carnaval de comparsas, mercado camponês e torneio de bolo criollo. As famílias que partiram para a cidade regressam para a ocasião.",
+    "de": "In diesem abgelegenen Bergdorf in den Anden von Santander beginnen die Jahresendfeste vor Sonnenaufgang mit dem „Alegre Despertar“, gefolgt von großem Reiterumzug, Viehmarkt, Comparsa-Karneval, Bauernmarkt und Bolo-criollo-Turnier. In die Städte gezogene Familien kehren dafür heim.",
+    "ru": "В этой затерянной горной деревне в Андах департамента Сантандер новогодние праздники начинаются до рассвета с «Весёлого пробуждения», затем идут большая конная кавалькада, скотная ярмарка, карнавал компарс, крестьянский рынок и турнир по боло криольо. Семьи, уехавшие в города, возвращаются домой.",
+    "zh": "在桑坦德安第斯山区这座偏远的山村，年末庆典从黎明前的“欢乐晨起”开始，接着是盛大的马队游行、牲畜集市、化装游行狂欢、农民市集和传统滚球比赛。迁居城市的家庭也会在此时回乡。",
+    "hi": "सैंटेंडर के एंडीज़ में बसे इस दूरस्थ पहाड़ी गाँव में वर्षांत उत्सव भोर से पहले 'आलेग्रे देस्पेर्तार' से शुरू होते हैं, फिर भव्य घुड़सवारी जुलूस, पशु मेला, टोलियों का कार्निवल, किसान बाज़ार और बोलो क्रिओयो प्रतियोगिता होती है। शहर गए परिवार इस अवसर पर लौट आते हैं।",
+    "ar": "في هذه القرية الجبلية النائية في جبال الأنديز بسانتاندير، تبدأ احتفالات نهاية العام قبل الفجر بـ«الاستيقاظ المرح»، ثم موكب الخيالة الكبير ومعرض الماشية وكرنفال الفرق وسوق الفلاحين وبطولة البولو الكريولي. وتعود العائلات المهاجرة إلى المدن لهذه المناسبة.",
+    "bn": "সান্তান্দেরের আন্দেজের এই দুর্গম পাহাড়ি গ্রামে বছরশেষের উৎসব শুরু হয় ভোরের আগে 'আলেগ্রে দেসপের্তার' দিয়ে, তারপর বড় অশ্বারোহী শোভাযাত্রা, গবাদি পশুর মেলা, দলবদ্ধ কার্নিভাল, কৃষকের বাজার ও বোলো ক্রিওয়োর প্রতিযোগিতা। শহরে চলে যাওয়া পরিবারগুলো এ সময় ফিরে আসে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Macaravita_2.JPG",
+      "caption": {
+        "fr": "Macaravita"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "5_YU5l45tRo"
+    },
+    {
+      "id": "xHpAskP1qC0"
+    },
+    {
+      "id": "JxhaX-PsZwQ"
+    }
+  ],
+  "sources": [
+    "https://www.vanguardia.com/santander/2026/12/21/macaravita-se-prepara-para-vivir-tres-dias-de-ferias-tradicion-y-musica/"
+  ],
+  "featured": false,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "tamu-lhosar",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 28.2096,
+    "lng": 83.9856
+  },
+  "place": "Pokhara, Kathmandu (Tundikhel) et villages gurung des collines",
+  "country": {
+    "fr": "Népal",
+    "en": "Nepal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-30",
+      "end": "2026-12-30"
+    }
+  ],
+  "rule": "Annuel : 15 du mois de Poush (calendrier Vikram Sambat), soit le 30 décembre ces dernières années",
+  "name": {
+    "fr": "Tamu Lhosar, le Nouvel An gurung",
+    "en": "Tamu Lhosar, the Gurung New Year",
+    "es": "Tamu Lhosar, el Año Nuevo gurung",
+    "pt": "Tamu Lhosar, o Ano-Novo gurung",
+    "de": "Tamu Lhosar, das Neujahr der Gurung",
+    "ru": "Таму Лхосар — Новый год гурунгов",
+    "zh": "塔穆洛萨尔：古隆族新年",
+    "hi": "तमु ल्होसार, गुरुंग नव वर्ष",
+    "ar": "تامو لوسار، رأس السنة لدى شعب الغورونغ",
+    "bn": "তামু লোসার, গুরুং নববর্ষ"
+  },
+  "description": {
+    "fr": "Les Gurung des contreforts de l'Annapurna fêtent l'entrée dans une nouvelle année de leur cycle de douze animaux : costumes de velours, colliers d'ambre et de corail, danses ghatu et sorathi, défilés de tableaux vivants à Pokhara et sur le grand pré de Tundikhel à Kathmandu.",
+    "en": "The Gurung people of the Annapurna foothills welcome a new year of their twelve-animal cycle: velvet costumes, amber and coral necklaces, ghatu and sorathi dances, and parades of tableaux in Pokhara and on Kathmandu's Tundikhel parade ground.",
+    "es": "Los gurung de las estribaciones del Annapurna celebran un nuevo año de su ciclo de doce animales: trajes de terciopelo, collares de ámbar y coral, danzas ghatu y sorathi y desfiles de cuadros vivos en Pokhara y en la explanada de Tundikhel, en Katmandú.",
+    "pt": "Os gurung do sopé do Annapurna celebram um novo ano do seu ciclo de doze animais: trajes de veludo, colares de âmbar e coral, danças ghatu e sorathi e desfiles de quadros vivos em Pokhara e no campo de Tundikhel, em Katmandu.",
+    "de": "Die Gurung am Fuß des Annapurna begrüßen ein neues Jahr ihres Zwölf-Tiere-Zyklus: Samtgewänder, Ketten aus Bernstein und Koralle, Ghatu- und Sorathi-Tänze und Umzüge mit lebenden Bildern in Pokhara und auf dem Tundikhel in Kathmandu.",
+    "ru": "Гурунги из предгорий Аннапурны встречают новый год своего двенадцатилетнего животного цикла: бархатные наряды, янтарные и коралловые бусы, танцы гхату и сорати, шествия с живыми картинами в Покхаре и на площади Тундикхел в Катманду.",
+    "zh": "安纳布尔纳山麓的古隆人迎接十二生肖轮回中的新一年：天鹅绒服饰、琥珀与珊瑚项链、加图舞和索拉蒂舞，以及在博卡拉和加德满都通迪克尔广场的彩车游行。",
+    "hi": "अन्नपूर्णा की तलहटी के गुरुंग अपने बारह पशुओं के चक्र के नए वर्ष का स्वागत करते हैं: मखमली पोशाकें, अंबर और मूंगे के हार, घाटु और सोरठी नृत्य, और पोखरा तथा काठमांडू के टुंडीखेल में झांकियों की परेड।",
+    "ar": "يحتفل شعب الغورونغ في سفوح أنابورنا بعام جديد من دورتهم ذات الحيوانات الاثني عشر: أزياء مخملية، قلائد من الكهرمان والمرجان، رقصات غاتو وسوراتي، ومواكب لوحات حية في بوخارا وفي ساحة تونديخيل بكاتماندو.",
+    "bn": "অন্নপূর্ণার পাদদেশের গুরুংরা তাদের বারো প্রাণীর চক্রের নতুন বছরকে স্বাগত জানায়: মখমলের পোশাক, অ্যাম্বার ও প্রবালের মালা, ঘাটু ও সোরঠি নাচ, আর পোখরা ও কাঠমান্ডুর টুন্ডিখেলে ঝাঁকির শোভাযাত্রা।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Ghatu_Dance.jpg",
+      "caption": {
+        "fr": "Danse ghatu, danse traditionnelle gurung"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "O5E5Aq1GO7Y"
+    },
+    {
+      "id": "BpFFiqAkR_U"
+    },
+    {
+      "id": "vCuaqa_VKLM"
+    },
+    {
+      "id": "73QktYavkR8"
+    }
+  ],
+  "sources": [
+    "https://www.officeholidays.com/amp/holidays/nepal/tamu-lhosar",
+    "https://ntb.gov.np/en/tamu-lhosar-a-vibrant-journey-into-nepals-indigenous-heart"
+  ],
+  "featured": false,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}

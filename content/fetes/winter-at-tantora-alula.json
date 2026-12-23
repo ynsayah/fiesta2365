@@ -1,0 +1,71 @@
+{
+  "slug": "winter-at-tantora-alula",
+  "continent": "moyen-orient",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 26.617,
+    "lng": 37.915
+  },
+  "place": "AlUla (vieille ville, oasis), Médine",
+  "country": {
+    "fr": "Arabie saoudite",
+    "en": "Saudi Arabia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-17",
+      "end": "2027-01-09"
+    }
+  ],
+  "rule": "Chaque hiver, de mi-décembre à début janvier (17 déc. 2026 – 9 janv. 2027)",
+  "name": {
+    "fr": "Hiver à Tantora",
+    "en": "Winter at Tantora"
+  },
+  "description": {
+    "fr": "Le festival d'hiver d'AlUla tire son nom de la tantora, un cadran solaire ancestral qui annonçait aux paysans de l'oasis le début de la saison des semailles. Musique sur les balcons de la vieille ville en pisé, carnaval d'AlManshiyah, artisanat et nuits du désert.",
+    "en": "AlUla's winter festival is named after the tantora, an ancient sundial that told the oasis farmers when the planting season began. Music on the balconies of the mud-brick old town, the AlManshiyah carnival, crafts and desert nights."
+  },
+  "translations_machine": [],
+  "photos": [
+    {
+      "file": "Al-Ula_Old_Town_2021_Wikivoyage_banner.jpg",
+      "caption": {
+        "fr": "Vieille ville d'AlUla"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Al_Ula_old_town,_Saudi_Arabia_2011.jpg",
+      "caption": {
+        "fr": "Maisons en pisé de la vieille ville d'AlUla"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "p9GzvIdycHw"
+    },
+    {
+      "id": "kYTh1eZap9c"
+    },
+    {
+      "id": "ePaWhp5RiWY"
+    },
+    {
+      "id": "QpjXHD5B9t8"
+    }
+  ],
+  "sources": [
+    "https://houseofsaud.com/winter-at-tantora-2026-alula-opening-week/"
+  ],
+  "featured": false,
+  "added": "2026-12-23",
+  "updated": "2026-12-23",
+  "by": "agent"
+}
