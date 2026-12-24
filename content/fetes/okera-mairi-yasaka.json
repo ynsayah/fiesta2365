@@ -88,10 +88,91 @@
   ],
   "sources": [
     "https://www.inyourpocket.com/japan/kyoto/events/okera-mairi",
-    "https://www.japan.travel/en/spot/80/"
+    "https://www.japan.travel/en/spot/80/",
+    "https://ja.kyoto.travel/event/single.php?event_id=5148",
+    "https://kyotokankoyagi.com/okerabi-yasakashrine-en",
+    "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9088",
+    "https://essential-japan.com/news/okera-mairi-old-years-eve-at-yasaka-jinja-shrine",
+    "https://tabi-mag.jp/ky0308/",
+    "https://www.youtube.com/watch?v=QyflCNHRehQ",
+    "https://www.youtube.com/watch?v=raYbWuyYkJw"
   ],
   "featured": false,
   "added": "2026-12-24",
   "updated": "2026-12-24",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "okera-mairi-yasaka.svg",
+    "added": "2026-12-24",
+    "alt": {
+      "fr": "Dans la nuit du réveillon, sous les lanternes de papier du pavillon de danse, un fidèle fait tournoyer sa corde de bambou dont la braise prise au feu d'okera dessine un cercle orange."
+    },
+    "palette": [
+      "#0d1b2a",
+      "#d1352b",
+      "#f28c28",
+      "#f4ead5",
+      "#6b6b6b"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "La nuit du 31 décembre, des milliers de petites braises tournoient dans les ruelles de Gion : chacun rapporte chez soi le feu sacré du sanctuaire Yasaka.",
+      "type": "rite shintō du Nouvel An, feu sacré et pèlerinage nocturne",
+      "lieu": {
+        "ville": "Kyoto (quartier de Gion, arrondissement de Higashiyama)",
+        "region": "Préfecture de Kyoto, Kansai",
+        "pays": "Japon",
+        "contexte": "Le sanctuaire Yasaka se dresse au bout de l'avenue Shijō, au pied des collines de Higashiyama, à l'entrée du quartier ancien de Gion. Fin décembre, les nuits de Kyoto sont froides, souvent proches de 0 °C."
+      },
+      "dates": {
+        "texte": "Du jeudi 31 décembre 2026 au soir jusqu'au matin du vendredi 1er janvier 2027 ; puis du vendredi 31 décembre 2027 au samedi 1er janvier 2028",
+        "regle": "Chaque année la nuit du 31 décembre au 1er janvier : grande purification (Ōharae) à 15 h, rite du réveillon (Joya-sai) à 19 h, puis les lanternes d'okera brûlent toute la nuit ; l'Okera-sai a lieu à l'aube du 1er janvier (vers 5 h selon tabi-mag.jp, à confirmer)."
+      },
+      "resume": "Le 28 décembre, les prêtres du sanctuaire Yasaka produisent un feu sacré par friction et le conservent dans des lanternes. La nuit du réveillon, après le Joya-sai de 19 h, ce feu allume les lanternes suspendues où brûlent des copeaux et racines d'okera (atractylode, Atractylodes japonica), plante médicinale à l'odeur forte censée chasser le mal, ainsi que des bâtonnets portant les vœux des fidèles. Les visiteurs y enflamment une corde de bambou fendu, le kichijō-nawa (« corde de bon augure »), et la font tournoyer pour garder la braise vivante jusque chez eux. Ce feu sert à allumer la lampe de l'autel domestique et à cuire le zōni, la soupe de mochi du Nouvel An, pour une année en bonne santé ; la corde éteinte se garde dans la cuisine comme talisman contre l'incendie.",
+      "moment": "Dans l'enceinte nocturne, des fidèles approchent leur corde des lanternes d'okera puis la font tourner en cercles de braise rouge au milieu de la foule.",
+      "moments": [
+        {
+          "quand": "28 décembre",
+          "titre": "Naissance du feu sacré",
+          "texte": "Les prêtres allument un feu nouveau par friction, avec une planche et un archet, et le transfèrent dans des lanternes du sanctuaire."
+        },
+        {
+          "quand": "31 décembre, 15 h",
+          "titre": "Grande purification",
+          "texte": "L'Ōharae-shiki purifie les souillures de l'année écoulée avant le passage au Nouvel An."
+        },
+        {
+          "quand": "31 décembre, 19 h",
+          "titre": "Joya-sai et allumage des lanternes",
+          "texte": "Après le rite du réveillon, les prêtres allument au feu sacré les lanternes d'okera, qui brûlent ensuite toute la nuit."
+        },
+        {
+          "quand": "Toute la nuit",
+          "titre": "Les cercles de feu",
+          "texte": "Les fidèles achètent un kichijō-nawa, l'allument aux lanternes et repartent en le faisant tournoyer ; on peut aussi écrire un vœu sur un bâtonnet d'okera qui sera brûlé."
+        },
+        {
+          "quand": "1er janvier, à l'aube",
+          "titre": "Okera-sai",
+          "texte": "Rite du Nouvel An pour éloigner maladie et malheur ; selon le Kokugakuin, des plateaux de copeaux et de racines d'okera sont alors embrasés devant le pavillon principal, et la direction de la fumée présage la récolte (heure exacte à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Gare Gion-Shijō (ligne Keihan) ou Kyoto-Kawaramachi (Hankyū), puis quelques minutes à pied ; le bus 206 s'arrête à « Gion ». Les trains Keihan circulent toute la nuit du réveillon ; les bus sont bondés et certains arrêts sont supprimés. Rues piétonnes autour du sanctuaire de 23 h à 4 h environ."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Entre 19 h et 22 h pour voir l'allumage et circuler encore à peu près librement ; l'approche de minuit est très dense. Entrée gratuite ; corde vers 700 yens et bâtonnet à vœu vers 200 yens (tarifs relevés par un guide local, à confirmer)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un rite religieux vivant : saluer avant d'entrer, ne pas gêner les prêtres. Faire tourner la corde avec prudence dans la foule ; elle doit être éteinte avant de monter dans un bus ou un train (des seaux d'eau sont prévus). Les rites internes du pavillon principal ne sont pas forcément ouverts au public."
+        }
+      ],
+      "le_saviez_vous": "La corde de feu n'est pas en paille mais en bambou fendu et tressé ; et, selon l'encyclopédie du shintō de l'université Kokugakuin, l'Okera mairi est associé à une vieille coutume où les pèlerins, dans l'obscurité, s'échangeaient des injures, l'« akutai matsuri » ou « fête des insultes »."
+    }
+  }
 }

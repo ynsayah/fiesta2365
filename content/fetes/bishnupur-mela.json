@@ -85,10 +85,90 @@
   ],
   "sources": [
     "https://www.outlooktraveller.com/experiences/heritage/bishnupur-mela-2026-a-guide-to-bengals-terracotta-town-during-festival-season",
-    "https://bankura.gov.in/?p=44360"
+    "https://bankura.gov.in/?p=44360",
+    "https://www.outlooktraveller.com/amp/story/experiences/heritage/bishnupur-mela-2026-a-guide-to-bengals-terracotta-town-during-festival-season",
+    "https://en.wikipedia.org/wiki/Bishnupur,_Bankura",
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/bishnupur-music-festival",
+    "https://www.youtube.com/watch?v=eJTnQzNV2rM",
+    "https://www.youtube.com/watch?v=DATDP7Z6dkE",
+    "https://www.youtube.com/@bishnupurmela/videos"
   ],
   "featured": false,
   "added": "2026-12-24",
   "updated": "2026-12-24",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "bishnupur-mela.svg",
+    "added": "2026-12-24",
+    "alt": {
+      "fr": "Un soir de jatra : la foule en châles regarde les acteurs couronnés sur la scène éclairée, entre les étals de chevaux de Bankura en terre cuite et la grande roue illuminée."
+    },
+    "palette": [
+      "#b5532a",
+      "#7a1f3d",
+      "#e8a33d",
+      "#1e2a4a",
+      "#f2d7a6"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Une semaine de fin d'année dans la ville des temples de terre cuite, entre chevaux de Bankura, saris Baluchari et nuits de théâtre jatra.",
+      "type": "foire artisanale et culturelle annuelle",
+      "lieu": {
+        "ville": "Bishnupur",
+        "region": "district de Bankura, Bengale-Occidental",
+        "pays": "Inde",
+        "contexte": "Ancienne capitale des rois Malla (Mallabhum), sur les sols de latérite rouge de l'ouest du Bengale, à environ 150 km de Kolkata. Fin décembre, journées douces et ensoleillées, soirées fraîches voire froides : prévoir une couche chaude pour les spectacles."
+      },
+      "dates": {
+        "texte": "39e édition du 23 au 29 décembre 2026 (festival de jatra les 28 et 29) ; édition 2027 attendue fin décembre 2027, dates à confirmer",
+        "regle": "Chaque année pendant la dernière semaine de décembre, dates fixées par les organisateurs locaux (administration du district de Bankura et municipalité) ; elles varient légèrement selon les années."
+      },
+      "resume": "Depuis près de quarante ans, la Bishnupur Mela s'installe chaque fin décembre sur les terrains du Bishnupur High School et du K.G.E.I. Le jour, les allées se remplissent d'étals d'artisans : tisserands de saris Baluchari, potiers et leurs chevaux de Bankura au long cou, fondeurs de dokra, peintres de cartes Dashavatar. Le soir, les scènes accueillent musique, chants et danses tribales, poésie, défilé des tissages locaux et, pour finir, deux nuits de jatra, le théâtre populaire bengali. L'édition 2026 a pour thème « Vande Mataram ».",
+      "moment": "Les deux nuits du festival de jatra (28 et 29 décembre), quand le public emmitouflé se serre devant la scène et que les troupes jouent tard dans la nuit, sous les lumières de la foire et de la grande roue.",
+      "moments": [
+        {
+          "quand": "19 et 20 décembre (avant la foire)",
+          "titre": "Prak-Mela Natya Utsav",
+          "texte": "Un festival de théâtre de pré-ouverture : sept pièces jouées sur deux soirées au Jadubhatta Mancha, la salle qui porte le nom du grand musicien de l'école de Bishnupur."
+        },
+        {
+          "quand": "23 décembre",
+          "titre": "Ouverture de la foire",
+          "texte": "Cérémonie d'ouverture et lancement des étals d'artisans et de restauration, qui restent ouverts toute la semaine."
+        },
+        {
+          "quand": "Chaque soir, 23-29 décembre",
+          "titre": "Scènes du soir",
+          "texte": "Concerts et « star nights », chants et danses tribales, récitations de poésie et défilé de mode autour des saris tissés à Bishnupur."
+        },
+        {
+          "quand": "En journée",
+          "titre": "Allées des artisans",
+          "texte": "Saris Baluchari en soie aux scènes mythologiques, chevaux de terre cuite de Bankura, objets en dokra et cartes peintes Dashavatar ; concours de dessin, de peinture et de photo, art mural et de rue."
+        },
+        {
+          "quand": "28 et 29 décembre",
+          "titre": "Jatra Utsav",
+          "texte": "Deux soirées réservées aux troupes de jatra, le théâtre populaire bengali aux grands drames chantés, joué traditionnellement jusque tard dans la nuit (horaires exacts à confirmer sur place)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Depuis Kolkata, trains directs depuis Howrah ou Santragachi (environ 4 à 5 h) jusqu'à la gare de Bishnupur, puis un « toto » (rickshaw électrique) jusqu'au terrain de la foire. Par la route, environ 150 km, bus depuis Esplanade ou Karunamoyee."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Visiter les temples le matin (Rasmancha, Jor Bangla, Shyam Rai, Madan Mohan, canon Dalmadal : tous à quelques kilomètres les uns des autres) et garder la soirée pour la foire. Deux jours permettent d'ajouter le marché de terre cuite de Poramatir Haat. Réserver tôt : les chambres partent vite pendant la semaine de la foire."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les temples sont des lieux de culte : se déchausser là où c'est demandé et rester discret. Demander l'accord avant de photographier artisans et artistes, et privilégier l'achat direct auprès des artisans. Prévoir un transport retour pour les spectacles tardifs."
+        }
+      ],
+      "le_saviez_vous": "Les temples de Bishnupur figurent sur la liste indicative de l'UNESCO depuis 1998 sans être encore inscrits, et la ville garde le Dalmadal, un canon en fer forgé de l'époque Malla long d'environ 3,8 mètres."
+    }
+  }
 }

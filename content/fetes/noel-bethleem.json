@@ -25,8 +25,8 @@
     "en": "Christmas in Bethlehem"
   },
   "description": {
-    "fr": "Défilé des scouts palestiniens à cornemuses, entrée du patriarche latin puis messe de minuit à la basilique de la Nativité.",
-    "en": "Parade of Palestinian scouts with bagpipes, entry of the Latin Patriarch, then midnight Mass at the Church of the Nativity."
+    "fr": "Défilé des scouts palestiniens à cornemuses, entrée du patriarche latin, puis messe de minuit à Sainte-Catherine, contiguë à la basilique de la Nativité.",
+    "en": "Parade of Palestinian scouts with bagpipes, entry of the Latin Patriarch, then midnight Mass at St Catherine's, next to the Church of the Nativity."
   },
   "translations_machine": [],
   "photos": [
@@ -49,10 +49,94 @@
   ],
   "videos": [],
   "sources": [
-    "https://www.pbs.org/newshour/world/thousands-flock-to-bethlehem-to-revive-christmas-spirit-after-2-years-of-war-in-gaza"
+    "https://www.pbs.org/newshour/world/thousands-flock-to-bethlehem-to-revive-christmas-spirit-after-2-years-of-war-in-gaza",
+    "https://www.lpj.org/en/news/cardinal-pizzaballa-leads-solemn-entry-and-christmas-celebrations-in",
+    "https://cicts.org/sites/default/files/2025-12/bethlehem_christmas_schedule_2025-2026_cic.pdf",
+    "https://www.rnz.co.nz/news/top/582666/bethlehem-celebrates-first-festive-christmas-since-gaza-war",
+    "https://www.nbcnews.com/world/middle-east/bethlehem-christmas-celebrations-comeback-pause-gaza-war-rcna250849",
+    "https://www.africanews.com/2026/12/06/dazzling-christmas-tree-lights-up-bethlehem-as-celebrations-begin/",
+    "https://www.seetheholyland.net/tag/christmas-eve/",
+    "https://www.travelpalestine.ps/en/Article/114/The-Diverse-Celebrations-of-Christmas-in-Bethlehem",
+    "https://www.timesofisrael.com/palestinian-bagpipers-pull-for-scottish-independence/",
+    "https://www.youtube.com/watch?v=7cJSKNma8VA",
+    "https://www.youtube.com/watch?v=kWm4aS-U7Ek"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-24",
+  "by": "agent",
+  "illustration": {
+    "file": "noel-bethleem.svg",
+    "added": "2026-12-24",
+    "alt": {
+      "fr": "Début d'après-midi du 24 décembre : une troupe de scouts défile avec cornemuses et grosses caisses sur la place de la Mangeoire, devant la basilique de la Nativité et le grand sapin."
+    },
+    "palette": [
+      "#d8c3a0",
+      "#7ea6d8",
+      "#c0392b",
+      "#d4a017",
+      "#1f3a5f"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le 24 décembre, cornemuses et tambours des scouts palestiniens résonnent dans la rue de l'Étoile pour accueillir le patriarche dans la ville où, selon la tradition, Jésus est né.",
+      "type": "fête religieuse chrétienne, entrée solennelle et messe de minuit",
+      "lieu": {
+        "ville": "Bethléem",
+        "region": "Cisjordanie",
+        "pays": "Palestine",
+        "contexte": "Ville de collines calcaires à une dizaine de kilomètres au sud de Jérusalem. En décembre, l'hiver y est frais et souvent ensoleillé, les nuits sont froides et des pluies sont possibles. La vieille ville en pierre blonde est décorée autour du grand sapin de la place de la Mangeoire."
+      },
+      "dates": {
+        "texte": "Jeudi 24 et vendredi 25 décembre 2026, puis 24 et 25 décembre 2027. Le Noël orthodoxe grec est célébré le 7 janvier 2027 et le Noël arménien le 19 janvier 2027.",
+        "regle": "Date fixe du calendrier grégorien pour les catholiques latins : entrée du patriarche et messe de minuit dans la nuit du 24 au 25 décembre. Les orthodoxes grecs, qui suivent le calendrier julien, fêtent Noël le 7 janvier, et l'Église arménienne le 19 janvier. Le sapin est illuminé début décembre (le 5 décembre en 2026)."
+      },
+      "resume": "Chaque 24 décembre, le patriarche latin de Jérusalem fait son entrée solennelle à Bethléem. Il est accueilli au tombeau de Rachel puis remonte la rue de l'Étoile, chemin traditionnellement attribué à Marie et Joseph, jusqu'à la place de la Mangeoire. Plus de vingt groupes scouts le précèdent en défilant avec tambours et cornemuses. À minuit, la messe est célébrée dans l'église franciscaine Sainte-Catherine, contiguë à la basilique de la Nativité. Le patriarche porte ensuite l'Enfant Jésus jusqu'à la grotte de la Nativité. En 2025, les festivités publiques ont repris après deux Noëls sans fête, annulés pendant la guerre à Gaza.",
+      "moment": "Le défilé des scouts sur la place de la Mangeoire : cornemuses et tambours devant la façade de pierre de la basilique de la Nativité, sous le grand sapin, juste avant l'arrivée du patriarche.",
+      "moments": [
+        {
+          "quand": "24 décembre, vers 13 h",
+          "titre": "Accueil au tombeau de Rachel",
+          "texte": "Venu de Jérusalem après une halte au monastère Mar Elias, le patriarche est accueilli à l'entrée de la ville par les curés et les représentants de Bethléem, Beit Jala et Beit Sahour (horaire 2025, à confirmer pour 2026)."
+        },
+        {
+          "quand": "24 décembre, début d'après-midi",
+          "titre": "Défilé des scouts",
+          "texte": "Plus de vingt groupes scouts descendent la rue de l'Étoile vers la place de la Mangeoire au son des tambours et des cornemuses, en jouant des chants de Noël."
+        },
+        {
+          "quand": "24 décembre, vers 13 h 30",
+          "titre": "Entrée solennelle",
+          "texte": "Le maire accueille le patriarche place de la Mangeoire. Il franchit ensuite la porte de l'Humilité, très basse, de la basilique, puis préside les premières vêpres."
+        },
+        {
+          "quand": "Minuit",
+          "titre": "Messe de minuit à Sainte-Catherine",
+          "texte": "Les cloches sonnent et l'Enfant Jésus est dévoilé après l'Évangile. La messe est retransmise dans le monde entier. L'entrée se fait sur billet."
+        },
+        {
+          "quand": "Après la messe",
+          "titre": "L'Enfant Jésus à la grotte",
+          "texte": "En procession, le patriarche porte la statue de l'Enfant Jésus dans la grotte de la Nativité et la dépose dans la crèche, près de l'étoile d'argent."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Bethléem se trouve à une dizaine de kilomètres de Jérusalem, mais il faut franchir des points de contrôle. Bouclages de routes et restrictions peuvent compliquer l'accès : consultez les conseils aux voyageurs et les annonces de la municipalité juste avant de partir."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 24 décembre, du début d'après-midi (défilé et entrée du patriarche) jusqu'à la nuit. La messe de minuit est sur billet : les portes ouvrent vers 21 h et ferment une fois l'église pleine. La place, elle, reste ouverte à tous."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ce sont des célébrations religieuses d'une communauté chrétienne locale, dans un contexte politique sensible. Tenue couvrant épaules et genoux dans les églises, discrétion pendant les offices, pas de photo dans la grotte pendant les messes."
+        }
+      ],
+      "le_saviez_vous": "Comme le scoutisme lui-même, les cornemuses des scouts palestiniens ont été introduites pendant le mandat britannique (1920-1948). Elles sont restées l'instrument emblématique des défilés de Noël et de Pâques à Bethléem et à Beit Jala."
+    }
+  }
 }

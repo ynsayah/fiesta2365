@@ -65,10 +65,88 @@
   ],
   "sources": [
     "https://analog.cafe/r/saint-stephen-feast-in-ousilhao-1tnj",
-    "https://digibug.ugr.es/handle/10481/109214"
+    "https://digibug.ugr.es/handle/10481/109214",
+    "https://en.wikipedia.org/wiki/Ousilh%C3%A3o",
+    "https://www.privatephotoreview.com/2019/07/29/stories/photography/documentary/saint-stephen-feast-in-ousilhao/",
+    "https://bibliotecadigital.ipb.pt/bitstreams/1881425f-e0a7-40fd-9fe2-3b448290e4ae/download",
+    "https://comum.rcaap.pt/bitstreams/b21c65ce-edd7-44c6-a2f1-fbf6ce7f5ca3/download",
+    "https://artsandculture.google.com/asset/mask-from-ousilhão-romeu-fernandes/fAHmuGdMtjA2sA",
+    "https://artsandculture.google.com/asset/mask-from-ousilhão-joão-manuel-esteves/EAGiVWLHO5YI8A",
+    "https://www.rotaterrafria.com/rotaterrafria/uploads/writer_file/document/304/festas_de_inverno_2024_25_folheto_2.pdf",
+    "https://www.youtube.com/watch?v=baefB4NIZNY",
+    "https://www.youtube.com/watch?v=CpKU9KNPOag"
   ],
   "featured": false,
   "added": "2026-12-24",
   "updated": "2026-12-24",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "santo-estevao-ousilhao.svg",
+    "added": "2026-12-24",
+    "alt": {
+      "fr": "Les máscaros aux masques de bois sculpté et aux costumes à franges multicolores dévalent une ruelle de pierre d'Ousilhão, bâton levé, suivis du joueur de cornemuse et du tambour."
+    },
+    "palette": [
+      "#6b4a2e",
+      "#c0392b",
+      "#e3b23c",
+      "#2e6b4f",
+      "#8c9ba5"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Noël, dans un village de Trás-os-Montes, des masques de bois cornus surgissent au son des sonnailles, de la cornemuse et du tambour.",
+      "type": "fête des garçons / rite d'hiver masqué (fête de saint Étienne)",
+      "lieu": {
+        "ville": "Ousilhão",
+        "region": "commune de Vinhais, district de Bragança, Trás-os-Montes",
+        "pays": "Portugal",
+        "contexte": "Petit village du nord-est du Portugal, à environ 8 km au sud-est de Vinhais, dans la vallée du Tuela, non loin de la frontière espagnole ; paysage de collines, de châtaigniers et de chênes. Fin décembre, froid sec de l'intérieur montagnard, givre fréquent et brouillard possible."
+      },
+      "dates": {
+        "texte": "25 et 26 décembre 2026, puis 25 et 26 décembre 2027 (programme détaillé et horaires à confirmer auprès du village)",
+        "regle": "Date fixe : Noël et la Saint-Étienne (26 décembre) ; certaines études font commencer les festivités dès le 24 décembre."
+      },
+      "resume": "Chaque Noël, Ousilhão célèbre la fête de saint Étienne, l'une des « fêtes des garçons » du nord-est portugais. Un roi, deux vassaux, quatre « moços », un joueur de cornemuse et un tambour accompagnent la bande des « máscaros », jeunes masqués aux visages de bois sculptés de cornes, d'oreilles et de langues, vêtus de costumes de laine à franges colorées et chargés de sonnailles. Ils parcourent le village en semant un joyeux désordre, quêtent de maison en maison et sont reçus autour de tables bien garnies. La fête comporte aussi une procession religieuse en l'honneur de saint Étienne ; depuis 1997, l'Associação Cultural e Recreativa de Ousilhão l'organise.",
+      "moment": "L'arrivée des máscaros dans les ruelles, quand le tintement des sonnailles annonce les masques de bois cornus et que la cornemuse les suit jusqu'au cœur du village.",
+      "moments": [
+        {
+          "quand": "25 décembre",
+          "titre": "Sortie des máscaros",
+          "texte": "Les masqués se rassemblent puis gagnent le centre du village ; cornemuseux et tambour accompagnent les moços dans les rues (ordre et horaires exacts à confirmer)."
+        },
+        {
+          "quand": "25 et 26 décembre",
+          "titre": "Diableries dans les ruelles",
+          "texte": "Bâton à la main, les máscaros courent, font sonner les sonnailles à leur ceinture et en bandoulière, taquinent habitants et visiteurs et se livrent à des « vols rituels »."
+        },
+        {
+          "quand": "25 et 26 décembre",
+          "titre": "Quête de maison en maison",
+          "texte": "Le cortège passe chez les habitants, qui le reçoivent avec à boire et à manger : c'est la quête traditionnelle des fêtes des garçons."
+        },
+        {
+          "quand": "26 décembre (Saint-Étienne)",
+          "titre": "Procession de saint Étienne",
+          "texte": "Une procession religieuse honore le saint ; le roi et ses vassaux posent avec les máscaros devant l'église (déroulé précis à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Rejoindre Vinhais (district de Bragança) puis le village, à environ 8 km au sud-est, par les routes de campagne ; une voiture est indispensable. Hébergement à Vinhais ou Bragança, à réserver tôt pendant les fêtes."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver tôt le 25 décembre pour voir le rassemblement des masqués, et rester le 26 pour la Saint-Étienne et la procession. Le programme est communiqué localement : se renseigner auprès de la mairie de Vinhais ou de l'association du village."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête de village vivante, pas un spectacle : accepter d'être taquiné, ne pas gêner la procession, demander avant de photographier de près. Les maisons ouvrent leurs portes au cortège, pas forcément aux visiteurs : ne pas y entrer sans y être invité."
+        }
+      ],
+      "le_saviez_vous": "Les masques sont sculptés par des artisans du village dans le châtaignier, le chêne ou l'aulne ; l'un d'eux, conservé au Musée ibérique du masque et du costume de Bragança, porte un cigare à la bouche et un serpent enroulé autour de la tête."
+    }
+  }
 }

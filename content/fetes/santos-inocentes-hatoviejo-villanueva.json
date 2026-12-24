@@ -66,10 +66,89 @@
   ],
   "videos": [],
   "sources": [
-    "https://www.vanguardia.com/santander/guanenta/2026/12/21/enmascarados-coplas-y-tablazos-asi-se-vivira-el-festival-de-los-santos-inocentes-en-villanueva/"
+    "https://www.vanguardia.com/santander/guanenta/2026/12/21/enmascarados-coplas-y-tablazos-asi-se-vivira-el-festival-de-los-santos-inocentes-en-villanueva/",
+    "https://co.headtopics.com/news/entre-coplas-y-personajes-enmascarados-hatoviejo-mantiene-90935977",
+    "https://en.db-city.com/Colombia--Santander--Villanueva",
+    "https://en.wikipedia.org/wiki/Villanueva,_Santander",
+    "https://www.youtube.com/watch?v=maj19EMwjCE",
+    "https://www.youtube.com/watch?v=vuorHPTQv8M"
   ],
   "featured": true,
   "added": "2026-12-24",
   "updated": "2026-12-24",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "santos-inocentes-hatoviejo-villanueva.svg",
+    "added": "2026-12-24",
+    "alt": {
+      "fr": "Devant une maison paysanne chaulée, la comparsa masquée joue guitare et tiple, le coplero chante face à la famille sur le seuil et le « vieux » lève sa planchette."
+    },
+    "palette": [
+      "#c8a165",
+      "#9c5a2e",
+      "#e8e1d0",
+      "#4f6b3a",
+      "#b22222"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le 28 décembre, sur les chemins de terre d'un hameau du Santander, des masques chantent la chronique moqueuse de l'année, maison après maison.",
+      "type": "fête paysanne des Saints-Innocents, comparsa masquée et coplas improvisées",
+      "lieu": {
+        "ville": "Vereda Hatoviejo, commune de Villanueva",
+        "region": "Province de Guanentá, département de Santander",
+        "pays": "Colombie",
+        "contexte": "Zone rurale des Andes orientales, autour de 1 500 m d'altitude, à quelques kilomètres de Barichara et de San Gil. Fin décembre marque en général le début de la saison sèche dans la région : journées chaudes et ensoleillées, fraîcheur le soir (climat local à confirmer)."
+      },
+      "dates": {
+        "texte": "Lundi 28 décembre 2026 ; mardi 28 décembre 2027",
+        "regle": "Chaque 28 décembre, jour des Saints-Innocents. Selon la presse régionale (Vanguardia, décembre 2026), le départ se fait le matin vers 8 h depuis El Alto de Hatoviejo et le démasquage a lieu vers 18 h ; ces horaires sont à confirmer chaque année."
+      },
+      "resume": "Chaque 28 décembre, la vereda Hatoviejo, à Villanueva, devient la scène d'une fête paysanne où des personnages masqués parcourent les chemins de ferme en ferme. Accompagnée de musique paysanne (guitare, tiple, requinto, guacharaca), la troupe improvise dans chaque maison des coplas qui changent en rires les mésaventures de l'année de ses habitants. Selon les organisateurs, la tradition a des antécédents dès les années 1920 ; transmise de génération en génération avec des interruptions, elle a lieu presque sans interruption depuis 2008. Pour la communauté, elle représente « nos racines de la vereda ».",
+      "moment": "L'arrivée de la comparsa masquée devant une ferme : les musiciens attaquent, le coplero improvise sur les déboires du propriétaire et le « vieux » brandit sa planchette contre ceux qui dansent avec « ses » filles.",
+      "moments": [
+        {
+          "quand": "Matin (vers 8 h, à confirmer)",
+          "titre": "Départ d'El Alto de Hatoviejo",
+          "texte": "La troupe masquée se rassemble et se met en route sur les chemins de la vereda, musiciens en tête."
+        },
+        {
+          "quand": "Toute la journée",
+          "titre": "La tournée des fermes",
+          "texte": "De maison en maison, la comparsa joue des airs paysans à la guitare, au tiple, au requinto et à la guacharaca ; d'après la fiche source, elle interprète trois morceaux par maison."
+        },
+        {
+          "quand": "À chaque étape",
+          "titre": "La copla moqueuse",
+          "texte": "Un couplet improvisé tourne en dérision, sans méchanceté, les mésaventures de l'année des habitants de la maison : c'est le cœur de la fête."
+        },
+        {
+          "quand": "Pendant les danses",
+          "titre": "Les « tablazos » du vieux",
+          "texte": "Le personnage du vieux protège « ses » filles et distribue des coups de planchette, pour rire, à quiconque ose les inviter à danser."
+        },
+        {
+          "quand": "À la tombée du jour (vers 18 h, à confirmer)",
+          "titre": "Le démasquage",
+          "texte": "Les personnages ôtent leurs masques et révèlent qui se cachait derrière le vieux, la vieille, le curé, le policier ou le diable."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Villanueva se trouve dans la province de Guanentá, à environ 7 km de Barichara et 14 km de San Gil (distances à vol d'oiseau). Hatoviejo est une vereda rurale : prévoir un véhicule ou un transport local et se renseigner auprès de la mairie de Villanueva sur le point de départ exact."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver tôt le matin au départ pour suivre la troupe dès ses premières maisons, ou rester jusqu'au démasquage en fin de journée. Chaussures de marche, chapeau et eau sont utiles sur les chemins de terre."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête communautaire qui se déroule chez des familles paysannes : les visiteurs sont mentionnés par la presse, mais on entre dans une maison à l'invitation des hôtes. Les coplas visent les habitants entre eux ; demander avant de photographier les personnes et ne pas révéler l'identité des masqués avant le démasquage."
+        }
+      ],
+      "le_saviez_vous": "En Colombie comme en Espagne, le 28 décembre est le jour des « bromas » (farces), l'équivalent de notre 1er avril : à Hatoviejo, la farce prend la forme d'une chronique chantée de l'année où chaque famille peut se retrouver brocardée."
+    }
+  }
 }

@@ -25,8 +25,8 @@
     "en": "Tingban Paab"
   },
   "description": {
-    "fr": "Fête ancestrale des cantons de Tône, à l'extrême nord du Togo, relancée en 2025 après six ans d'interruption. Les communautés s'y retrouvent autour des rites et des danses du terroir, avec un message de paix sociale.",
-    "en": "Ancestral festival of the Tône cantons in Togo's far north, revived in 2025 after a six-year break. Communities gather around the rites and dances of their homeland, with a message of social peace."
+    "fr": "Fête des moissons du Grand-Tône, à l'extrême nord du Togo : on y fait l'offrande aux ancêtres. Relancée en 2025 après six ans d'interruption, elle réunit les communautés autour des rites et des danses du terroir, pour la paix sociale.",
+    "en": "Harvest festival of Greater Tône, in Togo's far north, where offerings are made to the ancestors. Revived in 2025 after a six-year break, it brings communities together around the rites and dances of their homeland, for social peace."
   },
   "translations_machine": [],
   "photos": [
@@ -49,10 +49,86 @@
   ],
   "videos": [],
   "sources": [
-    "https://fr.allafrica.com/stories/202512150142.html"
+    "https://fr.allafrica.com/stories/202512150142.html",
+    "https://www.republicoftogo.com/toutes-les-rubriques/culture/une-tradition-retrouvee-au-service-de-la-paix-sociale-dans-le-nord",
+    "https://www.republicoftogo.com/toutes-les-rubriques/culture/tout-savoir-sur-la-fete-tingban-paab",
+    "https://www.republicoftogo.com/toutes-les-rubriques/culture/fin-de-la-fete-de-tingban-paab-a-dapaong",
+    "https://www.republicoftogo.com/toutes-les-rubriques/culture/une-moisson-d-union-et-de-fraternite",
+    "https://www.republicoftogo.com/Toutes-les-rubriques/Culture/Moments-de-retrouvailles",
+    "https://www.youtube.com/watch?v=glR5N396yn0",
+    "https://www.youtube.com/watch?v=8ozTvMhPmeE"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-24",
+  "by": "agent",
+  "illustration": {
+    "file": "tingban-paab-tone.svg",
+    "added": "2026-12-24",
+    "alt": {
+      "fr": "En fin d'après-midi, dans la lumière voilée par l'harmattan, un cercle de danseurs tourne sur la terre rouge au son des tambours, devant les chefs assis sous un abri."
+    },
+    "palette": [
+      "#b5562b",
+      "#d9a441",
+      "#e8dcc0",
+      "#6b4a2b",
+      "#2f6b4f"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au cœur de la saison sèche, quand les greniers sont pleins, les peuples du Grand-Tône remercient leurs ancêtres et se retrouvent pour danser la paix.",
+      "type": "fête traditionnelle des moissons, offrande aux ancêtres",
+      "lieu": {
+        "ville": "Dapaong et le Grand-Tône (édition tournante)",
+        "region": "Région des Savanes",
+        "pays": "Togo",
+        "contexte": "Extrême nord du Togo, savane sahélo-soudanienne. En décembre, pleine saison sèche : harmattan, ciel voilé de poussière, herbes jaunies, champs récoltés, arbres de savane isolés."
+      },
+      "dates": {
+        "texte": "Prochaine édition attendue en décembre 2027, probablement le samedi 11 décembre 2027 (à confirmer). Aucune information n'a été trouvée sur une édition en décembre 2026.",
+        "regle": "La fête a lieu chaque année en décembre, après les récoltes. Son apogée tombe traditionnellement le deuxième samedi du mois : 13 décembre en 2014 et le samedi 13 décembre 2025. Les autorités coutumières fixent la date et le lieu. En 2013, la presse indiquait que la fête tournait entre les préfectures du Grand-Tône (Tône, Kpendjal, Cinkassé, Tandjouaré). L'édition 2025 s'est tenue dans la préfecture de Tône."
+      },
+      "resume": "Tingban Paab, souvent traduit par « l'offrande à l'ancêtre », est la fête des moissons des populations du Grand-Tône : Moba, Gourma, Yanga, Bissa, Mossi et Peuls. Autrefois, elle marquait à la fois la fin des récoltes et le nouvel an. On y remercie les divinités tingban, intermédiaires entre les humains et un Dieu jugé inaccessible, par des offrandes sur leurs sanctuaires. Suspendue après 2019 à cause du Covid-19 et de l'insécurité dans le nord, elle a repris en décembre 2025. L'État l'a présentée comme un symbole de résilience et de cohésion sociale.",
+      "moment": "Le samedi de l'apogée : les communautés et la diaspora réunies, les troupes qui se succèdent en danses du terroir devant les chefs traditionnels et les officiels.",
+      "moments": [
+        {
+          "quand": "Pendant la fête (moment exact à confirmer)",
+          "titre": "Offrandes aux tingban",
+          "texte": "Des offrandes sont déposées sur les sanctuaires des divinités tingban pour remercier de la récolte. Ces rites relèvent des autorités coutumières : leur accès au public n'est pas documenté, il est donc à confirmer sur place."
+        },
+        {
+          "quand": "Samedi, jour de l'apogée",
+          "titre": "Le grand rassemblement",
+          "texte": "Résidents, diaspora, chefs traditionnels et représentants de l'État se réunissent. En 2025, le président du Sénat représentait le chef de l'État."
+        },
+        {
+          "quand": "Samedi",
+          "titre": "Danses du terroir",
+          "texte": "Les groupes des cantons présentent leurs danses et des manifestations artistiques. Une vidéo de l'édition 2013 à Tandjouaré montre par exemple la danse « malkon sièk »."
+        },
+        {
+          "quand": "Pendant toute la fête",
+          "titre": "Retrouvailles et paix sociale",
+          "texte": "La fête sert aussi à dialoguer entre générations, à régler les différends à l'amiable et à transmettre l'histoire locale."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Dapaong se trouve à l'extrême nord du Togo, à plus de 600 km au nord de Lomé par la route nationale 1. Le nord du pays est touché par des attaques armées : consultez les conseils aux voyageurs de votre pays avant tout déplacement, et vérifiez le lieu de l'édition, qui peut changer d'une année à l'autre."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le samedi de l'apogée, en décembre. La date exacte n'est annoncée que peu avant, en général par la presse togolaise (republicoftogo.com, Togo Presse). L'harmattan rend les matinées fraîches et l'air poussiéreux."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les offrandes aux sanctuaires sont des actes religieux. Ne photographiez les sanctuaires et les rites qu'avec l'accord des responsables coutumiers. Saluez les chefs, habillez-vous sobrement et laissez-vous guider par les organisateurs."
+        }
+      ],
+      "le_saviez_vous": "Selon la presse togolaise, la fête s'est tenue en 2012 à Dapaong, en 2013 à Tandjouaré et en 2014 à Mandouri (Kpendjal) : elle change de préfecture au sein du Grand-Tône."
+    }
+  }
 }

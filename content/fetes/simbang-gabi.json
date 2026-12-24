@@ -70,10 +70,87 @@
     }
   ],
   "sources": [
-    "https://commons.wikimedia.org/wiki/Category:Simbang_Gabi"
+    "https://commons.wikimedia.org/wiki/Category:Simbang_Gabi",
+    "https://en.wikipedia.org/wiki/Simbang_Gabi",
+    "https://tribune.net.ph/2026/12/16/some-notes-on-misa-de-aguinaldo",
+    "https://www.philstar.com/lifestyle/2023/12/15/2318642/christmas-philippines-why-simbang-gabi-important-filipino-tradition",
+    "https://en.wikipedia.org/wiki/Parol",
+    "https://www.wikiwand.com/en/articles/Bibingka",
+    "https://atlasobscura.com/articles/what-is-puto-bumbong-purple-sticky-rice",
+    "https://www.youtube.com/watch?v=4nN-2nnR_Uo",
+    "https://www.youtube.com/watch?v=zGuslG1ePWI"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-24",
+  "by": "agent",
+  "illustration": {
+    "file": "simbang-gabi.svg",
+    "added": "2026-12-24",
+    "alt": {
+      "fr": "Peu avant l'aube, les fidèles sortent de l'église coloniale de pierre sous les parol étoilés, tandis qu'une vendeuse soulève le couvercle de braises d'une bibingka."
+    },
+    "palette": [
+      "#1b2a4a",
+      "#f2b134",
+      "#6a2c70",
+      "#e8e2d0",
+      "#3f7d3a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Neuf nuits de suite, des Philippins se lèvent avant le coq pour aller à la messe sous les étoiles de papier, puis sortent manger des gâteaux de riz fumants sur le parvis.",
+      "type": "neuvaine de messes de l'aube avant Noël",
+      "lieu": {
+        "ville": "Toutes les paroisses, de Manille aux provinces",
+        "region": "Tout l'archipel",
+        "pays": "Philippines",
+        "contexte": "En décembre, saison sèche et « fraîche » sous les tropiques : nuits douces en plaine, plus fraîches en montagne, comme à Baguio. Les rues et les façades d'églises s'illuminent de parol et de guirlandes."
+      },
+      "dates": {
+        "texte": "L'édition 2026 s'achève aujourd'hui, 24 décembre. Prochaine édition : du jeudi 16 au vendredi 24 décembre 2027 pour les messes de l'aube, avec des messes du soir dès le 15 décembre 2027 dans de nombreuses paroisses.",
+        "regle": "Date fixe : neuf messes, du 16 au 24 décembre. Elles sont célébrées avant l'aube, généralement vers 4 h (entre 2 h 30 et 5 h selon les paroisses). De nombreuses paroisses ajoutent des messes du soir, appelées « anticipées », du 15 au 23 décembre vers 20 h."
+      },
+      "resume": "Le Simbang Gabi, « messe de nuit » en tagalog, est une neuvaine de messes célébrées à l'aube du 16 au 24 décembre, héritée de l'époque coloniale espagnole. La tradition la rattache à 1669. Les messes étaient placées avant le lever du soleil pour que les paysans puissent ensuite partir aux champs avant la chaleur. Ce sont des messes votives en l'honneur de la Vierge, célébrées en blanc avec le Gloria chanté. Selon une croyance populaire, celui qui assiste aux neuf messes verra son vœu exaucé. À la sortie, des stands installés sur le parvis vendent bibingka et puto bumbong.",
+      "moment": "La sortie de la messe, avant l'aube : la foule déborde de l'église illuminée de parol, et la fumée des braises monte des stands de bibingka et de puto bumbong.",
+      "moments": [
+        {
+          "quand": "Vers 3 h - 4 h",
+          "titre": "Le réveil et l'église pleine",
+          "texte": "Les stands de nourriture s'installent devant les églises dès 3 h. Les fidèles arrivent dans la nuit et les plus tardifs suivent souvent la messe depuis le parvis, l'église étant comble."
+        },
+        {
+          "quand": "Pendant la messe",
+          "titre": "Une messe festive en blanc",
+          "texte": "Fleurs, Gloria chanté, ornements blancs. À partir du 17 décembre, les « antiennes Ô » sont chantées avant l'Évangile."
+        },
+        {
+          "quand": "À la sortie, avant le lever du jour",
+          "titre": "Bibingka et puto bumbong",
+          "texte": "Bibingka (gâteau de riz cuit entre deux couches de braises sur feuille de bananier, garni d'œuf de canard salé et de fromage) et puto bumbong (riz gluant violet cuit à la vapeur dans des tubes de bambou, puis beurré et couvert de coco râpée et de sucre brun). On les accompagne de salabat (gingembre) ou de tsokolate (chocolat chaud)."
+        },
+        {
+          "quand": "24 décembre",
+          "titre": "La neuvième messe",
+          "texte": "La dernière messe de l'aube clôt la neuvaine. Le nom « Misa de Gallo » (messe du coq) désigne en principe la messe de minuit de Noël, même si l'usage populaire l'applique souvent aux messes de l'aube."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Toutes les paroisses participent. Les grandes églises des villes sont souvent combles : arrivez tôt. Les horaires varient selon la paroisse, renseignez-vous la veille."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les messes de l'aube (vers 4 h) plutôt que celles du soir : c'est la nuit, la fraîcheur, les parol allumés et les stands qui fument à la sortie qui font l'atmosphère."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ce sont des messes et non des spectacles : tenue correcte, silence, pas de flash pendant la célébration. L'Église philippine rappelle régulièrement que la neuvaine n'est pas une sortie nocturne (« Simbang Ligaw »), ni un prétexte gourmand."
+        }
+      ],
+      "le_saviez_vous": "Le 15 décembre 2019, le pape François a présidé un Simbang Gabi à la basilique Saint-Pierre de Rome. C'était la première fois qu'un pape célébrait cette messe philippine."
+    }
+  }
 }

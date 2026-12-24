@@ -93,10 +93,87 @@
   ],
   "sources": [
     "https://www.myswitzerland.com/en-ch/experiences/events/silvesterchlausen-in-urnaesch-waldstatt-hundwil-herisau-schwellbrunn-schoenengrund-stein-teufen-spei/",
-    "https://www.guidle.com/de/veranstaltungen/urnaesch/brauchtum-folklore-und-feste/silvesterchlausen_AmqgvVe"
+    "https://www.guidle.com/de/veranstaltungen/urnaesch/brauchtum-folklore-und-feste/silvesterchlausen_AmqgvVe",
+    "https://www.nume.ch/silvesterchlausen-urnaesch-2026/",
+    "https://pixidia.com/silvesterchlause-appenzell-nouvel-an/",
+    "https://www.srf.ch/news/schweiz/alter-silvester-ein-ehemaliger-silvesterchlaus-ueber-den-ausserrhoder-brauch",
+    "https://blog.nationalmuseum.ch/en/2021/12/silvesterklaeuse-both-beautiful-and-ugly/",
+    "https://houseofswitzerland.org/swissstories/society/urnaschs-magical-double-new-years-eve",
+    "https://www.srf.ch/news/schweiz/appenzeller-silvesterchlaeuse-neuer-twist-fuer-alten-brauch-mit-masken-aus-3d-drucker",
+    "https://www.youtube.com/watch?v=z5eIMpSpkxs",
+    "https://www.youtube.com/watch?v=CL1EnQLkTVs"
   ],
   "featured": false,
   "added": "2026-12-24",
   "updated": "2026-12-24",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "silvesterchlausen-urnasch.svg",
+    "added": "2026-12-24",
+    "alt": {
+      "fr": "Avant l'aube, un Schuppel de Chläuse « beaux » chante le Zäuerli en demi-cercle devant une ferme appenzelloise, leurs grandes coiffes sculptées éclairées dans la nuit bleue."
+    },
+    "palette": [
+      "#0e1a2b",
+      "#f2c14e",
+      "#7a1f2b",
+      "#3f5a3a",
+      "#e9e4d8"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dans le noir d'un matin d'hiver, des cloches énormes résonnent sur les collines d'Appenzell, puis se taisent pour laisser monter un yodel sans paroles.",
+      "type": "coutume de Nouvel An masquée (rite d'hiver), deux fois par an",
+      "lieu": {
+        "ville": "Urnäsch (et Hundwil, Herisau, Schwellbrunn, Schönengrund, Waldstatt, Stein, Teufen, Speicher, Bühler)",
+        "region": "Appenzell Rhodes-Extérieures (Hinterland)",
+        "pays": "Suisse",
+        "contexte": "Collines préalpines semées de fermes isolées, au pied du massif du Säntis ; nuit glaciale et aube tardive en plein hiver, neige possible mais pas garantie."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026 (nouveau Silvester) et mercredi 13 janvier 2027 (vieux Silvester, la journée la plus suivie à Urnäsch)",
+        "regle": "Le 31 décembre (calendrier grégorien) et le 13 janvier (Saint-Sylvestre du calendrier julien, conservé par les régions réformées jusqu'en 1798) ; si l'une de ces dates tombe un dimanche, la coutume a lieu le samedi précédent."
+      },
+      "resume": "Les Silvesterchläuse sont des groupes (« Schuppel ») d'environ six hommes masqués qui vont de ferme en ferme pour souhaiter la bonne année. On distingue les « Schöne » (beaux), aux coiffes sculptées de scènes de la vie alpine, les « Wüeschte » (laids), couverts de branchages, de foin et de masques effrayants, et les « Schö-Wüeschte », mélange des deux. Devant chaque maison, ils font sonner leurs cloches puis chantent trois fois le Zäuerli, un yodel naturel sans paroles. C'est une coutume vivante des habitants, pas un spectacle : on y assiste en respectant la distance et le silence.",
+      "moment": "Le premier Zäuerli de la journée, devant une ferme dans la nuit noire du vieux Silvester : les cloches se taisent d'un coup et le chant s'élève, les coiffes des « beaux » brillant dans l'obscurité.",
+      "moments": [
+        {
+          "quand": "13 janvier, très tôt (vers 5 h)",
+          "titre": "Le départ dans le noir",
+          "texte": "Sur la place d'Urnäsch, la foule attend dans le silence ; selon House of Switzerland, les lumières s'éteignent vers 5 h avant que les premiers Schuppel ne s'ébranlent. Horaire exact 2027 à confirmer."
+        },
+        {
+          "quand": "Toute la matinée",
+          "titre": "De ferme en ferme",
+          "texte": "Chaque groupe forme un cercle devant la maison, fait sonner ses cloches, puis chante trois Zäuerli. Les habitants offrent vin chaud ou thé, bu à la paille sous le masque, et un peu d'argent. Aucune maison ne doit être oubliée."
+        },
+        {
+          "quand": "Vers midi",
+          "titre": "La descente au village",
+          "texte": "Après une pause (saucisse chaude et pain), les groupes redescendent vers la vallée et le village, où il est plus facile de les voir passer."
+        },
+        {
+          "quand": "Le soir, jusqu'à minuit",
+          "titre": "Dans les auberges",
+          "texte": "Les Chläuse font la tournée des Gasthöfe et y chantent encore ; réservation de table conseillée très à l'avance."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Train depuis Zurich via Gossau SG puis Appenzeller Bahnen (S23) par Herisau jusqu'à Urnäsch, environ 1 h 30 (horaires 2027 à vérifier sur sbb.ch). Accès gratuit, pas de programme ni de parcours publiés. Attention : la ville d'Appenzell (Rhodes-Intérieures) n'est pas concernée."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 13 janvier à Urnäsch, dès l'aube, pour l'ambiance la plus forte ; chaussures d'hiver et vêtements très chauds indispensables. Le Musée des coutumes appenzelloises (Brauchtumsmuseum) d'Urnäsch présente costumes et coiffes (horaires d'hiver à vérifier)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Garder ses distances, ne pas entrer dans le cercle, écouter le Zäuerli en silence, pas de flash, ne pas toucher costumes ni masques, ne pas suivre un groupe de ferme en ferme en s'imposant chez les gens. On salue d'un « äs guets Neus » (bonne année). Les cours de ferme sont privées."
+        }
+      ],
+      "le_saviez_vous": "La première trace écrite de la coutume est une interdiction : en 1663, un mandat de l'Église réformée condamnait les « St. Niclaussen » qui couraient la nuit avec des cloches. Aujourd'hui, la tradition figure sur la liste des traditions vivantes de Suisse."
+    }
+  }
 }
