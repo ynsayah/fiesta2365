@@ -1,0 +1,80 @@
+{
+  "slug": "pagara-estafette-paramaribo",
+  "continent": "ameriques",
+  "category": "nationale",
+  "fame": "regional",
+  "geo": {
+    "lat": 5.852,
+    "lng": -55.2038
+  },
+  "place": "Centre historique de Paramaribo (Waterkant, Domineestraat, Keizerstraat)",
+  "country": {
+    "fr": "Suriname",
+    "en": "Suriname"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Chaque 31 décembre (Owru Yari, la Saint-Sylvestre surinamaise), de la fin de matinée jusqu'au soir",
+  "name": {
+    "fr": "Pagara Estafette, l'Owru Yari de Paramaribo",
+    "en": "Pagara Estafette, Paramaribo's Owru Yari",
+    "es": "Pagara Estafette, el Owru Yari de Paramaribo",
+    "pt": "Pagara Estafette, o Owru Yari de Paramaribo",
+    "de": "Pagara-Estafette, das Owru Yari von Paramaribo",
+    "ru": "Пагара-эстафета — Оуру Яри в Парамарибо",
+    "zh": "帕拉马里博的爆竹接力：苏里南跨年节",
+    "hi": "पगारा एस्टाफ़ेट, पारामारिबो का ओवरु यारी",
+    "ar": "تتابع باغارا، احتفال أورو ياري في باراماريبو",
+    "bn": "পাগারা এস্তাফেত, পারামারিবোর ওউরু ইয়ারি"
+  },
+  "description": {
+    "fr": "Le 31 décembre, les commerces de Paramaribo ferment tôt et le centre-ville devient une immense fête de rue : on y déroule d'interminables rubans de pétards rouges, les « pagara », que l'on allume l'un après l'autre comme un relais d'un quartier à l'autre. Musique kaseko et soca, bière Parbo et nuages de fumée rouge composent la fête la plus populaire du Suriname, où se mêlent Créoles, Hindoustanis, Javanais, Chinois et Marrons.",
+    "en": "On 31 December Paramaribo's shops close early and the old town becomes one huge street party: endless strings of red firecrackers, the 'pagara', are laid out and lit one after another like a relay across the centre. Kaseko and soca music, Parbo beer and clouds of red smoke make it Suriname's most popular celebration, shared by Creoles, Hindustanis, Javanese, Chinese and Maroons.",
+    "es": "El 31 de diciembre las tiendas de Paramaribo cierran temprano y el centro se convierte en una enorme fiesta callejera: interminables tiras de petardos rojos, los «pagara», se encienden una tras otra como un relevo. Música kaseko y soca, cerveza Parbo y nubes de humo rojo hacen de ella la fiesta más popular de Surinam, compartida por todas sus comunidades.",
+    "pt": "Em 31 de dezembro as lojas de Paramaribo fecham cedo e o centro vira uma enorme festa de rua: fileiras intermináveis de bombinhas vermelhas, os «pagara», são acesas uma após a outra como numa estafeta. Música kaseko e soca, cerveja Parbo e nuvens de fumo vermelho fazem dela a festa mais popular do Suriname, partilhada por todas as comunidades.",
+    "de": "Am 31. Dezember schließen in Paramaribo die Geschäfte früh, und die Altstadt wird zu einem riesigen Straßenfest: endlose Ketten roter Knallkörper, die »Pagara«, werden ausgelegt und wie in einer Staffel nacheinander gezündet. Kaseko und Soca, Parbo-Bier und rote Rauchwolken machen es zum beliebtesten Fest Surinams, gefeiert von allen Volksgruppen.",
+    "ru": "31 декабря магазины Парамарибо закрываются рано, и старый город превращается в огромный уличный праздник: бесконечные ленты красных петард «пагара» раскладывают и поджигают одну за другой, как в эстафете. Музыка касеко и сока, пиво Parbo и облака красного дыма делают его самым любимым праздником Суринама для всех его народов.",
+    "zh": "12月31日，帕拉马里博的商店早早关门，老城变成一场盛大的街头派对：人们铺开长长的红色鞭炮“帕加拉”，像接力一样一串接一串点燃。卡塞科与索卡音乐、帕博啤酒和弥漫的红烟，让它成为苏里南各族民众共享的最受欢迎的节日。",
+    "hi": "31 दिसंबर को पारामारिबो की दुकानें जल्दी बंद हो जाती हैं और पुराना शहर एक विशाल सड़क उत्सव बन जाता है: लाल पटाखों की लंबी-लंबी लड़ियाँ, 'पगारा', बिछाई जाती हैं और रिले की तरह एक के बाद एक जलाई जाती हैं। कसेको और सोका संगीत, पारबो बीयर और लाल धुएँ के बादल इसे सूरीनाम के सभी समुदायों का सबसे लोकप्रिय उत्सव बनाते हैं।",
+    "ar": "في 31 ديسمبر تغلق متاجر باراماريبو مبكرًا ويتحول وسط المدينة إلى احتفال شارع ضخم: تُفرش سلاسل طويلة من المفرقعات الحمراء «باغارا» وتُشعل واحدة تلو الأخرى كسباق تتابع. موسيقى الكاسيكو والسوكا وبيرة باربو وسحب الدخان الأحمر تجعلها أكثر احتفالات سورينام شعبية بين كل مكوّناتها.",
+    "bn": "৩১ ডিসেম্বর পারামারিবোর দোকান তাড়াতাড়ি বন্ধ হয় আর পুরোনো শহর এক বিশাল পথ-উৎসবে পরিণত হয়: লাল পটকার দীর্ঘ মালা, 'পাগারা', বিছিয়ে রিলের মতো একটার পর একটা জ্বালানো হয়। কাসেকো ও সোকা সংগীত, পারবো বিয়ার আর লাল ধোঁয়ার মেঘ একে সুরিনামের সব সম্প্রদায়ের সবচেয়ে জনপ্রিয় উৎসব করে তোলে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "QDR59RjUmNg"
+    },
+    {
+      "id": "g8uOzpIrXos"
+    },
+    {
+      "id": "e41Pwpx67GI"
+    },
+    {
+      "id": "J2yvaSgxNwc"
+    }
+  ],
+  "sources": [
+    "https://www.adventuress-travel-magazine.com/Pagara.html",
+    "https://keynews.sr/succesvolle-december-owru-yari-tour-2022-voor-sabakoe"
+  ],
+  "featured": true,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "santo-estevao-ousilhao",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 41.876,
+    "lng": -6.937
+  },
+  "place": "Ousilhão, commune de Vinhais (Trás-os-Montes)",
+  "country": {
+    "fr": "Portugal",
+    "en": "Portugal"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2026-12-26"
+    }
+  ],
+  "rule": "Chaque année les 25 et 26 décembre (fête de saint Étienne) ; programme 2026 à confirmer",
+  "name": {
+    "fr": "Fête de saint Étienne et des « máscaros » d'Ousilhão",
+    "en": "Saint Stephen's Feast and the Máscaros of Ousilhão",
+    "es": "Fiesta de San Esteban y los «máscaros» de Ousilhão",
+    "pt": "Festa de Santo Estêvão e dos máscaros de Ousilhão",
+    "de": "Stephansfest und die »Máscaros« von Ousilhão",
+    "ru": "Праздник святого Стефана и «маскарос» Оусильяна",
+    "zh": "奥西利昂的圣斯德望节与面具人",
+    "hi": "ओउसिल्याँव का संत स्टीफ़न पर्व और 'मास्कारोस'",
+    "ar": "عيد القديس إسطفانوس و«ماسكاروس» أوسيلياو",
+    "bn": "ওউসিলিয়াঁওর সন্ত স্তেফান উৎসব ও 'মাস্কারোস'"
+  },
+  "description": {
+    "fr": "Dans ce village de Trás-os-Montes proche de la frontière espagnole, un « roi », ses deux vassaux, quatre « moços », un joueur de cornemuse et un tambour mènent la bande des « máscaros », jeunes gens aux masques de bois ou de liège, cornus et diaboliques, vêtus de franges multicolores. Ils courent les rues en semant le désordre, font tinter leurs sonnailles et sont reçus dans chaque maison avec vin et charcuterie, dans un rite d'hiver aux racines préchrétiennes.",
+    "en": "In this Trás-os-Montes village near the Spanish border, a 'king', his two vassals, four 'moços', a bagpiper and a drummer lead the band of 'máscaros', young people in horned, devilish masks of wood or cork and multicoloured fringed suits. They run through the streets causing mischief and clanging their bells, and are welcomed in every house with wine and cured meats in a winter rite with pre-Christian roots.",
+    "es": "En esta aldea de Trás-os-Montes cercana a la frontera española, un «rey», sus dos vasallos, cuatro «moços», un gaitero y un tamborilero guían a los «máscaros», jóvenes con máscaras de madera o corcho, cornudas y diabólicas, y trajes de flecos de colores. Corren por las calles sembrando alboroto y son recibidos en cada casa con vino y embutidos, en un rito invernal de raíces precristianas.",
+    "pt": "Nesta aldeia transmontana junto à fronteira espanhola, um «rei», dois vassalos, quatro moços, um gaiteiro e um tamborileiro conduzem os máscaros, jovens com máscaras de madeira ou cortiça, cornudas e diabólicas, e fatos de franjas coloridas. Correm as ruas a fazer travessuras e são recebidos em cada casa com vinho e fumeiro, num rito de inverno de raízes pré-cristãs.",
+    "de": "In diesem Dorf in Trás-os-Montes nahe der spanischen Grenze führen ein »König«, zwei Vasallen, vier »Moços«, ein Dudelsackspieler und ein Trommler die »Máscaros« an – junge Leute mit gehörnten Teufelsmasken aus Holz oder Kork und bunten Fransenanzügen. Sie jagen lärmend durch die Gassen und werden in jedem Haus mit Wein und Räucherwurst empfangen, ein Winterritus mit vorchristlichen Wurzeln.",
+    "ru": "В этой деревне Трас-уж-Монтиш у испанской границы «король», двое вассалов, четыре «мосу», волынщик и барабанщик ведут ватагу «маскарос» — молодёжь в рогатых дьявольских масках из дерева или пробки и пёстрых костюмах с бахромой. Они носятся по улицам, озорничают и звенят бубенцами, а в каждом доме их угощают вином и колбасами — зимний обряд дохристианского происхождения.",
+    "zh": "在靠近西班牙边境的后山省村庄奥西利昂，一位“国王”、两名封臣、四名“小伙”、一名风笛手和一名鼓手带领“面具人”——戴着木质或软木的有角魔鬼面具、身穿彩色流苏服装的年轻人——在街巷奔跑捣乱、摇响铃铛，每家每户都以葡萄酒和腊肠款待，这是一种源自基督教之前的冬季仪式。",
+    "hi": "स्पेनी सीमा के पास त्रास-ओस-मोंतेस के इस गाँव में एक 'राजा', उसके दो सामंत, चार 'मोसोस', एक बैगपाइपर और एक ढोलवादक 'मास्कारोस' की टोली का नेतृत्व करते हैं – लकड़ी या कॉर्क के सींगदार शैतानी मुखौटे और रंगीन झालरदार पोशाक पहने युवा। वे गलियों में ऊधम मचाते, घंटियाँ बजाते दौड़ते हैं और हर घर में शराब व सॉसेज से उनका स्वागत होता है – ईसाई-पूर्व जड़ों वाली शीत ऋतु की रस्म।",
+    "ar": "في هذه القرية من تراس-أوس-مونتيس قرب الحدود الإسبانية يقود «ملك» وتابعاه وأربعة «موسوس» وعازف قربة وطبّال فرقة «الماسكاروس»، شبان بأقنعة شيطانية ذات قرون من الخشب أو الفلين وأزياء مهدّبة ملوّنة. يركضون في الأزقة مثيرين الفوضى وقارعين أجراسهم، ويُستقبلون في كل بيت بالنبيذ واللحوم المقددة، في طقس شتوي ذي جذور سابقة للمسيحية.",
+    "bn": "স্পেন সীমান্তের কাছে ত্রাস-উশ-মন্তেসের এই গ্রামে এক 'রাজা', তার দুই সামন্ত, চার 'মোসু', এক ব্যাগপাইপ বাদক ও এক ঢোলি 'মাস্কারোস' দলকে নেতৃত্ব দেন – কাঠ বা কর্কের শিংওয়ালা শয়তানি মুখোশ ও রঙিন ঝালরের পোশাকে তরুণেরা। তারা গলিতে দৌড়ে দুষ্টুমি করে, ঘণ্টা বাজায়, আর প্রতিটি বাড়িতে মদ ও সসেজে আপ্যায়িত হয় – খ্রিস্টপূর্ব শিকড়ের এক শীতকালীন আচার।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "baefB4NIZNY"
+    },
+    {
+      "id": "CpKU9KNPOag"
+    }
+  ],
+  "sources": [
+    "https://analog.cafe/r/saint-stephen-feast-in-ousilhao-1tnj",
+    "https://digibug.ugr.es/handle/10481/109214"
+  ],
+  "featured": false,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}

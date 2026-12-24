@@ -1,0 +1,94 @@
+{
+  "slug": "bishnupur-mela",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 23.075,
+    "lng": 87.317
+  },
+  "place": "Terrains du Bishnupur High School et du K.G.E.I., Bishnupur (district de Bankura, Bengale-Occidental)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-23",
+      "end": "2026-12-29"
+    }
+  ],
+  "rule": "Chaque année la dernière semaine de décembre (39e édition du 23 au 29 décembre 2026, « jatra utsav » les 28 et 29)",
+  "name": {
+    "fr": "Bishnupur Mela, la foire des temples de terre cuite",
+    "en": "Bishnupur Mela, the terracotta temple town fair",
+    "es": "Bishnupur Mela, la feria de los templos de terracota",
+    "pt": "Bishnupur Mela, a feira dos templos de terracota",
+    "de": "Bishnupur Mela, der Markt der Terrakotta-Tempelstadt",
+    "ru": "Бишнупур-мела — ярмарка города терракотовых храмов",
+    "zh": "比什努布尔集市：赤陶神庙之城的年市",
+    "hi": "बिष्णुपुर मेला, टेराकोटा मंदिरों के नगर का मेला",
+    "ar": "معرض بيشنوبور، سوق مدينة معابد الطين المحروق",
+    "bn": "বিষ্ণুপুর মেলা, পোড়ামাটির মন্দিরনগরীর মেলা"
+  },
+  "description": {
+    "fr": "Dans l'ancienne capitale des rois Malla, célèbre pour ses temples en terre cuite sculptée, une semaine de foire réunit potiers, tisserands de saris Baluchari, fondeurs de dokra et fabricants de chevaux de Bankura. Le soir, les scènes accueillent musique de l'école de Bishnupur, danses tribales santals et deux nuits de « jatra », le théâtre populaire bengali joué jusqu'à l'aube.",
+    "en": "In the old capital of the Malla kings, famed for its carved terracotta temples, a week-long fair gathers potters, Baluchari sari weavers, dokra metal casters and makers of Bankura horses. In the evenings the stages host music of the Bishnupur gharana, Santal tribal dances and two nights of 'jatra', Bengal's folk theatre performed until dawn.",
+    "es": "En la antigua capital de los reyes Malla, famosa por sus templos de terracota tallada, una semana de feria reúne alfareros, tejedores de saris Baluchari, fundidores de dokra y artesanos del caballo de Bankura. Por la noche hay música de la escuela de Bishnupur, danzas tribales santal y dos noches de «jatra», el teatro popular bengalí.",
+    "pt": "Na antiga capital dos reis Malla, famosa pelos templos de terracota esculpida, uma semana de feira reúne oleiros, tecelões de saris Baluchari, fundidores de dokra e artesãos do cavalo de Bankura. À noite há música da escola de Bishnupur, danças tribais santal e duas noites de «jatra», o teatro popular bengali.",
+    "de": "In der alten Hauptstadt der Malla-Könige, berühmt für ihre geschnitzten Terrakotta-Tempel, versammelt ein einwöchiger Markt Töpfer, Baluchari-Saree-Weber, Dokra-Gießer und Hersteller der Bankura-Pferde. Abends gibt es Musik der Bishnupur-Gharana, Santal-Tänze und zwei Nächte »Jatra«, Bengalens Volkstheater bis zum Morgengrauen.",
+    "ru": "В древней столице царей Малла, знаменитой резными терракотовыми храмами, недельная ярмарка собирает гончаров, ткачей сари балучари, литейщиков докры и мастеров банкурских лошадок. По вечерам звучит музыка бишнупурской гхараны, танцы санталов и две ночи «джатры» — бенгальского народного театра до рассвета.",
+    "zh": "在以雕刻赤陶神庙闻名的马拉王朝古都，为期一周的集市汇聚了陶匠、巴卢查里纱丽织工、多克拉铜铸匠和班库拉陶马艺人。夜晚舞台上有比什努布尔乐派音乐、桑塔尔部族舞蹈，以及两夜通宵的孟加拉民间戏剧“贾特拉”。",
+    "hi": "नक़्क़ाशीदार टेराकोटा मंदिरों के लिए प्रसिद्ध मल्ल राजाओं की पुरानी राजधानी में सप्ताह भर का मेला कुम्हारों, बालूचरी साड़ी बुनकरों, डोकरा धातु ढलाईकारों और बांकुड़ा घोड़े के कारीगरों को जुटाता है। शाम को बिष्णुपुर घराने का संगीत, संथाल नृत्य और दो रातें 'जात्रा' – भोर तक चलने वाला बंगाली लोकनाट्य – होती हैं।",
+    "ar": "في العاصمة القديمة لملوك مالا، الشهيرة بمعابدها المنحوتة من الطين المحروق، يجمع معرض يستمر أسبوعًا الخزّافين ونسّاجي ساري بالوتشاري وصبّاغي معدن الدوكرا وصانعي أحصنة بانكورا. وفي المساء موسيقى مدرسة بيشنوبور ورقصات قبائل السانتال وليلتان من «الجاترا»، المسرح الشعبي البنغالي حتى الفجر.",
+    "bn": "খোদাই করা পোড়ামাটির মন্দিরের জন্য বিখ্যাত মল্লরাজাদের পুরোনো রাজধানীতে সপ্তাহব্যাপী মেলায় জড়ো হন কুমোর, বালুচরী শাড়ির তাঁতি, ডোকরা শিল্পী আর বাঁকুড়ার ঘোড়ার কারিগরেরা। সন্ধ্যায় বিষ্ণুপুর ঘরানার সংগীত, সাঁওতালি নাচ আর দুই রাত ভোর পর্যন্ত বাংলার লোকনাট্য 'যাত্রা'।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Bishnupur_Mela_Nagordola_(Ferris_wheel).jpg",
+      "caption": {
+        "fr": "Grande roue (nagordola) de la Bishnupur Mela"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Rasmancha_Bishnupur_Bankura_1.jpg",
+      "caption": {
+        "fr": "Le Rasmancha, temple de brique de Bishnupur"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "DATDP7Z6dkE"
+    },
+    {
+      "id": "EITqinNWTWY"
+    },
+    {
+      "id": "UiF1YsEL4gs"
+    }
+  ],
+  "sources": [
+    "https://www.outlooktraveller.com/experiences/heritage/bishnupur-mela-2026-a-guide-to-bengals-terracotta-town-during-festival-season",
+    "https://bankura.gov.in/?p=44360"
+  ],
+  "featured": false,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}

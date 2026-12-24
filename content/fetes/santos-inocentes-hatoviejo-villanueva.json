@@ -1,0 +1,75 @@
+{
+  "slug": "santos-inocentes-hatoviejo-villanueva",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 6.6714,
+    "lng": -73.1744
+  },
+  "place": "Vereda Hatoviejo, Villanueva (province de Guanentá, Santander)",
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-28",
+      "end": "2026-12-28"
+    }
+  ],
+  "rule": "Chaque 28 décembre (jour des Saints-Innocents) : départ 8 h d'El Alto de Hatoviejo, démasquage vers 18 h",
+  "name": {
+    "fr": "Fête des Saints-Innocents de Hatoviejo",
+    "en": "Holy Innocents Festival of Hatoviejo",
+    "es": "Festival de los Santos Inocentes de Hatoviejo",
+    "pt": "Festa dos Santos Inocentes de Hatoviejo",
+    "de": "Fest der Unschuldigen Kinder in Hatoviejo",
+    "ru": "Праздник Святых Младенцев в Атовьехо",
+    "zh": "阿托维耶霍的诸圣婴孩节",
+    "hi": "हातोवियेखो का पवित्र निर्दोष उत्सव",
+    "ar": "عيد الأبرياء القديسين في أتوبييخو",
+    "bn": "আতোভিয়েখোর পবিত্র নিরীহ শিশু উৎসব"
+  },
+  "description": {
+    "fr": "Dans un hameau rural du Santander, une troupe masquée – le vieux, la vieille, les jeunes filles, le curé, le policier et le diable – va de ferme en ferme avec guitare, tiple, requinto et guacharaca. Dans chaque maison elle chante trois airs et improvise une « copla » moqueuse sur les mésaventures de l'année du propriétaire, tandis que le vieux distribue des coups de planchette à quiconque ose danser avec « ses » filles ; le démasquage a lieu à la tombée du jour.",
+    "en": "In a rural hamlet of Santander, a masked troupe – the old man, the old woman, the girls, the priest, the policeman and the devil – goes from farm to farm with guitar, tiple, requinto and guacharaca. At each house it plays three songs and improvises a teasing 'copla' about the owner's mishaps of the year, while the old man whacks with a flat stick anyone who dares dance with 'his' girls; the unmasking comes at dusk.",
+    "es": "En una vereda de Santander, una comparsa enmascarada –el viejo, la vieja, las muchachas, el cura, el policía y el diablo– va de casa en casa con guitarra, tiple, requinto y guacharaca. En cada vivienda toca tres piezas e improvisa una copla burlona sobre los percances del dueño, mientras el viejo reparte tablazos a quien baile con «sus» muchachas; el desenmascaramiento llega al atardecer.",
+    "pt": "Numa vereda rural de Santander, uma trupe mascarada – o velho, a velha, as moças, o padre, o polícia e o diabo – vai de casa em casa com violão, tiple, requinto e guacharaca. Em cada casa toca três músicas e improvisa uma copla trocista sobre os percalços do dono, enquanto o velho dá pancadas de tábua em quem dançar com «as suas» moças; o desmascaramento é ao anoitecer.",
+    "de": "In einem Weiler in Santander zieht eine maskierte Truppe – der Alte, die Alte, die Mädchen, der Pfarrer, der Polizist und der Teufel – mit Gitarre, Tiple, Requinto und Guacharaca von Hof zu Hof. In jedem Haus spielt sie drei Lieder und improvisiert eine spöttische »Copla« über die Missgeschicke des Hausherrn, während der Alte jeden mit dem Brett schlägt, der mit »seinen« Mädchen tanzt; die Demaskierung folgt bei Einbruch der Dunkelheit.",
+    "ru": "В сельской общине Сантандера ряженая труппа — старик, старуха, девушки, священник, полицейский и чёрт — ходит от дома к дому с гитарой, типле, рекинто и гуачаракой. В каждом доме она играет три песни и импровизирует насмешливую «коплу» о злоключениях хозяина за год, а старик лупит дощечкой всякого, кто танцует с «его» девушками; маски снимают в сумерках.",
+    "zh": "在桑坦德的一个乡村小村，一支面具队伍——老头、老太、姑娘们、神父、警察和魔鬼——带着吉他、蒂普莱琴、雷金托琴和刮瓜挨家挨户走访。每到一户，他们演奏三首曲子，即兴编唱调侃主人一年糗事的短歌，老头则用木板拍打敢与“他的”姑娘跳舞的人；黄昏时揭下面具。",
+    "hi": "सांतांदेर के एक ग्रामीण टोले में एक मुखौटाधारी मंडली – बूढ़ा, बूढ़ी, लड़कियाँ, पादरी, सिपाही और शैतान – गिटार, तिप्ले, रेक्विंतो और गुआचाराका के साथ घर-घर जाती है। हर घर में तीन गीत बजाकर मालिक की साल भर की गड़बड़ियों पर चुटीली 'कोप्ला' गढ़ती है, और बूढ़ा 'अपनी' लड़कियों संग नाचने वाले को तख़्ती से मारता है; शाम को मुखौटे उतरते हैं।",
+    "ar": "في قرية ريفية من سانتاندير تجوب فرقة مقنّعة – العجوز والعجوزة والفتيات والكاهن والشرطي والشيطان – البيوت بالغيتار والتيبليه والريكينتو والغواتشاراكا. في كل بيت تعزف ثلاث أغانٍ وترتجل «كوبلا» ساخرة عن مصائب صاحب البيت خلال العام، بينما يضرب العجوز بلوح خشبي كل من يرقص مع «فتياته»؛ وتُرفع الأقنعة عند الغروب.",
+    "bn": "সান্তান্দেরের এক গ্রামীণ পাড়ায় মুখোশধারী দল – বুড়ো, বুড়ি, মেয়েরা, পাদ্রি, পুলিশ আর শয়তান – গিটার, তিপ্লে, রেকিন্তো ও গুয়াচারাকা নিয়ে বাড়ি বাড়ি যায়। প্রতিটি বাড়িতে তিনটি গান বাজিয়ে মালিকের বছরের নাকাল হওয়া নিয়ে ঠাট্টার 'কোপ্লা' বানায়, আর বুড়ো 'তার' মেয়েদের সঙ্গে নাচলেই তক্তা দিয়ে মারে; সন্ধ্যায় মুখোশ খোলা হয়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Parque_Principal_Villanueva,_Santander.jpg",
+      "caption": {
+        "fr": "Place principale de Villanueva (Santander)"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://www.vanguardia.com/santander/guanenta/2026/12/21/enmascarados-coplas-y-tablazos-asi-se-vivira-el-festival-de-los-santos-inocentes-en-villanueva/"
+  ],
+  "featured": true,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}

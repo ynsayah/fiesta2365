@@ -1,0 +1,97 @@
+{
+  "slug": "okera-mairi-yasaka",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 35.0037,
+    "lng": 135.7786
+  },
+  "place": "Sanctuaire Yasaka, Gion (Higashiyama), Kyoto",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque année du soir du 31 décembre au petit matin du 1er janvier",
+  "name": {
+    "fr": "Okera mairi, le feu sacré du sanctuaire Yasaka",
+    "en": "Okera Mairi, the sacred fire of Yasaka Shrine",
+    "es": "Okera mairi, el fuego sagrado del santuario Yasaka",
+    "pt": "Okera mairi, o fogo sagrado do santuário Yasaka",
+    "de": "Okera Mairi, das heilige Feuer des Yasaka-Schreins",
+    "ru": "Окэра-маири — священный огонь святилища Ясака",
+    "zh": "八坂神社的白术参拜圣火",
+    "hi": "ओकेरा मइरी, यासाका तीर्थ की पवित्र अग्नि",
+    "ar": "أوكيرا ماييري، النار المقدسة لمعبد ياساكا",
+    "bn": "ওকেরা মাইরি, ইয়াসাকা মন্দিরের পবিত্র আগুন"
+  },
+  "description": {
+    "fr": "La nuit du réveillon, les prêtres du sanctuaire Yasaka de Kyoto allument des lanternes où brûle la racine d'okera, une plante médicinale, à partir d'un feu sacré. Les fidèles y enflamment une corde de bambou tressé et la font tournoyer dans les ruelles de Gion pour garder la braise vivante jusque chez eux, où elle servira à cuire le premier repas de l'année et à éloigner le malheur.",
+    "en": "On New Year's Eve the priests of Kyoto's Yasaka Shrine light lanterns burning okera, a medicinal root, from a sacred flame. Worshippers kindle a braided bamboo-fibre rope from them and swing it through the lanes of Gion to keep the ember alive all the way home, where it once lit the stove for the year's first meal and wards off misfortune.",
+    "es": "En Nochevieja los sacerdotes del santuario Yasaka de Kioto encienden con un fuego sagrado faroles donde arde la raíz medicinal okera. Los fieles prenden en ellos una cuerda de bambú trenzado y la hacen girar por las callejuelas de Gion para llevar la brasa hasta casa y alejar la desgracia.",
+    "pt": "Na noite de passagem de ano, os sacerdotes do santuário Yasaka de Quioto acendem com um fogo sagrado lanternas onde arde a raiz medicinal okera. Os fiéis acendem nelas uma corda de bambu entrançado e giram-na pelas ruelas de Gion para levar a brasa até casa e afastar o azar.",
+    "de": "In der Silvesternacht entzünden die Priester des Yasaka-Schreins in Kyoto an einem heiligen Feuer Laternen, in denen die Heilwurzel Okera brennt. Gläubige zünden daran ein geflochtenes Bambusseil an und schwingen es durch die Gassen von Gion, um die Glut bis nach Hause zu tragen und Unheil fernzuhalten.",
+    "ru": "В новогоднюю ночь жрецы святилища Ясака в Киото зажигают от священного огня фонари, в которых горит лечебный корень окэра. Верующие поджигают от них плетёную бамбуковую верёвку и раскручивают её в переулках Гиона, чтобы донести тлеющий огонь до дома и отвести беды.",
+    "zh": "除夕夜，京都八坂神社的神职人员用圣火点燃焚烧药草白术根的灯笼。信众用它点燃竹纤维编成的火绳，在祇园小巷中甩动保持火种不灭，一路带回家中，以祛除灾厄。",
+    "hi": "नववर्ष की पूर्वसंध्या पर क्योटो के यासाका तीर्थ के पुजारी पवित्र अग्नि से लालटेनें जलाते हैं जिनमें औषधीय जड़ ओकेरा जलती है। श्रद्धालु उनसे बाँस की गुँथी रस्सी सुलगाते हैं और गियोन की गलियों में उसे घुमाते हुए अंगारा घर तक ले जाते हैं ताकि दुर्भाग्य दूर रहे।",
+    "ar": "ليلة رأس السنة يشعل كهنة معبد ياساكا في كيوتو من نار مقدسة فوانيس يحترق فيها جذر الأوكيرا الطبي. يُشعل المؤمنون منها حبلًا مضفورًا من ألياف الخيزران ويدوّرونه في أزقة غيون ليحملوا الجمرة حيّة إلى بيوتهم دفعًا للشؤم.",
+    "bn": "নববর্ষের আগের রাতে কিয়োটোর ইয়াসাকা মন্দিরের পুরোহিতরা পবিত্র আগুন থেকে লণ্ঠন জ্বালান, যাতে পোড়ে ঔষধি শিকড় ওকেরা। ভক্তরা তা থেকে বাঁশের বিনুনি দড়ি ধরিয়ে গিওনের গলিতে ঘোরাতে ঘোরাতে অঙ্গার বাড়ি নিয়ে যান, দুর্ভাগ্য দূরে রাখতে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Yasaka_Shrine_@_Kyoto_(13310610253).jpg",
+      "caption": {
+        "fr": "Le sanctuaire Yasaka à Kyoto"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Santuario_yasaka,_02.JPG",
+      "caption": {
+        "fr": "Lanternes du sanctuaire Yasaka"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "y706o26eKpg"
+    },
+    {
+      "id": "J7uT5eIdf-w"
+    },
+    {
+      "id": "QyflCNHRehQ"
+    },
+    {
+      "id": "XFbtF4sj15k"
+    }
+  ],
+  "sources": [
+    "https://www.inyourpocket.com/japan/kyoto/events/okera-mairi",
+    "https://www.japan.travel/en/spot/80/"
+  ],
+  "featured": false,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}

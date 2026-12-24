@@ -1,0 +1,53 @@
+{
+  "slug": "tar-barl-allendale",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 54.899,
+    "lng": -2.255
+  },
+  "place": "Market Place d'Allendale Town, Northumberland",
+  "country": {
+    "fr": "Royaume-Uni (Angleterre)",
+    "en": "United Kingdom"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque 31 décembre, procession vers 23 h 30 et embrasement du bûcher à minuit",
+  "name": {
+    "fr": "Le Tar Bar'l d'Allendale, barils de goudron enflammés",
+    "en": "Allendale Tar Bar'l"
+  },
+  "description": {
+    "fr": "Dans ce bourg des collines du Northumberland, une quarantaine d'hommes costumés, le visage noirci de suie, portent sur la tête des demi-tonneaux de whisky remplis de goudron en flammes, en procession autour de la place au son de la fanfare. À minuit, ils jettent leurs barils dans un grand bûcher central, puis la foule entonne « Auld Lang Syne » et va « first-footer » chez les voisins.",
+    "en": "In this hill town of Northumberland, some forty costumed men with soot-blackened faces carry half whisky barrels full of blazing tar on their heads in a procession around the square behind the band. At midnight they hurl the barrels onto a great central bonfire, then the crowd sings 'Auld Lang Syne' and goes 'first-footing' round the neighbours."
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "PakPAk6PBl4"
+    },
+    {
+      "id": "ja9-tnTjyL4"
+    },
+    {
+      "id": "Q97JNkjCT6E"
+    },
+    {
+      "id": "6ljIdxDbIrg"
+    }
+  ],
+  "sources": [
+    "https://visitnorthumberland.com/inspire-me/traditions/tar-barl"
+  ],
+  "featured": false,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}

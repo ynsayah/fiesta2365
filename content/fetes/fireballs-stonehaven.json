@@ -1,0 +1,89 @@
+{
+  "slug": "fireballs-stonehaven",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 56.9637,
+    "lng": -2.211
+  },
+  "place": "High Street et port de Stonehaven, Aberdeenshire",
+  "country": {
+    "fr": "Royaume-Uni (Écosse)",
+    "en": "United Kingdom"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque nuit de Hogmanay (31 décembre) ; le défilé part vers 23 h 45 et s'achève après les douze coups de minuit (horaire 2026 à confirmer)",
+  "name": {
+    "fr": "Les boules de feu de Stonehaven",
+    "en": "Stonehaven Fireballs Ceremony",
+    "es": "Las bolas de fuego de Stonehaven",
+    "pt": "As bolas de fogo de Stonehaven",
+    "de": "Die Feuerbälle von Stonehaven",
+    "ru": "Огненные шары Стонхейвена",
+    "zh": "斯通黑文火球仪式",
+    "hi": "स्टोनहेवन के आग के गोले",
+    "ar": "كرات النار في ستونهيفن",
+    "bn": "স্টোনহেভেনের আগুনের গোলা"
+  },
+  "description": {
+    "fr": "À Stonehaven, petit port de la côte nord-est écossaise, une cinquantaine d'habitants descendent la High Street à minuit en faisant tournoyer au-dessus de leur tête des cages grillagées remplies de chiffons et de goudron enflammés. Le feu doit chasser les mauvais esprits de l'année écoulée ; à la fin, les boules encore ardentes sont jetées dans la mer du port.",
+    "en": "In Stonehaven, a small harbour town on Scotland's north-east coast, about fifty locals march down the High Street at midnight swinging wire cages packed with blazing rags and tar around their heads. The fire is meant to drive out the bad spirits of the old year, and at the end the still-burning balls are hurled into the harbour.",
+    "es": "En Stonehaven, pequeño puerto de la costa noreste de Escocia, medio centenar de vecinos recorren la High Street a medianoche haciendo girar sobre sus cabezas jaulas de alambre llenas de trapos y alquitrán en llamas. El fuego ahuyenta los malos espíritus del año viejo y al final las bolas ardientes se arrojan al mar del puerto.",
+    "pt": "Em Stonehaven, pequeno porto da costa nordeste da Escócia, cerca de cinquenta habitantes descem a High Street à meia-noite girando sobre a cabeça gaiolas de arame cheias de trapos e alcatrão em chamas. O fogo afasta os maus espíritos do ano velho e, no fim, as bolas ainda acesas são lançadas ao mar do porto.",
+    "de": "In Stonehaven, einem kleinen Hafenort an Schottlands Nordostküste, ziehen um Mitternacht rund fünfzig Einheimische die High Street hinab und schwingen Drahtkäfige voller brennender Lumpen und Teer über ihren Köpfen. Das Feuer soll die bösen Geister des alten Jahres vertreiben; zum Schluss werden die glühenden Bälle ins Hafenbecken geschleudert.",
+    "ru": "В Стонхейвене, маленьком порту на северо-восточном побережье Шотландии, в полночь около пятидесяти местных жителей идут по Хай-стрит, раскручивая над головой проволочные клетки с горящими тряпками и смолой. Огонь изгоняет злых духов уходящего года, а в конце пылающие шары бросают в воду гавани.",
+    "zh": "在苏格兰东北海岸的小港斯通黑文，午夜时分约五十名居民沿主街行进，将装满燃烧布条和焦油的铁丝笼在头顶抡转。火焰意在驱散旧年的恶灵，最后仍在燃烧的火球被抛入港湾。",
+    "hi": "स्कॉटलैंड के उत्तर-पूर्वी तट के छोटे बंदरगाह स्टोनहेवन में आधी रात को लगभग पचास निवासी हाई स्ट्रीट पर चलते हुए जलते कपड़ों और तारकोल से भरे तार के पिंजरे सिर के ऊपर घुमाते हैं। आग बीते साल की बुरी आत्माओं को भगाती है और अंत में जलते गोले बंदरगाह के पानी में फेंक दिए जाते हैं।",
+    "ar": "في ستونهيفن، الميناء الصغير على الساحل الشمالي الشرقي لاسكتلندا، يسير نحو خمسين من السكان في الشارع الرئيسي عند منتصف الليل وهم يدوّرون فوق رؤوسهم أقفاصًا سلكية محشوة بخرق وقطران مشتعل. تطرد النار أرواح العام المنصرم الشريرة، وفي الختام تُرمى الكرات المشتعلة في مياه الميناء.",
+    "bn": "স্কটল্যান্ডের উত্তর-পূর্ব উপকূলের ছোট বন্দর স্টোনহেভেনে মধ্যরাতে প্রায় পঞ্চাশজন বাসিন্দা হাই স্ট্রিট ধরে হাঁটেন, মাথার ওপর ঘোরান জ্বলন্ত ন্যাকড়া ও আলকাতরা ভরা তারের খাঁচা। আগুন বিদায়ী বছরের অশুভ আত্মা তাড়ায়, আর শেষে জ্বলন্ত গোলাগুলো বন্দরের জলে ছুড়ে ফেলা হয়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Stonehave_fireballs_2003.jpg",
+      "caption": {
+        "fr": "Les boules de feu dans la High Street de Stonehaven (2003)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "xR4Yq1THY34"
+    },
+    {
+      "id": "1mARKZE3BGI"
+    },
+    {
+      "id": "xm5cqvnZ2eE"
+    },
+    {
+      "id": "JuWwxCp9zNc"
+    }
+  ],
+  "sources": [
+    "https://visitabdn.com/whats-on/event/stonehaven-fireballs-ceremony",
+    "https://news.stv.tv/north/thousands-expected-to-descend-on-stonehaven-for-annual-fireballs-ceremony"
+  ],
+  "featured": false,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}

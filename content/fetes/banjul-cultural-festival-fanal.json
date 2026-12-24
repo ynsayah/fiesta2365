@@ -1,0 +1,86 @@
+{
+  "slug": "banjul-cultural-festival-fanal",
+  "continent": "afrique",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 13.4549,
+    "lng": -16.579
+  },
+  "place": "Rues et plages de Banjul (et processions de fanals à Serrekunda)",
+  "country": {
+    "fr": "Gambie",
+    "en": "Gambia"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque année du 25 décembre au 1er janvier ; fanals de la mi-décembre au 1er ou 2 janvier",
+  "name": {
+    "fr": "Festival culturel de Banjul et processions de fanals",
+    "en": "Banjul Cultural Festival and Fanal processions",
+    "es": "Festival cultural de Banjul y procesiones de fanales",
+    "pt": "Festival cultural de Banjul e procissões de fanais",
+    "de": "Kulturfestival von Banjul und Fanal-Umzüge",
+    "ru": "Культурный фестиваль Банжула и шествия фаналов",
+    "zh": "班珠尔文化节与灯船游行",
+    "hi": "बंजुल सांस्कृतिक उत्सव और फ़नाल शोभायात्राएँ",
+    "ar": "مهرجان بانجول الثقافي ومواكب الفانال",
+    "bn": "বানজুল সাংস্কৃতিক উৎসব ও ফানাল শোভাযাত্রা"
+  },
+  "description": {
+    "fr": "Entre Noël et le Nouvel An, la capitale gambienne vit au rythme des mascarades de chasseurs, des luttes sur la plage, des régates et des expositions d'artisanat. Chaque nuit défilent les « fanals », grandes lanternes en forme de bateau illuminé portées par des hommes au son des tambours et des chants, héritage de l'époque coloniale partagé avec Saint-Louis du Sénégal.",
+    "en": "Between Christmas and New Year the Gambian capital comes alive with hunters' masquerades, beach wrestling, regattas and craft fairs. Every night the 'fanals' parade through the streets – great illuminated boat-shaped lanterns carried by men to drums and songs, a colonial-era heritage shared with Saint-Louis in Senegal.",
+    "es": "Entre Navidad y Año Nuevo la capital gambiana vibra con mascaradas de cazadores, lucha en la playa, regatas y ferias de artesanía. Cada noche desfilan los «fanales», grandes faroles iluminados en forma de barco llevados por hombres al son de tambores y cantos, herencia colonial compartida con Saint-Louis de Senegal.",
+    "pt": "Entre o Natal e o Ano-Novo a capital gambiana vibra com mascaradas de caçadores, luta na praia, regatas e feiras de artesanato. Todas as noites desfilam os «fanais», grandes lanternas iluminadas em forma de barco carregadas por homens ao som de tambores e cantos, herança colonial partilhada com Saint-Louis do Senegal.",
+    "de": "Zwischen Weihnachten und Neujahr erwacht die gambische Hauptstadt mit Jägermaskeraden, Strandringen, Regatten und Handwerksmärkten. Jede Nacht ziehen die »Fanals« durch die Straßen – große, beleuchtete Laternen in Schiffsform, von Männern zu Trommeln und Gesängen getragen, ein koloniales Erbe, das Banjul mit Saint-Louis im Senegal teilt.",
+    "ru": "Между Рождеством и Новым годом столица Гамбии оживает: маскарады охотников, борьба на пляже, регаты и ремесленные ярмарки. Каждую ночь по улицам проносят «фаналы» — большие светящиеся фонари в форме кораблей — под барабаны и песни, наследие колониальной эпохи, общее с сенегальским Сен-Луи.",
+    "zh": "圣诞节到新年之间，冈比亚首都处处是猎人面具舞、海滩摔跤、帆船赛和手工艺展。每晚，男子们抬着巨大的船形彩灯“法纳尔”在鼓声与歌声中游行，这一殖民时代遗产与塞内加尔圣路易共享。",
+    "hi": "क्रिसमस और नववर्ष के बीच गाम्बिया की राजधानी शिकारियों के मुखौटा नृत्य, समुद्र-तट कुश्ती, नौका दौड़ और शिल्प मेलों से जीवंत हो उठती है। हर रात 'फ़नाल' निकलते हैं – नाव के आकार की विशाल रोशन लालटेनें जिन्हें पुरुष ढोल और गीतों के साथ उठाते हैं, सेनेगल के सेंट-लुई के साथ साझा औपनिवेशिक विरासत।",
+    "ar": "بين عيد الميلاد ورأس السنة تنبض العاصمة الغامبية بأقنعة الصيادين والمصارعة على الشاطئ وسباقات القوارب ومعارض الحرف. وفي كل ليلة تسير «الفانالات»، فوانيس ضخمة مضاءة على شكل سفن يحملها الرجال على وقع الطبول والأغاني، إرث من الحقبة الاستعمارية تتقاسمه مع سان لوي في السنغال.",
+    "bn": "বড়দিন থেকে নববর্ষের মধ্যে গাম্বিয়ার রাজধানী মেতে ওঠে শিকারিদের মুখোশনৃত্য, সৈকতে কুস্তি, নৌকাবাইচ আর কারুশিল্প মেলায়। প্রতি রাতে বের হয় 'ফানাল' – নৌকার আকারের বিশাল আলোকিত লণ্ঠন, যা পুরুষেরা ঢোল ও গানের তালে বয়ে নেন, সেনেগালের সাঁ-লুইয়ের সঙ্গে ভাগ করা ঔপনিবেশিক ঐতিহ্য।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Gambia,_Banjul,_Arch_22.jpg",
+      "caption": {
+        "fr": "L'Arch 22, porte monumentale de Banjul"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "npcpTe-8AP4"
+    },
+    {
+      "id": "SeYnuTY03Xk"
+    },
+    {
+      "id": "pjKxS-H48v8"
+    }
+  ],
+  "sources": [
+    "https://www.my-gambia.com/event/banjul-cultural-festival-2025-2026/",
+    "https://www.my-gambia.com/article/fanal-in-the-gambia-history-meaning-and-where-to-see-it/"
+  ],
+  "featured": false,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}

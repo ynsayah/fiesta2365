@@ -1,0 +1,102 @@
+{
+  "slug": "silvesterchlausen-urnasch",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 47.3167,
+    "lng": 9.2794
+  },
+  "place": "Urnäsch et villages d'Appenzell Rhodes-Extérieures (Hundwil, Herisau, Stein, Teufen…)",
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2026-12-31"
+    },
+    {
+      "year": 2027,
+      "start": "2027-01-13",
+      "end": "2027-01-13"
+    }
+  ],
+  "rule": "Le 31 décembre (« nouveau Silvester ») et le 13 janvier (« vieux Silvester », calendrier julien) ; si l'une tombe un dimanche, la veille",
+  "name": {
+    "fr": "Les Silvesterchläuse d'Urnäsch",
+    "en": "Silvesterchlausen of Urnäsch",
+    "es": "Los Silvesterchläuse de Urnäsch",
+    "pt": "Os Silvesterchläuse de Urnäsch",
+    "de": "Silvesterchlausen in Urnäsch",
+    "ru": "Сильвестерхлаузен в Урнеше",
+    "zh": "乌尔奈施的除夕克劳斯",
+    "hi": "उर्नेश के सिल्वेस्टरक्लॉज़",
+    "ar": "سيلفستركلاوزن في أورنيش",
+    "bn": "উর্নেশের সিলভেস্টারক্লাউস"
+  },
+  "description": {
+    "fr": "Avant l'aube, des groupes de « Chläuse » parcourent les fermes isolées de l'Appenzell : les « beaux » portent d'immenses coiffes sculptées de scènes paysannes, les « laids » des masques de mousse, de branches et de pommes de pin, et tous des cloches de vache de plusieurs kilos. Devant chaque maison ils entonnent le « Zäuerli », un yodel sans paroles, pour souhaiter la bonne année.",
+    "en": "Before dawn, groups of 'Chläuse' tramp from farm to farm across Appenzell: the 'beautiful' ones wear huge headdresses carved with rural scenes, the 'ugly' ones masks of moss, twigs and pine cones, and all carry cowbells weighing several kilos. At every house they sing the 'Zäuerli', a wordless yodel, to wish a happy new year.",
+    "es": "Antes del alba, grupos de «Chläuse» recorren las granjas de Appenzell: los «bonitos» llevan enormes tocados tallados con escenas campesinas, los «feos» máscaras de musgo, ramas y piñas, y todos cencerros de varios kilos. Ante cada casa entonan el «Zäuerli», un yodel sin palabras, para desear feliz año.",
+    "pt": "Antes do amanhecer, grupos de «Chläuse» percorrem as quintas de Appenzell: os «bonitos» usam enormes toucados esculpidos com cenas rurais, os «feios» máscaras de musgo, ramos e pinhas, e todos chocalhos de vários quilos. Diante de cada casa cantam o «Zäuerli», um iodel sem palavras, para desejar bom ano.",
+    "de": "Vor Tagesanbruch ziehen Schuppel von »Chläusen« von Hof zu Hof durchs Appenzellerland: die »Schönen« mit riesigen, mit bäuerlichen Szenen geschnitzten Hauben, die »Wüesten« mit Masken aus Moos, Reisig und Tannzapfen, alle mit kiloschweren Schellen und Rollen. Vor jedem Haus stimmen sie das »Zäuerli« an, einen wortlosen Jodel, als Neujahrswunsch.",
+    "ru": "До рассвета группы «хлаусов» обходят хутора Аппенцелля: «красивые» носят огромные головные уборы с резными сельскими сценками, «уродливые» — маски из мха, веток и шишек, и у всех тяжёлые коровьи колокола. У каждого дома они поют «цойерли» — йодль без слов — с пожеланием счастливого нового года.",
+    "zh": "天亮前，一队队“克劳斯”走遍阿彭策尔的农舍：“美克劳斯”头戴雕有田园场景的巨大头饰，“丑克劳斯”戴苔藓、树枝和松果做的面具，人人身挂数公斤重的牛铃。他们在每户门前唱起无词的约德尔调“措尔利”，祝福新年。",
+    "hi": "भोर से पहले 'क्लॉज़' की टोलियाँ अपेंज़ेल के खेत-घरों में घूमती हैं: 'सुंदर' वाले ग्रामीण दृश्यों से नक्काशीदार विशाल टोपियाँ पहनते हैं, 'कुरूप' वाले काई, टहनियों और चीड़ के शंकुओं के मुखौटे, और सभी कई किलो की गाय-घंटियाँ। हर घर के सामने वे बिना शब्दों का योडेल 'त्सॉयरली' गाकर नए साल की शुभकामना देते हैं।",
+    "ar": "قبل الفجر تجوب مجموعات «الكلاوزه» مزارع أبنزل: «الجميلون» يعتمرون أغطية رأس ضخمة منحوتة بمشاهد ريفية، و«القبيحون» أقنعة من الطحلب والأغصان والأكواز، ويحمل الجميع أجراس أبقار تزن كيلوغرامات. أمام كل بيت يغنّون «تسويرلي»، وهو يودل بلا كلمات، تهنئةً بالعام الجديد.",
+    "bn": "ভোরের আগে 'ক্লাউস'দের দল আপেনজেলের খামারবাড়িগুলো ঘোরে: 'সুন্দর'রা গ্রামীণ দৃশ্য খোদাই করা বিশাল মুকুট পরে, 'কুৎসিত'রা শ্যাওলা, ডাল ও পাইনকোনের মুখোশ, আর সবার গায়ে কয়েক কেজি ওজনের গরুর ঘণ্টা। প্রতিটি বাড়ির সামনে তারা কথাহীন ইয়োডেল 'ৎসয়ের্লি' গেয়ে নববর্ষের শুভেচ্ছা জানায়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Urnäsch-Silvesterchlausen.jpg",
+      "caption": {
+        "fr": "Silvesterchläuse à Urnäsch"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Urnaesch_Alter_Silvester_1.jpg",
+      "caption": {
+        "fr": "Chläuse le jour du vieux Silvester à Urnäsch"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "X0go3uF9eRw"
+    },
+    {
+      "id": "z5eIMpSpkxs"
+    },
+    {
+      "id": "vgzSDx5h0hc"
+    },
+    {
+      "id": "YuUcsGxCtaE"
+    }
+  ],
+  "sources": [
+    "https://www.myswitzerland.com/en-ch/experiences/events/silvesterchlausen-in-urnaesch-waldstatt-hundwil-herisau-schwellbrunn-schoenengrund-stein-teufen-spei/",
+    "https://www.guidle.com/de/veranstaltungen/urnaesch/brauchtum-folklore-und-feste/silvesterchlausen_AmqgvVe"
+  ],
+  "featured": false,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}

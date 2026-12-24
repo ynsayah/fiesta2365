@@ -1,0 +1,105 @@
+{
+  "slug": "namahage-oga",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 39.8867,
+    "lng": 139.8475
+  },
+  "place": "Villages de la péninsule d'Oga, préfecture d'Akita",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Chaque soir du 31 décembre (Ōmisoka), maison par maison dans les villages qui perpétuent le rite",
+  "name": {
+    "fr": "Les Namahage d'Oga, la nuit du réveillon",
+    "en": "Namahage of Oga on New Year's Eve",
+    "es": "Los Namahage de Oga en Nochevieja",
+    "pt": "Os Namahage de Oga na véspera de Ano-Novo",
+    "de": "Die Namahage von Oga in der Silvesternacht",
+    "ru": "Намахагэ полуострова Ога в новогоднюю ночь",
+    "zh": "男鹿除夕夜的生剥鬼",
+    "hi": "ओगा के नमाहागे, नववर्ष की पूर्वसंध्या",
+    "ar": "ناماهاغي في أوغا ليلة رأس السنة",
+    "bn": "ওগার নামাহাগে, নববর্ষের আগের রাত"
+  },
+  "description": {
+    "fr": "Le soir du 31 décembre, de jeunes hommes des villages d'Oga revêtent des capes de paille et des masques d'ogres rouges et bleus, puis frappent aux portes en hurlant « Y a-t-il des pleurnichards ici ? ». Ces divinités visiteuses venues de la montagne sermonnent enfants paresseux et belles-filles négligentes avant d'être apaisées par le maître de maison avec du saké et des mets du Nouvel An, en échange de leur protection pour l'année.",
+    "en": "On the evening of 31 December, young men in Oga's villages put on straw capes and red or blue ogre masks and pound on doors shouting 'Are there any crybabies here?'. These visiting gods from the mountain scold lazy children and careless in-laws before the head of the house calms them with sake and New Year dishes in return for their protection over the coming year.",
+    "es": "La noche del 31 de diciembre, jóvenes de las aldeas de Oga se ponen capas de paja y máscaras de ogros rojos o azules y golpean las puertas gritando «¿Hay algún llorón aquí?». Estos dioses visitantes de la montaña regañan a niños perezosos antes de ser apaciguados por el dueño de la casa con sake y platos de Año Nuevo, a cambio de su protección.",
+    "pt": "Na noite de 31 de dezembro, jovens das aldeias de Oga vestem capas de palha e máscaras de ogros vermelhos ou azuis e batem às portas gritando «Há chorões aqui?». Estes deuses visitantes da montanha repreendem crianças preguiçosas antes de serem acalmados pelo dono da casa com saquê e pratos de Ano-Novo, em troca da sua proteção.",
+    "de": "Am Abend des 31. Dezember ziehen junge Männer in Ogas Dörfern Strohumhänge und rote oder blaue Dämonenmasken an und hämmern an die Türen: »Gibt es hier Heulsusen?«. Diese aus den Bergen kommenden Besuchergötter schelten faule Kinder, bis der Hausherr sie mit Sake und Neujahrsspeisen besänftigt – im Tausch gegen ihren Schutz fürs neue Jahr.",
+    "ru": "Вечером 31 декабря молодые мужчины деревень Ога надевают соломенные накидки и красные или синие маски демонов и стучат в двери с криком «Есть тут плаксы?». Эти пришедшие с гор божества-гости бранят ленивых детей, пока хозяин дома не умилостивит их саке и новогодними блюдами в обмен на защиту в новом году.",
+    "zh": "12月31日晚，男鹿村落的青年披上稻草蓑衣、戴上红色或蓝色的鬼面，捶门大喊“有没有爱哭的孩子？”。这些来自山中的来访神训诫懒惰的孩子，直到一家之主以清酒和年菜款待，换取它们在新一年的庇佑。",
+    "hi": "31 दिसंबर की शाम ओगा के गाँवों के युवक पुआल के लबादे और लाल या नीले राक्षस-मुखौटे पहनकर दरवाज़े पीटते हुए चिल्लाते हैं, 'यहाँ कोई रोतलू बच्चा है?'। पहाड़ से आए ये अतिथि-देवता आलसी बच्चों को डाँटते हैं, फिर गृहस्वामी साके और नववर्ष के व्यंजनों से उन्हें शांत करता है और बदले में साल भर की रक्षा पाता है।",
+    "ar": "مساء 31 ديسمبر يرتدي شبان قرى أوغا عباءات من القش وأقنعة غيلان حمراء أو زرقاء ويطرقون الأبواب صائحين «هل هنا أطفال بكّاؤون؟». توبّخ هذه الآلهة الزائرة القادمة من الجبل الأطفال الكسالى حتى يهدّئها رب البيت بالساكي وأطباق رأس السنة مقابل حمايتها طوال العام.",
+    "bn": "৩১ ডিসেম্বর সন্ধ্যায় ওগার গ্রামের তরুণরা খড়ের আলখাল্লা আর লাল বা নীল দানবের মুখোশ পরে দরজায় ধাক্কা দিয়ে চিৎকার করে, 'এখানে কোনো ছিঁচকাঁদুনে আছে?'। পাহাড় থেকে আসা এই অতিথি-দেবতারা অলস শিশুদের বকে, তারপর গৃহকর্তা সাকে ও নববর্ষের খাবার দিয়ে তাদের শান্ত করেন, বিনিময়ে মেলে সারা বছরের সুরক্ষা।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Straw_namahage.2.jpg",
+      "caption": {
+        "fr": "Costume de paille de Namahage"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Namahage_Sedo_Festival_torch_procession.jpg",
+      "caption": {
+        "fr": "Procession aux torches du festival Namahage Sedo (février)"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Entrance_of_Namahage_Museum,_Oga,_Akita.JPG",
+      "caption": {
+        "fr": "Entrée du musée des Namahage à Oga"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "lxAZhf22ASM"
+    },
+    {
+      "id": "4aJzZtTK3d0"
+    },
+    {
+      "id": "wPpgzrmJg4I"
+    },
+    {
+      "id": "uTFqEYQ1NXg"
+    }
+  ],
+  "sources": [
+    "https://www.namahage-oga.akita.jp/english",
+    "https://www.japan.travel/en/japan-magazine/1902_namahage/"
+  ],
+  "featured": true,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}

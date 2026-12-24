@@ -1,0 +1,97 @@
+{
+  "slug": "anos-viejos-cuenca",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": -2.9001,
+    "lng": -79.0059
+  },
+  "place": "Quartiers de Cuenca (El Vecino, El Vado, Plaza San Francisco…) et toutes les villes d'Équateur",
+  "country": {
+    "fr": "Équateur",
+    "en": "Ecuador"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque 31 décembre ; concours de quartiers l'après-midi, crémation des « años viejos » à minuit",
+  "name": {
+    "fr": "Les « años viejos » de Cuenca, effigies brûlées à minuit",
+    "en": "Años Viejos of Cuenca, effigies burned at midnight",
+    "es": "Los años viejos de Cuenca, monigotes quemados a medianoche",
+    "pt": "Os «años viejos» de Cuenca, bonecos queimados à meia-noite",
+    "de": "Die »Años Viejos« von Cuenca, um Mitternacht verbrannte Puppen",
+    "ru": "«Аньос вьехос» в Куэнке — чучела, сжигаемые в полночь",
+    "zh": "昆卡的“旧岁人偶”：午夜焚烧的纸偶",
+    "hi": "कुएंका के 'आन्योस वियेखोस', आधी रात जलाए जाने वाले पुतले",
+    "ar": "«أنيوس بييخوس» في كوينكا، دمى تُحرق عند منتصف الليل",
+    "bn": "কুয়েনকার 'আনিয়োস ভিয়েখোস', মধ্যরাতে পোড়ানো কুশপুতুল"
+  },
+  "description": {
+    "fr": "Partout en Équateur, on fabrique pour la Saint-Sylvestre des « monigotes » de papier mâché et de sciure à l'image d'un politicien, d'une star ou d'un événement de l'année, accompagnés d'un « testament » satirique lu en public. À Cuenca, près de trente quartiers rivalisent dans un concours de scènes géantes, tandis que des hommes déguisés en « veuves » quêtent auprès des automobilistes, avant que tout ne parte en fumée à minuit pour brûler les malheurs de l'année.",
+    "en": "All over Ecuador, papier-mâché and sawdust 'monigotes' are built for New Year's Eve in the likeness of a politician, a celebrity or an event of the year, together with a satirical 'will' read aloud. In Cuenca nearly thirty neighbourhoods compete with giant tableaux while men dressed as 'widows' beg coins from drivers, before everything goes up in smoke at midnight to burn away the year's misfortunes.",
+    "es": "En todo Ecuador se fabrican para fin de año monigotes de papel maché y aserrín con la cara de un político, una estrella o un suceso del año, acompañados de un «testamento» satírico. En Cuenca casi treinta barrios compiten con escenas gigantes mientras hombres vestidos de «viudas» piden monedas, antes de que todo arda a medianoche para quemar las desgracias del año.",
+    "pt": "Em todo o Equador fazem-se para o fim do ano bonecos de papel machê e serradura com o rosto de um político, de uma estrela ou de um acontecimento do ano, com um «testamento» satírico. Em Cuenca quase trinta bairros competem com cenas gigantes enquanto homens vestidos de «viúvas» pedem moedas, antes de tudo arder à meia-noite para queimar as desgraças do ano.",
+    "de": "In ganz Ecuador baut man zu Silvester »Monigotes« aus Pappmaché und Sägemehl, die Politiker, Stars oder Ereignisse des Jahres darstellen, samt satirischem »Testament«. In Cuenca wetteifern fast dreißig Viertel mit riesigen Szenen, als »Witwen« verkleidete Männer betteln bei Autofahrern, bevor um Mitternacht alles verbrannt wird, um das Unglück des Jahres zu tilgen.",
+    "ru": "По всему Эквадору к Новому году делают чучела «мониготе» из папье-маше и опилок в образе политика, звезды или события года, с сатирическим «завещанием». В Куэнке почти тридцать кварталов соревнуются гигантскими композициями, мужчины в костюмах «вдов» собирают монеты, а в полночь всё сжигают, чтобы сжечь невзгоды года.",
+    "zh": "厄瓜多尔各地在除夕制作纸浆和木屑填充的人偶，模仿当年的政客、明星或大事，并配上讽刺性的“遗嘱”。在昆卡，近三十个街区以巨型场景比拼，男子扮成“寡妇”向司机讨钱，午夜时一切付之一炬，烧掉一年的霉运。",
+    "hi": "पूरे इक्वाडोर में नववर्ष की पूर्वसंध्या के लिए काग़ज़ की लुगदी और बुरादे से नेताओं, सितारों या साल की घटनाओं के पुतले बनते हैं, साथ में एक व्यंग्यात्मक 'वसीयत'। कुएंका में लगभग तीस मोहल्ले विशाल झाँकियों से होड़ करते हैं, 'विधवा' बने पुरुष चंदा माँगते हैं, और आधी रात सब जलाकर साल की विपदाएँ भस्म की जाती हैं।",
+    "ar": "في كل أنحاء الإكوادور تُصنع ليلة رأس السنة دمى من عجينة الورق ونشارة الخشب على صورة سياسي أو نجم أو حدث من العام، مع «وصية» ساخرة. في كوينكا يتنافس نحو ثلاثين حيًا بمشاهد عملاقة بينما يتسوّل رجال متنكرون في زي «أرامل»، ثم يُحرق كل شيء عند منتصف الليل لحرق مصائب العام.",
+    "bn": "সারা ইকুয়েডরে বর্ষশেষের জন্য কাগজের মণ্ড ও কাঠের গুঁড়োয় রাজনীতিক, তারকা বা বছরের ঘটনার আদলে কুশপুতুল বানানো হয়, সঙ্গে ব্যঙ্গাত্মক 'উইল'। কুয়েনকায় প্রায় ত্রিশটি পাড়া বিশাল দৃশ্য নিয়ে প্রতিযোগিতা করে, 'বিধবা' সাজা পুরুষেরা পয়সা চায়, আর মধ্যরাতে সব পুড়িয়ে বছরের দুর্ভাগ্য ভস্ম করা হয়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Monigotes_de_fin_de_año_en_Cuenca,_Ecuador.jpg",
+      "caption": {
+        "fr": "Monigotes de fin d'année à Cuenca"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "NYE-burning_viejo_in_Ecuador.jpg",
+      "caption": {
+        "fr": "Crémation d'un « año viejo » le soir du 31 décembre"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "qisluiIUA2U"
+    },
+    {
+      "id": "i2IHudYHI9g"
+    },
+    {
+      "id": "G9dTH1B-QHI"
+    },
+    {
+      "id": "VuegK4sitUM"
+    }
+  ],
+  "sources": [
+    "https://www.primicias.ec/sociedad/concurso-anios-viejos-cuenca-barrios-31diciembre-recorrido-112668/",
+    "https://www.prensa-latina.cu/2025/12/31/tradicion-del-ano-viejo-convierte-a-ecuador-en-galeria-de-monigotes/"
+  ],
+  "featured": false,
+  "added": "2026-12-24",
+  "updated": "2026-12-24",
+  "by": "agent"
+}
