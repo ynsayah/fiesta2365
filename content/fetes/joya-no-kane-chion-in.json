@@ -1,0 +1,101 @@
+{
+  "slug": "joya-no-kane-chion-in",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "celebre",
+  "geo": {
+    "lat": 35.0055,
+    "lng": 135.7826
+  },
+  "place": "Temple Chion-in, quartier de Higashiyama, Kyoto",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque 31 décembre : office vers 22 h, 108 coups de cloche de 22 h 20 à 0 h 15 environ ; répétition publique le 27 décembre à 14 h",
+  "name": {
+    "fr": "Joya no kane, les 108 coups de la grande cloche de Chion-in",
+    "en": "Joya no Kane, the 108 strokes of Chion-in's great bell",
+    "es": "Joya no kane, las 108 campanadas de la gran campana de Chion-in",
+    "pt": "Joya no kane, as 108 badaladas do grande sino de Chion-in",
+    "de": "Joya no Kane, die 108 Schläge der großen Glocke von Chion-in",
+    "ru": "Дзёя-но канэ — 108 ударов большого колокола Тион-ина",
+    "zh": "知恩院除夜之钟：大钟敲响108下",
+    "hi": "जोया नो काने, चिओन-इन के महाघंटे के 108 प्रहार",
+    "ar": "جويا نو كانيه، 108 دقات لجرس تشيون-إن الكبير",
+    "bn": "জোয়া নো কানে, চিওন-ইনের মহাঘণ্টার ১০৮ আঘাত"
+  },
+  "description": {
+    "fr": "Dans le grand temple de l'école de la Terre pure, dix-sept moines tirent ensemble la poutre d'une cloche de 70 tonnes fondue en 1636 : l'un tient la corde maîtresse et pousse un cri, les seize autres se renversent presque en arrière pour frapper. Les 108 coups, un par passion humaine à dissiper selon la tradition bouddhique, résonnent d'avant minuit jusqu'aux premières minutes de l'année.",
+    "en": "At the head temple of the Pure Land school, seventeen monks swing together the beam of a 70-tonne bell cast in 1636: one holds the master rope and calls out, the other sixteen lean almost flat on their backs to strike. The 108 strokes, one for each worldly desire to be dispelled in Buddhist tradition, ring from before midnight into the first minutes of the year.",
+    "es": "En el templo principal de la escuela de la Tierra Pura, diecisiete monjes balancean juntos el madero de una campana de 70 toneladas fundida en 1636, casi tumbados hacia atrás. Las 108 campanadas, una por cada pasión humana según el budismo, suenan desde antes de medianoche hasta los primeros minutos del año.",
+    "pt": "No templo principal da escola da Terra Pura, dezassete monges balançam juntos a trave de um sino de 70 toneladas fundido em 1636, quase deitados para trás. As 108 badaladas, uma por cada paixão humana segundo o budismo, soam desde antes da meia-noite até aos primeiros minutos do ano.",
+    "de": "Im Haupttempel der Schule des Reinen Landes schwingen siebzehn Mönche gemeinsam den Balken einer 1636 gegossenen 70-Tonnen-Glocke, fast rücklings liegend. Die 108 Schläge, einer für jede menschliche Begierde im Buddhismus, erklingen von vor Mitternacht bis in die ersten Minuten des Jahres.",
+    "ru": "В главном храме школы Чистой Земли семнадцать монахов вместе раскачивают бревно 70-тонного колокола, отлитого в 1636 году, почти ложась на спину. 108 ударов — по одному на каждую человеческую страсть в буддизме — звучат с полуночи до первых минут нового года.",
+    "zh": "在净土宗总本山知恩院，十七名僧人合力拉动撞木敲击1636年铸造、重约70吨的大钟：一人握主绳呼喝，十六人几乎仰面倒下撞钟。按佛教传统，108声钟响对应108种烦恼，从午夜前一直响到新年的最初几分钟。",
+    "hi": "प्योर लैंड संप्रदाय के मुख्य मंदिर में सत्रह भिक्षु मिलकर 1636 में ढले 70 टन के घंटे का लट्ठा झुलाते हैं, लगभग पीठ के बल गिरते हुए। बौद्ध परंपरा में हर सांसारिक वासना के लिए एक, कुल 108 प्रहार आधी रात से पहले से नए साल के पहले मिनटों तक गूँजते हैं।",
+    "ar": "في المعبد الرئيسي لمدرسة الأرض الطاهرة، يؤرجح سبعة عشر راهبًا معًا جذع جرس وزنه 70 طنًا صُبّ عام 1636، وهم يكادون يستلقون على ظهورهم. تدوّي الدقات الـ108، واحدة لكل شهوة بشرية في البوذية، من قبيل منتصف الليل حتى الدقائق الأولى من العام.",
+    "bn": "পিওর ল্যান্ড সম্প্রদায়ের প্রধান মন্দিরে সতেরো জন ভিক্ষু একসঙ্গে ১৬৩৬ সালে ঢালা ৭০ টনের ঘণ্টার কাঠ দোলান, প্রায় চিত হয়ে পড়ে। বৌদ্ধ ঐতিহ্যে প্রতিটি পার্থিব কামনার জন্য একটি করে মোট ১০৮টি আঘাত মধ্যরাতের আগে থেকে নতুন বছরের প্রথম মিনিট পর্যন্ত বাজে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Japan_Chion-in_Temple_19-20_New_year_(front).jpg",
+      "caption": {
+        "fr": "Les moines frappent la grande cloche au Nouvel An"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Japan_Chion-in_Temple_19-20_New_year_(side).jpg",
+      "caption": {
+        "fr": "La cloche de Chion-in la nuit du réveillon"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "The_Great_Bell_of_Chion-In_Temple,_Kyoto,_Japan._(4788295650).jpg",
+      "caption": {
+        "fr": "La grande cloche de Chion-in"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "R7XxPOOC2hE"
+    },
+    {
+      "id": "Nh_1WrwKTww"
+    },
+    {
+      "id": "elaJ4fa5_vk"
+    }
+  ],
+  "sources": [
+    "https://www.chion-in.or.jp/special/joya"
+  ],
+  "featured": false,
+  "added": "2026-12-25",
+  "updated": "2026-12-25",
+  "by": "agent"
+}

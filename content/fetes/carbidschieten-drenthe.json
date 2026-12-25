@@ -1,0 +1,60 @@
+{
+  "slug": "carbidschieten-drenthe",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 52.85,
+    "lng": 6.6
+  },
+  "place": "Campagnes de Drenthe, Overijssel, Groningue et Achterhoek",
+  "country": {
+    "fr": "Pays-Bas",
+    "en": "Netherlands"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Chaque 31 décembre, sur des terrains autorisés par les communes",
+  "name": {
+    "fr": "Le carbidschieten, tir au carbure de la Saint-Sylvestre",
+    "en": "Carbidschieten, New Year's Eve carbide shooting"
+  },
+  "description": {
+    "fr": "Le dernier jour de l'année, dans les fermes de l'est des Pays-Bas, des bandes d'amis alignent de vieux bidons à lait inclinés : une pincée de carbure de calcium mouillée, une balle en plastique en guise de bouchon, une flamme près d'un petit trou… et la détonation résonne sur les champs pour « chasser » la vieille année. Soupe aux pois, beignets et concours de distance accompagnent ce rite inscrit à l'inventaire du patrimoine immatériel néerlandais.",
+    "en": "On the last day of the year, on farms in the eastern Netherlands, groups of friends line up tilted old milk churns: a pinch of dampened calcium carbide, a plastic ball as a stopper, a flame at a small hole… and the bang echoes across the fields to 'shoot out' the old year. Pea soup, doughnuts and distance contests go with this rite, listed in the Dutch intangible heritage inventory."
+  },
+  "photos": [
+    {
+      "file": "Dutch_tradition,_fires_and_carbid_shooting_at_Silvester._Lots_of_fun_for_the_boys_-_panoramio.jpg",
+      "caption": {
+        "fr": "Feux et tir au carbure à la Saint-Sylvestre"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "RyeZ87caAGE"
+    },
+    {
+      "id": "DKMuMwGgKMk"
+    },
+    {
+      "id": "MSsCzSKF4PE"
+    }
+  ],
+  "sources": [
+    "https://immaterieelerfgoed.nl/en/carbidschieten",
+    "https://www.nhnieuws.nl/nieuws/328427/carbidschieten-op-oudejaarsdag-wordt-immaterieel-erfgoed/"
+  ],
+  "featured": false,
+  "added": "2026-12-25",
+  "updated": "2026-12-25",
+  "by": "agent"
+}

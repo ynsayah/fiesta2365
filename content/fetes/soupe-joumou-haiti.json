@@ -1,0 +1,86 @@
+{
+  "slug": "soupe-joumou-haiti",
+  "continent": "ameriques",
+  "category": "nationale",
+  "fame": "celebre",
+  "geo": {
+    "lat": 18.5392,
+    "lng": -72.3364
+  },
+  "place": "Port-au-Prince et tout Haïti (et la diaspora)",
+  "country": {
+    "fr": "Haïti",
+    "en": "Haiti"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque 1er janvier, jour de l'Indépendance (1804)",
+  "name": {
+    "fr": "La soupe joumou du jour de l'Indépendance",
+    "en": "Joumou soup on Haitian Independence Day",
+    "es": "La sopa joumou del Día de la Independencia de Haití",
+    "pt": "A sopa joumou do Dia da Independência do Haiti",
+    "de": "Die Joumou-Suppe am haitianischen Unabhängigkeitstag",
+    "ru": "Суп жуму в День независимости Гаити",
+    "zh": "海地独立日的南瓜汤",
+    "hi": "हैती के स्वतंत्रता दिवस का जूमू सूप",
+    "ar": "حساء الجومو في عيد استقلال هايتي",
+    "bn": "হাইতির স্বাধীনতা দিবসের জুমু স্যুপ"
+  },
+  "description": {
+    "fr": "Chaque 1er janvier, toutes les familles haïtiennes partagent une soupe au giraumon, bœuf, légumes et pâtes, interdite autrefois aux esclaves et devenue en 1804 le repas de la liberté. On la porte aux voisins et aux proches, après les prières et avant les visites du Nouvel An ; elle est inscrite au patrimoine immatériel de l'UNESCO depuis 2021.",
+    "en": "Every 1 January, Haitian families share a soup of squash, beef, vegetables and pasta, once forbidden to enslaved people and turned in 1804 into the meal of freedom. It is carried to neighbours and relatives after prayers and before New Year visits, and has been on UNESCO's intangible heritage list since 2021.",
+    "es": "Cada 1 de enero las familias haitianas comparten una sopa de calabaza, res, verduras y pasta, antaño prohibida a los esclavos y convertida en 1804 en la comida de la libertad. Se lleva a vecinos y parientes, y es patrimonio inmaterial de la UNESCO desde 2021.",
+    "pt": "Todo 1º de janeiro as famílias haitianas partilham uma sopa de abóbora, carne, legumes e massa, outrora proibida aos escravizados e transformada em 1804 na refeição da liberdade. Leva-se aos vizinhos e parentes, e é património imaterial da UNESCO desde 2021.",
+    "de": "Jeden 1. Januar teilen haitianische Familien eine Suppe aus Kürbis, Rindfleisch, Gemüse und Nudeln, die einst den Versklavten verboten war und 1804 zum Mahl der Freiheit wurde. Man bringt sie Nachbarn und Verwandten; seit 2021 ist sie immaterielles UNESCO-Erbe.",
+    "ru": "Каждое 1 января гаитянские семьи делят суп из тыквы, говядины, овощей и макарон, когда-то запрещённый рабам и ставший в 1804 году трапезой свободы. Его несут соседям и родным; с 2021 года он в списке нематериального наследия ЮНЕСКО.",
+    "zh": "每年1月1日，海地家家户户分享用南瓜、牛肉、蔬菜和面条煮成的汤。这道汤曾禁止奴隶食用，1804年独立后成为自由之餐，人们把它送给邻居和亲友，2021年列入联合国教科文组织非物质文化遗产。",
+    "hi": "हर 1 जनवरी को हैती के परिवार कद्दू, गोमांस, सब्ज़ियों और पास्ता का सूप बाँटते हैं, जो कभी गुलामों के लिए वर्जित था और 1804 में आज़ादी का भोजन बना। इसे पड़ोसियों-रिश्तेदारों तक पहुँचाया जाता है; 2021 से यह यूनेस्को की अमूर्त धरोहर है।",
+    "ar": "في كل أول يناير تتقاسم العائلات الهايتية حساء القرع ولحم البقر والخضار والمعكرونة، الذي كان محرّمًا على العبيد وصار عام 1804 وجبة الحرية. يُحمل إلى الجيران والأقارب، وهو مدرج في التراث غير المادي لليونسكو منذ 2021.",
+    "bn": "প্রতি ১ জানুয়ারি হাইতির পরিবারগুলো কুমড়ো, গরুর মাংস, সবজি ও পাস্তার স্যুপ ভাগ করে নেয়, যা একসময় দাসদের জন্য নিষিদ্ধ ছিল এবং ১৮০৪ সালে স্বাধীনতার খাবার হয়ে ওঠে। প্রতিবেশী ও আত্মীয়দের কাছে তা পৌঁছে দেওয়া হয়; ২০২১ থেকে এটি ইউনেস্কোর অধরা ঐতিহ্য।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Soup_Joumou.jpg",
+      "caption": {
+        "fr": "Un bol de soupe joumou"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "B6I1Z_zO48s"
+    },
+    {
+      "id": "zzrkTAZlFnA"
+    },
+    {
+      "id": "IadNEWhT18E"
+    }
+  ],
+  "sources": [
+    "https://ich.unesco.org/fr/RL/la-soupe-joumou-01853",
+    "https://www.africanews.com/2022/01/02/haitians-celebrate-independence-by-eating-joumou-soup"
+  ],
+  "featured": false,
+  "added": "2026-12-25",
+  "updated": "2026-12-25",
+  "by": "agent"
+}

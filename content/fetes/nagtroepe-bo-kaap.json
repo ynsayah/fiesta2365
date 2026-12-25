@@ -1,0 +1,94 @@
+{
+  "slug": "nagtroepe-bo-kaap",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": -33.9203,
+    "lng": 18.4149
+  },
+  "place": "Du Grand Parade à Wale Street et Rose Street, Bo-Kaap, Le Cap",
+  "country": {
+    "fr": "Afrique du Sud",
+    "en": "South Africa"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque nuit du 31 décembre au 1er janvier ; la grande parade des Klopse suit le 2 janvier (Tweede Nuwe Jaar) ; horaires 2026 à confirmer",
+  "name": {
+    "fr": "Les Nagtroepe, chœurs malais du réveillon au Bo-Kaap",
+    "en": "Nagtroepe, the Cape Malay choirs' New Year's Eve march in Bo-Kaap",
+    "es": "Los Nagtroepe, coros malayos de Nochevieja en Bo-Kaap",
+    "pt": "Os Nagtroepe, coros malaios da passagem de ano no Bo-Kaap",
+    "de": "Die Nagtroepe, Silvestermarsch der kapmalaiischen Chöre im Bo-Kaap",
+    "ru": "Нагтруппе — новогоднее шествие капских малайских хоров в Бо-Капе",
+    "zh": "开普敦博卡普的“夜之队”：开普马来合唱团跨年游行",
+    "hi": "नाखत्रूपे, बो-काप में केप मलय गायक दलों का नववर्ष जुलूस",
+    "ar": "ناختروبه، مسيرة جوقات الملايو ليلة رأس السنة في بو-كاب",
+    "bn": "নাখত্রুপে, বো-কাপে কেপ মালয় গায়কদলের বর্ষবিদায় মিছিল"
+  },
+  "description": {
+    "fr": "La nuit du réveillon, une trentaine de chœurs malais du Cap, en costumes assortis et accompagnés de banjos, guitares et tambours, remontent du centre-ville vers les maisons colorées du Bo-Kaap en chantant des « moppies » et des chansons néerlandaises anciennes. Tradition née chez les descendants d'esclaves venus d'Asie du Sud-Est, la marche nocturne ouvre les fêtes du Nouvel An, avant la grande parade des Klopse du 2 janvier.",
+    "en": "On New Year's Eve some thirty Cape Malay choirs in matching outfits, with banjos, guitars and drums, march from the city centre up to the colourful houses of Bo-Kaap singing 'moppies' and old Dutch songs. A tradition born among the descendants of slaves brought from Southeast Asia, the night march opens the New Year festivities ahead of the big Klopse parade on 2 January.",
+    "es": "En Nochevieja una treintena de coros malayos del Cabo, uniformados y con banjos, guitarras y tambores, suben del centro a las casas de colores del Bo-Kaap cantando «moppies» y viejas canciones neerlandesas. Nacida entre descendientes de esclavos del Sudeste Asiático, la marcha abre las fiestas antes del gran desfile del 2 de enero.",
+    "pt": "Na passagem de ano cerca de trinta coros malaios do Cabo, uniformizados e com banjos, guitarras e tambores, sobem do centro até às casas coloridas do Bo-Kaap cantando «moppies» e velhas canções neerlandesas. Nascida entre descendentes de escravizados do Sudeste Asiático, a marcha abre as festas antes do grande desfile de 2 de janeiro.",
+    "de": "In der Silvesternacht ziehen rund dreißig kapmalaiische Chöre in einheitlichen Kostümen mit Banjos, Gitarren und Trommeln aus dem Zentrum hinauf zu den bunten Häusern des Bo-Kaap und singen »Moppies« und alte niederländische Lieder. Entstanden bei Nachfahren von Sklaven aus Südostasien, eröffnet der Nachtmarsch das Neujahrsfest vor der großen Klopse-Parade am 2. Januar.",
+    "ru": "В новогоднюю ночь около тридцати капских малайских хоров в одинаковых костюмах, с банджо, гитарами и барабанами, поднимаются из центра к разноцветным домам Бо-Капа, распевая «моппис» и старинные голландские песни. Рождённое среди потомков рабов из Юго-Восточной Азии, ночное шествие открывает праздники перед большим парадом Клопсе 2 января.",
+    "zh": "跨年夜，约三十个开普马来合唱团身着统一服装，带着班卓琴、吉他和鼓，从市中心一路走向博卡普的彩色房屋，唱着“莫皮”小调和古老的荷兰歌曲。这一传统源自东南亚奴隶的后裔，夜间游行拉开新年庆典序幕，1月2日还有盛大的克洛普塞游行。",
+    "hi": "नववर्ष की रात लगभग तीस केप मलय गायक दल एक जैसी पोशाकों में बैंजो, गिटार और ढोल के साथ शहर के केंद्र से बो-काप के रंगीन घरों तक 'मोपीज़' और पुराने डच गीत गाते हुए जाते हैं। दक्षिण-पूर्व एशिया से लाए गए गुलामों के वंशजों में जन्मी यह परंपरा 2 जनवरी की बड़ी क्लोप्से परेड से पहले उत्सव की शुरुआत करती है।",
+    "ar": "في ليلة رأس السنة تصعد نحو ثلاثين جوقة من ملايو الكاب بأزياء موحدة ومعها البانجو والغيتار والطبول من وسط المدينة إلى بيوت بو-كاب الملونة مغنية «الموبيز» وأغاني هولندية قديمة. وُلد التقليد بين أحفاد العبيد القادمين من جنوب شرق آسيا، وتفتتح المسيرة الليلية احتفالات العام قبل موكب الكلوبسه الكبير في 2 يناير.",
+    "bn": "বর্ষবিদায়ের রাতে প্রায় ত্রিশটি কেপ মালয় গায়কদল একই পোশাকে ব্যাঞ্জো, গিটার ও ঢোল নিয়ে শহরকেন্দ্র থেকে বো-কাপের রঙিন বাড়িগুলোর দিকে 'মপিজ' ও পুরোনো ডাচ গান গেয়ে এগোয়। দক্ষিণ-পূর্ব এশিয়া থেকে আনা দাসদের বংশধরদের মধ্যে জন্ম নেওয়া এই রাতের মিছিল ২ জানুয়ারির বড় ক্লোপসে কুচকাওয়াজের আগে উৎসবের সূচনা করে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Wale_Street,_Bo-Kaap_(01).jpg",
+      "caption": {
+        "fr": "Wale Street, rue du défilé au Bo-Kaap"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "KaapseKlopse2011.JPG",
+      "caption": {
+        "fr": "Les Kaapse Klopse, parade sœur du 2 janvier"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "5y1iBV1uSPw"
+    },
+    {
+      "id": "Zfo0cb4ZMhE"
+    },
+    {
+      "id": "rfvhntg0EUo"
+    }
+  ],
+  "sources": [
+    "https://dailynews.co.za/news/south-africa/2026-01-01-in-pictures-cape-malay-choirs-light-up-the-streets-of-the-bo-kaap",
+    "https://www.capetown.gov.za/Media-and-news/Malay%20Choirs,%20Minstrels%20ready%20for%20New%20Year"
+  ],
+  "featured": false,
+  "added": "2026-12-25",
+  "updated": "2026-12-25",
+  "by": "agent"
+}

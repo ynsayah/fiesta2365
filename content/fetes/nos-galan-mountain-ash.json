@@ -1,0 +1,57 @@
+{
+  "slug": "nos-galan-mountain-ash",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 51.6814,
+    "lng": -3.3769
+  },
+  "place": "Centre-ville de Mountain Ash (vallée de Cynon) et église St Gwynno de Llanwynno, Galles du Sud",
+  "country": {
+    "fr": "Royaume-Uni (Pays de Galles)",
+    "en": "United Kingdom (Wales)"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Chaque 31 décembre en fin d'après-midi et en soirée ; horaires 2026 à confirmer",
+  "name": {
+    "fr": "Nos Galan, la course aux flambeaux de Guto Nyth Brân",
+    "en": "Nos Galan Road Races, in honour of Guto Nyth Brân"
+  },
+  "description": {
+    "fr": "Chaque soir de la Saint-Sylvestre depuis 1958, une vedette du sport tenue secrète jusqu'au dernier moment dépose une couronne sur la tombe du coureur légendaire Guto Nyth Brân à Llanwynno, puis descend en courant jusqu'à Mountain Ash, torche enflammée à la main, pour allumer le grand brasier qui lance les courses. Près de 1 700 coureurs, souvent déguisés, et 10 000 spectateurs envahissent ce bourg minier gallois.",
+    "en": "Every New Year's Eve since 1958, a sports star kept secret until the last moment lays a wreath on the grave of legendary runner Guto Nyth Brân at Llanwynno, then runs down into Mountain Ash with a flaming torch to light the beacon that starts the races. Some 1,700 runners, many in fancy dress, and 10,000 spectators fill this Welsh mining town."
+  },
+  "photos": [
+    {
+      "file": "Guto_Nyth_Brân_gravestone_in_St_Gwynno's_Church_graveyard,_Llanwynno.JPG",
+      "caption": {
+        "fr": "La tombe de Guto Nyth Brân à Llanwynno"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "l5xOkNxMFFw"
+    },
+    {
+      "id": "xc4MF3sXAmM"
+    }
+  ],
+  "sources": [
+    "https://www.rctcbc.gov.uk/EN/Events/NosGalan",
+    "https://en.wikipedia.org/wiki/Nos_Galan_road_race"
+  ],
+  "featured": false,
+  "added": "2026-12-25",
+  "updated": "2026-12-25",
+  "by": "agent"
+}

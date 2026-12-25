@@ -1,0 +1,105 @@
+{
+  "slug": "diablada-pillaro",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": -1.1667,
+    "lng": -78.5333
+  },
+  "place": "Píllaro, province de Tungurahua (rues Bolívar, Rocafuerte, Montalvo…)",
+  "country": {
+    "fr": "Équateur",
+    "en": "Ecuador"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Chaque année du 1er au 6 janvier ; programme 2027 à confirmer auprès de la municipalité",
+  "name": {
+    "fr": "La Diablada de Píllaro, six jours de diables andins",
+    "en": "Diablada Pillareña, six days of Andean devils",
+    "es": "La Diablada Pillareña, seis días de diablos andinos",
+    "pt": "A Diablada de Píllaro, seis dias de diabos andinos",
+    "de": "Die Diablada von Píllaro, sechs Tage andiner Teufel",
+    "ru": "Диаблада в Пильяро — шесть дней андских дьяволов",
+    "zh": "皮利亚罗魔鬼节：安第斯山的六天群魔乱舞",
+    "hi": "पिल्यारो की दियाब्लादा, एंडीज़ के शैतानों के छह दिन",
+    "ar": "ديابلادا بيّارو، ستة أيام من شياطين الأنديز",
+    "bn": "পিইয়ারোর দিয়াবলাদা, আন্দিজের শয়তানদের ছয় দিন"
+  },
+  "description": {
+    "fr": "Du 1er au 6 janvier, des milliers de « diables » aux masques de papier mâché hérissés de vraies cornes de cerf ou de chèvre envahissent ce bourg des Andes, accompagnés de « guarichas », de capariches balayeurs et de fanfares villageoises. Née d'une révolte symbolique des paysans contre les fêtes imposées par les propriétaires, la diablada est patrimoine culturel immatériel de l'Équateur depuis 2009.",
+    "en": "From 1 to 6 January, thousands of 'devils' in papier-mâché masks bristling with real deer or goat horns take over this Andean town, along with 'guarichas', broom-wielding capariches and village brass bands. Born as a symbolic revolt of peasants against festivities imposed by landowners, the diablada has been Ecuador's intangible cultural heritage since 2009.",
+    "es": "Del 1 al 6 de enero, miles de diablos con caretas de papel maché coronadas de auténticos cuernos de venado o cabra toman este pueblo andino junto a guarichas, capariches y bandas de pueblo. Nacida como una rebelión simbólica de los campesinos contra las fiestas de los hacendados, es patrimonio inmaterial del Ecuador desde 2009.",
+    "pt": "De 1 a 6 de janeiro, milhares de diabos com máscaras de papel machê coroadas de chifres verdadeiros de veado ou cabra invadem esta vila andina, com guarichas, capariches e bandas populares. Nascida como uma revolta simbólica dos camponeses contra as festas dos fazendeiros, é património imaterial do Equador desde 2009.",
+    "de": "Vom 1. bis 6. Januar ziehen tausende »Teufel« mit Pappmaché-Masken und echten Hirsch- oder Ziegenhörnern durch dieses Andenstädtchen, begleitet von »Guarichas«, kehrenden Capariches und Dorfkapellen. Als symbolischer Aufstand der Bauern gegen die Feste der Großgrundbesitzer entstanden, ist die Diablada seit 2009 immaterielles Kulturerbe Ecuadors.",
+    "ru": "С 1 по 6 января тысячи «дьяволов» в масках из папье-маше с настоящими рогами оленя или козла заполняют этот андский городок вместе с «гуаричас», метельщиками-капаричес и сельскими оркестрами. Родившись как символический бунт крестьян против праздников помещиков, диаблада с 2009 года — нематериальное наследие Эквадора.",
+    "zh": "每年1月1日至6日，数千名戴着纸浆面具、插着真鹿角或山羊角的“魔鬼”涌入这座安第斯小镇，同行的还有“瓜里查”、扫帚手和乡村铜管乐队。它起源于农民对庄园主强加节庆的象征性反抗，2009年起列为厄瓜多尔非物质文化遗产。",
+    "hi": "1 से 6 जनवरी तक असली हिरण या बकरी के सींगों वाले काग़ज़ी मुखौटे पहने हज़ारों 'शैतान' इस एंडीज़ कस्बे में उतरते हैं, साथ में 'गुआरिचा', झाड़ू वाले कापारिचे और गाँव के बैंड। ज़मींदारों के थोपे उत्सवों के ख़िलाफ़ किसानों के प्रतीकात्मक विद्रोह से जन्मी यह परंपरा 2009 से इक्वाडोर की अमूर्त धरोहर है।",
+    "ar": "من 1 إلى 6 يناير يجتاح آلاف «الشياطين» بأقنعة من عجينة الورق تعلوها قرون أيائل أو ماعز حقيقية هذه البلدة الأنديزية، ترافقهم «الغواريتشا» وكنّاسو الكاباريتشي وفرق القرى. وُلدت كتمرد رمزي للفلاحين على احتفالات الملاك، وهي تراث غير مادي للإكوادور منذ 2009.",
+    "bn": "১ থেকে ৬ জানুয়ারি আসল হরিণ বা ছাগলের শিংওয়ালা কাগজের মুখোশ পরা হাজারো 'শয়তান' এই আন্দিজ শহরে নামে, সঙ্গে 'গুয়ারিচা', ঝাড়ুধারী কাপারিচে ও গ্রামের ব্যান্ড। জমিদারদের চাপানো উৎসবের বিরুদ্ধে কৃষকদের প্রতীকী বিদ্রোহ থেকে জন্ম নেওয়া এই উৎসব ২০০৯ থেকে ইকুয়েডরের অধরা ঐতিহ্য।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Mascaras_de_la_Diablada_de_Píllaro.jpg",
+      "caption": {
+        "fr": "Masques de diables de Píllaro"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Diablo_de_la_Diablada_Pillareña_con_careta_tradicional_y_traje_floral.jpg",
+      "caption": {
+        "fr": "Diable à la careta traditionnelle et costume fleuri"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Devil_at_the_Diablada_de_Pillaro.jpg",
+      "caption": {
+        "fr": "Un diable dans les rues de Píllaro"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "yPI8kRWho_k"
+    },
+    {
+      "id": "KxFBAeG7ufU"
+    },
+    {
+      "id": "1kM3aIf0HNw"
+    },
+    {
+      "id": "dvL8AOZSCCY"
+    }
+  ],
+  "sources": [
+    "https://www.eldiario.ec/ecuador/seis-dias-de-fiesta-en-pillaro-conoce-el-cronograma-completo-de-la-diablada-pillarena-2026-26122025/",
+    "https://www.extra.ec/noticia/ecuador/diablada-pillarena-razon-fiesta-dura-seis-dias-144248.html"
+  ],
+  "featured": false,
+  "added": "2026-12-25",
+  "updated": "2026-12-25",
+  "by": "agent"
+}

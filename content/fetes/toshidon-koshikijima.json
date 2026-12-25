@@ -1,0 +1,77 @@
+{
+  "slug": "toshidon-koshikijima",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 31.66,
+    "lng": 129.71
+  },
+  "place": "Shimo-Koshikijima, îles Koshiki, Satsumasendai (Kagoshima)",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Chaque 31 décembre au soir, dans les quelques hameaux qui maintiennent la tradition ; visites privées chez les familles",
+  "name": {
+    "fr": "Les Toshidon de Koshikijima, dieux visiteurs du réveillon",
+    "en": "Toshidon of Koshikijima, New Year's Eve visiting deities",
+    "es": "Los Toshidon de Koshikijima, dioses visitantes de Nochevieja",
+    "pt": "Os Toshidon de Koshikijima, deuses visitantes da passagem de ano",
+    "de": "Die Toshidon von Koshikijima, besuchende Götter zu Silvester",
+    "ru": "Тосидон с островов Косики — гости-божества новогодней ночи",
+    "zh": "甑岛的“年神”：除夕来访的神灵",
+    "hi": "कोशिकीजिमा के तोशिदोन, नववर्ष की रात आने वाले देवता",
+    "ar": "توشيدون كوشيكيجيما، آلهة زائرة ليلة رأس السنة",
+    "bn": "কোশিকিজিমার তোশিদোন, বর্ষবিদায়ের রাতের অতিথি দেবতা"
+  },
+  "description": {
+    "fr": "Sur une île isolée au large de Kagoshima, des hommes masqués en démons à long nez, vêtus de paille et de feuilles de palmier, frappent aux maisons des enfants le soir du 31 décembre en criant d'ouvrir les shōji. Ces dieux venus des montagnes louent les sages, grondent les dissipés, font chanter et promettre de bonnes résolutions, puis déposent sur le dos de chaque enfant un gâteau de riz porte-bonheur ; le rite est inscrit à l'UNESCO depuis 2009.",
+    "en": "On a remote island off Kagoshima, men masked as long-nosed demons and dressed in straw and palm leaves knock at homes with children on 31 December, shouting to open the shōji. These gods from the mountains praise the good, scold the naughty, make them sing and promise resolutions, then place a lucky rice cake on each child's back; the rite has been on UNESCO's list since 2009.",
+    "es": "En una isla remota frente a Kagoshima, hombres enmascarados como demonios narigudos y vestidos de paja visitan la noche del 31 de diciembre las casas con niños: los alaban o regañan, les hacen cantar y prometer buenos propósitos y les ponen un pastel de arroz en la espalda. Es patrimonio de la UNESCO desde 2009.",
+    "pt": "Numa ilha remota ao largo de Kagoshima, homens mascarados de demónios narigudos e vestidos de palha visitam na noite de 31 de dezembro as casas com crianças: elogiam ou repreendem, fazem-nas cantar e prometer boas resoluções e põem-lhes um bolo de arroz nas costas. Património da UNESCO desde 2009.",
+    "de": "Auf einer abgelegenen Insel vor Kagoshima besuchen am Abend des 31. Dezember als langnasige Dämonen maskierte, in Stroh gekleidete Männer die Häuser mit Kindern: Sie loben oder schelten, lassen singen und gute Vorsätze versprechen und legen jedem Kind einen Glücksreiskuchen auf den Rücken. Seit 2009 UNESCO-Erbe.",
+    "ru": "На отдалённом острове у Кагосимы вечером 31 декабря мужчины в масках длинноносых демонов и соломенных одеждах приходят в дома с детьми: хвалят послушных, бранят шалунов, заставляют петь и давать обещания, а потом кладут каждому на спину рисовую лепёшку на счастье. С 2009 года в списке ЮНЕСКО.",
+    "zh": "在鹿儿岛外海的偏远小岛上，12月31日夜里，戴着长鼻鬼面、身披稻草和棕榈叶的男子敲开有孩子的人家：夸奖乖孩子、训诫顽皮的，让他们唱歌、许下新年愿望，再在每个孩子背上放一块年饼。2009年列入联合国教科文组织名录。",
+    "hi": "कागोशिमा के पास एक दूरस्थ द्वीप पर 31 दिसंबर की रात लंबी नाक वाले दानवों के मुखौटे और पुआल के वस्त्र पहने पुरुष बच्चों वाले घरों में जाते हैं: अच्छे बच्चों की तारीफ़, शरारतियों को डाँट, गाना और संकल्प, फिर हर बच्चे की पीठ पर सौभाग्य का चावल-केक। 2009 से यूनेस्को सूची में।",
+    "ar": "في جزيرة نائية قبالة كاغوشيما، يزور ليلة 31 ديسمبر رجال مقنّعون بأقنعة شياطين طويلة الأنف ومرتدون القش البيوت التي فيها أطفال: يمدحون المطيعين ويوبخون المشاغبين ويجعلونهم يغنون ويقطعون عهودًا، ثم يضعون كعكة أرز على ظهر كل طفل. مدرج لدى اليونسكو منذ 2009.",
+    "bn": "কাগোশিমার কাছের এক দূর দ্বীপে ৩১ ডিসেম্বর রাতে লম্বা নাকের দানবের মুখোশ ও খড়ের পোশাক পরা পুরুষেরা শিশুদের বাড়িতে আসে: ভালোদের প্রশংসা, দুষ্টুদের বকুনি, গান ও প্রতিজ্ঞা, তারপর প্রত্যেকের পিঠে সৌভাগ্যের চালের পিঠা। ২০০৯ থেকে ইউনেস্কো তালিকায়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "hKKM1Qw5VZE"
+    },
+    {
+      "id": "ONwZj1aiukk"
+    },
+    {
+      "id": "NACjXXM9T6I"
+    }
+  ],
+  "sources": [
+    "https://nippon.com/en/guide-to-japan/gu900074/toshidon-the-visiting-spirits-of-koshikijima-kagoshima.html",
+    "https://ich.unesco.org/en/decisions/4.COM/13.53"
+  ],
+  "featured": true,
+  "added": "2026-12-25",
+  "updated": "2026-12-25",
+  "by": "agent"
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "kaakaamotobi-winneba",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 5.3511,
+    "lng": -0.6231
+  },
+  "place": "Advanced Park et rues de Winneba, région du Centre",
+  "country": {
+    "fr": "Ghana",
+    "en": "Ghana"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque 1er janvier",
+  "name": {
+    "fr": "Kaakaamotobi, le festival des masques de Winneba",
+    "en": "Kaakaamotobi, the Winneba Masquerade Festival",
+    "es": "Kaakaamotobi, el festival de máscaras de Winneba",
+    "pt": "Kaakaamotobi, o festival de máscaras de Winneba",
+    "de": "Kaakaamotobi, das Maskenfest von Winneba",
+    "ru": "Каакаамотоби — фестиваль масок в Виннебе",
+    "zh": "温尼巴假面节“卡卡莫托比”",
+    "hi": "काकामोतोबी, विन्नेबा का मुखौटा उत्सव",
+    "ar": "كاكاموتوبي، مهرجان الأقنعة في وينيبا",
+    "bn": "কাকামোতোবি, উইনেবার মুখোশ উৎসব"
+  },
+  "description": {
+    "fr": "Le jour de l'An, cinq clubs rivaux de cette ville côtière – Nobles n°1, Egyaa n°2, Tumus n°3, Red Cross n°4 et Royals n°5 – défilent au son des fanfares dans des costumes flamboyants et des masques fantasques ou effrayants, puis s'affrontent en danses chorégraphiées devant un jury. Héritée du contact avec les colons hollandais et des satires de l'époque coloniale, la parade est l'une des plus anciennes du Ghana ; beaucoup d'hommes y dansent encore en perruque et en robe.",
+    "en": "On New Year's Day five rival clubs of this coastal town – Nobles No. 1, Egyaa No. 2, Tumus No. 3, Red Cross No. 4 and Royals No. 5 – parade to brass bands in flamboyant costumes and fanciful or frightening masks, then compete in choreographed dances before a jury. Rooted in contact with Dutch colonists and colonial-era satire, it is one of Ghana's oldest parades, and many men still dance in wigs and dresses.",
+    "es": "El día de Año Nuevo cinco clubes rivales de esta ciudad costera desfilan con bandas de metales, trajes deslumbrantes y máscaras fantasiosas o terroríficas, y compiten en danzas ante un jurado. Heredera del contacto con los colonos holandeses y de la sátira colonial, es uno de los desfiles más antiguos de Ghana.",
+    "pt": "No dia de Ano Novo cinco clubes rivais desta cidade costeira desfilam com fanfarras, trajes deslumbrantes e máscaras fantasiosas ou assustadoras, e competem em danças perante um júri. Herdeira do contacto com os colonos holandeses e da sátira colonial, é um dos desfiles mais antigos do Gana.",
+    "de": "Am Neujahrstag ziehen fünf rivalisierende Clubs dieser Küstenstadt mit Blaskapellen, schillernden Kostümen und fantasievollen oder furchterregenden Masken durch die Straßen und treten vor einer Jury in Tänzen gegeneinander an. Aus dem Kontakt mit niederländischen Kolonisten und kolonialer Satire entstanden, ist es eine der ältesten Paraden Ghanas.",
+    "ru": "В Новый год пять соперничающих клубов этого прибрежного города проходят под духовые оркестры в ярких костюмах и причудливых или устрашающих масках, а затем состязаются в танцах перед жюри. Восходящий к контактам с голландскими колонистами и колониальной сатире, это один из старейших парадов Ганы.",
+    "zh": "元旦这天，这座海滨小城的五个对立社团伴着铜管乐队盛装游行，戴着奇幻或骇人的面具，随后在评委面前比拼编排好的舞蹈。这一传统源于与荷兰殖民者的接触和殖民时代的讽刺表演，是加纳最古老的游行之一。",
+    "hi": "नववर्ष के दिन इस तटीय नगर के पाँच प्रतिद्वंद्वी क्लब ब्रास बैंड के साथ चमकीली पोशाकों और कल्पनाशील या डरावने मुखौटों में परेड करते हैं, फिर जजों के सामने नृत्य प्रतियोगिता करते हैं। डच उपनिवेशियों के संपर्क और औपनिवेशिक व्यंग्य से उपजी यह घाना की सबसे पुरानी परेडों में है।",
+    "ar": "في يوم رأس السنة تستعرض خمسة نوادٍ متنافسة في هذه المدينة الساحلية على أنغام الفرق النحاسية بأزياء براقة وأقنعة خيالية أو مخيفة، ثم تتبارى في رقصات أمام لجنة تحكيم. نشأ التقليد من الاحتكاك بالمستعمرين الهولنديين وسخرية الحقبة الاستعمارية، وهو من أقدم المواكب في غانا.",
+    "bn": "নববর্ষের দিনে এই উপকূলীয় শহরের পাঁচটি প্রতিদ্বন্দ্বী ক্লাব ব্রাস ব্যান্ডের সঙ্গে জমকালো পোশাক ও কল্পনাপ্রবণ বা ভয়ংকর মুখোশে কুচকাওয়াজ করে, তারপর বিচারকদের সামনে নাচের প্রতিযোগিতা। ডাচ ঔপনিবেশিকদের সংস্পর্শ ও ঔপনিবেশিক ব্যঙ্গ থেকে জন্ম নেওয়া এটি ঘানার প্রাচীনতম কুচকাওয়াজগুলোর একটি।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Winneba_Masquerade_09.jpg",
+      "caption": {
+        "fr": "Masquerader de Winneba"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Winneba_festival.jpg",
+      "caption": {
+        "fr": "Le festival des masques à Winneba"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "lGkwYRF59Go"
+    },
+    {
+      "id": "OhwPtNgWe10"
+    },
+    {
+      "id": "FYnu0f5XWQ8"
+    }
+  ],
+  "sources": [
+    "https://www.graphic.com.gh/news/general-news/kaakaamotobi-fancy-dress-and-masqueraders-festival.html",
+    "https://www.atlasobscura.com/articles/fancy-dress-festival-winneba-ghana"
+  ],
+  "featured": true,
+  "added": "2026-12-25",
+  "updated": "2026-12-25",
+  "by": "agent"
+}
