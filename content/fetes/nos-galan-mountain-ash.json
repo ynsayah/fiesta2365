@@ -25,8 +25,8 @@
     "en": "Nos Galan Road Races, in honour of Guto Nyth Brân"
   },
   "description": {
-    "fr": "Chaque soir de la Saint-Sylvestre depuis 1958, une vedette du sport tenue secrète jusqu'au dernier moment dépose une couronne sur la tombe du coureur légendaire Guto Nyth Brân à Llanwynno, puis descend en courant jusqu'à Mountain Ash, torche enflammée à la main, pour allumer le grand brasier qui lance les courses. Près de 1 700 coureurs, souvent déguisés, et 10 000 spectateurs envahissent ce bourg minier gallois.",
-    "en": "Every New Year's Eve since 1958, a sports star kept secret until the last moment lays a wreath on the grave of legendary runner Guto Nyth Brân at Llanwynno, then runs down into Mountain Ash with a flaming torch to light the beacon that starts the races. Some 1,700 runners, many in fancy dress, and 10,000 spectators fill this Welsh mining town."
+    "fr": "Chaque soir de la Saint-Sylvestre depuis 1958 (avec une interruption de 1973 à 1984), une vedette du sport gallois tenue secrète jusqu’au dernier moment honore le coureur légendaire Guto Nyth Brân : après un office et une couronne déposée sur sa tombe à Llanwynno, sa torche enflammée gagne le centre de Mountain Ash pour allumer le brasier qui lance les courses de 5 km. En 2017, plus de 1 700 coureurs, souvent déguisés, et 10 000 spectateurs ont envahi ce bourg minier gallois.",
+    "en": "Every New Year's Eve since 1958 (with a break from 1973 to 1984), a Welsh sports star kept secret until the last moment honours the legendary runner Guto Nyth Brân: after a service and a wreath laid on his grave at Llanwynno, the flaming torch reaches the centre of Mountain Ash to light the beacon that starts the 5 km races. In 2017 more than 1,700 runners, many in fancy dress, and 10,000 spectators filled this Welsh mining town."
   },
   "photos": [
     {
@@ -48,10 +48,98 @@
   ],
   "sources": [
     "https://www.rctcbc.gov.uk/EN/Events/NosGalan",
-    "https://en.wikipedia.org/wiki/Nos_Galan_road_race"
+    "https://en.wikipedia.org/wiki/Nos_Galan_road_race",
+    "https://www.rctcbc.gov.uk/EN/Events/NosGalan/EventInfo/NosGalan2026AllYouNeedtoKnow.aspx",
+    "https://www.rctcbc.gov.uk/EN/Events/NosGalan/EventInfo/HistoryofNosGalan.aspx",
+    "https://www.rctcbc.gov.uk/EN/Events/NosGalan/MysteryRunners",
+    "https://www.rctcbc.gov.uk/EN/Newsroom/PressReleases/2025/December/JessFishlockMBEisthe2025NosGalanMysteryRunner.aspx",
+    "https://rctcbc.gov.uk/EN/Tourism/Thingstodo/HistoryandHeritage/MythsLegendsHeroesStories/ThefastestrunneronEarth.aspx",
+    "https://biography.wales/article/s-MORG-GRI-1700",
+    "https://www.aol.com/news/jess-fishlock-appears-2025-nos-200513642.html",
+    "https://nation.cymru/news/towns-exceptional-nos-galan-mural-officially-completed/",
+    "https://www.youtube.com/watch?v=xc4MF3sXAmM",
+    "https://www.youtube.com/watch?v=1k2B9Tj81Nk"
   ],
   "featured": false,
   "added": "2026-12-25",
   "updated": "2026-12-25",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "nos-galan-mountain-ash.svg",
+    "added": "2026-12-25",
+    "alt": {
+      "fr": "L’arrivée du coureur mystère dans Oxford Street, torche enflammée levée, qui allume le brasier de Nos Galan près de la statue de Guto Nyth Brân devant la foule massée dans la nuit."
+    },
+    "palette": [
+      "#10131c",
+      "#0f1a2b",
+      "#1a1c24",
+      "#e8742a",
+      "#f6c453"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir de la Saint-Sylvestre, une flamme descend des collines de la vallée de Cynon : un champion gallois dont le nom est resté secret jusqu’au bout la porte jusqu’à Mountain Ash, en hommage à Guto Nyth Brân, le coureur mort en 1737 après sa plus belle course.",
+      "type": "course sur route du Nouvel An avec rite commémoratif (dépôt de couronne et course aux flambeaux)",
+      "lieu": {
+        "ville": "Mountain Ash (Aberpennar) et Llanwynno",
+        "region": "Vallée de Cynon, Rhondda Cynon Taf, Galles du Sud",
+        "pays": "Royaume-Uni (Pays de Galles)",
+        "contexte": "Ancien bourg minier étiré au fond d’une vallée boisée des Valleys gallois ; la petite église St Gwynno de Llanwynno se tient sur les hauteurs, au milieu des landes et des forêts. Fin décembre, la nuit tombe vers 16 h 15 : courses dans le noir, froid humide, pluie et vent fréquents."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026 : courses d’enfants à partir de 17 h, arrivée du coureur mystère vers 18 h 05, feu d’artifice vers 18 h 15, courses élite à 18 h 30 (hommes) et 18 h 55 (femmes), course populaire à 19 h 30. Vendredi 31 décembre 2027, horaires à confirmer.",
+        "regle": "Chaque 31 décembre. Autrefois calée pour finir à minuit, la soirée a été avancée pour les familles et se termine aujourd’hui vers 21 h 30 ; le programme précis est publié chaque année par le conseil de Rhondda Cynon Taf."
+      },
+      "resume": "Fondées en 1958 par le coureur local Bernard Baldwin, les Nos Galan Road Races honorent Griffith Morgan, dit Guto Nyth Brân, né en 1700 sur les hauteurs de Llanwynno, dont on dit qu’il pouvait courir jusqu’à Pontypridd et revenir avant que la bouilloire ne bouille. La soirée commence par un office à l’église de Llanwynno et une couronne déposée sur sa tombe, puis une torche est allumée et portée jusqu’au centre de Mountain Ash par le « coureur mystère », une vedette du sport galloise dont l’identité reste secrète jusqu’au soir même : Jess Fishlock, footballeuse la plus capée du pays, en 2025. La flamme allume le brasier de Nos Galan qui donne le départ des courses de 5 km, trois tours du centre-ville, avec des centaines de coureurs souvent déguisés. Interrompues en 1973 pour des raisons de circulation, relancées en 1984 avec 14 coureurs, les courses ont réuni en 2017 plus de 1 700 participants et 10 000 spectateurs.",
+      "moment": "L’arrivée du coureur mystère dans Oxford Street, torche enflammée levée, encadré de deux coureurs d’escorte, qui allume le brasier de Nos Galan près de la statue de Guto Nyth Brân devant la foule massée dans la nuit.",
+      "moments": [
+        {
+          "quand": "Fin d’après-midi",
+          "titre": "L’hommage de Llanwynno",
+          "texte": "Office à l’église St Gwynno, puis couronne déposée sur la tombe de Guto Nyth Brân dans le cimetière perché ; la torche y est allumée."
+        },
+        {
+          "quand": "À partir de 17 h",
+          "titre": "Les courses des enfants",
+          "texte": "Un tour de ville (600 m) pour les 8-11 ans, deux tours (1,2 km) pour les 12-15 ans, sous les encouragements des familles."
+        },
+        {
+          "quand": "Vers 18 h 05",
+          "titre": "Le coureur mystère",
+          "texte": "La flamme entre dans Oxford Street : la foule découvre enfin le nom du champion, qui allume le brasier ; le feu d’artifice suit vers 18 h 15."
+        },
+        {
+          "quand": "18 h 30 et 18 h 55",
+          "titre": "Les courses élite",
+          "texte": "Hommes puis femmes s’affrontent sur 5 km dans les rues illuminées pour les coupes Bernard Baldwin et Lillian Board."
+        },
+        {
+          "quand": "19 h 30",
+          "titre": "La course populaire",
+          "texte": "Le peloton du 5 km grand public, où l’on croise super-héros, pères Noël et costumes improvisés, avant de rentrer fêter la nouvelle année."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Mountain Ash est à une trentaine de kilomètres au nord-ouest de Cardiff, desservie par la ligne ferroviaire d’Aberdare. Le soir de la course, le centre est fermé à la circulation : navettes depuis le collège de Mountain Ash (CF45 4DG) et le terrain de rugby (CF45 4DA) jusqu’à l’hôtel de ville."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez avant 18 h pour trouver une place le long d’Oxford Street : l’apparition du coureur mystère et l’allumage du brasier sont l’instant le plus attendu. Les inscriptions se font uniquement à l’avance, aucune sur place."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "L’hommage à Llanwynno est un moment de recueillement dans un cimetière de campagne : discrétion, pas de photo au flash pendant le dépôt de couronne. Les déguisements doivent rester portés (pas de chariot ni de poussette), sans danger ni caractère offensant, et ne pas dépasser 90 cm de diamètre."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Nuit noire, froid et souvent pluie : vêtements chauds, imperméable et chaussures qui ne craignent pas l’eau. Une petite fête foraine pour les enfants s’installe sur le parking de Henry Street."
+        }
+      ],
+      "le_saviez_vous": "Selon la légende, Guto Nyth Brân a couru les 12 miles (environ 19 km) de Newport à l’église de Bedwas en 53 minutes pour battre un rival nommé Prince, puis s’est effondré, mort, à 37 ans, lorsque son amie Siân lui a donné une tape dans le dos à l’arrivée ; le Dictionnaire de biographie galloise rappelle que ce récit mêle quelques faits avérés à beaucoup de fable."
+    }
+  }
 }

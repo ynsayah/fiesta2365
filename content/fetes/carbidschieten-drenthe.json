@@ -25,8 +25,8 @@
     "en": "Carbidschieten, New Year's Eve carbide shooting"
   },
   "description": {
-    "fr": "Le dernier jour de l'année, dans les fermes de l'est des Pays-Bas, des bandes d'amis alignent de vieux bidons à lait inclinés : une pincée de carbure de calcium mouillée, une balle en plastique en guise de bouchon, une flamme près d'un petit trou… et la détonation résonne sur les champs pour « chasser » la vieille année. Soupe aux pois, beignets et concours de distance accompagnent ce rite inscrit à l'inventaire du patrimoine immatériel néerlandais.",
-    "en": "On the last day of the year, on farms in the eastern Netherlands, groups of friends line up tilted old milk churns: a pinch of dampened calcium carbide, a plastic ball as a stopper, a flame at a small hole… and the bang echoes across the fields to 'shoot out' the old year. Pea soup, doughnuts and distance contests go with this rite, listed in the Dutch intangible heritage inventory."
+    "fr": "Le dernier jour de l'année, dans les prés du nord et de l'est des Pays-Bas, des équipes d'amis alignent de vieux bidons à lait inclinés : quelques morceaux de carbure de calcium mouillés, un ballon en guise de bouchon, une flamme approchée d'un petit trou… et la détonation résonne sur les champs pour « chasser » la vieille année. Encadré par les communes et inscrit depuis 2014 au patrimoine immatériel néerlandais, ce rite connaît un nouvel essor avec l'interdiction des feux d'artifice pour les particuliers.",
+    "en": "On the last day of the year, in the fields of the northern and eastern Netherlands, teams of friends line up old tilted milk churns: a few lumps of wet calcium carbide, a ball as a stopper, a flame held to a small hole… and the blast rolls across the fields to 'chase away' the old year. Regulated by the municipalities and listed as Dutch intangible heritage since 2014, the rite is booming again now that private fireworks are banned."
   },
   "photos": [
     {
@@ -51,10 +51,94 @@
   ],
   "sources": [
     "https://immaterieelerfgoed.nl/en/carbidschieten",
-    "https://www.nhnieuws.nl/nieuws/328427/carbidschieten-op-oudejaarsdag-wordt-immaterieel-erfgoed/"
+    "https://www.nhnieuws.nl/nieuws/328427/carbidschieten-op-oudejaarsdag-wordt-immaterieel-erfgoed/",
+    "https://nos.nl/artikel/2356653-carbidschiet-stichting-waarschuwt-voor-risico-s-nu-populariteit-stijgt",
+    "https://www.maxvandaag.nl/sessies/themas/media-cultuur/toch-knallend-het-nieuwe-jaar-in-carbidschieten-wint-aan-populariteit-door-vuurwerkverbod-maar-wat-is-toegestaan/",
+    "https://www.dutchnews.nl/2014/06/exploding_milk_churns_become_a",
+    "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/volgend-jaar-allemaal-carbidschieten-gemeenten-aan-zet",
+    "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/wet-en-regelgeving/drentse-carbid-campagne-wekt-landelijke-interesse",
+    "https://www.hartvannederland.nl/entertainment/evenementen/artikelen/knallend-het-oude-jaar-uit-kilos-carbid-vliegen-door-lucht",
+    "https://www.hartvannederland.nl/algemeen-nieuws/artikelen/eerste-carbidshot-van-het-jaar-wordt-gelost-in-kampen",
+    "https://www.noordenveld.nl/file/melding-carbidschieten-2025-2026",
+    "https://en.aalten.nl/carbidschieten",
+    "https://www.youtube.com/watch?v=EMfQMq0JbBk",
+    "https://www.youtube.com/watch?v=bbfHSkzImwA"
   ],
   "featured": false,
   "added": "2026-12-25",
   "updated": "2026-12-25",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "carbidschieten-drenthe.svg",
+    "added": "2026-12-25",
+    "alt": {
+      "fr": "Au soleil bas de l'après-midi du 31 décembre, une rangée de bidons à lait inclinés crache flammes et fumée blanche dans un pré givré de Drenthe, tandis que les ballons s'envolent au-dessus du champ."
+    },
+    "palette": [
+      "#262b2a",
+      "#7b7a66",
+      "#bdbaac",
+      "#dfd2b6",
+      "#d9692a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le 31 décembre, dans les prés de Drenthe, des rangées de vieux bidons à lait tonnent jusqu'au crépuscule et propulsent des ballons à des dizaines de mètres pour « chasser » l'année qui s'en va.",
+      "type": "tradition rurale de la Saint-Sylvestre (tir au carbure), inscrite au patrimoine immatériel néerlandais",
+      "lieu": {
+        "ville": "Villages et fermes de Drenthe (Gasselte, Beilen, Eelde, Meppen…)",
+        "region": "Drenthe, et plus largement le nord et l'est des Pays-Bas (Groningue, Overijssel, Frise, Achterhoek)",
+        "pays": "Pays-Bas",
+        "contexte": "Plaine agricole de prés et de champs bordés de bouleaux et de chênes, villages-esdorpen aux grandes fermes à toit de chaume ; fin décembre, jours très courts (soleil levé vers 8 h 45, couché vers 16 h 30), ciel gris ou givre, températures autour de 0 à 5 °C."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026, en journée ; vendredi 31 décembre 2027. En Drenthe, le tir est généralement permis à partir de 10 h, jusqu'à 18 h dans plusieurs communes (horaires variables selon les communes).",
+        "regle": "Chaque 31 décembre. Le tir n'est pas national : chaque commune le fixe dans son règlement de police (APV), avec horaires, distances minimales et souvent déclaration préalable ; certaines villes l'interdisent."
+      },
+      "resume": "Le carbidschieten consiste à déposer quelques morceaux de carbure de calcium mouillés dans un bidon à lait fermé : le gaz acétylène s'accumule, on l'enflamme par un petit trou et la détonation projette le ballon qui sert de bouchon à plusieurs dizaines de mètres. Apparu à la fin du XIXe siècle, quand le carbure servait à l'éclairage, il est devenu au XXe siècle le grand rituel bruyant du dernier jour de l'année dans les campagnes du nord et de l'est. Inscrit en 2014 à l'inventaire national du patrimoine immatériel, il connaît un regain spectaculaire : les ventes de carbure ont doublé entre 2015 et 2019, et l'interdiction des feux d'artifice pour les particuliers, en vigueur pour la première fois au passage 2026-2027, l'a encore dopé. En Drenthe, les tireurs s'organisent en équipes autour d'un « BOCK », responsable de la sécurité reconnaissable à sa casquette.",
+      "moment": "Au soleil bas de l'après-midi du 31 décembre, une rangée de bidons à lait inclinés crache flammes et fumée blanche dans un pré givré de Drenthe, tandis que les ballons s'envolent au-dessus du champ.",
+      "moments": [
+        {
+          "quand": "Semaines précédentes",
+          "titre": "Déclaration et préparatifs",
+          "texte": "Les équipes déclarent leur terrain à la commune, souvent avec un plan précisant le point et la direction de tir, obtiennent l'accord du fermier et achètent le carbure."
+        },
+        {
+          "quand": "31 décembre, dès 10 h",
+          "titre": "Les premières détonations",
+          "texte": "Sur les prés hors des villages, les bidons sont calés et inclinés ; les premières salves résonnent dans toute la campagne, et ne s'arrêtent guère de la journée."
+        },
+        {
+          "quand": "Après-midi",
+          "titre": "Salves en rangées",
+          "texte": "Les groupes alignent parfois des dizaines de bidons et tirent en série ; à Gasselte, une « machine à détonations » rotative projette les ballons sur un terrain de fête où l'on boit un verre entre voisins."
+        },
+        {
+          "quand": "Vers 16 h 30-18 h",
+          "titre": "Dernières salves au crépuscule",
+          "texte": "Le soleil se couche tôt et la plupart des communes de Drenthe ferment le créneau à 18 h ; le tir de nuit est déconseillé par les organisateurs eux-mêmes."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Assen, chef-lieu de la Drenthe, est à environ 2 h de train d'Amsterdam ; les tirs ont lieu dans les prés autour des villages, à rejoindre en voiture ou à vélo. Aucun programme centralisé : renseignez-vous auprès des communes ou de la presse régionale (RTV Drenthe)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 31 décembre entre 10 h et le coucher du soleil, quand la lumière rasante éclaire la fumée ; tenez-vous loin derrière les tireurs, jamais dans l'axe de tir, et protégez vos oreilles."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les tirs se font sur des terrains privés avec l'accord du propriétaire : on regarde de loin, on ne s'invite pas. Le carbure reste dangereux (blessures et décès sont recensés) ; ne participez jamais sans une équipe expérimentée et respectez les distances fixées par la commune, souvent 75 à 100 m des maisons et 300 m des étables."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Prés boueux ou gelés, vent et froid humide : bottes, vêtements chauds et imperméables, bonnet et protections auditives."
+        }
+      ],
+      "le_saviez_vous": "En juin 2014, le carbidschieten est devenu le 50e élément de l'inventaire néerlandais du patrimoine immatériel ; en 2023, sa variante urbaine de Kampen, le melkbusschieten, qui se pratique encore avec des couvercles et en pleine ville, y a été inscrite à son tour."
+    }
+  }
 }

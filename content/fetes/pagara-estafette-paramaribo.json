@@ -19,7 +19,7 @@
       "end": "2026-12-31"
     }
   ],
-  "rule": "Chaque 31 décembre (Owru Yari, la Saint-Sylvestre surinamaise), de la fin de matinée jusqu'au soir",
+  "rule": "Chaque 31 décembre (Owru Yari, la Saint-Sylvestre surinamaise), départ vers midi, jusqu'en fin d'après-midi ; parcours fixé chaque année par la fondation Owru Yari Fest",
   "name": {
     "fr": "Pagara Estafette, l'Owru Yari de Paramaribo",
     "en": "Pagara Estafette, Paramaribo's Owru Yari",
@@ -33,16 +33,16 @@
     "bn": "পাগারা এস্তাফেত, পারামারিবোর ওউরু ইয়ারি"
   },
   "description": {
-    "fr": "Le 31 décembre, les commerces de Paramaribo ferment tôt et le centre-ville devient une immense fête de rue : on y déroule d'interminables rubans de pétards rouges, les « pagara », que l'on allume l'un après l'autre comme un relais d'un quartier à l'autre. Musique kaseko et soca, bière Parbo et nuages de fumée rouge composent la fête la plus populaire du Suriname, où se mêlent Créoles, Hindoustanis, Javanais, Chinois et Marrons.",
-    "en": "On 31 December Paramaribo's shops close early and the old town becomes one huge street party: endless strings of red firecrackers, the 'pagara', are laid out and lit one after another like a relay across the centre. Kaseko and soca music, Parbo beer and clouds of red smoke make it Suriname's most popular celebration, shared by Creoles, Hindustanis, Javanese, Chinese and Maroons.",
-    "es": "El 31 de diciembre las tiendas de Paramaribo cierran temprano y el centro se convierte en una enorme fiesta callejera: interminables tiras de petardos rojos, los «pagara», se encienden una tras otra como un relevo. Música kaseko y soca, cerveza Parbo y nubes de humo rojo hacen de ella la fiesta más popular de Surinam, compartida por todas sus comunidades.",
-    "pt": "Em 31 de dezembro as lojas de Paramaribo fecham cedo e o centro vira uma enorme festa de rua: fileiras intermináveis de bombinhas vermelhas, os «pagara», são acesas uma após a outra como numa estafeta. Música kaseko e soca, cerveja Parbo e nuvens de fumo vermelho fazem dela a festa mais popular do Suriname, partilhada por todas as comunidades.",
-    "de": "Am 31. Dezember schließen in Paramaribo die Geschäfte früh, und die Altstadt wird zu einem riesigen Straßenfest: endlose Ketten roter Knallkörper, die »Pagara«, werden ausgelegt und wie in einer Staffel nacheinander gezündet. Kaseko und Soca, Parbo-Bier und rote Rauchwolken machen es zum beliebtesten Fest Surinams, gefeiert von allen Volksgruppen.",
-    "ru": "31 декабря магазины Парамарибо закрываются рано, и старый город превращается в огромный уличный праздник: бесконечные ленты красных петард «пагара» раскладывают и поджигают одну за другой, как в эстафете. Музыка касеко и сока, пиво Parbo и облака красного дыма делают его самым любимым праздником Суринама для всех его народов.",
-    "zh": "12月31日，帕拉马里博的商店早早关门，老城变成一场盛大的街头派对：人们铺开长长的红色鞭炮“帕加拉”，像接力一样一串接一串点燃。卡塞科与索卡音乐、帕博啤酒和弥漫的红烟，让它成为苏里南各族民众共享的最受欢迎的节日。",
-    "hi": "31 दिसंबर को पारामारिबो की दुकानें जल्दी बंद हो जाती हैं और पुराना शहर एक विशाल सड़क उत्सव बन जाता है: लाल पटाखों की लंबी-लंबी लड़ियाँ, 'पगारा', बिछाई जाती हैं और रिले की तरह एक के बाद एक जलाई जाती हैं। कसेको और सोका संगीत, पारबो बीयर और लाल धुएँ के बादल इसे सूरीनाम के सभी समुदायों का सबसे लोकप्रिय उत्सव बनाते हैं।",
-    "ar": "في 31 ديسمبر تغلق متاجر باراماريبو مبكرًا ويتحول وسط المدينة إلى احتفال شارع ضخم: تُفرش سلاسل طويلة من المفرقعات الحمراء «باغارا» وتُشعل واحدة تلو الأخرى كسباق تتابع. موسيقى الكاسيكو والسوكا وبيرة باربو وسحب الدخان الأحمر تجعلها أكثر احتفالات سورينام شعبية بين كل مكوّناتها.",
-    "bn": "৩১ ডিসেম্বর পারামারিবোর দোকান তাড়াতাড়ি বন্ধ হয় আর পুরোনো শহর এক বিশাল পথ-উৎসবে পরিণত হয়: লাল পটকার দীর্ঘ মালা, 'পাগারা', বিছিয়ে রিলের মতো একটার পর একটা জ্বালানো হয়। কাসেকো ও সোকা সংগীত, পারবো বিয়ার আর লাল ধোঁয়ার মেঘ একে সুরিনামের সব সম্প্রদায়ের সবচেয়ে জনপ্রিয় উৎসব করে তোলে।"
+    "fr": "Le 31 décembre, le centre de Paramaribo devient piéton et se transforme en immense fête de rue. Vers midi, depuis la Jodenbreestraat, de longs rubans de pétards rouges, les « pagara », sont allumés l'un après l'autre comme un relais vers la Domineestraat, Spanhoek et l'Issa Sivaplein, pour chasser le négatif de l'année. Cinq scènes de kaseko, soca et dancehall, stands de rue et nuages de fumée réunissent plus de 50 000 personnes jusqu'en fin d'après-midi.",
+    "en": "On 31 December the centre of Paramaribo goes car-free and becomes one huge street party. Around noon, from Jodenbreestraat, long strings of red firecrackers, the 'pagara', are lit one after another like a relay towards Domineestraat, Spanhoek and Issa Sivaplein, to chase away the year's bad luck. Five stages of kaseko, soca and dancehall, street stalls and clouds of smoke draw more than 50,000 people until late afternoon.",
+    "es": "El 31 de diciembre, el centro de Paramaribo se vuelve peatonal y se transforma en una inmensa fiesta callejera. Hacia el mediodía, desde la Jodenbreestraat, largas tiras de petardos rojos, los «pagara», se encienden una tras otra como un relevo hacia la Domineestraat, Spanhoek y la Issa Sivaplein, para ahuyentar lo negativo del año. Cinco escenarios de kaseko, soca y dancehall, puestos callejeros y nubes de humo reúnen a más de 50 000 personas hasta el final de la tarde.",
+    "pt": "Em 31 de dezembro, o centro de Paramaribo vira área de pedestres e se transforma numa imensa festa de rua. Por volta do meio-dia, a partir da Jodenbreestraat, longas fitas de bombinhas vermelhas, as “pagara”, são acesas uma após a outra, como num revezamento, rumo à Domineestraat, ao Spanhoek e à Issa Sivaplein, para espantar o negativo do ano. Cinco palcos de kaseko, soca e dancehall, barracas de rua e nuvens de fumaça reúnem mais de 50 mil pessoas até o fim da tarde.",
+    "de": "Am 31. Dezember wird das Zentrum von Paramaribo zur Fußgängerzone und verwandelt sich in ein riesiges Straßenfest. Gegen Mittag werden ab der Jodenbreestraat lange Ketten roter Böller, die „Pagara“, eine nach der anderen gezündet – wie ein Staffellauf in Richtung Domineestraat, Spanhoek und Issa Sivaplein –, um das Negative des Jahres zu vertreiben. Fünf Bühnen mit Kaseko, Soca und Dancehall, Straßenstände und Rauchwolken locken bis zum späten Nachmittag mehr als 50.000 Menschen an.",
+    "ru": "31 декабря центр Парамарибо становится пешеходным и превращается в огромный уличный праздник. Около полудня от улицы Йоденбреестрат одну за другой поджигают длинные ленты красных петард — «пагара», — словно передавая эстафету в сторону Доминестрат, Спанхука и площади Исса-Сиваплейн, чтобы прогнать всё негативное, накопившееся за год. Пять сцен с касеко, сокой и дэнсхоллом, уличные лотки и клубы дыма собирают более 50 000 человек до конца дня.",
+    "zh": "12月31日，帕拉马里博市中心禁止车辆通行，变成一场盛大的街头派对。正午前后，从约登布雷街（Jodenbreestraat）开始，一长串一长串的红色鞭炮——“pagara”——被依次点燃，如同接力一般延伸向多米尼街（Domineestraat）、斯潘胡克（Spanhoek）和伊萨·西瓦广场（Issa Sivaplein），以驱散一年的晦气。五座舞台上演卡塞科（kaseko）、索卡和舞厅雷鬼音乐，街边摊位林立，烟雾弥漫，直到傍晚时分，共吸引五万多人参与。",
+    "hi": "31 दिसंबर को पारामारिबो का केंद्र केवल पैदल यात्रियों के लिए हो जाता है और एक विशाल सड़क-उत्सव में बदल जाता है। दोपहर के आसपास जोडनब्रेस्ट्राट से लाल पटाखों की लंबी लड़ियाँ, जिन्हें “पगारा” कहते हैं, एक के बाद एक जलाई जाती हैं, मानो रिले दौड़ हो, जो डोमिनेस्ट्राट, स्पानहुक और इस्सा सिवाप्लेन की ओर बढ़ती जाती हैं, ताकि साल भर की नकारात्मकता दूर भगाई जा सके। कासेको, सोका और डांसहॉल के पाँच मंच, सड़क किनारे के स्टॉल और धुएँ के बादल देर दोपहर तक 50,000 से अधिक लोगों को एक साथ जुटाए रखते हैं।",
+    "ar": "في 31 ديسمبر، يتحوّل وسط باراماريبو إلى منطقة للمشاة وإلى حفل شارع هائل. ونحو الظهيرة، تُشعَل انطلاقًا من شارع يودنبريستراط شرائط طويلة من المفرقعات الحمراء، تُعرف بـ«الباغارا»، واحدًا تلو الآخر كأنها سباق تتابع، باتجاه دومينيستراط وسبانهوك وساحة إيسا سيفابلين، لطرد سلبيات العام. وتجمع خمس منصات لموسيقى الكاسيكو والسوكا والدانسهول، وأكشاك الشارع، وسُحب الدخان، أكثر من 50 ألف شخص حتى آخر العصر.",
+    "bn": "৩১ ডিসেম্বর পারামারিবোর কেন্দ্র শুধু পথচারীদের জন্য খুলে দেওয়া হয় এবং এক বিশাল পথ-উৎসবে পরিণত হয়। দুপুরের দিকে ইয়োডেনব্রেস্ত্রাত থেকে লাল পটকার লম্বা মালা, যাদের বলা হয় “পাগারা”, একটার পর একটা জ্বালানো হয়, যেন রিলে দৌড়, ডোমিনেস্ত্রাত, স্পানহুক ও ইসা সিভাপ্লেইনের দিকে, বছরের যত অশুভ তাড়িয়ে দিতে। কাসেকো, সোকা ও ড্যান্সহলের পাঁচটি মঞ্চ, রাস্তার স্টল আর ধোঁয়ার মেঘ বিকেলের শেষ পর্যন্ত ৫০ হাজারেরও বেশি মানুষকে একত্র করে।"
   },
   "translations_machine": [
     "es",
@@ -71,10 +71,92 @@
   ],
   "sources": [
     "https://www.adventuress-travel-magazine.com/Pagara.html",
-    "https://keynews.sr/succesvolle-december-owru-yari-tour-2022-voor-sabakoe"
+    "https://keynews.sr/succesvolle-december-owru-yari-tour-2022-voor-sabakoe",
+    "https://www.surinametimes.com/artikel/owru-yari-festival-zet-in-op-verdere-professionalisering-en-toeristische-ontwikkeling",
+    "https://www.srherald.com/suriname/2025/12/29/organisatie-owru-yari-fest-volledig-klaar-voor-grootste-festival-van-het-jaar/",
+    "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/79147",
+    "https://keynews.sr/hoe-31-december-is-uitgegroeid-tot-een-feest-van-bedaki-naar-owru-yari-fest",
+    "https://suriname-mirror.blogspot.com/2019/12/owru-yari-pagara-estafette-trekt-weer.html",
+    "https://places2gosuriname.nl/owru-yari-oud-en-nieuw-suriname/",
+    "https://matadornetwork.com/nights/new-years-eve-firecracker-show-in-suriname",
+    "https://www.youtube.com/watch?v=g8uOzpIrXos",
+    "https://www.youtube.com/watch?v=8CPZI7asOL8"
   ],
   "featured": false,
   "added": "2026-12-24",
-  "updated": "2026-12-24",
-  "by": "agent"
+  "updated": "2026-12-25",
+  "by": "agent",
+  "illustration": {
+    "file": "pagara-estafette-paramaribo.svg",
+    "added": "2026-12-25",
+    "alt": {
+      "fr": "Midi, le départ de la Pagara Estafette dans la Jodenbreestraat : le premier ruban de pétards rouges s'embrase au ras du sol dans un nuage de fumée, devant la foule massée derrière les barrières."
+    },
+    "palette": [
+      "#1e1a22",
+      "#c8cac6",
+      "#f4f0e4",
+      "#c8102e",
+      "#f5a623"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le 31 décembre à midi, au cœur de Paramaribo, des centaines de mètres de pétards rouges s'embrasent l'un après l'autre, un relais assourdissant qui chasse les malheurs de l'année devant des dizaines de milliers de fêtards.",
+      "type": "fête de rue de la Saint-Sylvestre (Owru Yari) et relais de pétards",
+      "lieu": {
+        "ville": "Paramaribo",
+        "region": "Centre historique, district de Paramaribo",
+        "pays": "Suriname",
+        "contexte": "Rues commerçantes du centre (Jodenbreestraat, Domineestraat, Steenbakkerijstraat, Zwartenhovenbrugstraat, Issa Sivaplein), au bord du fleuve Suriname, à deux pas du centre-ville historique classé par l'Unesco et de ses maisons de bois ; fin décembre, chaleur humide d'environ 30 °C et averses possibles."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026 et vendredi 31 décembre 2027, de 10 h à 17-18 h environ, départ du relais vers midi.",
+        "regle": "Chaque 31 décembre, jour d'Owru Yari (« vieille année » en sranan) ; horaires et parcours sont fixés chaque année par la fondation Owru Yari Fest avec la police et les pompiers."
+      },
+      "resume": "Autrefois, chaque commerçant du centre de Paramaribo faisait exploser sa propre « pagara », un long ruban de pétards rouges, le 31 décembre vers midi, pour chasser le négatif de l'année écoulée. Henna Brunings, alors au conseil de Surifesta, eut l'idée de les relier en un relais, la Pagara Estafette, aujourd'hui institutionnalisée. Depuis la Jodenbreestraat, près du magasin Lucky Store, la mise à feu court vers la Domineestraat puis se divise vers Spanhoek et l'Issa Sivaplein, au milieu de cinq scènes musicales, de stands de nourriture et d'une foule estimée à plus de 50 000 personnes. Fin 2025, les organisateurs annonçaient environ seize pagara de 50 mètres et une vingtaine d'entreprises participantes.",
+      "moment": "Midi, le départ de la Pagara Estafette dans la Jodenbreestraat : le premier ruban de pétards rouges s'embrase au ras du sol dans un nuage de fumée, tandis que la foule massée derrière les barrières se bouche les oreilles.",
+      "moments": [
+        {
+          "quand": "Dès 8-10 h",
+          "titre": "Le centre devient piéton",
+          "texte": "Les rues sont fermées aux voitures, les scènes s'installent et la musique démarre vers 10 h : kaseko, kawina, soca, dancehall."
+        },
+        {
+          "quand": "Vers 12 h",
+          "titre": "Le départ du relais",
+          "texte": "La première pagara est allumée près de Lucky Store, dans la Jodenbreestraat, et la mise à feu se transmet de ruban en ruban, sous l'œil des pompiers armés d'extincteurs."
+        },
+        {
+          "quand": "Début d'après-midi",
+          "titre": "Fumée rouge et confettis de papier",
+          "texte": "Le relais se divise vers Spanhoek et l'Issa Sivaplein ; les rues se couvrent de débris de papier rouge et l'on danse devant les scènes des sponsors."
+        },
+        {
+          "quand": "17-18 h",
+          "titre": "Fin de la fête de rue",
+          "texte": "Le festival s'achève en fin d'après-midi, les équipes nettoient le centre et les rues rouvrent vers 20 h ; la soirée se poursuit en famille ou en fête jusqu'au décompte de minuit."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Le centre est fermé à la circulation : venez à pied ou garez-vous en périphérie (Waterkant, Keizerstraat et Maagdenstraat servent de déviations). Vols directs depuis Amsterdam vers l'aéroport Johan Adolf Pengel, à environ 45 km au sud de la ville."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez avant midi pour trouver une place le long du départ, dans la Jodenbreestraat ; les parcours peuvent changer d'une année à l'autre, vérifiez le programme publié par Owru Yari Fest dans la presse locale fin décembre."
+        },
+        {
+          "titre": "Respect des usages et sécurité",
+          "texte": "Ne franchissez pas les barrières ni la zone des explosions, et suivez les consignes de la police. Bouteilles en verre, drogues (dont les ballons de gaz hilarant), motos et scooters sont interdits ; les organisateurs déconseillent la venue avec de jeunes enfants et des poussettes. Mangez avant de boire."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Vêtements légers et clairs, chaussures fermées, chapeau, eau, bouchons d'oreilles (souvent distribués sur place) et éventuellement lunettes de protection : le bruit et la fumée sont intenses."
+        }
+      ],
+      "le_saviez_vous": "Selon l'historienne Mildred Caprino, le 31 décembre s'inscrit dans le « Bedaki », huit jours de repos du 25 décembre au 1er janvier hérités des Marrons, pendant lesquels on ne travaillait ni ne chassait : une coutume que ses dépositaires tiennent pour plus ancienne que le christianisme au Suriname."
+    }
+  }
 }

@@ -15,18 +15,18 @@
   "dates": [
     {
       "year": 2026,
-      "start": "2026-12-24",
+      "start": "2026-12-23",
       "end": "2026-12-27"
     }
   ],
-  "rule": "",
+  "rule": "Dates fixes : chaque année du 23 au 27 décembre (grande procession le 26), précédées d'une neuvaine à partir du 15",
   "name": {
     "fr": "Fiesta Grande de la Virgen de Andacollo",
     "en": "Great Feast of the Virgin of Andacollo"
   },
   "description": {
-    "fr": "Plus de cent « bailes chinos » — confréries de danseurs-musiciens aux flûtes taillées — rendent hommage jour et nuit à la « Chinita » dans un village minier du Norte Chico ; une tradition inscrite à l'UNESCO.",
-    "en": "More than a hundred 'bailes chinos' — brotherhoods of dancer-musicians with carved flutes — pay homage day and night to the 'Chinita' in a mining village of the Norte Chico; a tradition inscribed by UNESCO."
+    "fr": "Du 23 au 27 décembre, des dizaines de « bailes » — dont les chinos, danseurs-musiciens aux flûtes de roseau inscrits à l'UNESCO — rendent hommage jour et nuit à la « Chinita » dans un bourg minier du Norte Chico.",
+    "en": "From 23 to 27 December, dozens of 'bailes' – among them the chinos, dancer-musicians with reed flutes inscribed by UNESCO – pay homage day and night to the 'Chinita' in a mining town of the Norte Chico."
   },
   "translations_machine": [],
   "photos": [
@@ -70,10 +70,101 @@
     }
   ],
   "sources": [
-    "https://www.meteored.cl/noticias/ocio/fiesta-grande-de-la-virgen-de-andacollo-2025-conoce-la-programacion-y-actividades.html"
+    "https://www.meteored.cl/noticias/ocio/fiesta-grande-de-la-virgen-de-andacollo-2025-conoce-la-programacion-y-actividades.html",
+    "https://www.iglesia.cl/documentos_sac/14122022_421pm_639a22470c218.pdf",
+    "https://www.cultura.gob.cl/ministra/ministra-barattini-participo-en-fiesta-de-andacollo-y-celebro-con-los-bailes-chinos-su-condicion-de-patrimonio-de-la-humanidad/",
+    "https://ich.unesco.org/en/RL/baile-chino-00988",
+    "https://www.memoriachilena.gob.cl/602/w3-article-92442.html",
+    "https://en.wikipedia.org/wiki/Our_Lady_of_Andacollo",
+    "https://turismoregiondecoquimbo.cl/wp-content/uploads/2025/03/Destino-Andacollo-2022-FRANCES.pdf",
+    "https://www.meteored.cl/noticias/ocio/la-ciudad-entre-los-cerros-a-1-hora-de-coquimbo-que-destaca-por-su-fe-y-cielos-estrellados.html",
+    "https://www.aciprensa.com/noticias/68010/200-mil-fieles-saludaron-a-la-virgen-del-rosario-de-andacollo-en-chile-fotos",
+    "https://eldesconcierto.cl/opinion/doce-horas-caminando-andacollo-lo-que-la-fiesta-grande-nos-ensena-nuestra-historia-n5465065",
+    "https://radioriquelme.cl/2024/12/13/municipalidad-de-andacollo-y-parroquial-local-se-reunen-ycomprometen-una-colaboracion-mutua-para-el-bienestar-detodos-los-que-asisten-a-la-fiesta-grande",
+    "https://www.qsl.net/xq2fod/photo/stories/andacollo/andacollo.html",
+    "https://www.youtube.com/watch?v=1gi5MH4Psao",
+    "https://www.youtube.com/watch?v=pS6k5auo8dM"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-25",
+  "by": "agent",
+  "illustration": {
+    "file": "andacollo.svg",
+    "added": "2026-12-25",
+    "alt": {
+      "fr": "La grande procession du 26 décembre en fin d'après-midi : la Vierge d'Andacollo, portée par ses anderos sous les fleurs et le papier découpé, sort de la basilique de bois tandis que les files de chinos sautent et soufflent dans leurs flûtes devant elle."
+    },
+    "palette": [
+      "#1e1216",
+      "#d29a62",
+      "#3e6a93",
+      "#f0d8ae",
+      "#2f5d8a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Chaque 26 décembre, dans un bourg minier perché à 1 100 m au-dessus de La Serena, des confréries de « chinos » sautent en deux files au son de flûtes stridentes pour escorter la petite Vierge d'Andacollo, la « Chinita », hors de sa basilique.",
+      "type": "pèlerinage marial et fête patronale, danses religieuses des « bailes chinos » (patrimoine immatériel de l'UNESCO)",
+      "lieu": {
+        "ville": "Andacollo",
+        "region": "Province d'Elqui, région de Coquimbo (Norte Chico)",
+        "pays": "Chili",
+        "contexte": "Petite ville minière (or et cuivre) nichée à environ 1 100 m d'altitude dans les hauteurs de la cordillère de la Côte, à 54 km de La Serena par une route en lacets ; fin décembre, c'est le plein été austral : ciel limpide, soleil brûlant, collines arides où l'ombre est rare."
+      },
+      "dates": {
+        "texte": "Du mercredi 23 au dimanche 27 décembre 2026, avec la journée de la Vierge le samedi 26 ; du jeudi 23 au lundi 27 décembre 2027, journée principale le dimanche 26. Horaires détaillés publiés chaque année par le sanctuaire.",
+        "regle": "Dates fixes : la Fiesta Grande dure du 23 au 27 décembre, précédée d'une neuvaine à partir du 15 ; le 26 décembre commémore la découverte légendaire de l'image par un mineur et son couronnement le 26 décembre 1901. Une « Fiesta Chica » a lieu le premier dimanche d'octobre."
+      },
+      "resume": "Andacollo vénère depuis le XVIe siècle une petite statue de bois de Notre-Dame du Rosaire qu'un Indien aurait trouvée près des mines, selon la légende la plus répandue, et que l'on surnomme affectueusement la « Chinita ». Pendant cinq jours, des dizaines de « bailes » religieux venus de tout le Norte Chico se relaient sur la place devant la basilique : chinos aux flûtes de roseau jouées en dansant, danzantes et turbantes aux costumes colorés, chacun dirigé par son cacique et son tambour. Beaucoup de pèlerins arrivent à pied, de nuit, au terme d'une marche d'une douzaine d'heures, et certains finissent à genoux jusqu'au sanctuaire. La municipalité a estimé à plus de 200 000 le nombre de fidèles sur les cinq jours en 2017, et les bailes chinos sont inscrits depuis 2014 sur la Liste représentative du patrimoine culturel immatériel de l'UNESCO.",
+      "moment": "La grande procession du 26 décembre en fin d'après-midi : la Vierge, portée par ses « anderos » sous une pluie de fleurs et de papier découpé, sort de la basilique de bois tandis que les files de chinos sautent et soufflent dans leurs flûtes devant elle.",
+      "moments": [
+        {
+          "quand": "23 décembre, soir",
+          "titre": "La translation de la Vierge",
+          "texte": "Après les vêpres et la messe, l'image quitte le vieux temple de 1772 pour la grande basilique, au cours d'un rite de la lumière (vers 21 h en 2022)."
+        },
+        {
+          "quand": "24 décembre, matin",
+          "titre": "L'accueil des bailes",
+          "texte": "Une messe reçoit les danses religieuses (10 h en 2022) ; dès lors, les confréries se succèdent sans relâche pour saluer la « Chinita », jusqu'à la messe de minuit."
+        },
+        {
+          "quand": "25 décembre, nuit",
+          "titre": "La veillée",
+          "texte": "Messes dès l'aube, puis grande veillée nocturne (22 h en 2022) ; les marcheurs partis de La Serena ou de Coquimbo arrivent au petit matin."
+        },
+        {
+          "quand": "26 décembre",
+          "titre": "Le jour de la Vierge",
+          "texte": "Messe solennelle présidée par l'archevêque de La Serena (11 h en 2022), puis procession de l'image dans les rues (17 h en 2022), avec haltes devant les autels familiaux."
+        },
+        {
+          "quand": "27 décembre, matin",
+          "titre": "La despedida",
+          "texte": "Messe d'adieu (10 h en 2022) et retour de l'image vers le temple paroissial, salué une dernière fois par les danses."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Andacollo se trouve à 54 km de La Serena et de Coquimbo, environ 1 h de route goudronnée mais sinueuse (D-43 puis D-51). Pendant la fête, la circulation est régulée et un périmètre est fermé autour du sanctuaire ; hébergement rare sur place, la plupart des visiteurs dorment à La Serena. Le « chemin du pèlerin » à pied compte 27 km."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 26 décembre pour la messe et la procession de fin d'après-midi ; le 24 ou le 25 pour voir les bailes défiler devant la basilique avec un peu moins de foule. Le matin, la lumière est plus douce et la chaleur supportable."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête de dévotion, pas un spectacle : ne coupez pas les files de danseurs, ne gênez pas la procession ni les pèlerins qui avancent à genoux, et demandez avant de photographier de près. Silence et tenue correcte dans la basilique pendant les offices."
+        },
+        {
+          "titre": "Climat et tenue",
+          "texte": "Soleil d'été intense à plus de 1 000 m et peu d'ombre : chapeau, crème solaire, eau et chaussures de marche ; une couche chaude pour les veillées, les nuits pouvant être plus fraîches en altitude."
+        }
+      ],
+      "le_saviez_vous": "La basilique d'Andacollo, achevée en 1893 après une vingtaine d'années de travaux, est bâtie en bois : longue de 70 m, flanquée de tours de 45 m, elle peut accueillir 10 000 personnes debout, et son maître-autel a été fabriqué à Paris."
+    }
+  }
 }

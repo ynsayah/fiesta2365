@@ -19,23 +19,105 @@
       "end": "2026-12-26"
     }
   ],
-  "rule": "",
+  "rule": "Calendrier lunaire bhoutanais : 11e mois, dates fixées par le temple ; pas d'édition en 2027, la suivante annoncée du 12 au 14 janvier 2028 (à confirmer)",
   "name": {
     "fr": "Nabji Lhakhang Drup",
     "en": "Nabji Lhakhang Drup"
   },
   "description": {
-    "fr": "Dans un temple accessible seulement à pied, au cœur du parc de Jigme Singye Wangchuck, des villageois monpa célèbrent le pacte de paix scellé par Guru Rinpoché entre deux rois, avec danses masquées et offrandes.",
-    "en": "In a temple reachable only on foot, in the heart of Jigme Singye Wangchuck National Park, Monpa villagers celebrate the peace pact sealed by Guru Rinpoche between two kings, with masked dances and offerings."
+    "fr": "Dans un village du parc Jigme Singye Wangchuck, à une demi-heure de marche de la piste, habitants et moines de Nabji et Korphu célèbrent le serment de paix scellé par Guru Rinpoché entre deux rois, avec danses masquées et bénédiction par le feu.",
+    "en": "In a village of Jigme Singye Wangchuck National Park, half an hour's walk from the road, the people and monks of Nabji and Korphu celebrate the peace pact sealed by Guru Rinpoche between two kings, with masked dances and a fire blessing."
   },
   "translations_machine": [],
   "photos": [],
   "videos": [],
   "sources": [
-    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf"
+    "https://abto.org.bt/webroot/images/files/Tentative_Festival_Dates_2026(2).pdf",
+    "https://www.windhorsetours.com/festival/nabji-lhakhang-drup/",
+    "https://bhutanpilgrimage.com/nabji-lhakhang-drup/",
+    "https://bhutanpilgrimage.com/nabji-lhakhang-a-place-where-guru-rinpoche-erected-a-stone-pillar-of-oath/",
+    "https://bca.clcs.edu.bt/2015/10/nabji-lhakhang",
+    "https://en.wikipedia.org/wiki/Nabji",
+    "https://raonline.ch/pages/bt/ecdu/bt_ecotrek04.html",
+    "https://www.bbs.bt/206801",
+    "https://www.youtube.com/watch?v=_73mBFPltM4",
+    "https://www.youtube.com/watch?v=hLrhUIUz3iQ"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-25",
+  "by": "agent",
+  "illustration": {
+    "file": "nabji-lhakhang-drup.svg",
+    "added": "2026-12-25",
+    "alt": {
+      "fr": "La nuit du Mewang devant le temple de Nabji : les villageois passent sous la bénédiction du feu, silhouettes découpées par les flammes dans la vallée obscure."
+    },
+    "palette": [
+      "#0e1424",
+      "#140f13",
+      "#e8752a",
+      "#f3d08a",
+      "#7a2a1f"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au fond du parc national Jigme Singye Wangchuck, à une demi-heure de marche de la dernière piste, un temple garde la pierre où deux rois ennemis auraient juré la paix devant Guru Rinpoché, et chaque hiver ses villageois la célèbrent par des danses masquées et une bénédiction par le feu.",
+      "type": "drup (fête rituelle bouddhique de village) : prières, danses masquées, bénédiction par le feu",
+      "lieu": {
+        "ville": "Nabji",
+        "region": "Gewog de Korphu, district de Trongsa",
+        "pays": "Bhoutan",
+        "contexte": "Village du centre-sud du Bhoutan, dans le parc national Jigme Singye Wangchuck, posé sur un versant au-dessus de champs en terrasses, dans les basses vallées tempérées des Montagnes Noires ; en décembre, saison sèche, journées claires et douces, nuits fraîches."
+      },
+      "dates": {
+        "texte": "Du jeudi 24 au samedi 26 décembre 2026 (dates publiques provisoires de l'Association des tour-opérateurs bhoutanais, à confirmer localement). Pas d'édition prévue dans l'année civile 2027 : la suivante est annoncée du 12 au 14 janvier 2028 par un voyagiste, sous réserve de confirmation.",
+        "regle": "Calendrier lunaire bhoutanais : la Drup annuelle a lieu au 11e mois, autour des 15e-20e jours selon le temple ; les dates sont fixées par le temple et la communauté, généralement un an à l'avance, et peuvent tomber en décembre ou en janvier."
+      },
+      "resume": "Selon la tradition, Guru Rinpoché réconcilia au VIIIe siècle Sindhu Raja, roi de Bumthang, et Nawoche, roi venu des plaines indiennes, qui s'étaient fait la guerre : les deux souverains jurèrent la paix ici, et le nom de Nabji viendrait de « na bjoe », « prêter serment ». Le temple, dont la tradition attribue la fondation à la princesse Khandro Tashi Khyidren, fille de Sindhu Raja, a été consacré par le tertön Dorje Lingpa puis agrandi au XIXe siècle ; il abrite un monolithe portant les empreintes de mains des deux rois et du Guru. Sa Drup annuelle, organisée à tour de rôle par les familles du village, suit le modèle de celle de Jambay Lhakhang, à Bumthang : prières, danses masquées issues des trésors de Dorje Lingpa et de Pema Lingpa, Mewang, la bénédiction par le feu, et Tercham, la danse sacrée nocturne. C'est une fête de communauté, pour les moines et les habitants de Nabji et de Korphu, où le visiteur est un invité discret.",
+      "moment": "La nuit du Mewang : devant le temple de Nabji, les villageois passent sous la bénédiction du feu, silhouettes découpées par les flammes, tandis que les cymbales résonnent dans la vallée obscure.",
+      "moments": [
+        {
+          "quand": "Jours de fête, en journée",
+          "titre": "Prières et danses masquées",
+          "texte": "Dans la cour du temple, moines et laïcs dansent les tsechams issus des révélations de Dorje Lingpa et de Pema Lingpa, au son des longues trompes et des tambours, devant les familles assises au sol."
+        },
+        {
+          "quand": "Au temple",
+          "titre": "La pierre du serment",
+          "texte": "Le monolithe du Nado, principale relique, porte les empreintes de mains attribuées à Guru Rinpoché, Sindhu Raja et Nawoche ; les entailles de ses bords seraient les coups d'épée des escortes royales."
+        },
+        {
+          "quand": "Nuit",
+          "titre": "Mewang, la bénédiction par le feu",
+          "texte": "Rite de purification par les flammes, au cœur de la nuit ; le programme exact et l'horaire sont à vérifier auprès des organisateurs chaque année."
+        },
+        {
+          "quand": "Nuit, réservé",
+          "titre": "Tercham",
+          "texte": "La « danse du trésor », danse sacrée nue exécutée de nuit, que la légende fait remonter à Guru Rinpoché dansant pour distraire les démons qui détruisaient le temple ; la tradition de Jambay Lhakhang dériverait de Nabji. Photos et vidéos interdites sans autorisation explicite."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Nabji se trouve à environ 110-115 km de Trongsa, soit 3 à 4 heures de route via la route Trongsa-Gelephu, puis une piste jusqu'à l'école primaire du village et environ 30 minutes de montée à pied. Au Bhoutan, la visite se fait avec un guide et un voyagiste agréé ; des gîtes chez l'habitant certifiés existent à Nabji et à Korphu."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Venez la veille pour vous installer chez l'habitant ; les dates et le programme (Mewang, Tercham) ne sont confirmés que tard, faites-les vérifier par votre guide. Le sentier communautaire Nabji-Korphu, ouvert en 2006, se parcourt de novembre à avril : on peut y croiser langurs dorés et calaos à cou roux."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une cérémonie religieuse de village, pas un spectacle : suivez les consignes des organisateurs, ne photographiez ni ne filmez le Tercham et les rites réservés sans permission claire, ne traversez pas l'aire de danse, tournez autour du temple et des chortens dans le sens des aiguilles d'une montre, et retirez chapeau et chaussures à l'intérieur."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Tenue couvrant bras et jambes, sobre ; une écharpe kabney ou rachu est appréciée à l'intérieur des temples si le guide le propose. Journées douces et ensoleillées, nuits froides : polaire et lampe frontale pour les rites nocturnes, bonnes chaussures pour la montée."
+        }
+      ],
+      "le_saviez_vous": "Selon la tradition locale, le grand cyprès qui se dresse à l'entrée du temple de Nabji aurait poussé du bâton de marche que Guru Rinpoché planta en terre."
+    }
+  }
 }

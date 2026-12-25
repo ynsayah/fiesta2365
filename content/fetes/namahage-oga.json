@@ -96,10 +96,96 @@
   ],
   "sources": [
     "https://www.namahage-oga.akita.jp/english",
-    "https://www.japan.travel/en/japan-magazine/1902_namahage/"
+    "https://www.japan.travel/en/japan-magazine/1902_namahage/",
+    "https://www.namahage-oga.akita.jp/english/index.html",
+    "https://namahage-oga.akita.jp/english/densyokan.html",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-01078.html",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-01076.html",
+    "https://www.mlit.go.jp/tagengo-db/common/001561549.pdf",
+    "https://www.nippon.com/en/articles/-/16748",
+    "https://www.nippon.com/en/japan-video/ct051000039/the-demonical-but-droll-namahage-deities-of-oga-akita-prefecture.html",
+    "https://www.nippon.com/en/japan-topics/d00462/",
+    "https://tohokukanko.jp/en/attractions/print_10005.html",
+    "https://wikiwand.com/en/articles/Namahage",
+    "https://gulfnews.com/amp/story/entertainment%2Farts-culture%2Fjapanese-town-having-trouble-finding-new-festival-demons-as-population-ages-1.2149207",
+    "https://www.youtube.com/watch?v=lxAZhf22ASM",
+    "https://www.youtube.com/watch?v=4aJzZtTK3d0"
   ],
   "featured": false,
   "added": "2026-12-24",
-  "updated": "2026-12-24",
-  "by": "agent"
+  "updated": "2026-12-25",
+  "by": "agent",
+  "illustration": {
+    "file": "namahage-oga.svg",
+    "added": "2026-12-25",
+    "alt": {
+      "fr": "Le seuil d'une ferme enneigée, la nuit du 31 décembre : deux Namahage masqués, capes de paille hérissées, surgissent dans la lumière chaude de la porte coulissante ouverte, couteau de bois levé."
+    },
+    "palette": [
+      "#0e1726",
+      "#3e5a7a",
+      "#2a1d14",
+      "#e8a03c",
+      "#a8282a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir du 31 décembre, sur la péninsule d'Oga, des ogres masqués vêtus de paille de riz font trembler les planchers en grondant « Naku ko wa inee gā ? » — « Y a-t-il des pleurnichards ici ? » —, jusqu'à ce qu'une coupe de saké les adoucisse.",
+      "type": "rite de divinités visiteuses (raihō-shin), visite masquée de maison en maison",
+      "lieu": {
+        "ville": "Villages de la péninsule d'Oga (ville d'Oga)",
+        "region": "Préfecture d'Akita, Tōhoku",
+        "pays": "Japon",
+        "contexte": "Péninsule battue par les vents de la mer du Japon, au nord-ouest du Tōhoku, dominée par les monts Shinzan et Honzan d'où les Namahage sont censés descendre ; fin décembre, nuit précoce, froid humide et neige fréquente sur les fermes et les ruelles des hameaux."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026 et vendredi 31 décembre 2027, à la nuit tombée, dans chaque village qui perpétue le rite. Version publique : festival Namahage Sedo, du deuxième vendredi au dimanche de février, soit du 12 au 14 février 2027 selon cette règle (à confirmer).",
+        "regle": "Date fixe : le soir d'Ōmisoka (31 décembre). Le rite avait lieu autrefois au Koshōgatsu, le « petit Nouvel An » (15e jour du premier mois lunaire, vers la mi-février), et a été déplacé au 31 décembre après l'adoption du calendrier grégorien en 1873."
+      },
+      "resume": "Incarnations des divinités des monts Shinzan et Honzan, les Namahage descendent chaque fin d'année dans les hameaux d'Oga pour chasser le mal, promettre santé, bonnes récoltes et bonne pêche, et sermonner les paresseux. Leur nom viendrait de « namomi hagi », arracher les cloques que laisse la chaleur du foyer aux oisifs restés près de l'irori : d'où le grand couteau deba, aujourd'hui en bois ou en papier mâché. Masques d'ogre rouges ou bleus, cape de paille kede tressée avec la paille de l'année, les jeunes hommes du village entrent en tapant des pieds, puis le maître de maison les calme avec du saké et un repas de fête en promettant que les enfants seront sages. Classé bien culturel immatériel important en 1978, le rite est inscrit depuis 2018 au patrimoine immatériel de l'UNESCO, avec neuf autres traditions de raihō-shin.",
+      "moment": "Le seuil d'une ferme enneigée, la nuit du 31 décembre : deux Namahage masqués, capes de paille hérissées, surgissent dans la lumière chaude de la porte coulissante ouverte, couteau de bois levé.",
+      "moments": [
+        {
+          "quand": "Fin d'après-midi, 31 décembre",
+          "titre": "La métamorphose",
+          "texte": "Dans un lieu de réunion du village, les jeunes hommes enfilent la cape kede, les jambières de paille habaki et les bottes waragutsu, puis ajustent leurs masques : la paille et le masque signalent leur nature divine."
+        },
+        {
+          "quand": "À la nuit tombée",
+          "titre": "L'irruption",
+          "texte": "Par deux ou trois, les Namahage frappent, entrent en tapant des pieds sur les planchers, brandissent couteau et seau de bois teoke et grondent en dialecte : « Y a-t-il des pleurnichards ? Des paresseux ? »"
+        },
+        {
+          "quand": "Pendant la visite",
+          "titre": "Le saké qui apaise",
+          "texte": "Le maître de maison sert saké et mets du Nouvel An et assure que les enfants étudient bien ; les ogres, radoucis, font promettre à la famille de bien se conduire l'année suivante. Les brins de paille tombés de leur cape portent bonheur."
+        },
+        {
+          "quand": "Jusqu'au premier chant du coq",
+          "titre": "La tournée des maisons",
+          "texte": "Les Namahage repartent vers la maison suivante et achèvent traditionnellement leur tournée avant le premier chant du coq de la nouvelle année."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Oga se trouve à environ une heure d'Akita par la ligne JR Oga. Les visites du 31 décembre sont des rites privés, entre familles d'un même village : elles ne sont pas ouvertes au public. Pour les voir, le musée vivant Oga Shinzan Denshōkan rejoue une visite après un exposé de moins de 20 minutes (ouvert aussi les 31 décembre, 1er et 2 janvier), et le musée des Namahage voisin expose plus de 150 masques venus d'une soixantaine de villages."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Pour vivre l'ambiance en visiteur, le festival Namahage Sedo, au sanctuaire Shinzan, du deuxième vendredi au dimanche de février : danses autour du grand feu sacré et descente des Namahage aux torches dans la neige."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ne frappez pas aux portes et ne suivez pas les Namahage le 31 décembre sans y être invité par une famille. Le rite reste fragile : en 2018, 86 des 147 associations de quartier d'Oga le pratiquaient encore, faute de jeunes, et de plus en plus de foyers déclinent la visite."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Hiver rude et venteux au bord de la mer du Japon : vêtements chauds, coupe-vent, chaussures imperméables pour la neige et chaussures faciles à retirer à l'entrée des maisons et du musée."
+        }
+      ],
+      "le_saviez_vous": "Depuis 2012, le hameau de Sugoroku, qui manque de jeunes hommes, accueille chaque année trois ou quatre volontaires venus de l'extérieur pour revêtir la paille et le masque, une exception à Oga selon le conseil de l'éducation de la ville."
+    }
+  }
 }
