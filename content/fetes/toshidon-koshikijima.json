@@ -68,10 +68,94 @@
   ],
   "sources": [
     "https://nippon.com/en/guide-to-japan/gu900074/toshidon-the-visiting-spirits-of-koshikijima-kagoshima.html",
-    "https://ich.unesco.org/en/decisions/4.COM/13.53"
+    "https://ich.unesco.org/en/decisions/4.COM/13.53",
+    "https://www.nippon.com/en/japan-topics/d00462/",
+    "https://www.tobunken.go.jp/materials/ekatudo/206050.html",
+    "https://www.city.satsumasendai.lg.jp/material/files/group/29/tosidon2.pdf",
+    "https://tabi-mag.jp/toshidon/",
+    "https://www.youtube.com/watch?v=hKKM1Qw5VZE",
+    "https://www.youtube.com/watch?v=cgywQmbWtds"
   ],
   "featured": false,
   "added": "2026-12-25",
-  "updated": "2026-12-25",
-  "by": "agent"
+  "updated": "2026-12-26",
+  "by": "agent",
+  "illustration": {
+    "file": "toshidon-koshikijima.svg",
+    "added": "2026-12-26",
+    "alt": {
+      "fr": "Dans une pièce plongée dans la pénombre, le Toshidon au masque à long nez, coiffé de palmes de cycas et vêtu de paille, se penche par les shōji ouverts vers un enfant agenouillé vu de dos, le gâteau de riz à la main."
+    },
+    "palette": [
+      "#14161c",
+      "#c9a55a",
+      "#3f5a3a",
+      "#e9e2cf",
+      "#8a4b2a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir du 31 décembre, sur une île du bout du Japon, des dieux masqués venus du ciel sur des chevaux sans tête frappent aux portes des enfants pour juger leur année.",
+      "type": "rite de dieux visiteurs (raihōshin) du Nouvel An, rite domestique éducatif",
+      "lieu": {
+        "ville": "Shimo-Koshikijima (hameaux de Teuchi, Katanoura, Sesenoura, Aose), ville de Satsumasendai",
+        "region": "préfecture de Kagoshima, Kyūshū",
+        "pays": "Japon",
+        "contexte": "La plus méridionale des trois îles Koshiki, en mer de Chine orientale à environ 25 km à l’ouest de Kyūshū : falaises, petits ports de pêche, hameaux serrés au pied de montagnes boisées. Fin décembre, nuit précoce, vent de mer frais et humide, maisons aux portes coulissantes et aux shōji de papier."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026, à la nuit tombée ; de nouveau le vendredi 31 décembre 2027.",
+        "regle": "Chaque 31 décembre au soir (ōmisoka), dans les hameaux dont l’association de préservation dispose de foyers avec de jeunes enfants ; le nombre de hameaux et de maisons visités varie chaque année."
+      },
+      "resume": "Les Toshidon sont des divinités du Nouvel An qui, selon la croyance locale, descendent du ciel sur des chevaux sans tête et se posent sur les sommets ou de grands rochers. Le soir du réveillon, de jeunes hommes de l’île, masqués et vêtus de paille, les incarnent et visitent les maisons où vivent des enfants de 3 à 8 ans environ : ils les interpellent de dehors, font ouvrir les shōji, rappellent leurs bêtises et leurs mérites de l’année, les font chanter ou réciter, puis posent sur leur dos un grand gâteau de riz, le toshimochi. Inscrit au patrimoine culturel immatériel de l’UNESCO dès 2009, le rite fait partie depuis 2018 de l’ensemble japonais des « Raihō-shin ». Avec la baisse des naissances, seules quelques associations le maintiennent et ne visitent que quelques foyers.",
+      "moment": "Dans une pièce de maison plongée dans la pénombre, le Toshidon au masque à long nez se penche par les shōji ouverts vers un enfant agenouillé, vu de dos, avant de lui poser le gâteau de riz sur le dos.",
+      "moments": [
+        {
+          "quand": "Fin d’après-midi",
+          "titre": "La métamorphose, en secret",
+          "texte": "Les jeunes hommes revêtent masques et capes à l’abri du regard des enfants : l’identité des Toshidon ne doit pas être dévoilée."
+        },
+        {
+          "quand": "À la nuit",
+          "titre": "L’appel du dehors",
+          "texte": "Bruit, sonnette, voix rauques : les Toshidon et leurs serviteurs (tsukishi) s’annoncent devant la maison en demandant si l’enfant est là et en exigeant qu’on ouvre les shōji."
+        },
+        {
+          "quand": "Dans la maison",
+          "titre": "Le jugement de l’année",
+          "texte": "Dans la pièce faiblement éclairée, l’enfant agenouillé répond poliment ; les Toshidon le grondent pour ses bêtises et le félicitent pour ses progrès."
+        },
+        {
+          "quand": "Ensuite",
+          "titre": "Chants et promesses",
+          "texte": "L’enfant chante, danse, récite ses tables de multiplication et formule ses résolutions pour la nouvelle année."
+        },
+        {
+          "quand": "Avant de disparaître",
+          "titre": "Le toshimochi",
+          "texte": "L’enfant à quatre pattes reçoit sur le dos un grand gâteau de riz porte-bonheur, puis les Toshidon repartent dans la nuit vers la maison suivante."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Un rite privé, pas un spectacle",
+          "texte": "Les visites ont lieu à l’intérieur des maisons, chez des familles. Il n’existe pas de représentation publique : n’y assistez que si une association de préservation ou une famille vous y invite. Pour se renseigner, s’adresser au service culturel de la ville de Satsumasendai."
+        },
+        {
+          "titre": "Retenue et images",
+          "texte": "Ne jamais chercher à voir les Toshidon sans masque ni pendant l’habillage, ne pas révéler leur identité aux enfants, ne pas filmer ni photographier sans l’accord explicite des familles et de l’association ; pas de flash dans les pièces volontairement sombres. Les enfants sont souvent effrayés : ne pas diffuser leurs visages."
+        },
+        {
+          "titre": "Y aller",
+          "texte": "Ferry rapide depuis le port de Sendai-Kawauchi, ou ferry depuis Kushikino-Shinkō jusqu’à Nagahama (Shimo-Koshikijima), puis environ 25 minutes de taxi ; les liaisons dépendent de la météo hivernale."
+        },
+        {
+          "titre": "Pour découvrir sans déranger",
+          "texte": "Les reportages de la télévision locale MBC, tournés avec l’accord des familles, et les documents de la ville de Satsumasendai sont la meilleure manière d’approcher le rite."
+        }
+      ],
+      "le_saviez_vous": "Selon la tradition locale, le toshimochi posé sur le dos de l’enfant lui fait « prendre un an » et serait l’ancêtre de l’otoshidama, l’étrenne que les enfants japonais reçoivent aujourd’hui au Nouvel An, généralement en argent."
+    }
+  }
 }

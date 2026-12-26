@@ -71,7 +71,18 @@
   "sources": [
     "https://www.comrie.org.uk/about-comrie/comrie-flambeaux-hogmanay-event/",
     "https://calendarcustoms.com/articles/comrie-flambeaux-procession/",
-    "https://ichscotland.org/node/69"
+    "https://ichscotland.org/node/69",
+    "https://www.comrie.org.uk/?p=125",
+    "https://ichscotland.org/wiki/comrie-flambeaux",
+    "https://perthshirecrieffstrathearnlocalhistor.blogspot.com/2012/12/new-year-hogmanay-in-strath-and-comrie.html",
+    "https://thecourier.co.uk/fp/news/perth-kinross/794582/in-photos-comrie-flambeaux-gets-perthshires-2019-off-to-fiery-start",
+    "https://www.thecourier.co.uk/fp/news/perth-kinross/1585990/organisers-pull-plug-on-ancient-hogmanay-event-for-first-time-since-world-war-two/",
+    "https://www.inkl.com/news/time-honoured-ancient-ritual-brings-in-the-new-year-in-comrie",
+    "https://www.transport.gov.scot/road-order/the-a85-trunk-road-comrie-temporary-prohibition-on-use-of-road-no-3-order-2025/",
+    "https://wikishire.co.uk/wiki/Comrie",
+    "https://www.youtube.com/watch?v=fAUasLCu6XM",
+    "https://www.youtube.com/watch?v=mCtpfzcBnyM",
+    "https://www.youtube.com/watch?v=ulQPBMf3yPU"
   ],
   "featured": false,
   "added": "2026-12-26",
@@ -86,5 +97,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "flambeaux-comrie.svg",
+    "added": "2026-12-26",
+    "alt": {
+      "fr": "Peu après minuit, depuis la berge : un flambeau de bouleau enflammé tournoie au-dessus du pont de Dalginross bordé de spectateurs, tandis que d'autres flottent encore en feu sur la rivière Earn."
+    },
+    "palette": [
+      "#0a0f1c",
+      "#ff8c1a",
+      "#ffd166",
+      "#2e3b2f",
+      "#c9ccd1"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au douzième coup de minuit, Comrie allume ses torches de bouleau goudronnées et les promène derrière ses cornemuses avant de les jeter, flamboyantes, dans la rivière Earn.",
+      "type": "procession aux flambeaux de Hogmanay (Nouvel An écossais), rite de feu villageois",
+      "lieu": {
+        "ville": "Comrie",
+        "region": "Perthshire (Perth and Kinross), Strathearn",
+        "pays": "Royaume-Uni (Écosse)",
+        "contexte": "Village au pied des Highlands, à l’ouest du Strathearn, au confluent de l’Earn, du Ruchill et du Lednock ; maisons de pierre et façades crépies de blanc autour de Melville Square. Fin décembre, nuit très froide, parfois neige ou verglas."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026 : défilé costumé des enfants à 18 h 30, feu d’artifice après 19 h, procession des flambeaux à minuit (programme 2026 à confirmer auprès du comité des Flambeaux).",
+        "regle": "Chaque nuit de Hogmanay (31 décembre), la procession part à minuit, au moment où sonnent les cloches de Big Ben."
+      },
+      "resume": "Personne ne sait d’où vient cette coutume, que l’on dit d’origine païenne et que les bénévoles du village perpétuent « depuis toujours ». Les flambeaux sont de longues perches de bouleau, d’environ 3,6 m selon un historien local, coiffées de chiffons goudronnés. À minuit, on les allume sur Melville Square et, derrière le Comrie Pipe Band, leurs porteurs font le tour des « quatre coins » du village, suivis d’un défilé costumé souvent satirique. Le tour s’achève sur le pont de Dalginross, d’où les torches sont jetées dans la rivière Earn pour chasser les mauvais esprits et repartir à neuf.",
+      "moment": "Le jet des flambeaux enflammés depuis le pont de Dalginross dans les eaux noires de la rivière Earn, peu après minuit.",
+      "moments": [
+        {
+          "quand": "18 h 30",
+          "titre": "Le défilé des enfants",
+          "texte": "Les plus jeunes ouvrent la soirée par une parade costumée."
+        },
+        {
+          "quand": "Après 19 h",
+          "titre": "Feu d’artifice",
+          "texte": "Un feu d’artifice, ajout récent à la tradition, est tiré depuis le Boulevard."
+        },
+        {
+          "quand": "Avant minuit",
+          "titre": "Les chars et costumes jugés",
+          "texte": "Le jury départage les costumes et petits chars des adultes, souvent inspirés des événements de l’année ; un trophée, le Jimmy Stewart Shield, récompense la meilleure entrée."
+        },
+        {
+          "quand": "Minuit",
+          "titre": "Les flambeaux s’allument",
+          "texte": "Au son de Big Ben, les torches prennent feu sur Melville Square et la procession part derrière le Comrie Pipe Band, suivie des habitants déguisés."
+        },
+        {
+          "quand": "Peu après",
+          "titre": "Dans la rivière Earn",
+          "texte": "Après le tour du village, les flambeaux sont jetés du pont de Dalginross dans l’Earn ; on revient sur la place pour les prix, puis beaucoup partent pour le « first footing », la première visite de l’année chez les voisins."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Comrie est à environ 11 km (7 miles) à l’ouest de Crieff, sur l’A85. La route traverse le village et elle est fermée pendant la parade (en 2025-2026 : Drummond, Dunira, Dundas et Burrell Streets) ; venez tôt et garez-vous hors du centre."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Placez-vous près de Melville Square pour l’allumage à minuit, ou sur le parcours vers le pont de Dalginross pour voir les torches finir dans la rivière. L’événement attire plusieurs milliers de spectateurs pour un village de moins de 2 000 habitants (1 839 en 2001)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C’est une fête villageoise portée par des bénévoles : laissez passer les porteurs, dont les perches enflammées sont lourdes, et suivez les consignes de sécurité. Les déguisements sont les bienvenus pour qui veut se joindre au défilé."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Grosse veste, bonnet, gants et chaussures antidérapantes : on attend dehors en pleine nuit d’hiver, parfois sur la neige ou la glace."
+        }
+      ],
+      "le_saviez_vous": "Comrie, posée sur la faille de la frontière des Highlands, connaît plus de petits séismes que n’importe quel autre lieu de Grande-Bretagne : surnommée « Shaky Toun », elle accueillit en 1840 l’un des premiers sismomètres du monde, dont une réplique est visible à l’Earthquake House."
+    }
+  }
 }

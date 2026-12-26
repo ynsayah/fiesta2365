@@ -5,8 +5,8 @@
     "en": "Homigot Sunrise Festival"
   },
   "description": {
-    "fr": "Au cap Homigot, pointe la plus orientale de la péninsule coréenne, des dizaines de milliers de personnes veillent la nuit du 31 décembre autour de feux, de concerts et de projections pour saluer le premier lever de soleil de l'année au-dessus de la « Main de l'harmonie », une sculpture qui surgit de la mer. Le matin, on partage un bol de tteokguk, la soupe de gâteaux de riz du Nouvel An.",
-    "en": "At Cape Homigot, the easternmost tip of the Korean peninsula, tens of thousands of people stay up on the night of 31 December with bonfires, concerts and screenings to greet the year's first sunrise over the 'Hand of Harmony', a sculpture rising from the sea. In the morning people share tteokguk, the New Year rice-cake soup."
+    "fr": "Au cap Homigot, pointe la plus orientale de la péninsule coréenne, des dizaines de milliers de personnes veillent la nuit du 31 décembre entre spectacles, projection lumineuse et feu d’artifice à minuit, pour saluer le premier lever de soleil de l’année au-dessus de la « Main de l’harmonie », une main de bronze géante qui surgit de la mer. Au matin, on partage un bol de tteokguk, la soupe de gâteaux de riz du Nouvel An.",
+    "en": "At Cape Homigot, the easternmost tip of the Korean peninsula, tens of thousands of people stay up on the night of 31 December with shows, a light projection and midnight fireworks to greet the year's first sunrise over the 'Hand of Harmony', a giant bronze hand rising from the sea. In the morning people share tteokguk, the New Year rice-cake soup."
   },
   "country": {
     "fr": "Corée du Sud",
@@ -62,10 +62,97 @@
   ],
   "sources": [
     "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=304805",
-    "https://www.asiae.co.kr/en/article/2025122916464941072"
+    "https://www.asiae.co.kr/en/article/2025122916464941072",
+    "https://www.segye.com/newsView/20261223513981",
+    "https://www.segye.com/newsView/20261221518050",
+    "https://kbmaeil.com/article/20261217500472",
+    "https://kbmaeil.com/article/201607080166190",
+    "https://mbiz.heraldcorp.com/article/10976553",
+    "https://info.koreacharts.com/tour/en/293277/contents.html",
+    "https://www.telltrip.com/festival/pohang-homigot-sunrise-festival-guide/",
+    "https://www.youtube.com/watch?v=F7hvTT2hcO8",
+    "https://www.youtube.com/watch?v=RBhsrBwPheQ"
   ],
   "featured": false,
   "added": "2026-12-26",
   "updated": "2026-12-26",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "homigot-sunrise-festival.svg",
+    "added": "2026-12-26",
+    "alt": {
+      "fr": "À l'aube du 1er janvier, le disque rouge du premier soleil sort de la mer de l'Est à côté de la main de bronze dressée dans les vagues, devant la foule emmitouflée sur l'esplanade."
+    },
+    "palette": [
+      "#1c2b4a",
+      "#e85a2a",
+      "#f6b26b",
+      "#f2c4c8",
+      "#3a3f45"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À la pointe la plus orientale de la Corée, on veille toute la nuit pour voir le premier soleil de 2027 surgir de la mer juste au-dessus d’une main de bronze géante.",
+      "type": "fête du Nouvel An et du premier lever de soleil (haemaji), festival municipal",
+      "lieu": {
+        "ville": "Pohang (arrondissement de Nam-gu, Homigot-myeon)",
+        "region": "Gyeongsang du Nord (Gyeongsangbuk-do)",
+        "pays": "Corée du Sud",
+        "contexte": "Cap rocheux battu par la mer de l’Est, au bout de la presqu’île de Homigot, le « cap de la queue du tigre » : une vaste esplanade face au large, un phare de briques blanches de 1908, des récifs noirs. Fin décembre, nuit longue (coucher du soleil vers 17 h 18, lever vers 7 h 33), vent marin glacial, températures souvent proches de zéro."
+      },
+      "dates": {
+        "texte": "Du jeudi 31 décembre 2026 (à partir de l’après-midi) au vendredi 1er janvier 2027 au matin ; lever du soleil annoncé à 7 h 33. Édition suivante : nuit du 31 décembre 2027 au 1er janvier 2028 (selon la règle, à confirmer).",
+        "regle": "Chaque année la nuit de la Saint-Sylvestre jusqu’au premier lever de soleil du 1er janvier ; organisé par la ville de Pohang et la Fondation culturelle de Pohang, entrée gratuite. L’édition 2026-2027 est présentée comme la 29e, sur le thème « Partager la chaleur, façonner demain »."
+      },
+      "resume": "Homigot passe pour le point le plus oriental de la péninsule coréenne, et l’un des premiers où l’on voit le soleil se lever. Pour le passage à l’an 2000, on y a érigé en décembre 1999 la « Main de l’harmonie » (Sangsaeng-ui son) : une main droite géante qui sort de la mer et, face à elle, une main gauche sur l’esplanade, symbole de prospérité partagée. Chaque 31 décembre, la ville y organise une veillée avec spectacles, projection sur façade et feu d’artifice à minuit, puis la cérémonie du premier soleil. Au matin, on offre un bol de tteokguk, la soupe de gâteaux de riz qui « fait prendre un an » au Nouvel An coréen.",
+      "moment": "Vers 7 h 33 le 1er janvier, le disque rouge du premier soleil de l’année qui émerge de la mer de l’Est juste derrière la main de bronze dressée dans les vagues, face à une foule emmitouflée.",
+      "moments": [
+        {
+          "quand": "31 décembre, après-midi et soirée",
+          "titre": "Ouverture de la veillée",
+          "texte": "Spectacles culturels locaux et soirée du Nouvel An sur l’esplanade ; la route d’accès est fermée à la circulation à partir de 14 h."
+        },
+        {
+          "quand": "Minuit",
+          "titre": "Projection et feu d’artifice",
+          "texte": "Le compte à rebours est salué par une projection lumineuse sur façade (« media façade ») et un feu d’artifice au-dessus du cap."
+        },
+        {
+          "quand": "Nuit",
+          "titre": "Veiller jusqu’à l’aube",
+          "texte": "Programmes de nuit, stands de nourriture, tentes et bus chauffés pour patienter au chaud ; selon les années, cerfs-volants et ballons porteurs de vœux complètent le programme."
+        },
+        {
+          "quand": "1er janvier, vers 6 h 50",
+          "titre": "Concert du lever de soleil",
+          "texte": "Le spectacle du matin commence avant l’aube, tandis que le ciel rosit au-dessus de l’horizon marin (horaire relevé lors d’une édition précédente, à confirmer)."
+        },
+        {
+          "quand": "1er janvier, 7 h 33",
+          "titre": "Le premier soleil et le tteokguk",
+          "texte": "Cérémonie du premier lever de soleil de l’année jeongmi, puis distribution gratuite de tteokguk (environ 2 000 bols annoncés pour 2027)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "En voiture ou bus depuis le centre de Pohang (gare KTX de Pohang). En 2026-2027, les parkings habituels étant inutilisables après de fortes pluies, la ville a aménagé 2 500 places provisoires à Homiro, à Guryongpo-eup, avec navettes gratuites vers le site (priorité aux personnes âgées et aux familles avec jeunes enfants). Trois tronçons routiers, dont la route de Homigot, sont fermés du 31 décembre 14 h au 1er janvier 10 h."
+        },
+        {
+          "titre": "Meilleur moment et meilleure place",
+          "texte": "Arriver bien avant l’aube. Selon le calcul du journal Segye Ilbo, le 1er janvier le soleil se lève environ 28° au sud de l’est : pour le voir au-dessus de la main de la mer, se placer au nord-ouest de celle-ci et regarder vers l’est-sud-est."
+        },
+        {
+          "titre": "Sécurité et usages",
+          "texte": "Plus de 500 agents de sécurité, parcours séparés pour l’arrivée et le départ, barrières le long du rivage : les brise-lames, falaises et petits ports voisins sont interdits d’accès. Suivre les consignes, ne pas franchir les barrières pour une photo, et partager l’espace dans une foule très dense."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements d’hiver très chauds (doudoune, bonnet, gants, chaufferettes), chaussures confortables : on reste des heures debout face au vent de mer. Une couverture ou un siège pliant aide pour la veillée."
+        }
+      ],
+      "le_saviez_vous": "Le nom de Homigot signifie « cap de la queue du tigre », mais il n’est officiel que depuis moins de trente ans ; le phare voisin, bâti en briques après un naufrage en 1907 et allumé le 20 décembre 1908, mesure 26,4 m et a été désigné « phare mondial de l’année » en 2022."
+    }
+  }
 }

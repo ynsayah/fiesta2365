@@ -84,7 +84,14 @@
   "sources": [
     "https://calendarcustoms.com/articles/mari-lwyd/",
     "https://en.wikipedia.org/wiki/Mari_Lwyd",
-    "https://www.folkwales.org.uk/mari.html"
+    "https://www.folkwales.org.uk/mari.html",
+    "https://calendarcustoms.com/?p=2543",
+    "https://folkwales.org.uk/arctd9.html",
+    "https://museum.wales/blog/1187/Christmas-Traditions-The-Mari-Lwyd/",
+    "https://en.wikipedia.org/wiki/Llangynwyd",
+    "https://replay.bfi.org.uk/video/122/b5333e49-afd6-520f-a436-4bea2c45b279",
+    "https://www.youtube.com/watch?v=zIthe9pItFY",
+    "https://www.youtube.com/watch?v=KeQ8-FC6O9s"
   ],
   "featured": false,
   "added": "2026-12-26",
@@ -99,5 +106,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "mari-lwyd-llangynwyd.svg",
+    "added": "2026-12-26",
+    "alt": {
+      "fr": "Sous la bruine, la Mari Lwyd, crâne de cheval enrubanné porté sous un drap blanc, se dresse mâchoire ouverte devant la porte entrouverte et lumineuse du pub, entourée de sa troupe."
+    },
+    "palette": [
+      "#f2efe6",
+      "#c0392b",
+      "#2e7d4f",
+      "#e3a73b",
+      "#1b2333"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "La nuit de la Saint-Sylvestre, un crâne de cheval enrubanné frappe à la porte d’un pub gallois et réclame, en chantant, le droit d’entrer.",
+      "type": "coutume de quête chantée du Nouvel An (Calennig), tradition populaire galloise",
+      "lieu": {
+        "ville": "Llangynwyd (Upper Llangynwyd, « Top Llan »)",
+        "region": "comté de Bridgend, ancien Glamorgan, sud du pays de Galles",
+        "pays": "Royaume-Uni (pays de Galles)",
+        "contexte": "Village perché à environ 3 km au sud de Maesteg, dans les collines des anciennes vallées minières : église Saint-Cynwyd à tour carrée du XVe siècle, cimetière, maisons de pierre grise et vieux pubs de village, dont l’Old House, réputé l’un des plus anciens du pays de Galles. Fin décembre, nuit tôt tombée, pluie fine, vent et froid humide."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026 vers 19 h 30-20 h au pub Corner House, puis mercredi 13 janvier 2027 vers 19 h 30 (Hen Galan, ancien Nouvel An) — selon Calendar Customs, à confirmer auprès du pub ; d’autres sources situent la sortie le 1er janvier vers 14 h.",
+        "regle": "Le 31 décembre au soir et le 13 janvier (Nouvel An de l’ancien calendrier julien), selon un informateur local cité par Calendar Customs ; la date et l’heure ont varié selon les époques et les sources."
+      },
+      "resume": "La Mari Lwyd, la « jument grise », est un vrai crâne de cheval paré de rubans et de rosettes, aux yeux de verre, dont la mâchoire montée sur ressort claque ; il est porté au bout d’un bâton par un homme caché sous un long drap blanc. Avec sa troupe, la jument va de porte en porte et engage avec les gens de la maison le pwnco, une joute de couplets chantés en gallois, souvent improvisés, jusqu’à ce que l’un des camps cède et que la Mari soit admise, porteuse de chance. Attestée depuis 1798 dans le sud du pays de Galles, la coutume a presque disparu au XXe siècle ; Llangynwyd est l’un des rares lieux où elle ne s’est interrompue, au plus, que très brièvement.",
+      "moment": "Devant la porte fermée du pub, à la nuit, la Mari Lwyd et sa troupe chantent leurs couplets en gallois tandis que les gens de l’intérieur répondent, jusqu’à ce que la porte s’ouvre sur la jument.",
+      "moments": [
+        {
+          "quand": "Vers 19 h 30",
+          "titre": "Rassemblement",
+          "texte": "La troupe et les curieux se retrouvent dans le haut du village, près du pub Corner House ; la jument est apprêtée."
+        },
+        {
+          "quand": "Début de soirée",
+          "titre": "La jument frappe à la porte",
+          "texte": "La Mari Lwyd s’approche, mâchoire claquante, grelots et rubans au vent, et sa troupe demande en chantant la permission d’entrer."
+        },
+        {
+          "quand": "Pendant une durée variable",
+          "titre": "Le pwnco",
+          "texte": "Joute de couplets en gallois, porte fermée : ceux de dehors et ceux de dedans se lancent strophes et taquineries, parfois improvisées, jusqu’à ce qu’un camp abandonne."
+        },
+        {
+          "quand": "Fin de la joute",
+          "titre": "L’entrée de la jument",
+          "texte": "La porte s’ouvre, la Mari entre, on lui offre à boire et à manger ; un dernier couplet se chante sur un air de wassail selon les chants relevés à Llangynwyd."
+        },
+        {
+          "quand": "13 janvier",
+          "titre": "Hen Galan",
+          "texte": "Nouvelle sortie pour l’ancien Nouvel An, selon Calendar Customs (à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Train jusqu’à Maesteg (ligne depuis Bridgend), puis taxi ou bus vers Llangynwyd ; le haut du village est petit, sans grand parking."
+        },
+        {
+          "titre": "Vérifier la date",
+          "texte": "Les sources divergent (31 décembre au soir, 1er janvier après-midi, 13 janvier) : appeler le pub Corner House avant de se déplacer."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C’est une coutume de village vivante, pas un spectacle organisé : rester discret, laisser la place à la troupe devant la porte, écouter le pwnco en silence. Les couplets sont en gallois ; ne pas interrompre. Demander avant de photographier de près, et consommer au pub qui accueille."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Imperméable et vêtements chauds : on attend dehors, souvent sous la pluie, et la jument peut faire peur aux jeunes enfants."
+        }
+      ],
+      "le_saviez_vous": "Autrefois, le même crâne servait d’année en année : on l’enterrait dans de la chaux après les fêtes pour le conserver, et on le déterrait chaque mois de décembre, selon le Musée national du pays de Galles."
+    }
+  }
 }

@@ -71,7 +71,16 @@
   "sources": [
     "https://www.pulzo.com/vivir-bien/carnaval-de-riosucio-2027-fechas-calendario-oficial-y-significado-del-diablo-en-la-tradicion-PP4970548A",
     "https://www.colombia.com/turismo/ferias-y-fiestas/carnaval-riosucio/",
-    "https://www.elespectador.com/el-magazin-cultural/el-diablo-y-su-rol-protagonico-en-el-carnaval-de-riosucio/"
+    "https://www.elespectador.com/el-magazin-cultural/el-diablo-y-su-rol-protagonico-en-el-carnaval-de-riosucio/",
+    "https://en.wikipedia.org/wiki/Riosucio,_Caldas",
+    "https://www.bluradio.com/hjck/programese-con-el-carnaval-de-riosucio-2025-rg10",
+    "https://www.semana.com/nacion/manizales/articulo/cultura-y-tradicion-en-el-carnaval-de-riosucio-que-empezo-este-6-de-enero-en-el-occidente-caldense/202346/",
+    "https://radionacional.co/cultura/ferias-y-fiestas/todo-listo-para-el-carnaval-de-riosucio-2025",
+    "https://lakalle.bluradio.com/sociedad/riosucio-el-municipio-con-dos-iglesias-dos-plazas-y-un-carnaval-con-un-pintoresco-diablo-so35",
+    "https://www.colombia.com/turismo/ferias-y-fiestas/carnaval-del-diablo/",
+    "https://www.youtube.com/watch?v=hB_ohLzjw8w",
+    "https://www.youtube.com/watch?v=0c6sg4jjDhk",
+    "https://www.youtube.com/watch?v=1Z4JzxtPTGI"
   ],
   "featured": false,
   "added": "2026-12-26",
@@ -86,5 +95,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "carnaval-riosucio.svg",
+    "added": "2026-12-26",
+    "alt": {
+      "fr": "De nuit sur la place San Sebastián, l'immense effigie souriante du Diable, cornue et ailée, calebasse levée et serpent enroulé, s'avance au-dessus des cuadrillas masquées et de la foule, sous les gerbes d'artifice."
+    },
+    "palette": [
+      "#1a1a3a",
+      "#b3261e",
+      "#e8a33d",
+      "#3f7d3a",
+      "#f2e6c9"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Un soir de janvier, sur la place San Sebastián, une effigie géante aux cornes de taureau et aux ailes de chauve-souris fait son entrée : Sa Majesté le Diable prend possession de Riosucio.",
+      "type": "carnaval biennal ancestral (« carnaval du Diable »)",
+      "lieu": {
+        "ville": "Riosucio",
+        "region": "Caldas (Eje Cafetero)",
+        "pays": "Colombie",
+        "contexte": "Bourg andin à 1 783 m d'altitude, au pied du mont Ingrumá, à 91 km à l'ouest de Manizales, dans le Paysage culturel du café inscrit à l'UNESCO ; environ 20 °C de moyenne, soirées fraîches en altitude."
+      },
+      "dates": {
+        "texte": "Du vendredi 1er au mercredi 6 janvier 2027 (semaine centrale annoncée par la presse régionale) ; l'entrée du Diable devrait avoir lieu le samedi 2 au soir, la quema dans la nuit du 6 au 7, horaires à confirmer. Rencontre de clôture des cuadrillas le 21 mars 2027.",
+        "regle": "Tous les deux ans, les années impaires, six jours du vendredi au mercredi englobant le 6 janvier (fête des Rois) ; il est préparé dès l'été précédent par l'installation de la « République du Carnaval », quatre décrets mensuels et le Convite de décembre."
+      },
+      "resume": "Riosucio est née le 7 août 1819 de la réunion de deux villages rivaux, Quiebralomo, fondé par les Espagnols avec des esclaves africains, et La Montaña, indigène, réconciliés par deux prêtres ; la ville a gardé deux églises et deux places à une rue d'écart. Le carnaval, issu des « divertissements matachinesques » de la fête des Rois (1847 selon la tradition), a adopté le Diable comme emblème en 1915. Ce Diable n'est ni religieux ni maléfique : c'est l'esprit joyeux et frondeur de la fête, gardien de l'union. Pendant six jours, cuadrillas costumées, poèmes satiriques des matachines, musique et guarapo occupent les rues, jusqu'à l'enterrement du calabazo et la quema de l'effigie.",
+      "moment": "L'entrée triomphale de Sa Majesté le Diable, le soir du deuxième jour : l'effigie géante, cornue et ailée, arrive sur la place San Sebastián noire de monde.",
+      "moments": [
+        {
+          "quand": "Vendredi 1er janvier, minuit",
+          "titre": "L'Alegre Despertar",
+          "texte": "Le « joyeux réveil » ouvre le carnaval : conjuro, serpent de poudre enflammé et défilé dans les rues (programme 2025)."
+        },
+        {
+          "quand": "Vendredi 1er, journée et soir",
+          "titre": "Cuadrillas d'enfants et Cordón du carnaval",
+          "texte": "Défilé et présentations des cuadrillas infantiles, puis imposition du Cordón sur la place San Sebastián (selon le programme 2025)."
+        },
+        {
+          "quand": "Samedi 2, soir",
+          "titre": "Entrée de Sa Majesté le Diable",
+          "texte": "Après les conjuros de l'aube, de midi et du crépuscule, l'effigie est dévoilée puis fait son entrée triomphale ; salut au Diable et conjuro de minuit sur le proscenio de San Sebastián (déroulé 2025, à confirmer pour 2027)."
+        },
+        {
+          "quand": "Dimanche 3 et jours suivants",
+          "titre": "Les cuadrillas de mayores",
+          "texte": "Groupes familiaux masqués et costumés qui préparent pendant deux ans chansons satiriques et costumes, présentés sur les proscenios et dans les « casas cuadrilleras »."
+        },
+        {
+          "quand": "Mercredi 6, nuit",
+          "titre": "Testament et quema du Diable",
+          "texte": "Défilé et enterrement du calabazo (la calebasse de guarapo), lecture du testament du Diable, puis à minuit l'effigie est brûlée."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Par la route depuis Manizales (91 km) ou Medellín ; plus de 30 000 visiteurs étaient attendus en 2025, réservez l'hébergement très tôt."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le soir de l'entrée du Diable et la dernière nuit (testament et quema) ; les défilés de cuadrillas se suivent en journée sur les places et dans les rues."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le Diable n'est pas une figure antichrétienne ni sataniste : c'est un symbole d'union et de joie, à ne pas présenter comme un rite occulte. Les vers des cuadrillas visent souvent la vie locale et politique ; les feux d'artifice sont réservés aux artificiers autorisés."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Chaussures confortables pour les rues pentues, une veste pour les nuits en altitude, et un déguisement si vous voulez vous fondre dans la fête."
+        }
+      ],
+      "le_saviez_vous": "L'effigie du Diable mêle les trois origines de la ville : cornes de taureau pour l'héritage africain, crocs de jaguar en hommage au soleil indigène, ailes de chauve-souris venues du diable catholique, et une calebasse de guarapo à la main."
+    }
+  }
 }

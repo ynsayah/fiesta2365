@@ -33,8 +33,8 @@
     "bn": "আবেনে উৎসব"
   },
   "description": {
-    "fr": "Chaque fin d'année depuis une trentaine d'éditions, ce village de pêcheurs de Basse-Casamance devient la scène des percussions et danses diola, mandingues, balantes et karones, avec des troupes venues de Gambie et de Guinée-Bissau. Les ballets se succèdent sur la place et au bord de l'océan, du lendemain de Noël au 2 janvier.",
-    "en": "Every year-end, for some thirty editions, this fishing village in Lower Casamance becomes a stage for Diola, Mandinka, Balanta and Karone drumming and dance, with troupes from The Gambia and Guinea-Bissau. Ballets follow one another on the square and by the ocean from Boxing Day to 2 January.",
+    "fr": "Chaque fin d’année depuis une trentaine d’éditions, ce village de pêcheurs de Basse-Casamance devient la scène des percussions et danses diola, mandingues, balantes et karones, avec des troupes de toute la Casamance et des pays voisins. Ballets, masques et concerts se succèdent près des plages, du lendemain de Noël au 2 janvier.",
+    "en": "Every year-end, for some thirty editions, this fishing village in Lower Casamance becomes a stage for Diola, Mandinka, Balanta and Karone drumming and dance, with troupes from across Casamance and neighbouring countries. Ballets, masks and concerts follow one another near the beaches from Boxing Day to 2 January.",
     "es": "Fin de año en Casamance: tambores y danzas diola, mandinga y balanta junto al océano, del 26 de diciembre al 2 de enero.",
     "pt": "Fim de ano em Casamance: tambores e danças diola, mandinga e balanta junto ao oceano, de 26 de dezembro a 2 de janeiro.",
     "de": "Jahresende in der Casamance: Trommeln und Tänze der Diola, Mandinka und Balanta am Ozean, vom 26. Dezember bis 2. Januar.",
@@ -70,10 +70,99 @@
     }
   ],
   "sources": [
-    "https://au-senegal.com/festival-d-abene,17672.html"
+    "https://au-senegal.com/festival-d-abene,17672.html",
+    "https://www.au-senegal.com/festival-d-abene,17672.html?lang=fr",
+    "https://seneweb.com/fr/news/3/30e-edition-du-festival-abene-baaba-maal-et-sekouba-bambino-a-l-affiche_n_427039.html",
+    "https://au-senegal.com/abene-festivalo-le-rendez-vous-incontournable-de,15112.html",
+    "https://au-senegal.com/abene-festivalo,4226.html",
+    "https://au-senegal.com/festival-d-abene-29,16429.html",
+    "https://www.au-senegal.com/abene-et-kafountine-une-autre-idee-de-la-casamance,18325.html?lang=fr",
+    "https://en.wikipedia.org/wiki/Ab%C3%A9n%C3%A9",
+    "https://en.wikipedia.org/wiki/Bougarabou",
+    "https://www.youtube.com/watch?v=D_7KzCpWhjI",
+    "https://www.youtube.com/watch?v=m_uACgd_2xw",
+    "https://www.youtube.com/watch?v=F3ScGJp7FSg"
   ],
   "featured": false,
   "added": "2026-12-22",
-  "updated": "2026-12-22",
-  "by": "agent"
+  "updated": "2026-12-26",
+  "by": "agent",
+  "illustration": {
+    "file": "festival-abene.svg",
+    "added": "2026-12-26",
+    "alt": {
+      "fr": "En fin d'après-midi dans l'arène de sable, une troupe de danseuses en pagnes et franges de raphia danse au son des bougarabous et des djembés, sous un grand fromager, devant le public en cercle."
+    },
+    "palette": [
+      "#d98c2b",
+      "#c23b22",
+      "#2e7d4f",
+      "#f2d9a6",
+      "#3a2a1e"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Entre filaos et océan, un village de Basse-Casamance vibre une semaine durant au son des djembés et des bougarabous, quand les troupes de toute la région viennent danser la fin de l’année.",
+      "type": "festival de percussions et de danses traditionnelles",
+      "lieu": {
+        "ville": "Abéné (commune de Kafountine)",
+        "region": "Département de Bignona, région de Ziguinchor, Basse-Casamance",
+        "pays": "Sénégal",
+        "contexte": "Village de pêcheurs sur la côte atlantique, près de la frontière gambienne : longues plages bordées de filaos et ventées, bolongs et mangroves à l’arrière, fromagers, baobabs et palmiers ; fin décembre, saison sèche, ciel dégagé et nuits plus fraîches."
+      },
+      "dates": {
+        "texte": "Du samedi 26 décembre 2026 au samedi 2 janvier 2027 (dates habituelles, programme 2026-2027 à confirmer).",
+        "regle": "Chaque hiver depuis le milieu des années 1990, du lendemain de Noël au 2 janvier ; la 30e édition s’est tenue en 2023-2024 et la 31e est annoncée pour 2025-2026."
+      },
+      "resume": "Né au milieu des années 1990 (1993 selon Seneweb, « chaque hiver depuis 1994 » selon l’association Abéné Festivalo), le festival veut faire vivre le village par la musique, la danse, le chant et le théâtre africain, et l’ouvrir aux visiteurs. Toutes les communautés de Casamance y sont représentées : danses diola et mandingues, traditions karone et balante, ballets et danses de masques, avec des groupes des pays voisins. Les troupes de village alternent avec des orchestres et des têtes d’affiche : en 2023-2024, Baaba Maal et Sékouba Bambino étaient annoncés. Hors festival, Abéné reste connu pour ses rencontres artistiques autour des percussions et de la danse.",
+      "moment": "Le passage d’une troupe de ballet traditionnel dans l’arène du festival : danseuses et danseurs en cercle, portés par une batterie de djembés et de bougarabous, sous les claquements de mains du public.",
+      "moments": [
+        {
+          "quand": "26 décembre",
+          "titre": "Ouverture",
+          "texte": "Selon Seneweb (édition 2023-2024), l’ouverture est marquée par la sortie des jeunes circoncis, suivie des premières troupes de danse traditionnelle."
+        },
+        {
+          "quand": "Tout au long de la semaine",
+          "titre": "Ballets et percussions",
+          "texte": "Les troupes se succèdent : danses diola, mandingues, balantes et karones, ballets de villages de Casamance et groupes venus des pays voisins."
+        },
+        {
+          "quand": "Selon le programme",
+          "titre": "Danses des masques",
+          "texte": "Le programme 2017 annonçait folklore, danses de masques et bougarabou, avec notamment Essamay et le Kankourang ; la présence de ces figures varie selon les éditions."
+        },
+        {
+          "quand": "En soirée",
+          "titre": "Concerts",
+          "texte": "Orchestres de Casamance et artistes invités, du Sénégal, de Guinée, de Gambie ou d’Europe, selon les années (horaires à confirmer)."
+        },
+        {
+          "quand": "31 décembre – 2 janvier",
+          "titre": "Passage à la nouvelle année",
+          "texte": "Le festival accompagne la Saint-Sylvestre et se clôt le 2 janvier."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Depuis Dakar, vol vers Ziguinchor ou Cap Skirring puis 2 h 30 à 3 h 30 de route, ou 8 à 10 h par la route via la Transgambienne. Depuis Banjul (Gambie), 1 h 30 à 2 h 30 de transfert selon le passage de la frontière."
+        },
+        {
+          "titre": "Où dormir",
+          "texte": "Campements et petits lodges à Abéné et Kafountine ; réservez tôt, c’est la période la plus fréquentée de l’année."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les sorties d’initiés et certains masques, comme le Kankourang, relèvent de rites sacrés : gardez vos distances, ne touchez pas les masques et demandez avant de photographier. Ne suivez pas un masque hors de l’espace du festival."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue légère et couvrante le jour (soleil fort), une petite laine pour les soirées et la poussière ; programme et tarifs éventuels à confirmer auprès de l’association Abéné Festivalo."
+        }
+      ],
+      "le_saviez_vous": "Le bougarabou, grand tambour diola en forme de calice, se jouait autrefois seul ; ce n’est que vers les années 1940 que les percussionnistes ont commencé à en jouer trois ou quatre à la fois, peut-être sous l’influence des congas cubaines. Le joueur porte des bracelets métalliques, les siwangas, qui sonnent à chaque frappe."
+    }
+  }
 }

@@ -13,8 +13,8 @@
     "bn": "চিনকাসাই, মিয়াজিমার মশাল উৎসব"
   },
   "description": {
-    "fr": "Le soir du 31 décembre, au sanctuaire d'Itsukushima, une grande torche de pin est allumée au feu sacré puis portée par trente à quarante hommes au cri de « Taimatsu yoi yoi », tandis que les familles allument leurs propres torches sur la grève près du grand torii. Les braises rapportées à la maison protègent du feu pour l'année : un rite de fin d'année que l'on dit pratiqué depuis l'époque d'Edo.",
-    "en": "On the evening of 31 December at Itsukushima Shrine, a great pine torch is lit from the sacred fire and carried by thirty to forty men chanting \"Taimatsu yoi yoi\", while families light their own torches on the shore near the great torii. Embers taken home protect the house from fire for the year: a year-end rite said to date back to the Edo period.",
+    "fr": "Le soir du 31 décembre, au sanctuaire d’Itsukushima, le feu sacré embrase une immense torche de pin que portent vingt à trente habitants au cri de « Taimatsu yoi yoi », tandis qu’un millier de torches s’allument sur la grève de Mikasa-hama, entre le torii de pierre et le sanctuaire. Les petites torches rapportées à la maison protègent du feu pour l’année : un rite pratiqué depuis l’époque d’Edo.",
+    "en": "On the evening of 31 December at Itsukushima Shrine, the sacred fire lights a huge pine torch carried by twenty to thirty islanders chanting “Taimatsu yoi yoi”, while around a thousand torches flare on Mikasa-hama beach between the stone torii and the shrine. Small torches taken home protect the house from fire for the year: a rite kept since the Edo period.",
     "es": "La noche del 31 de diciembre, en el santuario de Itsukushima, una gran antorcha de pino encendida con el fuego sagrado es llevada por decenas de hombres, y las familias encienden las suyas junto al gran torii. Las brasas protegen el hogar del fuego durante el año.",
     "pt": "Na noite de 31 de dezembro, no santuário de Itsukushima, uma grande tocha de pinho acesa no fogo sagrado é carregada por dezenas de homens, e as famílias acendem as suas junto ao grande torii. As brasas protegem a casa do fogo durante o ano.",
     "de": "Am Abend des 31. Dezember wird am Itsukushima-Schrein eine große Kiefernfackel am heiligen Feuer entzündet und von Dutzenden Männern getragen, während Familien ihre Fackeln am Ufer beim großen Torii anzünden. Die Glut schützt das Haus ein Jahr lang vor Feuer.",
@@ -78,7 +78,14 @@
   ],
   "sources": [
     "https://miyajima.or.jp/english/event/event_chinka.html",
-    "https://gethiroshima.com/features/art-entertainment/festivals/chinkasai-fire-festival/"
+    "https://gethiroshima.com/features/art-entertainment/festivals/chinkasai-fire-festival/",
+    "https://www.nta.co.jp/jrodekakenet/plan/n/202611_chinkasai.htm",
+    "https://itcj.or.jp/japanese-festival/pageindices/index262.html",
+    "https://rurubu.jp/andmore/spot/20000810",
+    "https://banzokubiology.com/itsukushima-shrine-newyear-crowd/",
+    "https://www.youtube.com/watch?v=SqckqxeezfY",
+    "https://www.youtube.com/watch?v=hSvUJV2gTNw",
+    "https://www.youtube.com/watch?v=wcrGlHtF7X4"
   ],
   "featured": false,
   "added": "2026-12-26",
@@ -93,5 +100,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "chinkasai-miyajima.svg",
+    "added": "2026-12-26",
+    "alt": {
+      "fr": "Sur la grève devant le sanctuaire d'Itsukushima, une vingtaine d'hommes portent sur l'épaule la grande torche de pin en flammes, au milieu des petites torches levées et des gerbes d'étincelles."
+    },
+    "palette": [
+      "#0d1b2e",
+      "#ff7a1a",
+      "#ffcf4a",
+      "#c8102e",
+      "#e8e2d0"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir de la Saint-Sylvestre, la grève du sanctuaire d’Itsukushima s’embrase : un millier de torches s’allument au feu sacré au cri de « Taimatsu, yoi yoi ! ».",
+      "type": "rite shintô de fin d’année contre les incendies (fête du feu)",
+      "lieu": {
+        "ville": "Miyajima (île d’Itsukushima), Hatsukaichi",
+        "region": "préfecture de Hiroshima",
+        "pays": "Japon",
+        "contexte": "Le rite se tient sur la plage de Mikasa-hama, entre le torii de pierre et l’entrée du sanctuaire d’Itsukushima, classé trésor national et patrimoine mondial, face à la mer intérieure de Seto. Fin décembre, nuit tombée vers 17 h et froid vif au bord de l’eau."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026, vers 18 h, pendant environ 30 minutes ; puis 31 décembre 2027 (même horaire, à confirmer).",
+        "regle": "Chaque 31 décembre, à la tombée de la nuit (vers 18 h), avant les prières du Nouvel An."
+      },
+      "resume": "Le Chinkasai est un rite pour remercier le feu et protéger les maisons des incendies pendant l’année à venir. Le feu pur du sanctuaire est porté jusqu’à un autel dressé sur la grève, où il embrase un grand faisceau puis l’immense torche principale, qu’une vingtaine à une trentaine d’habitants de l’île portent sur l’épaule en criant « Taimatsu, yoi yoi ». Autour, environ un millier de torches, des plus grandes (près de 3,5 m) aux petites tenues à la main, se disputent la flamme, et la plage devient une mer de feu. Les petites torches, éteintes, sont rapportées à la maison comme talismans contre le feu.",
+      "moment": "La grande torche enflammée portée par une vingtaine d’hommes sur la grève de Mikasa-hama, au milieu des petites torches levées par les visiteurs et des gerbes d’étincelles.",
+      "moments": [
+        {
+          "quand": "Vers 18 h",
+          "titre": "Le rite au sanctuaire",
+          "texte": "Les prêtres shintô célèbrent le rituel puis transfèrent le feu sacré (imibi) du sanctuaire jusqu’à l’autel aménagé sur la grève."
+        },
+        {
+          "quand": "Quelques minutes après",
+          "titre": "L’embrasement",
+          "texte": "Le feu est transmis à un grand faisceau puis à la torche principale ; les flammes montent dans la nuit."
+        },
+        {
+          "quand": "Pendant une demi-heure",
+          "titre": "« Taimatsu, yoi yoi ! »",
+          "texte": "Une vingtaine à une trentaine d’habitants portent la grande torche le long de la plage en scandant, pendant que les étincelles volent au-dessus de la foule."
+        },
+        {
+          "quand": "En même temps",
+          "titre": "Un millier de flammes",
+          "texte": "Habitants et visiteurs allument leurs propres torches au feu sacré : la grève entre le torii de pierre et le sanctuaire se couvre de feu."
+        },
+        {
+          "quand": "Après le rite",
+          "titre": "Le feu rapporté chez soi",
+          "texte": "Les petites torches éteintes sont déposées sur l’autel domestique, dans la cuisine ou à l’entrée pour protéger la maison des incendies pendant un an."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Train JR jusqu’à Miyajimaguchi, puis ferry (une dizaine de minutes) et environ 10 à 15 minutes à pied depuis l’embarcadère. Le soir du 31, les ferries circulent toute la nuit, selon un guide local ; pas de parking sur l’île, et ceux de Miyajimaguchi sont vite complets."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez avant 18 h pour trouver une place sur la grève ; le rite est court (environ 30 minutes). On peut enchaîner avec la première prière de l’année au sanctuaire, très fréquentée entre minuit et 2 h."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C’est un rite religieux, gratuit : suivez les consignes du personnel du sanctuaire, ne gênez pas les porteurs et gardez vos distances avec la grande torche. Les modalités pour obtenir une petite torche sont à confirmer auprès du sanctuaire (tél. 0829-44-2020)."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements très chauds, et de préférence en matière qui ne craint pas les étincelles (laine, coton épais plutôt que doudoune synthétique) ; cheveux attachés."
+        }
+      ],
+      "le_saviez_vous": "Jusqu’à l’époque d’Edo, la fête s’appelait « Tsugomori yamabushi » et était dirigée par des yamabushi, ascètes des montagnes ; elle n’est devenue un rite du sanctuaire d’Itsukushima qu’après la restauration de Meiji."
+    }
+  }
 }

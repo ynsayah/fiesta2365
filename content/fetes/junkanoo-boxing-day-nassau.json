@@ -38,8 +38,8 @@
     "bn": "বক্সিং ডে জাংকানু"
   },
   "description": {
-    "fr": "Avant l'aube du 26 décembre, des troupes costumées de papier crépon, certaines sous des parures de près de cinq mètres, déferlent sur Bay Street au son des tambours en peau de chèvre, des cuivres et des cloches à vache. Inscrit par l'UNESCO en 2023, le Junkanoo serait né des trois jours de repos accordés aux esclaves ouest-africains à Noël.",
-    "en": "Before dawn on 26 December, groups in crêpe-paper costumes, some with headpieces nearly five metres tall, rush down Bay Street to goatskin drums, brass and cowbells. Inscribed by UNESCO in 2023, Junkanoo is said to have grown out of the three days off given to enslaved West Africans at Christmas.",
+    "fr": "Dans la nuit du 25 au 26 décembre, des groupes de plusieurs centaines de membres, en costumes de carton et de papier crépon dont certains dépassent 45 kg, déferlent sur Bay Street au son des tambours en peau de chèvre, des cuivres et des cloches à vache. Inscrit par l’UNESCO en 2023, le Junkanoo serait né des trois jours de repos accordés aux esclaves africains à Noël.",
+    "en": "Through the night of 25 to 26 December, groups of several hundred members, in cardboard and crêpe-paper costumes some weighing over 45 kg, rush down Bay Street to goatskin drums, brass and cowbells. Inscribed by UNESCO in 2023, Junkanoo is said to have grown out of the three days off given to enslaved Africans at Christmas.",
     "es": "Antes del alba del 26 de diciembre, comparsas con trajes de papel crepé invaden Bay Street al son de tambores de piel de cabra, metales y cencerros. Patrimonio de la UNESCO desde 2023.",
     "pt": "Antes do amanhecer de 26 de dezembro, grupos com fantasias de papel crepom invadem a Bay Street ao som de tambores de pele de cabra, metais e chocalhos. Património da UNESCO desde 2023.",
     "de": "Vor dem Morgengrauen des 26. Dezember stürmen Gruppen in Krepppapierkostümen zu Ziegenfelltrommeln, Blech und Kuhglocken die Bay Street. Seit 2023 UNESCO-Kulturerbe.",
@@ -102,10 +102,100 @@
   "sources": [
     "https://www.bahamas.com/pressroom/junkanoo-when-a-bahamian-december-beats-loudest",
     "https://www.bahamas.com/junkanoo",
-    "https://www.bahamas.com/pressroom/new-year-new-hues-welcoming-2026-amid-bahamian-blues"
+    "https://www.bahamas.com/pressroom/new-year-new-hues-welcoming-2026-amid-bahamian-blues",
+    "https://ich.unesco.org/en/RL/junkanoo-01988",
+    "https://bahamas.com/fr/events/junkanoo",
+    "https://time.com/7202192/junkanoo-holiday-history/",
+    "https://cluballiance.aaa.com/the-extra-mile/destinations/international/the-rhythm-of-junkanoo-the-bahamas-all-night-carnival",
+    "https://jonesbahamas.com/njc-outlines-rules-for-2025-2026-junkanoo-parades/",
+    "https://matadornetwork.com/abroad/art-junkanoo-bahamas/",
+    "https://www.tribune242.com/news/2025/dec/29/one-family-wins",
+    "https://www.royalcaribbean.com/inspire/junkanoo-festival-what-to-know",
+    "https://nassaucruiseport.com/content/events/boxing-day-junkanoo",
+    "https://www.youtube.com/watch?v=_HcUFfA5J5A",
+    "https://www.youtube.com/watch?v=Ikm526woKi0",
+    "https://www.youtube.com/watch?v=H0TV1kO7GNc"
   ],
   "featured": false,
   "added": "2026-12-19",
   "updated": "2026-12-26",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "junkanoo-boxing-day-nassau.svg",
+    "added": "2026-12-26",
+    "alt": {
+      "fr": "Dans la nuit sur Bay Street, le danseur de tête soulève un immense costume rond frangé de papier crépon multicolore, entouré de danseurs costumés et de tambours en peau de chèvre, devant la foule massée derrière les barrières."
+    },
+    "palette": [
+      "#0b1a3a",
+      "#ff6a00",
+      "#ffd23f",
+      "#00a6a6",
+      "#e0287d"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Toute la nuit de Noël, Bay Street tremble sous les tambours en peau de chèvre et les cloches à vache, tandis que des costumes géants de papier crépon tourbillonnent jusqu’au lever du jour.",
+      "type": "parade-compétition de rue, fête nationale d’origine africaine (patrimoine immatériel UNESCO)",
+      "lieu": {
+        "ville": "Nassau",
+        "region": "île de New Providence",
+        "pays": "Bahamas",
+        "contexte": "Centre historique de Nassau, en bord de port : une boucle d’environ 2,4 km par Bay Street et Shirley Street, bordée de façades coloniales aux tons pastel. Fin décembre, nuits douces (saison sèche) ; la parade peut être annulée par grand vent (au-delà de 20 nœuds, selon Matador Network)."
+      },
+      "dates": {
+        "texte": "Nuit du 25 au 26 décembre 2026 (Boxing Day) et nuit du 31 décembre 2026 au 1er janvier 2027. Pour 2025-2026, le comité national annonçait un départ à 21 h le 25 décembre et à 2 h le 1er janvier ; horaires 2026-2027 à confirmer.",
+        "regle": "Chaque année le 26 décembre (Boxing Day) et le 1er janvier ; la parade commence dans la nuit et dure jusqu’au matin, les heures de départ étant fixées chaque saison par le comité organisateur."
+      },
+      "resume": "Le Junkanoo est la grande fête nationale des Bahamas, inscrite en 2023 sur la liste du patrimoine culturel immatériel de l’UNESCO. Selon l’UNESCO, il remonte au début du XIXe siècle, lorsque les Africains réduits en esclavage profitaient de leurs trois jours de congé de Noël pour recréer les fêtes de leur pays. Aujourd’hui, de grands groupes rivaux de plusieurs centaines de membres (One Family, Saxons, Valley Boys, Roots…) défilent, ou « rushent », sur Bay Street avec des costumes de carton et de papier crépon préparés presque toute l’année dans leurs ateliers, les « shacks ». Un jury note thèmes, musique et costumes, et l’on proclame un vainqueur au petit matin.",
+      "moment": "Le « rush » d’un grand groupe sur Bay Street en pleine nuit : le costume de tête, immense et frangé de papier crépon, avance devant les danseurs pendant que la section de tambours et de cloches à vache fait vibrer la rue.",
+      "moments": [
+        {
+          "quand": "Toute l’année",
+          "titre": "Dans les « shacks »",
+          "texte": "Chaque groupe choisit un thème et fabrique ses costumes en carton, fil de fer et minuscules lanières de papier crépon dans un atelier aux portes surdimensionnées ; c’est aussi là qu’on transmet le savoir-faire aux plus jeunes."
+        },
+        {
+          "quand": "Nuit du 25 décembre",
+          "titre": "Les premiers groupes s’élancent",
+          "texte": "Les grands groupes de la division A, au moins 200 membres costumés chacun avec bannière, costume de tête, danseurs, cuivres et percussions, entrent sur le parcours dans l’ordre tiré au sort début décembre."
+        },
+        {
+          "quand": "Au cœur de la nuit",
+          "titre": "Le rush sur Bay Street",
+          "texte": "Tambours en peau de chèvre, cloches à vache, sifflets et cuivres rythment la danse ; certains grands costumes dépassent 45 kg et sont portés par tranches d’environ 80 minutes, selon Matador Network."
+        },
+        {
+          "quand": "Jusqu’au matin",
+          "titre": "Les tours se succèdent",
+          "texte": "Chaque groupe doit boucler ses tours dans le temps imparti, sous peine de pénalités ; les longues attentes entre groupes font partie de l’expérience (et des critiques en 2025)."
+        },
+        {
+          "quand": "Après la parade",
+          "titre": "Le verdict",
+          "texte": "Les résultats officieux sont publiés dans les 48 heures. En 2025, One Family a remporté le Boxing Day avec le thème « Arabian Nights », mettant fin à deux années de victoires des Saxons."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Le parcours est en plein centre-ville de Nassau, à pied du port de croisière. Les hôtels proches de Bay Street se remplissent tôt ; des tribunes payantes (environ 50 $ selon l’AAA) partent vite."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les grands groupes passent dans la nuit et au petit matin ; prévoyez de rester plusieurs heures. Vérifiez les horaires de l’année auprès de l’office de tourisme des Bahamas, ils changent d’une saison à l’autre."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C’est une compétition jugée : on ne traverse pas le parcours et on ne touche pas aux costumes, fragiles et lourds. Les visiteurs peuvent parfois rejoindre un groupe en respectant ses règles (renseignements via les hôtels, selon l’office de tourisme). Foule dense, musique très forte : à doser pour les jeunes enfants."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers mais une couche pour la fin de nuit, chaussures confortables, peu d’objets de valeur, de l’eau et un peu d’argent liquide pour les stands (le rum punch est un classique)."
+        }
+      ],
+      "le_saviez_vous": "Le tintement des cloches à vache du Junkanoo se dit « kalik » : c’est de ce son que la bière nationale des Bahamas tire son nom, selon Matador Network."
+    }
+  }
 }

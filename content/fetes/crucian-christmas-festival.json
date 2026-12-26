@@ -25,8 +25,8 @@
     "en": "Crucian Christmas Festival"
   },
   "description": {
-    "fr": "À Sainte-Croix, Noël se prolonge en carnaval : le village du festival ouvre le 26 décembre avec des concerts gratuits chaque soir, puis viennent J'ouvert, la foire gastronomique, les courses de bateaux et les grandes parades costumées, jusqu'au feu d'artifice final.",
-    "en": "On St Croix, Christmas turns into carnival: the festival village opens on 26 December with free nightly concerts, followed by J'ouvert, the food fair, boat races and big costumed parades, up to the closing fireworks."
+    "fr": "À Sainte-Croix, Noël se prolonge en carnaval : le village du festival ouvre le 26 décembre avec des concerts gratuits chaque soir, puis viennent les courses de bateaux, la foire gastronomique, J’ouvert le 31, et les parades costumées des 1er et 2 janvier, jusqu’au feu d’artifice final.",
+    "en": "On St Croix, Christmas turns into carnival: the festival village opens on 26 December with free nightly concerts, followed by boat races, the food fair, J’ouvert on the 31st and costumed parades on 1–2 January, up to the closing fireworks."
   },
   "translations_machine": [],
   "photos": [
@@ -51,10 +51,96 @@
     }
   ],
   "sources": [
-    "https://www.caribjournal.com/2026/09/27/st-croix-christmas-usvi/"
+    "https://www.caribjournal.com/2026/09/27/st-croix-christmas-usvi/",
+    "https://www.gotostcroix.com/events/crucian-christmas-festival/",
+    "https://www.riotimesonline.com/crucian-christmas-festival-2026-st-croix-us-virgin-islands/",
+    "https://www.visitusvi.com/crucian-christmas-festival",
+    "https://www.visitusvi.com/experience/top-5-crucian-christmas-festival-must-dos/",
+    "https://www.gotostcroix.com/st-croix-blog/the-moko-jumbie-a-cultural-icon/",
+    "https://www.youtube.com/watch?v=NKF_MczuPws",
+    "https://www.youtube.com/watch?v=PPRQCK-IbOw",
+    "https://www.youtube.com/watch?v=wIOH3xH2ZT8"
   ],
   "featured": false,
   "added": "2026-12-19",
-  "updated": "2026-12-19",
-  "by": "agent"
+  "updated": "2026-12-26",
+  "by": "agent",
+  "illustration": {
+    "file": "crucian-christmas-festival.svg",
+    "added": "2026-12-26",
+    "alt": {
+      "fr": "Sur King Street à Frederiksted, un moko jumbie sur échasses aux rubans multicolores ouvre les bras au-dessus de la foule, entouré de danseurs en plumes et suivi d'un steel band."
+    },
+    "palette": [
+      "#1e88c7",
+      "#f6c445",
+      "#e53b5a",
+      "#2bb5a0",
+      "#f4e9d8"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Sainte-Croix, Noël ne s’arrête pas le 25 : il déborde en carnaval jusqu’au 2 janvier, quand les moko jumbies, juchés sur leurs échasses, ouvrent la grande parade sur King Street.",
+      "type": "carnaval de Noël (festival populaire et patrimonial)",
+      "lieu": {
+        "ville": "Frederiksted",
+        "region": "Sainte-Croix (St. Croix)",
+        "pays": "Îles Vierges des États-Unis",
+        "contexte": "Petite ville portuaire de la pointe ouest de l’île, front de mer et jetée des paquebots, rues à galeries coloniales ; fin décembre, saison sèche des alizés, chaud et ensoleillé, la mer des Caraïbes en toile de fond."
+      },
+      "dates": {
+        "texte": "Saison 2026-2027 : premiers concours dès le 5 décembre 2026 ; Village du festival du samedi 26 décembre 2026 au samedi 2 janvier 2027 ; J’ouvert le 31 décembre, parade des enfants le 1er janvier, parade des adultes et feu d’artifice le 2 janvier 2027 (horaires et parcours détaillés non encore publiés).",
+        "regle": "Le programme officiel de la Division des festivals fixe chaque année la saison, de début décembre au tout début de janvier ; le Village ouvre traditionnellement le 26 décembre et les parades se tiennent autour du Nouvel An."
+      },
+      "resume": "Le festival plonge ses racines au début du XIXe siècle, quand les Africains réduits en esclavage obtenaient quelques jours de repos à Noël et les consacraient à la musique, à la danse, aux costumes et aux visites d’une plantation à l’autre. Ces traditions ont été relancées et organisées en festival moderne en 1952. Aujourd’hui, après des semaines de concours (calypso, reines et princesses), le Village du festival de Frederiksted offre huit soirs de concerts gratuits, suivis de J’ouvert, de la foire gastronomique, des courses de bateaux et des parades costumées. « Crucian » désigne tout ce qui vient de Sainte-Croix.",
+      "moment": "La parade des adultes sur King Street, à Frederiksted, quand un moko jumbie sur échasses domine une troupe en plumes et paillettes, au son des steel bands et des chars de soca.",
+      "moments": [
+        {
+          "quand": "Samedi 26 décembre",
+          "titre": "Ouverture du Village",
+          "texte": "Soirée culturelle d’ouverture au Crucian Christmas Festival Village, sur le front de mer de Frederiksted : scènes, stands de cuisine et d’artisanat, concerts gratuits chaque soir jusqu’au 2 janvier (soirées grecque, latine, reggae…)."
+        },
+        {
+          "quand": "Dimanche 27 décembre",
+          "titre": "Courses de bateaux",
+          "texte": "Les régates animent la baie de Frederiksted, avec un « breakfast fete » le même jour selon la presse."
+        },
+        {
+          "quand": "Mercredi 30 décembre",
+          "titre": "Foire gastronomique",
+          "texte": "Au Buddhoe Park de Frederiksted : pâtés farcis, fruits de mer, johnny cakes, tartes coco, ananas ou goyave, artisanat et musique live."
+        },
+        {
+          "quand": "Jeudi 31 décembre, avant l’aube",
+          "titre": "J’ouvert puis soirée en blanc",
+          "texte": "Les fêtards, couverts de peinture, de poudre ou de boue, dansent dans les rues derrière les camions de soca et de calypso ; le soir, « All White Celebration » pour la Saint-Sylvestre au Village."
+        },
+        {
+          "quand": "1er et 2 janvier",
+          "titre": "Les parades",
+          "texte": "Parade des enfants le jour de l’An, puis grande parade des adultes le 2 janvier sur King Street : troupes costumées, chars, majorettes, steel bands et moko jumbies ; dernière nuit au Village, clôturée par un feu d’artifice."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Sainte-Croix est desservie par avion (aéroport de l’île) et par les paquebots qui accostent à la jetée de Frederiksted ; le Village et les parades sont au centre-ville. Territoire américain : documents de voyage des États-Unis exigés, monnaie en dollars US."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "J’ouvert le 31 au petit matin pour l’ambiance la plus folle, la parade des adultes le 2 janvier pour les costumes. Parcours et horaires des parades sont annoncés tardivement : à confirmer auprès de la Division des festivals ou de l’office de tourisme (visitusvi.com)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le Village et les parades sont gratuits et ouverts à tous. À J’ouvert, on se fait vite asperger de peinture ou de poudre : ne venez que si vous l’acceptez. Demandez avant de photographier un masquerader de près et ne coupez pas les troupes en défilé."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers et vieux pour J’ouvert, chapeau, crème solaire et eau pour les longues heures de parade au soleil ; tenue blanche pour le soir du 31 au Village."
+        }
+      ],
+      "le_saviez_vous": "Les moko jumbies, ces danseurs perchés sur des échasses de 3 à 6 mètres qui ouvrent les parades, portaient autrefois des miroirs sur leur costume : on disait que les mauvais esprits fuient leur propre reflet. Leur nom mêlerait « moko », guérisseur en Afrique centrale, et « jumbie », esprit."
+    }
+  }
 }

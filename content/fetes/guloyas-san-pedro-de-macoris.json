@@ -13,8 +13,8 @@
     "bn": "সান পেদ্রো দে মাকোরিসের গুলোয়াস"
   },
   "description": {
-    "fr": "Au Nouvel An, les Guloyas, danseurs en costumes chamarrés couverts de miroirs, de rubans et de coiffes à plumes, parcourent le quartier de Miramar au son des tambours, du fifre et du triangle. Ce « théâtre dansant cocolo » a été apporté par les coupeurs de canne venus des petites Antilles anglophones au début du XXe siècle et a été proclamé chef-d'œuvre du patrimoine immatériel par l'UNESCO.",
-    "en": "At New Year the Guloyas, dancers in dazzling costumes covered with mirrors, ribbons and feathered headdresses, move through the Miramar neighbourhood to drums, fife and triangle. This 'Cocolo dancing theatre' was brought by cane cutters from the English-speaking Lesser Antilles in the early 20th century and has been proclaimed a masterpiece of intangible heritage by UNESCO.",
+    "fr": "De Noël aux Rois, et surtout au Nouvel An, les Guloyas, danseurs en capes chamarrées couvertes de miroirs et de rubans, coiffés de hautes plumes de paon, parcourent le quartier de Miramar au son des tambours, du fifre et du triangle. Ce « théâtre dansant cocolo » a été apporté par les coupeurs de canne venus des petites Antilles anglophones entre la fin du XIXe et le début du XXe siècle ; l'UNESCO l'a proclamé chef-d'œuvre du patrimoine immatériel en 2005.",
+    "en": "From Christmas to Epiphany, and above all at New Year, the Guloyas, dancers in dazzling capes covered with mirrors and ribbons and tall peacock-feather headdresses, move through the Miramar neighbourhood to drums, fife and triangle. This 'Cocolo dancing theatre' was brought by cane cutters from the English-speaking Lesser Antilles between the late 19th and early 20th centuries; UNESCO proclaimed it a masterpiece of intangible heritage in 2005.",
     "es": "En Año Nuevo, los Guloyas, con trajes cubiertos de espejos, cintas y tocados de plumas, recorren el barrio Miramar al son de tambores y pito. Este teatro danzante cocolo, traído por cortadores de caña de las Antillas Menores, es patrimonio inmaterial de la UNESCO.",
     "pt": "No Ano Novo, os Guloyas, com trajes cobertos de espelhos, fitas e cocares de penas, percorrem o bairro Miramar ao som de tambores e pífaro. Este teatro dançante cocolo, trazido por cortadores de cana das Pequenas Antilhas, é patrimônio imaterial da UNESCO.",
     "de": "An Neujahr ziehen die Guloyas in Kostümen voller Spiegel, Bänder und Federkronen zu Trommeln und Querpfeife durch das Viertel Miramar. Das von Zuckerrohrschneidern der Kleinen Antillen mitgebrachte Cocolo-Tanztheater ist UNESCO-Kulturerbe.",
@@ -62,7 +62,14 @@
   "sources": [
     "https://www.caribbeansphere.com/en/whats-on/dominican-republic/guloya-festival",
     "https://diariolibre.com/actualidad/ciudad/los-guloyas-sabor-a-cana-y-a-libertad-en-las-calles-de-san-pedro-de-macoris-HC16053589",
-    "https://kariculture.net/en/?p=5406"
+    "https://kariculture.net/en/?p=5406",
+    "https://ich.unesco.org/en/RL/cocolo-dance-drama-tradition-00104",
+    "https://diariolibre.com/actualidad/ciudad/los-guloyas-danzan-para-recordar-a-los-cocolos-entre-canaverales-y-guavaberry-OB16069788",
+    "https://cohenlibrary.ccny.cuny.edu/dominican_carnival/costumes_guloyas.html",
+    "https://acento.com.do/editorial/los-guloyas-e-identidad-nacional-8550464.html",
+    "https://www.youtube.com/watch?v=T8JOnTHnxA8",
+    "https://www.youtube.com/watch?v=8QuQM7yCG4o",
+    "https://www.youtube.com/watch?v=EsOwlCXZkO8"
   ],
   "featured": false,
   "added": "2026-12-26",
@@ -77,5 +84,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "guloyas-san-pedro-de-macoris.svg",
+    "added": "2026-12-26",
+    "alt": {
+      "fr": "Dans une rue ensoleillée de Miramar, trois Guloyas tournoient capes ouvertes constellées de miroirs et coiffés de hautes plumes de paon, suivis des musiciens, devant les voisins massés sur les seuils."
+    },
+    "palette": [
+      "#d62828",
+      "#f6bd18",
+      "#1d4e9e",
+      "#2a9d4b",
+      "#f77f00"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au son du fifre et des tambours, sous des coiffes de plumes de paon, les Guloyas font tournoyer dans les rues de San Pedro de Macorís l'héritage des coupeurs de canne venus des petites Antilles.",
+      "type": "théâtre dansé de rue (tradition cocolo, patrimoine immatériel UNESCO)",
+      "lieu": {
+        "ville": "San Pedro de Macorís",
+        "region": "Région Est",
+        "pays": "République dominicaine",
+        "contexte": "Ville portuaire de la côte sud-est, entourée de champs de canne à sucre ; les Guloyas sont liés au quartier de Miramar, berceau de la communauté cocolo. Fin décembre–début janvier, saison sèche et chaude des Caraïbes."
+      },
+      "dates": {
+        "texte": "Sorties annoncées le 25 décembre 2026, le 1er janvier 2027 et le 6 janvier 2027 ; le 1er janvier est présenté comme le grand jour par les guides, programme 2027 à confirmer.",
+        "regle": "Fixe : Noël, Jour de l'an et fête des Rois ; la troupe danse aussi au carnaval (février) et, traditionnellement, à la Saint-Pierre, fête patronale de la ville."
+      },
+      "resume": "Les Guloyas descendent des « Cocolos », travailleurs venus des îles anglophones des petites Antilles (Saint-Kitts, Nevis, Tortola…) pour les sucreries dominicaines entre la fin du XIXe et le début du XXe siècle. Leur théâtre dansé mêle rythmes d'origine africaine et récits bibliques ou médiévaux européens, comme David et Goliath, d'où viendrait le nom « Guloya ». Interdites de sortie publique sous Trujillo en 1958, selon l'anthropologue Dagoberto Tejeda, les danses ont été proclamées chef-d'œuvre du patrimoine oral et immatériel par l'UNESCO en 2005. Aujourd'hui, le Teatro Danzante Guloya réunit une cinquantaine de danseurs et musiciens, dont une vingtaine d'enfants et d'adolescents.",
+      "moment": "La danse des Guloyas dans la rue le jour de l'an : capes chamarrées constellées de miroirs, hautes coiffes à plumes de paon, rubans qui volent au rythme des tambours et du fifre.",
+      "moments": [
+        {
+          "quand": "25 décembre",
+          "titre": "Sortie de Noël",
+          "texte": "Première sortie de la saison dans les rues de San Pedro de Macorís, la « Sultana del Este »."
+        },
+        {
+          "quand": "1er janvier",
+          "titre": "Le grand défilé du Nouvel An",
+          "texte": "Les Guloyas parcourent le quartier de Miramar et les rues de la ville, ouvrant la danse au cri de « Ey you! » (selon Diario Libre et les guides)."
+        },
+        {
+          "quand": "Pendant les sorties",
+          "titre": "Les pièces dansées",
+          "texte": "Scènes tirées de la Bible ou de légendes britanniques, comme David et Goliath, ou la « Mascarade » des Wild Indians, la seule restée intacte selon la City College de New York."
+        },
+        {
+          "quand": "6 janvier",
+          "titre": "Fête des Rois",
+          "texte": "Dernière sortie du cycle de Noël ; une photo de Diario Libre montre la troupe sur le parvis de la cathédrale San Pedro Apóstol."
+        },
+        {
+          "quand": "Février",
+          "titre": "Carnaval",
+          "texte": "Les Guloyas sortent aussi pendant le carnaval et les fêtes patronales, selon Kariculture."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "San Pedro de Macorís est sur la côte sud-est, à l'est de Saint-Domingue, sur la route de La Romana et de Punta Cana ; bus et taxis depuis la capitale."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 1er janvier : renseignez-vous sur place (ministère de la Culture, mairie) pour les horaires et le parcours, qui ne sont pas publiés longtemps à l'avance."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Tradition fragile, longtemps marginalisée : demandez avant de photographier de près les danseurs et les enfants, ne bloquez pas le cortège, ne vous moquez pas de l'anglais créole des chants."
+        },
+        {
+          "titre": "À goûter",
+          "texte": "Le guavaberry, boisson dont le parfum, avec celui de la canne, accompagne ces jours de fête à San Pedro selon Diario Libre."
+        }
+      ],
+      "le_saviez_vous": "« Cocolo » était à l'origine un terme péjoratif pour désigner ces migrants anglophones ; leurs descendants le revendiquent aujourd'hui avec fierté, souligne l'UNESCO."
+    }
+  }
 }
