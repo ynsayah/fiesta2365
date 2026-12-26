@@ -1,0 +1,103 @@
+{
+  "slug": "mari-lwyd-llangynwyd",
+  "name": {
+    "fr": "La Mari Lwyd de Llangynwyd",
+    "en": "Llangynwyd Mari Lwyd",
+    "es": "La Mari Lwyd de Llangynwyd",
+    "pt": "A Mari Lwyd de Llangynwyd",
+    "de": "Die Mari Lwyd von Llangynwyd",
+    "ru": "Мари Луид в Ланганвиде",
+    "zh": "兰戈恩维德的“灰母马”马头骨习俗",
+    "hi": "लैंगिनविड की मारी ल्विद",
+    "ar": "ماري لويد في لانغينويد",
+    "bn": "ল্যাংগিনউইডের মারি লুইড"
+  },
+  "description": {
+    "fr": "La veille du Nouvel An, au village de Llangynwyd (Glamorgan), une troupe promène la Mari Lwyd, un crâne de cheval paré de rubans et de grelots, porté sur un bâton par un homme caché sous un drap blanc. Devant la porte du pub, visiteurs et hôtes se livrent une joute de couplets chantés en gallois avant que la jument et sa suite ne soient invitées à entrer ; Llangynwyd est l'un des rares lieux où la coutume ne s'est jamais vraiment interrompue.",
+    "en": "On New Year's Eve in the village of Llangynwyd (Glamorgan), a party parades the Mari Lwyd, a horse skull decked with ribbons and bells, carried on a pole by a man hidden under a white sheet. At the pub door visitors and hosts hold a battle of sung verses in Welsh before the mare and her company are let in; Llangynwyd is one of the few places where the custom never really died out.",
+    "es": "En Nochevieja, en Llangynwyd (Gales), una comitiva pasea la Mari Lwyd, un cráneo de caballo adornado llevado por un hombre bajo una sábana blanca; ante la puerta del pub se libra un duelo de coplas cantadas en galés.",
+    "pt": "Na véspera de Ano Novo, em Llangynwyd (País de Gales), um cortejo leva a Mari Lwyd, um crânio de cavalo enfeitado carregado por um homem sob um lençol branco; diante da porta do pub trava-se um duelo de versos cantados em galês.",
+    "de": "An Silvester zieht in Llangynwyd (Wales) eine Gruppe mit der Mari Lwyd umher, einem geschmückten Pferdeschädel auf einer Stange, getragen von einem Mann unter weißem Laken; vor der Pubtür folgt ein gesungener Versstreit auf Walisisch.",
+    "ru": "В канун Нового года в деревне Ланганвид (Уэльс) процессия водит Мари Луид — украшенный конский череп на шесте, который несёт человек под белой простынёй; у дверей паба идёт песенный поединок на валлийском.",
+    "zh": "除夕夜，威尔士兰戈恩维德村的队伍抬着“玛丽·卢伊德”——一个装饰彩带的马头骨，由披白布的人举着；在酒馆门前，访客与主人用威尔士语对唱斗诗。",
+    "hi": "नववर्ष की पूर्व संध्या पर वेल्स के लैंगिनविड गाँव में एक टोली मारी ल्विद — सजी हुई घोड़े की खोपड़ी, जिसे सफ़ेद चादर के नीचे छिपा व्यक्ति डंडे पर उठाता है — घुमाती है; पब के दरवाज़े पर वेल्श में गायन-मुकाबला होता है।",
+    "ar": "ليلة رأس السنة في قرية لانغينويد بويلز، يطوف موكب بماري لويد، جمجمة حصان مزيّنة يحملها رجل تحت ملاءة بيضاء، وأمام باب الحانة تدور مبارزة أبيات مغنّاة بالويلزية.",
+    "bn": "নববর্ষের আগের রাতে ওয়েলসের ল্যাংগিনউইড গ্রামে একটি দল মারি লুইড — সাদা চাদরের নিচে লুকানো একজনের লাঠিতে বসানো সাজানো ঘোড়ার খুলি — নিয়ে ঘোরে; পাবের দরজায় ওয়েলশ ভাষায় গানের লড়াই হয়।"
+  },
+  "country": {
+    "fr": "Royaume-Uni (pays de Galles)",
+    "en": "United Kingdom (Wales)"
+  },
+  "place": "Upper Llangynwyd, près de Maesteg (pub Corner House)",
+  "geo": {
+    "lat": 51.585,
+    "lng": -3.645
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Le 31 décembre vers 19 h 30-20 h (certaines sources donnent le 1er janvier) et à nouveau le 13 janvier (ancien Nouvel An) ; à confirmer auprès du pub",
+  "photos": [
+    {
+      "file": "Mari Lwyd NLW.jpg",
+      "caption": {
+        "fr": "Une Mari Lwyd photographiée au début du XXe siècle (Bibliothèque nationale du pays de Galles)"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Mari Lwyd in Caerphilly.jpg",
+      "caption": {
+        "fr": "Une Mari Lwyd à Caerphilly"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "An ancient welsh Christmas custom.jpg",
+      "caption": {
+        "fr": "Une ancienne coutume galloise de Noël"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "zIthe9pItFY"
+    },
+    {
+      "id": "KeQ8-FC6O9s"
+    },
+    {
+      "id": "Y3FZZkQtrCA"
+    }
+  ],
+  "sources": [
+    "https://calendarcustoms.com/articles/mari-lwyd/",
+    "https://en.wikipedia.org/wiki/Mari_Lwyd",
+    "https://www.folkwales.org.uk/mari.html"
+  ],
+  "featured": false,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "kambala-miyar",
+  "name": {
+    "fr": "Le Kambala de Miyar, course de buffles dans la boue",
+    "en": "Miyar Kambala, buffalo racing in the mud",
+    "es": "El Kambala de Miyar, carrera de búfalos en el barro",
+    "pt": "O Kambala de Miyar, corrida de búfalos na lama",
+    "de": "Das Kambala von Miyar, Büffelrennen im Schlamm",
+    "ru": "Камбала в Мияре — бега буйволов по грязи",
+    "zh": "米亚尔水牛泥地赛跑",
+    "hi": "मियार कंबाला, कीचड़ में भैंसों की दौड़",
+    "ar": "كامبالا مييار، سباق الجواميس في الوحل",
+    "bn": "মিয়ার কাম্বালা, কাদায় মহিষের দৌড়"
+  },
+  "description": {
+    "fr": "Dans les rizières de la côte de Tulu Nadu, des paires de buffles parés, menées par un jockey pieds nus qui court derrière eux en tenant le joug, foncent dans un double couloir de boue sous les cris de milliers de spectateurs. Le Kambala de Miyar (Karkala), l'un des 28 rendez-vous de la saison 2026-2027, dure toute une nuit et un jour : une fête paysanne née du culte des divinités protectrices des récoltes.",
+    "en": "In the paddy fields of coastal Tulu Nadu, pairs of decorated buffaloes, driven by a barefoot jockey running behind them holding the yoke, charge down twin mud tracks to the roar of thousands of spectators. The Miyar Kambala (Karkala), one of 28 meets in the 2026-27 season, runs through a night and a day: a farmers' festival born from the worship of deities who protect the harvest.",
+    "es": "En los arrozales de la costa de Karnataka, parejas de búfalos guiadas por un jinete descalzo corren por dos pistas de barro ante miles de espectadores. El Kambala de Miyar, una de las 28 citas de la temporada, dura una noche y un día.",
+    "pt": "Nos arrozais da costa de Karnataka, pares de búfalos guiados por um jóquei descalço correm em duas pistas de lama diante de milhares de espectadores. O Kambala de Miyar, um dos 28 encontros da temporada, dura uma noite e um dia.",
+    "de": "In den Reisfeldern der Küste Karnatakas rasen geschmückte Büffelpaare, gelenkt von einem barfuß mitlaufenden Jockey, durch zwei Schlammbahnen vor Tausenden Zuschauern. Das Kambala von Miyar, eines von 28 Rennen der Saison, dauert eine Nacht und einen Tag.",
+    "ru": "На рисовых полях побережья Карнатаки пары украшенных буйволов, которых гонит бегущий босиком жокей, мчатся по двум грязевым дорожкам под крики тысяч зрителей. Камбала в Мияре — одно из 28 состязаний сезона — длится ночь и день.",
+    "zh": "在卡纳塔克邦沿海的稻田里，装饰华丽的水牛成对奔跑，赤脚骑师握着牛轭紧随其后，在两条泥道上冲刺，数千观众欢呼。米亚尔水牛赛是本季28场赛事之一，通宵达旦。",
+    "hi": "कर्नाटक के तटीय धान के खेतों में सजी भैंसों की जोड़ियाँ, पीछे नंगे पाँव दौड़ते जॉकी के साथ, कीचड़ की दो पटरियों पर हज़ारों दर्शकों के शोर के बीच दौड़ती हैं। करकला का मियार कंबाला, सीज़न की 28 दौड़ों में से एक, एक रात और एक दिन चलता है।",
+    "ar": "في حقول الأرز الساحلية بكارناتاكا تندفع أزواج الجواميس المزيّنة، يقودها فارس حافٍ يركض خلفها، في مسارين من الوحل وسط هتاف الآلاف. كامبالا مييار، أحد 28 سباقاً في الموسم، يستمر ليلة ونهاراً.",
+    "bn": "কর্ণাটকের উপকূলের ধানখেতে সাজানো মহিষের জোড়া, পেছনে খালি পায়ে দৌড়ানো জকি নিয়ে, হাজারো দর্শকের চিৎকারের মধ্যে কাদার দুই ট্র্যাকে ছুটে চলে। মিয়ার কাম্বালা, মৌসুমের ২৮টি দৌড়ের একটি, এক রাত ও এক দিন চলে।"
+  },
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "place": "Miyar (Miyyaru), taluk de Karkala, district d'Udupi, Karnataka",
+  "geo": {
+    "lat": 13.22,
+    "lng": 75.0
+  },
+  "continent": "asie",
+  "category": "recolte",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-02",
+      "end": "2027-01-03"
+    }
+  ],
+  "rule": "Calendrier annuel de l'association des Kambala (saison d'octobre à mai) ; Miyyaru le 2 janvier 2027 (course jusqu'à 24-30 h) ; Ballamanja le 27 décembre 2026",
+  "photos": [
+    {
+      "file": "Kambala, he-buffalo race at Vandar village, Udupi Dist., Kar. India.jpg",
+      "caption": {
+        "fr": "Kambala au village de Vandar, district d'Udupi"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Baradi Beedu Kambala.jpg",
+      "caption": {
+        "fr": "Une course de Kambala"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Kambala1.jpg",
+      "caption": {
+        "fr": "Buffles lancés dans le couloir de boue"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "yDbAi1FrLzw"
+    },
+    {
+      "id": "tDPpnIk98bg"
+    }
+  ],
+  "sources": [
+    "https://www.deccanherald.com/india/karnataka/karnataka-kambala-season-to-have-28-kambala-events-check-dates-guidelines-and-more-4082465",
+    "https://en.wikipedia.org/wiki/Kambala"
+  ],
+  "featured": false,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

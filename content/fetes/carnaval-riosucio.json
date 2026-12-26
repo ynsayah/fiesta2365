@@ -1,0 +1,90 @@
+{
+  "slug": "carnaval-riosucio",
+  "name": {
+    "fr": "Carnaval de Riosucio, le carnaval du Diable",
+    "en": "Riosucio Carnival, the Devil's Carnival",
+    "es": "Carnaval de Riosucio, el Carnaval del Diablo",
+    "pt": "Carnaval de Riosucio, o Carnaval do Diabo",
+    "de": "Karneval von Riosucio, der Karneval des Teufels",
+    "ru": "Карнавал в Риосусьо — карнавал Дьявола",
+    "zh": "里奥苏西奥狂欢节：魔鬼狂欢节",
+    "hi": "रियोसुसियो कार्निवल, शैतान का कार्निवल",
+    "ar": "كرنفال ريوسوسيو، كرنفال الشيطان",
+    "bn": "রিওসুসিও কার্নিভাল, শয়তানের কার্নিভাল"
+  },
+  "description": {
+    "fr": "Tous les deux ans, les années impaires, cette petite ville caféière de Caldas vit une semaine sous le règne du Diable, figure joyeuse et frondeuse qui scelle l'union de deux villages autrefois rivaux, l'un indigène, l'autre métis. Cuadrillas costumées, comparsas, poètes satiriques et musique occupent les rues, et l'effigie du Diable est brûlée à la fin ; le carnaval se prépare des mois à l'avance par des « décrets » lus en place publique.",
+    "en": "Every two years, in odd-numbered years, this small coffee town in Caldas lives for a week under the reign of the Devil, a merry, rebellious figure who seals the union of two once-rival villages, one indigenous and one mestizo. Costumed cuadrillas, comparsas, satirical poets and music fill the streets, and the Devil's effigy is burned at the end; the carnival is prepared months ahead through 'decrees' read out in the square.",
+    "es": "Cada dos años, en años impares, este pueblo cafetero de Caldas vive una semana bajo el reinado del Diablo, símbolo de la unión de dos pueblos antes rivales. Cuadrillas, comparsas y versos satíricos llenan las calles y al final se quema la efigie del Diablo.",
+    "pt": "A cada dois anos, nos anos ímpares, esta cidade cafeeira de Caldas vive uma semana sob o reinado do Diabo, símbolo da união de duas aldeias outrora rivais. Cuadrillas, comparsas e versos satíricos enchem as ruas e no fim a efígie do Diabo é queimada.",
+    "de": "Alle zwei Jahre, in ungeraden Jahren, lebt diese Kaffeestadt in Caldas eine Woche unter der Herrschaft des Teufels, Sinnbild der Vereinigung zweier einst verfeindeter Dörfer. Cuadrillas, Comparsas und Spottverse füllen die Straßen; am Ende wird die Teufelsfigur verbrannt.",
+    "ru": "Раз в два года, по нечётным годам, этот кофейный городок в Кальдасе неделю живёт под властью Дьявола — символа союза двух некогда враждовавших селений. Улицы заполняют куадрильи, компарсы и сатирические стихи, а в конце чучело Дьявола сжигают.",
+    "zh": "每逢单数年，卡尔达斯省这座咖啡小城都会在“魔鬼”统治下狂欢一周，魔鬼象征两个昔日敌对村落的联合。化装队伍、游行和讽刺诗充满街头，最后焚烧魔鬼像。",
+    "hi": "हर दो साल में, विषम वर्षों में, काल्दास का यह कॉफ़ी कस्बा एक हफ़्ते शैतान के राज में जीता है, जो दो पुराने प्रतिद्वंद्वी गाँवों के मिलन का प्रतीक है। वेशभूषा वाली टोलियाँ, व्यंग्य कविताएँ और संगीत गलियों में छा जाते हैं और अंत में शैतान का पुतला जलाया जाता है।",
+    "ar": "كل عامين، في السنوات الفردية، تعيش هذه البلدة الصغيرة المنتجة للبن في كالداس أسبوعاً تحت حكم الشيطان، رمز اتحاد قريتين كانتا متخاصمتين. تملأ الفرق المتنكرة والأشعار الساخرة الشوارع، ويُحرق تمثال الشيطان في الختام.",
+    "bn": "প্রতি দুই বছর অন্তর, বিজোড় বছরে, কালদাসের এই কফি শহর এক সপ্তাহ শয়তানের রাজত্বে কাটায়, যে দুই পুরনো প্রতিদ্বন্দ্বী গ্রামের মিলনের প্রতীক। সাজসজ্জার দল, ব্যঙ্গ কবিতা আর গান রাস্তা ভরায়, শেষে শয়তানের মূর্তি পোড়ানো হয়।"
+  },
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "place": "Riosucio, Caldas",
+  "geo": {
+    "lat": 5.4214,
+    "lng": -75.7031
+  },
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Biennal (années impaires), première semaine de janvier ; 2027 : du 1er au 6 janvier selon la presse régionale, horaires des grands moments à confirmer",
+  "photos": [
+    {
+      "file": "Enmascarados del Carnaval del Diablo.jpg",
+      "caption": {
+        "fr": "Masques du carnaval du Diable"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "m_9jrXass7c"
+    },
+    {
+      "id": "1Z4JzxtPTGI"
+    },
+    {
+      "id": "pSxIYvaPPY4"
+    },
+    {
+      "id": "zWT7Pt82EWU"
+    }
+  ],
+  "sources": [
+    "https://www.pulzo.com/vivir-bien/carnaval-de-riosucio-2027-fechas-calendario-oficial-y-significado-del-diablo-en-la-tradicion-PP4970548A",
+    "https://www.colombia.com/turismo/ferias-y-fiestas/carnaval-riosucio/",
+    "https://www.elespectador.com/el-magazin-cultural/el-diablo-y-su-rol-protagonico-en-el-carnaval-de-riosucio/"
+  ],
+  "featured": false,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

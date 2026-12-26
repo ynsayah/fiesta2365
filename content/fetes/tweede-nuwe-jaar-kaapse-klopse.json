@@ -1,0 +1,98 @@
+{
+  "slug": "tweede-nuwe-jaar-kaapse-klopse",
+  "name": {
+    "fr": "Tweede Nuwe Jaar, la parade des Kaapse Klopse au Cap",
+    "en": "Tweede Nuwe Jaar, the Kaapse Klopse minstrel parade in Cape Town",
+    "es": "Tweede Nuwe Jaar, el desfile de los Kaapse Klopse en Ciudad del Cabo",
+    "pt": "Tweede Nuwe Jaar, o desfile dos Kaapse Klopse na Cidade do Cabo",
+    "de": "Tweede Nuwe Jaar, die Parade der Kaapse Klopse in Kapstadt",
+    "ru": "Твееде Нюве Яр — парад капских менестрелей в Кейптауне",
+    "zh": "开普敦“第二个新年”：开普游吟乐队大游行",
+    "hi": "त्वीडे न्यूवे यार, केप टाउन में काप्से क्लोप्से परेड",
+    "ar": "تويده نيوه يار، استعراض فرق كابسه كلوبسه في كيب تاون",
+    "bn": "টুইডে নুয়ে ইয়ার, কেপটাউনে কাপসে ক্লোপসে কুচকাওয়াজ"
+  },
+  "description": {
+    "fr": "Le 2 janvier, le « deuxième Nouvel An », des milliers de membres des troupes de ménestrels du Cap, en costumes satinés éclatants, visage peint et ombrelles, défilent en chantant et dansant au son des banjos et des cuivres. Héritée du seul jour de congé accordé aux esclaves après le Nouvel An, la fête des Klopse est le grand moment de fierté des communautés métisses du Cap.",
+    "en": "On 2 January, the 'second New Year', thousands of members of Cape Town's minstrel troupes, in bright satin costumes with painted faces and parasols, march through the city singing and dancing to banjos and brass. Rooted in the single day off once granted to slaves after New Year, the Klopse carnival is the great moment of pride for the Cape's Coloured communities.",
+    "es": "El 2 de enero, miles de músicos de las troupes del Cabo, con trajes de satén brillante, caras pintadas y sombrillas, desfilan cantando al son de banjos y metales, en recuerdo del único día libre concedido a los esclavos tras Año Nuevo.",
+    "pt": "Em 2 de janeiro, milhares de membros das trupes de menestréis da Cidade do Cabo, com trajes de cetim, rostos pintados e sombrinhas, desfilam cantando ao som de banjos e metais, lembrando o único dia de folga concedido aos escravizados após o Ano Novo.",
+    "de": "Am 2. Januar ziehen Tausende Mitglieder der Kapstädter Minstrel-Truppen in glänzenden Satinkostümen, mit bemalten Gesichtern und Schirmchen, singend zu Banjo und Blech durch die Stadt – Erinnerung an den einzigen freien Tag der Sklaven nach Neujahr.",
+    "ru": "2 января тысячи участников кейптаунских трупп менестрелей в ярких атласных костюмах, с раскрашенными лицами и зонтиками, идут по городу с песнями под банджо и духовые — в память о единственном выходном, который давали рабам после Нового года.",
+    "zh": "1月2日“第二个新年”，数千名开普敦游吟乐队成员身着亮丽缎面服装、脸绘彩妆、手持小伞，伴着班卓琴和铜管载歌载舞游行，源于昔日奴隶在新年后唯一的休息日。",
+    "hi": "2 जनवरी को, 'दूसरे नववर्ष' पर, केप टाउन के गायक दलों के हज़ारों सदस्य चमकीली साटन पोशाक, रंगे चेहरे और छतरियों के साथ बैंजो और ब्रास की धुन पर नाचते-गाते निकलते हैं — दासों को नववर्ष के बाद मिलने वाली एकमात्र छुट्टी की याद में।",
+    "ar": "في 2 يناير، 'رأس السنة الثاني'، يسير آلاف من أعضاء فرق المنشدين في كيب تاون بأزياء ساتان لامعة ووجوه مطلية ومظلات صغيرة، يغنون ويرقصون على البانجو والنحاسيات، إحياءً لذكرى يوم العطلة الوحيد الذي كان يُمنح للعبيد.",
+    "bn": "২ জানুয়ারি, 'দ্বিতীয় নববর্ষে', কেপটাউনের গায়কদলের হাজারো সদস্য উজ্জ্বল সাটিনের পোশাক, রং-মাখা মুখ আর ছাতা নিয়ে ব্যাঞ্জো ও ব্রাসের তালে নেচে-গেয়ে মিছিল করে — দাসদের নববর্ষের পরের একমাত্র ছুটির দিনের স্মরণে।"
+  },
+  "country": {
+    "fr": "Afrique du Sud",
+    "en": "South Africa"
+  },
+  "place": "Centre du Cap (Darling Street, Adderley Street) et stade d'Athlone",
+  "geo": {
+    "lat": -33.9255,
+    "lng": 18.4255
+  },
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-02",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Chaque 2 janvier (Tweede Nuwe Jaar), compétitions de troupes en janvier-février ; en 2027 le parcours de la parade de la CTMCA n'avait pas de permis au 24 décembre 2026 (une autre parade autorisée à Green Point) : à confirmer",
+  "photos": [
+    {
+      "file": "Cape Minstrel at Cape Town Minstrel Carnival (2017).jpg",
+      "caption": {
+        "fr": "Un ménestrel au carnaval du Cap en 2017"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Face painting of Minstrel for Kaapse klopse competitions.jpg",
+      "caption": {
+        "fr": "Maquillage d'un ménestrel avant les compétitions des Klopse"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "NZW0wUTh_M0"
+    },
+    {
+      "id": "VmVdndziiKk"
+    },
+    {
+      "id": "Glyvdtm6-3A"
+    },
+    {
+      "id": "fnhf1ukceOw"
+    }
+  ],
+  "sources": [
+    "https://www.timeslive.co.za/news/south-africa/2026-12-24-cape-town-minstrels-planned-tweede-nuwe-jaar-parade-has-no-permit-city-warns/",
+    "https://www.capetown.travel/cape-town-minstrels-carnival-2026-all-you-need-to-know/",
+    "https://www.capetownetc.com/news/cape-towns-tweede-nuwe-jaar-parade-plans-face-permit-uncertainty/"
+  ],
+  "featured": false,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

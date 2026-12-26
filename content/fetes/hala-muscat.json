@@ -1,0 +1,68 @@
+{
+  "slug": "hala-muscat",
+  "name": {
+    "fr": "Hala Muscat, les nuits d'hiver de Mascate",
+    "en": "Hala Muscat winter festival"
+  },
+  "description": {
+    "fr": "Successeur des « Nuits de Mascate », ce festival d'hiver ouvre le 1er janvier dans les grands parcs de la capitale omanaise (Amerat, Al Naseem) et sur les plages de Seeb : villages du patrimoine où artisans et familles vendent halwa, encens et tissages, danses traditionnelles, feux d'artifice et spectacles. L'édition 2027, plus longue, dure jusqu'à la mi-mars.",
+    "en": "Successor to 'Muscat Nights', this winter festival opens on 1 January in the big parks of the Omani capital (Amerat, Al Naseem) and on the beaches of Seeb: heritage villages where craftspeople and families sell halwa, frankincense and weaving, traditional dances, fireworks and shows. The longer 2027 edition runs until mid-March."
+  },
+  "country": {
+    "fr": "Oman",
+    "en": "Oman"
+  },
+  "place": "Parcs d'Amerat et d'Al Naseem, plage de Sur Al Hadid (Seeb), Mascate",
+  "geo": {
+    "lat": 23.588,
+    "lng": 58.3829
+  },
+  "continent": "moyen-orient",
+  "category": "foire",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-03-13"
+    }
+  ],
+  "rule": "Chaque hiver à partir du 1er janvier ; 2027 : du 1er janvier au 13 mars (municipalité de Mascate)",
+  "photos": [
+    {
+      "file": "Muscat Festival 1.jpg",
+      "caption": {
+        "fr": "Le festival de Mascate, ancêtre de Hala Muscat"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Muscat Festival 5.jpg",
+      "caption": {
+        "fr": "Village du patrimoine au festival de Mascate"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "mI_YKfQ5hBw"
+    },
+    {
+      "id": "Ugpe52cIzE8"
+    },
+    {
+      "id": "azGSGYjgiGE"
+    }
+  ],
+  "sources": [
+    "https://timesofoman.com/article/180047-hala-muscat-2027-to-kick-off-on-1-january-with-extended-winter-programme",
+    "https://www.omanobserver.om/article/1200822/oman/hala-muscat-to-promote-oman-as-winter-destination"
+  ],
+  "featured": false,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent"
+}

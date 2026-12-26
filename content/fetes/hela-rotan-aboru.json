@@ -1,0 +1,78 @@
+{
+  "slug": "hela-rotan-aboru",
+  "name": {
+    "fr": "Hela Rotan, la grande corde de rotin d'Aboru",
+    "en": "Hela Rotan, the great rattan tug-of-war of Aboru",
+    "es": "Hela Rotan, el gran tira y afloja de ratán de Aboru",
+    "pt": "Hela Rotan, o grande cabo de guerra de rotim de Aboru",
+    "de": "Hela Rotan, das große Rattan-Tauziehen von Aboru",
+    "ru": "Хела Ротан — большое перетягивание ротанга в Абору",
+    "zh": "阿博鲁的“拉藤”新年拔河",
+    "hi": "हेला रोतान, अबोरू की बेंत की महा-रस्साकशी",
+    "ar": "هيلا روتان، شدّ حبل الروطان الكبير في أبورو",
+    "bn": "হেলা রোতান, আবোরুর বেতের মহা দড়ি-টানাটানি"
+  },
+  "description": {
+    "fr": "Le 1er janvier, le village d'Aboru, sur l'île de Haruku aux Moluques, déroule sur sa rue principale une corde d'environ 300 mètres tressée avec quelque 500 tiges de rotin, et deux camps tirent sans limite de temps, de l'après-midi jusqu'à la nuit. Le lendemain, après un repas commun, la corde est portée jusqu'à la plage et immergée en mer : un rite de pardon et d'unité hérité de l'union des quatre clans fondateurs.",
+    "en": "On 1 January the village of Aboru, on Haruku island in the Moluccas, lays a rope of about 300 metres woven from some 500 rattan stems along its main street, and two sides pull with no time limit, from afternoon into the night. The next day, after a shared meal, the rope is carried to the beach and sunk in the sea: a rite of forgiveness and unity inherited from the union of four founding land divisions.",
+    "es": "El 1 de enero, el pueblo de Aboru, en la isla de Haruku (Molucas), tiende una cuerda de unos 300 metros trenzada con ratán y dos bandos tiran sin límite de tiempo. Al día siguiente la cuerda se hunde en el mar, en un rito de perdón y unidad.",
+    "pt": "Em 1 de janeiro, a aldeia de Aboru, na ilha de Haruku (Molucas), estende uma corda de cerca de 300 metros trançada com rotim e dois grupos puxam sem limite de tempo. No dia seguinte a corda é afundada no mar, num rito de perdão e união.",
+    "de": "Am 1. Januar legt das Dorf Aboru auf der Molukkeninsel Haruku ein rund 300 Meter langes Rattanseil auf die Hauptstraße, und zwei Lager ziehen ohne Zeitlimit. Am nächsten Tag wird das Seil im Meer versenkt – ein Ritual der Vergebung und Einheit.",
+    "ru": "1 января деревня Абору на острове Харуку (Молуккские острова) раскладывает на главной улице канат из ротанга длиной около 300 метров, и две стороны тянут его без ограничения времени. На следующий день канат топят в море — обряд прощения и единства.",
+    "zh": "1月1日，马鲁古群岛哈鲁库岛的阿博鲁村在主街上铺开一条约300米长的藤绳，两队不限时拔河。次日藤绳被沉入大海，象征宽恕与团结。",
+    "hi": "1 जनवरी को मालुकु के हारुकू द्वीप का अबोरू गाँव मुख्य सड़क पर लगभग 300 मीटर लंबी बेंत की रस्सी बिछाता है और दो दल बिना समय-सीमा के खींचते हैं। अगले दिन रस्सी समुद्र में डुबो दी जाती है — क्षमा और एकता का अनुष्ठान।",
+    "ar": "في الأول من يناير تمدّ قرية أبورو في جزيرة هاروكو (جزر الملوك) حبلاً من الروطان طوله نحو 300 متر في شارعها الرئيسي، ويتجاذبه فريقان بلا حدّ زمني. وفي اليوم التالي يُغرق الحبل في البحر في طقس للتسامح والوحدة.",
+    "bn": "১ জানুয়ারি মালুকুর হারুকু দ্বীপের আবোরু গ্রাম প্রধান সড়কে প্রায় ৩০০ মিটার লম্বা বেতের দড়ি বিছিয়ে দেয়, আর দুই দল সময়সীমা ছাড়াই টানে। পরদিন দড়িটি সমুদ্রে ডুবিয়ে দেওয়া হয় — ক্ষমা ও ঐক্যের আচার।"
+  },
+  "country": {
+    "fr": "Indonésie",
+    "en": "Indonesia"
+  },
+  "place": "Aboru, île de Haruku, Moluques centrales",
+  "geo": {
+    "lat": -3.62,
+    "lng": 128.52
+  },
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Chaque 1er janvier (tir à la corde), immersion de la corde le lendemain ; horaires 2027 à confirmer",
+  "photos": [],
+  "videos": [
+    {
+      "id": "1OjPbHZiPO0"
+    },
+    {
+      "id": "BsKntr-sj20"
+    },
+    {
+      "id": "r0wFXt0tGKg"
+    }
+  ],
+  "sources": [
+    "https://www.goodnewsfromindonesia.id/indonesiana/sosial-budaya/hela-rotan-tradisi-unik-warga-aboru-sambut-tahun-baru",
+    "https://www.thejakartapost.com/paper/2022/12/30/10-unique-indonesian-traditions-to-ring-in-the-new-year",
+    "https://www.infobudaya.net/2025/04/manifestation-of-badendang-rotang-tradition-as-a-shared-tradition-ahead-of-christmas-and-new-year/"
+  ],
+  "featured": true,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

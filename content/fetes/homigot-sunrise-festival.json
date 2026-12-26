@@ -1,0 +1,71 @@
+{
+  "slug": "homigot-sunrise-festival",
+  "name": {
+    "fr": "Fête du premier soleil de Homigot",
+    "en": "Homigot Sunrise Festival"
+  },
+  "description": {
+    "fr": "Au cap Homigot, pointe la plus orientale de la péninsule coréenne, des dizaines de milliers de personnes veillent la nuit du 31 décembre autour de feux, de concerts et de projections pour saluer le premier lever de soleil de l'année au-dessus de la « Main de l'harmonie », une sculpture qui surgit de la mer. Le matin, on partage un bol de tteokguk, la soupe de gâteaux de riz du Nouvel An.",
+    "en": "At Cape Homigot, the easternmost tip of the Korean peninsula, tens of thousands of people stay up on the night of 31 December with bonfires, concerts and screenings to greet the year's first sunrise over the 'Hand of Harmony', a sculpture rising from the sea. In the morning people share tteokguk, the New Year rice-cake soup."
+  },
+  "country": {
+    "fr": "Corée du Sud",
+    "en": "South Korea"
+  },
+  "place": "Place du lever de soleil de Homigot, Nam-gu, Pohang (Gyeongsang du Nord)",
+  "geo": {
+    "lat": 36.077,
+    "lng": 129.568
+  },
+  "continent": "asie",
+  "category": "nature",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque nuit du 31 décembre au 1er janvier, jusqu'au lever du soleil (vers 7 h 30)",
+  "photos": [
+    {
+      "file": "Pohang Homigot2.jpg",
+      "caption": {
+        "fr": "La « Main de l'harmonie » au cap Homigot"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Homigot 20240113 003.jpg",
+      "caption": {
+        "fr": "Le cap Homigot en hiver"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "q55mmFf13PA"
+    },
+    {
+      "id": "g4adCR8GhBo"
+    },
+    {
+      "id": "PtQhHZqdtIg"
+    },
+    {
+      "id": "RjGpu2FzrWQ"
+    }
+  ],
+  "sources": [
+    "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=304805",
+    "https://www.asiae.co.kr/en/article/2025122916464941072"
+  ],
+  "featured": false,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent"
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "guloyas-san-pedro-de-macoris",
+  "name": {
+    "fr": "Les Guloyas de San Pedro de Macorís",
+    "en": "The Guloyas of San Pedro de Macorís",
+    "es": "Los Guloyas de San Pedro de Macorís",
+    "pt": "Os Guloyas de San Pedro de Macorís",
+    "de": "Die Guloyas von San Pedro de Macorís",
+    "ru": "Гулойяс в Сан-Педро-де-Макорисе",
+    "zh": "圣佩德罗-德马科里斯的古洛亚舞",
+    "hi": "सान पेद्रो दे माकोरिस के गुलोयास",
+    "ar": "رقصة الغولوياس في سان بيدرو دي ماكوريس",
+    "bn": "সান পেদ্রো দে মাকোরিসের গুলোয়াস"
+  },
+  "description": {
+    "fr": "Au Nouvel An, les Guloyas, danseurs en costumes chamarrés couverts de miroirs, de rubans et de coiffes à plumes, parcourent le quartier de Miramar au son des tambours, du fifre et du triangle. Ce « théâtre dansant cocolo » a été apporté par les coupeurs de canne venus des petites Antilles anglophones au début du XXe siècle et a été proclamé chef-d'œuvre du patrimoine immatériel par l'UNESCO.",
+    "en": "At New Year the Guloyas, dancers in dazzling costumes covered with mirrors, ribbons and feathered headdresses, move through the Miramar neighbourhood to drums, fife and triangle. This 'Cocolo dancing theatre' was brought by cane cutters from the English-speaking Lesser Antilles in the early 20th century and has been proclaimed a masterpiece of intangible heritage by UNESCO.",
+    "es": "En Año Nuevo, los Guloyas, con trajes cubiertos de espejos, cintas y tocados de plumas, recorren el barrio Miramar al son de tambores y pito. Este teatro danzante cocolo, traído por cortadores de caña de las Antillas Menores, es patrimonio inmaterial de la UNESCO.",
+    "pt": "No Ano Novo, os Guloyas, com trajes cobertos de espelhos, fitas e cocares de penas, percorrem o bairro Miramar ao som de tambores e pífaro. Este teatro dançante cocolo, trazido por cortadores de cana das Pequenas Antilhas, é patrimônio imaterial da UNESCO.",
+    "de": "An Neujahr ziehen die Guloyas in Kostümen voller Spiegel, Bänder und Federkronen zu Trommeln und Querpfeife durch das Viertel Miramar. Das von Zuckerrohrschneidern der Kleinen Antillen mitgebrachte Cocolo-Tanztheater ist UNESCO-Kulturerbe.",
+    "ru": "На Новый год гулойяс в костюмах с зеркалами, лентами и перьями проходят по кварталу Мирамар под барабаны и дудку. Этот «танцующий театр коколо», привезённый рубщиками тростника с Малых Антил, признан ЮНЕСКО шедевром нематериального наследия.",
+    "zh": "新年时，身穿缀满镜片、彩带和羽冠的古洛亚舞者伴着鼓与短笛穿行米拉马尔街区。这一由小安的列斯群岛甘蔗工人带来的“科科洛舞蹈剧”被联合国教科文组织列为非遗代表作。",
+    "hi": "नववर्ष पर दर्पण, रिबन और पंखदार मुकुट वाली पोशाकों में गुलोयास नर्तक ढोल और बाँसुरी की धुन पर मीरामार मोहल्ले में घूमते हैं। लघु एंटिल्स के गन्ना मज़दूरों द्वारा लाया गया यह 'कोकोलो नृत्य-नाट्य' यूनेस्को की अमूर्त धरोहर है।",
+    "ar": "في رأس السنة يجوب راقصو الغولوياس بأزياء مرصّعة بالمرايا والشرائط وأغطية الريش حيّ ميرامار على إيقاع الطبول والمزمار. هذا 'المسرح الراقص الكوكولو' الذي جلبه قاطعو القصب من جزر الأنتيل الصغرى من روائع التراث غير المادي لليونسكو.",
+    "bn": "নববর্ষে আয়না, ফিতা আর পালকের মুকুটে সাজানো পোশাকে গুলোয়াস নর্তকেরা ঢোল ও বাঁশির তালে মিরামার পাড়ায় ঘোরে। ছোট অ্যান্টিলিসের আখ-শ্রমিকদের আনা এই 'কোকোলো নৃত্যনাট্য' ইউনেস্কোর অধরা ঐতিহ্য।"
+  },
+  "country": {
+    "fr": "République dominicaine",
+    "en": "Dominican Republic"
+  },
+  "place": "Quartier Miramar, San Pedro de Macorís",
+  "geo": {
+    "lat": 18.4539,
+    "lng": -69.3086
+  },
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Sorties de Noël à début janvier, grand défilé le 1er janvier selon les guides ; programme 2027 à confirmer",
+  "photos": [],
+  "videos": [
+    {
+      "id": "8QuQM7yCG4o"
+    },
+    {
+      "id": "T8JOnTHnxA8"
+    },
+    {
+      "id": "EsOwlCXZkO8"
+    },
+    {
+      "id": "awV7drW_Hsg"
+    }
+  ],
+  "sources": [
+    "https://www.caribbeansphere.com/en/whats-on/dominican-republic/guloya-festival",
+    "https://diariolibre.com/actualidad/ciudad/los-guloyas-sabor-a-cana-y-a-libertad-en-las-calles-de-san-pedro-de-macoris-HC16053589",
+    "https://kariculture.net/en/?p=5406"
+  ],
+  "featured": false,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

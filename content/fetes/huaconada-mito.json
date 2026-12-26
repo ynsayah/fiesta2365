@@ -1,0 +1,98 @@
+{
+  "slug": "huaconada-mito",
+  "name": {
+    "fr": "La Huaconada de Mito",
+    "en": "Huaconada, the ritual dance of Mito",
+    "es": "La Huaconada de Mito",
+    "pt": "A Huaconada de Mito",
+    "de": "Die Huaconada von Mito",
+    "ru": "Уаконада в Мито",
+    "zh": "米托的瓦科纳达仪式舞",
+    "hi": "मितो का हुआकोनादा नृत्य",
+    "ar": "رقصة الواكونادا في ميتو",
+    "bn": "মিতোর হুয়াকোনাদা নৃত্য"
+  },
+  "description": {
+    "fr": "Du 1er au 3 janvier, dans le village andin de Mito (vallée du Mantaro), les huacones, hommes masqués au long nez crochu et armés d'un fouet, prennent le pouvoir : ils dansent en rangs au son du cornet et rappellent à l'ordre, d'un coup de fouet symbolique, ceux qui se sont mal conduits dans l'année. Cette danse rituelle, où le masque incarne l'autorité des anciens, est inscrite au patrimoine immatériel de l'UNESCO depuis 2010.",
+    "en": "From 1 to 3 January, in the Andean village of Mito (Mantaro valley), the huacones, masked men with long hooked noses carrying whips, take over: they dance in rows to the sound of horns and call to order, with a symbolic lash, those who misbehaved during the year. This ritual dance, in which the mask embodies the authority of the elders, has been on UNESCO's intangible heritage list since 2010.",
+    "es": "Del 1 al 3 de enero, en Mito (valle del Mantaro), los huacones, enmascarados de nariz ganchuda con látigo, toman el poder: danzan en filas y corrigen con un latigazo simbólico a quienes se portaron mal. Patrimonio inmaterial de la UNESCO desde 2010.",
+    "pt": "De 1 a 3 de janeiro, em Mito (vale do Mantaro), os huacones, mascarados de nariz adunco com chicote, assumem o poder: dançam em filas e corrigem com uma chicotada simbólica quem se comportou mal. Patrimônio imaterial da UNESCO desde 2010.",
+    "de": "Vom 1. bis 3. Januar übernehmen in Mito (Mantaro-Tal) die Huacones, Maskierte mit Hakennase und Peitsche, die Macht: Sie tanzen in Reihen und strafen Missetäter mit einem symbolischen Peitschenhieb. Seit 2010 immaterielles UNESCO-Kulturerbe.",
+    "ru": "С 1 по 3 января в андской деревне Мито уаконы — люди в масках с крючковатыми носами и с кнутами — берут власть: танцуют рядами и символическим ударом кнута наказывают провинившихся. Нематериальное наследие ЮНЕСКО с 2010 года.",
+    "zh": "1月1日至3日，在曼塔罗河谷的米托村，戴钩鼻面具、手持鞭子的“瓦孔”掌权：他们列队起舞，用象征性的鞭打惩戒一年中行为不端的人。2010年列入联合国教科文组织非遗名录。",
+    "hi": "1 से 3 जनवरी तक मंतारो घाटी के मितो गाँव में मुड़ी नाक वाले मुखौटे और चाबुक लिए हुआकोन सत्ता संभालते हैं: वे कतारों में नाचते हैं और साल भर गलत आचरण करने वालों को प्रतीकात्मक चाबुक लगाते हैं। 2010 से यूनेस्को अमूर्त धरोहर।",
+    "ar": "من 1 إلى 3 يناير، في قرية ميتو الأندية، يتولى الواكونيس — رجال بأقنعة ذات أنوف معقوفة ويحملون سياطاً — السلطة: يرقصون في صفوف ويؤدبون بضربة رمزية من أساء التصرف. مدرجة في التراث غير المادي لليونسكو منذ 2010.",
+    "bn": "১ থেকে ৩ জানুয়ারি মান্তারো উপত্যকার মিতো গ্রামে বাঁকা নাকের মুখোশ আর চাবুক হাতে হুয়াকোনরা ক্ষমতা নেয়: সারি বেঁধে নাচে এবং বছরের অন্যায়কারীদের প্রতীকী চাবুক মারে। ২০১০ থেকে ইউনেস্কোর অধরা ঐতিহ্য।"
+  },
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "place": "Mito, province de Concepción, Junín",
+  "geo": {
+    "lat": -11.933,
+    "lng": -75.333
+  },
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-03"
+    }
+  ],
+  "rule": "Chaque année du 1er au 3 janvier ; programme 2027 à confirmer",
+  "photos": [
+    {
+      "file": "Huaconada-Mito-Perú.jpg",
+      "caption": {
+        "fr": "Huacones dansant à Mito"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Huacon moderno (cropped).jpg",
+      "caption": {
+        "fr": "Un huacón et son masque"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "5uWQPsCUYDE"
+    },
+    {
+      "id": "bs3-KsMnIpc"
+    },
+    {
+      "id": "zeWi3jTyzMo"
+    },
+    {
+      "id": "628Gn1jNDKA"
+    }
+  ],
+  "sources": [
+    "https://ich.unesco.org/en/RL/huaconada-ritual-dance-of-mito-00390",
+    "https://diariocorreo.pe/edicion/huancayo/del-1-al-3-de-enero-tres-dias-en-los-que-rige-solo-la-ley-del-huacon-en-mito-noticia/",
+    "https://en.wikipedia.org/wiki/Huaconada"
+  ],
+  "featured": true,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

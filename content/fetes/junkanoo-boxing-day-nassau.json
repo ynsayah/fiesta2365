@@ -17,9 +17,14 @@
       "year": 2026,
       "start": "2026-12-26",
       "end": "2026-12-26"
+    },
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
     }
   ],
-  "rule": "Chaque 26 décembre (et 1er janvier), départ dans la nuit ; horaire 2026 à confirmer.",
+  "rule": "Chaque 26 décembre (Boxing Day) et 1er janvier (parade du Nouvel An), départ dans la nuit vers 1 h sur Bay Street ; horaires à confirmer.",
   "name": {
     "fr": "Junkanoo du Boxing Day",
     "en": "Boxing Day Junkanoo",
@@ -96,10 +101,11 @@
   ],
   "sources": [
     "https://www.bahamas.com/pressroom/junkanoo-when-a-bahamian-december-beats-loudest",
-    "https://www.bahamas.com/junkanoo"
+    "https://www.bahamas.com/junkanoo",
+    "https://www.bahamas.com/pressroom/new-year-new-hues-welcoming-2026-amid-bahamian-blues"
   ],
   "featured": false,
   "added": "2026-12-19",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "by": "agent"
 }

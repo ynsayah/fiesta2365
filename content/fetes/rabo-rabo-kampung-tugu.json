@@ -1,0 +1,64 @@
+{
+  "slug": "rabo-rabo-kampung-tugu",
+  "name": {
+    "fr": "Rabo-Rabo, le Nouvel An des Portugais de Tugu",
+    "en": "Rabo-Rabo, the New Year procession of Kampung Tugu"
+  },
+  "description": {
+    "fr": "Dans le Kampung Tugu, au nord de Jakarta, les descendants de la communauté chrétienne d'origine portugaise sortent après l'office et font le tour des maisons en jouant le keroncong Tugu ; chaque foyer visité rejoint le cortège, qui « fait la queue » (rabo signifie « queue » en créole portugais) et grossit jusqu'au repas partagé chez le dernier hôte. Une semaine plus tard, le rite du Mandi-mandi, où l'on se poudre le visage, clôt les fêtes.",
+    "en": "In Kampung Tugu, north Jakarta, descendants of the Portuguese-origin Christian community go out after the church service and make the round of houses playing Tugu keroncong; each household visited joins the procession, which 'follows the tail' (rabo means 'tail' in Portuguese creole) and grows until a shared meal at the last house. A week later the Mandi-mandi rite, with powdered faces, closes the festivities."
+  },
+  "country": {
+    "fr": "Indonésie",
+    "en": "Indonesia"
+  },
+  "place": "Kampung Tugu, Semper Barat, Cilincing (Jakarta Nord)",
+  "geo": {
+    "lat": -6.1286,
+    "lng": 106.9269
+  },
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Le 1er janvier après l'office (certaines sources le rattachent aux fêtes de Noël) ; Mandi-mandi le dimanche suivant ; date 2027 à confirmer",
+  "photos": [
+    {
+      "file": "Keroncong Tugu.jpg",
+      "caption": {
+        "fr": "Musiciens de keroncong Tugu"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "0tPLs5cHGRM"
+    },
+    {
+      "id": "i4DQ2DSVrRM"
+    },
+    {
+      "id": "6Nx0_m9jGTw"
+    },
+    {
+      "id": "spnYRiVE758"
+    }
+  ],
+  "sources": [
+    "https://www.thejakartapost.com/paper/2022/12/30/10-unique-indonesian-traditions-to-ring-in-the-new-year",
+    "https://www.cnnindonesia.com/gaya-hidup/20261223190132-269-1442466/7-tradisi-unik-perayaan-natal-di-indonesia-ada-rabo-rabo",
+    "https://en.wikipedia.org/wiki/Kampung_Tugu"
+  ],
+  "featured": false,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent"
+}

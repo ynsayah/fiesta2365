@@ -1,0 +1,90 @@
+{
+  "slug": "flambeaux-comrie",
+  "name": {
+    "fr": "Les Flambeaux de Comrie",
+    "en": "Comrie Flambeaux Procession",
+    "es": "Los Flambeaux de Comrie",
+    "pt": "Os Flambeaux de Comrie",
+    "de": "Die Flambeaux von Comrie",
+    "ru": "Шествие фламбо в Комри",
+    "zh": "康里火炬游行",
+    "hi": "कोमरी फ़्लैम्बो जुलूस",
+    "ar": "موكب المشاعل في كومري",
+    "bn": "কমরির ফ্লামবো মশাল মিছিল"
+  },
+  "description": {
+    "fr": "À minuit le soir de Hogmanay, ce village du Perthshire allume de grandes torches de bois faites à la main (les flambeaux), que des hommes portent à travers les rues derrière une cornemuse, suivis par les habitants déguisés. À la fin du tour, les torches sont jetées dans la rivière Earn : un rite de feu pour chasser les mauvais esprits de l'année écoulée.",
+    "en": "At midnight on Hogmanay this Perthshire village lights big hand-made wooden torches (the flambeaux), which men carry through the streets behind a piper, followed by villagers in fancy dress. At the end of the round the torches are thrown into the River Earn: a fire rite to drive off the bad spirits of the old year.",
+    "es": "A medianoche de Hogmanay, este pueblo de Perthshire enciende grandes antorchas de madera hechas a mano y las pasea tras un gaitero, seguido de vecinos disfrazados; al final se arrojan al río Earn para ahuyentar los malos espíritus.",
+    "pt": "À meia-noite do Hogmanay, esta aldeia de Perthshire acende grandes tochas de madeira feitas à mão e as leva atrás de um gaiteiro, seguida de moradores fantasiados; no fim são lançadas ao rio Earn para afastar os maus espíritos.",
+    "de": "Um Mitternacht an Hogmanay entzündet dieses Dorf in Perthshire große handgemachte Holzfackeln, die hinter einem Dudelsackspieler durch die Straßen getragen und schließlich in den Fluss Earn geworfen werden, um böse Geister zu vertreiben.",
+    "ru": "В полночь Хогманая эта деревня в Пертшире зажигает большие самодельные деревянные факелы и проносит их по улицам за волынщиком, а в конце бросает в реку Эрн, прогоняя злых духов уходящего года.",
+    "zh": "苏格兰除夕午夜，这个珀斯郡村庄点燃手工制作的大木火炬，跟着风笛手穿街游行，村民盛装随行，最后把火炬投入厄恩河，驱走旧年的恶灵。",
+    "hi": "हॉगमने की आधी रात को पर्थशायर का यह गाँव हाथ से बनी बड़ी लकड़ी की मशालें जलाकर बैगपाइप वादक के पीछे गलियों में घुमाता है, और अंत में उन्हें अर्न नदी में फेंक देता है ताकि बुरी आत्माएँ भाग जाएँ।",
+    "ar": "عند منتصف ليلة هوغماني تُشعل هذه القرية في بيرثشاير مشاعل خشبية كبيرة مصنوعة يدوياً وتطوف بها خلف عازف القربة، ثم تُرمى في نهر إيرن لطرد الأرواح الشريرة.",
+    "bn": "হগমানের মধ্যরাতে পার্থশায়ারের এই গ্রাম হাতে বানানো বড় কাঠের মশাল জ্বালিয়ে ব্যাগপাইপ বাদকের পেছনে রাস্তায় ঘোরায়, শেষে সেগুলো আর্ন নদীতে ছুড়ে দেয় অশুভ আত্মা তাড়াতে।"
+  },
+  "country": {
+    "fr": "Royaume-Uni (Écosse)",
+    "en": "United Kingdom (Scotland)"
+  },
+  "place": "Comrie, Perthshire (Melville Square et pont sur l'Earn)",
+  "geo": {
+    "lat": 56.3759,
+    "lng": -3.9868
+  },
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque nuit de Hogmanay (31 décembre), parade des flambeaux à minuit ; programme 2026 à confirmer auprès du conseil communautaire",
+  "photos": [
+    {
+      "file": "Comrie Flambeaux Procession - geograph.org.uk - 314153.jpg",
+      "caption": {
+        "fr": "La procession des flambeaux à Comrie"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "fAUasLCu6XM"
+    },
+    {
+      "id": "mCtpfzcBnyM"
+    },
+    {
+      "id": "ulQPBMf3yPU"
+    },
+    {
+      "id": "lKuCPCRGwOw"
+    }
+  ],
+  "sources": [
+    "https://www.comrie.org.uk/about-comrie/comrie-flambeaux-hogmanay-event/",
+    "https://calendarcustoms.com/articles/comrie-flambeaux-procession/",
+    "https://ichscotland.org/node/69"
+  ],
+  "featured": false,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

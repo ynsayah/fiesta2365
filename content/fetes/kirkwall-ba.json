@@ -1,0 +1,95 @@
+{
+  "slug": "kirkwall-ba",
+  "name": {
+    "fr": "Le Ba' de Kirkwall, Uppies contre Doonies",
+    "en": "Kirkwall Ba' Game, Uppies versus Doonies",
+    "es": "El Ba' de Kirkwall, Uppies contra Doonies",
+    "pt": "O Ba' de Kirkwall, Uppies contra Doonies",
+    "de": "Das Kirkwall Ba', Uppies gegen Doonies",
+    "ru": "Игра Ба в Керкуолле: аппис против дуунис",
+    "zh": "柯克沃尔的“巴”球赛：上城对下城",
+    "hi": "किर्कवॉल बा' खेल, अपीज़ बनाम डूनीज़",
+    "ar": "لعبة البا في كيركوول، الأبيز ضد الدونيز",
+    "bn": "কার্কওয়াল বা' খেলা, আপিজ বনাম ডুনিজ"
+  },
+  "description": {
+    "fr": "À Kirkwall, capitale des Orcades, le ballon de cuir est lancé devant la cathédrale Saint-Magnus quand la cloche sonne 13 h, et jusqu'à 350 hommes se disputent en une mêlée géante qui peut durer des heures dans les rues étroites. Les Uppies doivent toucher un coin de rue du haut de la ville, les Doonies plonger le ballon dans le port ; il n'y a pas de règles écrites, seulement un code d'honneur, et le camp dépend de la famille ou du lieu de naissance.",
+    "en": "In Kirkwall, capital of Orkney, a leather ball is thrown up in front of St Magnus Cathedral when the bell strikes one, and up to 350 men fight over it in a giant scrum that can last for hours in the narrow streets. The Uppies must reach a street corner in the upper town, the Doonies must plunge the ball into the harbour; there are no written rules, only a code of honour, and your side depends on family or birthplace.",
+    "es": "En Kirkwall (Orcadas), un balón de cuero se lanza ante la catedral de San Magnus a la una, y hasta 350 hombres lo disputan en una melé que dura horas. Los Uppies deben llegar a una esquina de la parte alta; los Doonies, hundirlo en el puerto.",
+    "pt": "Em Kirkwall (Órcadas), uma bola de couro é lançada diante da catedral de São Magnus à uma hora, e até 350 homens a disputam num aglomerado que dura horas. Os Uppies precisam chegar a uma esquina da parte alta; os Doonies, mergulhá-la no porto.",
+    "de": "In Kirkwall auf Orkney wird um 13 Uhr vor der St.-Magnus-Kathedrale ein Lederball eingeworfen, und bis zu 350 Männer ringen stundenlang in einem riesigen Gedränge darum. Die Uppies müssen eine Straßenecke der Oberstadt erreichen, die Doonies den Ball ins Hafenbecken tauchen.",
+    "ru": "В Керкуолле (Оркнейские острова) кожаный мяч вбрасывают у собора Святого Магнуса в час дня, и до 350 мужчин часами борются за него в гигантской свалке. Аппис должны донести его до угла в верхнем городе, дуунис — окунуть в гавань.",
+    "zh": "在奥克尼群岛首府柯克沃尔，下午一点钟声响起时皮球在圣马格努斯大教堂前抛出，多达350名男子在窄巷中混战数小时。上城队须把球带到高处街角，下城队则要把球浸入港口。",
+    "hi": "ऑर्कनी की राजधानी किर्कवॉल में दोपहर एक बजे सेंट मैग्नस कैथेड्रल के सामने चमड़े की गेंद उछाली जाती है और 350 तक पुरुष घंटों तक गलियों में धक्का-मुक्की करते हैं। अपीज़ को ऊपरी शहर के कोने तक, डूनीज़ को बंदरगाह के पानी तक गेंद पहुँचानी होती है।",
+    "ar": "في كيركوول عاصمة أوركني تُرمى كرة جلدية أمام كاتدرائية القديس ماغنوس عند الواحدة، ويتنازعها ما يصل إلى 350 رجلاً في تدافع هائل يدوم ساعات. على الأبيز بلوغ زاوية في أعلى البلدة، وعلى الدونيز إغراق الكرة في الميناء.",
+    "bn": "অর্কনির রাজধানী কার্কওয়ালে দুপুর একটায় সেন্ট ম্যাগনাস ক্যাথেড্রালের সামনে চামড়ার বল ছোড়া হয়, আর ৩৫০ জন পর্যন্ত পুরুষ ঘণ্টার পর ঘণ্টা সরু গলিতে ধস্তাধস্তি করে। আপিজদের উপরের শহরের এক মোড়ে, ডুনিজদের বন্দরের জলে বল পৌঁছাতে হয়।"
+  },
+  "country": {
+    "fr": "Royaume-Uni (Écosse)",
+    "en": "United Kingdom (Scotland)"
+  },
+  "place": "Kirk Green, cathédrale Saint-Magnus, Kirkwall, Orcades",
+  "geo": {
+    "lat": 58.9813,
+    "lng": -2.959
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2026-12-25"
+    },
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Le jour de Noël et le jour de l'An (reporté au lendemain si c'est un dimanche) ; Ba' des garçons à 10 h, Ba' des hommes à 13 h",
+  "photos": [
+    {
+      "file": "The Village Ba' Game by Alexander Carse.jpg",
+      "caption": {
+        "fr": "Un jeu de ba' villageois, peint par Alexander Carse"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "TRq1X_ZFGhI"
+    },
+    {
+      "id": "K-F3mlzO-0g"
+    },
+    {
+      "id": "AziTzNfW98c"
+    },
+    {
+      "id": "0HHnIp9YcWo"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kirkwall_Ba%27_Game",
+    "https://www.northlinkferries.co.uk/orkney-blog/beginners-guide-to-the-ba/",
+    "https://orcadian.co.uk/uppies-revenge-as-both-new-year-bas-hit-the-wall/"
+  ],
+  "featured": true,
+  "added": "2026-12-26",
+  "updated": "2026-12-26",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}
