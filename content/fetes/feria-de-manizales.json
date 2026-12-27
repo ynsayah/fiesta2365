@@ -1,0 +1,54 @@
+{
+  "slug": "feria-de-manizales",
+  "name": {
+    "fr": "Feria de Manizales",
+    "en": "Manizales Fair"
+  },
+  "description": {
+    "fr": "Dans la capitale du café colombien, perchée sur une crête andine, la Feria ouvre l'année avec une cabalgata de milliers de cavaliers, le Règne international du café, des fondas d'arrieros et des bals populaires dans tous les quartiers. Pour sa 70e édition, le grand pregón gratuit du 4 janvier lance huit jours de musique et de traditions caféières.",
+    "en": "In Colombia's coffee capital, perched on an Andean ridge, the Fair opens the year with a cabalgata of thousands of riders, the International Coffee Pageant, muleteers' fondas and street dances in every neighbourhood. For its 70th edition, the free grand pregón of 4 January launches eight days of music and coffee traditions."
+  },
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "place": "Manizales, Caldas (Estadio Palogrande, Monarca, Chipre)",
+  "geo": {
+    "lat": 5.0689,
+    "lng": -75.5174
+  },
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-03",
+      "end": "2027-01-10"
+    }
+  ],
+  "rule": "Première semaine de janvier ; 70e édition du 3 au 10 janvier 2027",
+  "photos": [],
+  "videos": [
+    {
+      "id": "PcfRpo96bdk"
+    },
+    {
+      "id": "Ips-9lJgSPY"
+    },
+    {
+      "id": "0_yZidshkSw"
+    },
+    {
+      "id": "GJFz4ukRu0w"
+    }
+  ],
+  "sources": [
+    "https://www.elespectador.com/revista-vea/musica-y-conciertos/feria-de-manizales-2027-conciertos-artistas-fechas-y-escenarios-de-la-programacion/",
+    "https://www.bluradio.com/deportes/feria-de-manizales-2027-futbol-ciclismo-y-deportes-extremos-en-su-edicion-70-so35"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent"
+}

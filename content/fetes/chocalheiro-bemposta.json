@@ -1,0 +1,48 @@
+{
+  "slug": "chocalheiro-bemposta",
+  "name": {
+    "fr": "Le Chocalheiro de Bemposta",
+    "en": "The Chocalheiro of Bemposta"
+  },
+  "description": {
+    "fr": "À Bemposta, sur les hauteurs du Douro international, un personnage masqué couvert de sonnailles, le Chocalheiro, parcourt le village pendant les fêtes d'hiver : le Manso au masque souriant le 26 décembre, le Bravo au masque furieux le 1er janvier. Il poursuit les habitants, réclame des offrandes et fait tinter ses cloches pour conjurer le mauvais sort ; le plus ancien masque est conservé au musée d'ethnologie de Lisbonne.",
+    "en": "In Bemposta, above the international Douro, a masked character covered in bells, the Chocalheiro, roams the village during the winter festivities: the Manso with a smiling mask on 26 December, the Bravo with an angry mask on 1 January. He chases villagers, demands offerings and rings his bells to ward off bad luck; the oldest mask is kept at Lisbon's ethnology museum."
+  },
+  "country": {
+    "fr": "Portugal",
+    "en": "Portugal"
+  },
+  "place": "Bemposta, commune de Mogadouro, Trás-os-Montes",
+  "geo": {
+    "lat": 41.305,
+    "lng": -6.497
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chocalheiro Manso le 26 décembre, Chocalheiro Bravo le 1er janvier (selon la tradition ; date à confirmer localement)",
+  "photos": [],
+  "videos": [
+    {
+      "id": "3LwFqJyfK_c"
+    },
+    {
+      "id": "vP5kKMMfKBE"
+    }
+  ],
+  "sources": [
+    "https://passaportenobolso.com/en/ancestral-rituals-bemposta/",
+    "https://www.rotaterrafria.com/rotaterrafria/uploads/writer_file/document/304/festas_de_inverno_2024_25_folheto_2.pdf"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent"
+}

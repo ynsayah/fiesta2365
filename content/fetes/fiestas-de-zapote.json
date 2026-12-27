@@ -1,0 +1,63 @@
+{
+  "slug": "fiestas-de-zapote",
+  "name": {
+    "fr": "Fêtes de Zapote et toros a la tica",
+    "en": "Zapote Festivities and toros a la tica"
+  },
+  "description": {
+    "fr": "Chaque fin d'année, l'arène de Zapote, dans la banlieue de San José, accueille les « toros a la tica » : pas de mise à mort, mais des centaines de « toreros improvisados » qui sautent dans l'arène pour esquiver un taureau furieux, sous les yeux de tout le pays devant la télévision. Autour, manèges, fritures et bals font de la fête le grand rendez-vous populaire et controversé des vacances costariciennes.",
+    "en": "Every year's end, the Zapote ring on the outskirts of San José hosts the 'toros a la tica': no killing, but hundreds of 'improvised bullfighters' who jump into the arena to dodge an angry bull, watched by the whole country on TV. Around it, fairground rides, fried food and dances make it the great — and controversial — popular gathering of the Costa Rican holidays."
+  },
+  "country": {
+    "fr": "Costa Rica",
+    "en": "Costa Rica"
+  },
+  "place": "Redondel de Zapote, San José",
+  "geo": {
+    "lat": 9.9205,
+    "lng": -84.0567
+  },
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2027-01-03"
+    }
+  ],
+  "rule": "Du 25 décembre au 3 janvier ; deux sessions de taureaux par jour (une seule le 31 décembre)",
+  "photos": [
+    {
+      "file": "Toros a la tica. Zapote. Costa Rica 2.jpg",
+      "caption": {
+        "fr": "Toros a la tica dans l'arène de Zapote"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "LiTQDxAoAgE"
+    },
+    {
+      "id": "gcEvERml_Zs"
+    },
+    {
+      "id": "EgOFdNkbjEs"
+    },
+    {
+      "id": "TWhH53BF22E"
+    }
+  ],
+  "sources": [
+    "https://observador.cr/toros-de-zapote-2026-2027-habra-19-corridas-entradas-desde-5-000-y-transmision-por-canal-8/",
+    "https://ticotimes.net/2025/12/21/costa-ricas-zapote-festival-returns-dates-times-and-music-lineup"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent"
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "mummers-parade-philadelphia",
+  "name": {
+    "fr": "Mummers Parade de Philadelphie",
+    "en": "Philadelphia Mummers Parade",
+    "es": "Desfile de los Mummers de Filadelfia",
+    "pt": "Desfile dos Mummers de Filadélfia",
+    "de": "Mummers Parade in Philadelphia",
+    "ru": "Парад ряженых в Филадельфии",
+    "zh": "费城哑剧游行",
+    "hi": "फ़िलाडेल्फ़िया की ममर्स परेड",
+    "ar": "موكب الممثلين المقنّعين في فيلادلفيا",
+    "bn": "ফিলাডেলফিয়ার মামার্স প্যারেড"
+  },
+  "description": {
+    "fr": "Chaque 1er janvier depuis plus d'un siècle, des milliers de « mummers » en costumes de plumes et de paillettes descendent Broad Street en dansant le « Mummers strut » : brigades comiques, fancy brigades et string bands au banjo et au saxophone. Héritée des mascarades de Noël des immigrés suédois, anglais et irlandais, c'est l'une des plus vieilles parades folkloriques des États-Unis.",
+    "en": "Every 1 January for over a century, thousands of 'mummers' in feathered and sequined costumes dance the 'Mummers strut' down Broad Street: comic brigades, fancy brigades and string bands with banjos and saxophones. Inherited from the Christmas masquerades of Swedish, English and Irish immigrants, it is one of the oldest folk parades in the United States.",
+    "es": "Cada 1 de enero, miles de «mummers» con plumas y lentejuelas desfilan bailando por Broad Street con bandas de banjo; una de las paradas folclóricas más antiguas de Estados Unidos.",
+    "pt": "Todo 1º de janeiro, milhares de «mummers» com plumas e lantejoulas desfilam dançando pela Broad Street com bandas de banjo; um dos desfiles folclóricos mais antigos dos EUA.",
+    "de": "Jedes Jahr am 1. Januar tanzen tausende „Mummers“ in Feder- und Paillettenkostümen mit Banjo-Bands die Broad Street hinunter – eine der ältesten Folkloreparaden der USA.",
+    "ru": "Каждое 1 января тысячи «маммеров» в перьях и блёстках пританцовывают по Брод-стрит под банджо — один из старейших фольклорных парадов США.",
+    "zh": "每年1月1日，数千名身着羽毛与亮片服装的“哑剧演员”伴着班卓琴乐队沿布罗德街舞步游行，这是美国最古老的民俗游行之一。",
+    "hi": "हर 1 जनवरी को पंखों और चमकीले परिधानों में हज़ारों 'ममर्स' बैंजो बैंड के साथ ब्रॉड स्ट्रीट पर नाचते हुए निकलते हैं — अमेरिका की सबसे पुरानी लोक परेडों में से एक।",
+    "ar": "في كل أول يناير يرقص آلاف «المامرز» بأزياء الريش والترتر على طول شارع برود مع فرق البانجو، في واحد من أقدم المواكب الشعبية في الولايات المتحدة.",
+    "bn": "প্রতি ১ জানুয়ারি পালক ও চুমকির পোশাকে হাজারো 'মামার' ব্যাঞ্জো ব্যান্ডের সঙ্গে ব্রড স্ট্রিটে নেচে চলে — যুক্তরাষ্ট্রের প্রাচীনতম লোকশোভাযাত্রাগুলোর একটি।"
+  },
+  "country": {
+    "fr": "États-Unis",
+    "en": "United States"
+  },
+  "place": "Broad Street, de l'hôtel de ville à Washington Avenue, Philadelphie (Pennsylvanie)",
+  "geo": {
+    "lat": 39.9526,
+    "lng": -75.1652
+  },
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque 1er janvier",
+  "photos": [
+    {
+      "file": "Mummers Parade on New Year's day, Philadelphia, Pennsylvania LOC 11587115856.jpg",
+      "caption": {
+        "fr": "Mummers sur Broad Street le jour de l'An"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "2010 Mummers New Year's Day Parade (4235886776).jpg",
+      "caption": {
+        "fr": "La parade du Nouvel An 2010"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Shipwrecked, Polish American String Band Division, at Mummers Parade on New Year's day, Philadelphia, Pennsylvania LOC 11586520593.jpg",
+      "caption": {
+        "fr": "Un string band polono-américain en costume de naufragés"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "5hPfDJvM1Bg"
+    },
+    {
+      "id": "YKSIsDtbN64"
+    },
+    {
+      "id": "qZnvRyLHiV0"
+    },
+    {
+      "id": "0ZNAGnnEl0I"
+    }
+  ],
+  "sources": [
+    "https://www.phila.gov/2026-12-23-city-announces-road-closures-parking-restrictions-and-other-details-for-2027-mummers-parade/",
+    "https://www.visitphilly.com/things-to-do/events/the-mummers-parade/"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

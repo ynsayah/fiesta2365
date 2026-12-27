@@ -1,0 +1,88 @@
+{
+  "slug": "auquish-huachac",
+  "name": {
+    "fr": "Les Auquish de Huáchac",
+    "en": "The Auquish of Huáchac",
+    "es": "Los Auquish de Huáchac",
+    "pt": "Os Auquish de Huáchac",
+    "de": "Die Auquish von Huáchac",
+    "ru": "Аукиш в Уачаке",
+    "zh": "瓦查克的“老祖父”舞",
+    "hi": "हुआचाक के आउकिश",
+    "ar": "الأوكيش في واتشاك",
+    "bn": "উয়াচাকের আউকিশ"
+  },
+  "description": {
+    "fr": "Dans la vallée du Mantaro, le village de Huáchac danse pour Noël et le Nouvel An les Auquish, les « grands-pères » : des danseurs masqués de vieillards sages, bâton à la main, qui incarnent les anciens. Adorations de l'Enfant, offrandes à la terre (pagapu), défilés et concours de danse rythment douze jours d'une tradition déclarée patrimoine culturel du Pérou.",
+    "en": "In the Mantaro valley, the village of Huáchac dances the Auquish, the 'grandfathers', for Christmas and New Year: dancers masked as wise old men, staff in hand, embodying the elders. Adorations of the Child, offerings to the earth (pagapu), parades and dance contests mark twelve days of a tradition declared cultural heritage of Peru.",
+    "es": "En el valle del Mantaro, Huáchac baila en Navidad y Año Nuevo a los Auquish, abuelos sabios enmascarados; adoraciones, pagapus y concursos de danza, Patrimonio Cultural de la Nación.",
+    "pt": "No vale do Mantaro, Huáchac dança no Natal e Ano-Novo os Auquish, avôs sábios mascarados; adorações, oferendas à terra e concursos de dança, patrimônio cultural do Peru.",
+    "de": "Im Mantaro-Tal tanzt Huáchac zu Weihnachten und Neujahr die Auquish, maskierte weise Großväter; Anbetungen, Erdopfer und Tanzwettbewerbe – nationales Kulturerbe Perus.",
+    "ru": "В долине Мантаро жители Уачака на Рождество и Новый год танцуют аукиш — мудрых «дедушек» в масках; поклонения, подношения земле и конкурсы танца, культурное наследие Перу.",
+    "zh": "在曼塔罗山谷，瓦查克村在圣诞和新年跳“奥基什”舞，舞者戴面具扮成睿智的老祖父；朝拜、敬土地仪式和舞蹈比赛，被列为秘鲁国家文化遗产。",
+    "hi": "मंतारो घाटी में हुआचाक गाँव क्रिसमस और नववर्ष पर आउकिश नृत्य करता है — बुद्धिमान दादाओं के नकाब में नर्तक; आराधना, धरती को भेंट और नृत्य प्रतियोगिताएँ, पेरू की सांस्कृतिक धरोहर।",
+    "ar": "في وادي مانتارو ترقص قرية واتشاك في الميلاد ورأس السنة رقصة الأوكيش، أجداد حكماء مقنّعون؛ عبادات وقرابين للأرض ومسابقات رقص، تراث ثقافي للبيرو.",
+    "bn": "মান্তারো উপত্যকায় উয়াচাক গ্রাম বড়দিন ও নববর্ষে আউকিশ নাচে — মুখোশে জ্ঞানী দাদু; আরাধনা, মাটিকে নৈবেদ্য ও নাচের প্রতিযোগিতা, পেরুর সাংস্কৃতিক ঐতিহ্য।"
+  },
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "place": "Huáchac, province de Chupaca, Junín",
+  "geo": {
+    "lat": -12.017,
+    "lng": -75.337
+  },
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2027-01-04"
+    }
+  ],
+  "rule": "Du 24 décembre au 4 janvier",
+  "photos": [
+    {
+      "file": "Chupaca Peru- Shapish dance monument in town square.jpg",
+      "caption": {
+        "fr": "Monument aux danses de la place de Chupaca, chef-lieu voisin"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "K26PmTOX9vE"
+    },
+    {
+      "id": "cF_S1JwixZ4"
+    },
+    {
+      "id": "5q65kmiOMH8"
+    },
+    {
+      "id": "lDo93PADRxE"
+    }
+  ],
+  "sources": [
+    "https://andina.pe/agencia/noticia-los-auquish-danza-tradicional-marcara-navidad-y-ano-nuevo-junin-1104917.aspx"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

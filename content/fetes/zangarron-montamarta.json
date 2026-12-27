@@ -1,0 +1,89 @@
+{
+  "slug": "zangarron-montamarta",
+  "name": {
+    "fr": "Le Zangarrón de Montamarta",
+    "en": "The Zangarrón of Montamarta",
+    "es": "El Zangarrón de Montamarta",
+    "pt": "O Zangarrón de Montamarta",
+    "de": "Der Zangarrón von Montamarta",
+    "ru": "Сангаррон из Монтамарты",
+    "zh": "蒙塔马尔塔的桑加隆",
+    "hi": "मोंतामार्ता का सांगार्रोन",
+    "ar": "زانغارون مونتامارتا",
+    "bn": "মোন্তামার্তার সাঙ্গাররোন"
+  },
+  "description": {
+    "fr": "Le 1er janvier, à Montamarta, au nord de Zamora, le Zangarrón surgit avec son masque de liège noir, ses sonnailles dans le dos et son bâton à vessies : il pourchasse les habitants, surtout les jeunes, et assiste à la messe en dansant. Il revient le 6 janvier, cette fois avec un masque rouge, pour la seconde sortie de cette mascarade d'hiver.",
+    "en": "On 1 January in Montamarta, north of Zamora, the Zangarrón bursts out with his black cork mask, cowbells on his back and a stick with bladders: he chases the villagers, especially the young, and dances during Mass. He returns on 6 January, this time with a red mask, for the second outing of this winter masquerade.",
+    "es": "El 1 de enero el Zangarrón, con máscara negra de corcho y cencerros, persigue a los vecinos y baila en misa; vuelve el 6 de enero con máscara roja.",
+    "pt": "A 1 de janeiro, o Zangarrón, com máscara negra de cortiça e chocalhos, persegue os vizinhos e dança na missa; regressa a 6 de janeiro com máscara vermelha.",
+    "de": "Am 1. Januar jagt der Zangarrón mit schwarzer Korkmaske und Kuhglocken die Dorfbewohner und tanzt in der Messe; am 6. Januar kehrt er mit roter Maske zurück.",
+    "ru": "1 января Сангаррон в чёрной пробковой маске с колокольцами гоняется за жителями и танцует на мессе; 6 января он возвращается в красной маске.",
+    "zh": "1月1日，戴黑色软木面具、背着牛铃的桑加隆追逐村民并在弥撒中起舞；1月6日他换上红色面具再次出场。",
+    "hi": "1 जनवरी को काले कॉर्क के नकाब और घंटियों वाला सांगार्रोन गाँववालों का पीछा करता है और प्रार्थना में नाचता है; 6 जनवरी को वह लाल नकाब में लौटता है।",
+    "ar": "في الأول من يناير يطارد الزانغارون بقناعه الفليني الأسود وأجراسه سكان القرية ويرقص في القداس، ثم يعود في 6 يناير بقناع أحمر.",
+    "bn": "১ জানুয়ারি কালো কর্কের মুখোশ ও ঘণ্টা পরা সাঙ্গাররোন গ্রামবাসীদের তাড়া করে ও প্রার্থনায় নাচে; ৬ জানুয়ারি সে লাল মুখোশে ফিরে আসে।"
+  },
+  "country": {
+    "fr": "Espagne (Castille-et-León)",
+    "en": "Spain (Castile and León)"
+  },
+  "place": "Montamarta, Zamora",
+  "geo": {
+    "lat": 41.648,
+    "lng": -5.805
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "1er janvier (masque noir) et 6 janvier (masque rouge)",
+  "photos": [
+    {
+      "file": "El Zangarrón, Sanzoles.jpg",
+      "caption": {
+        "fr": "Le Zangarrón de Sanzoles, figure sœur de celui de Montamarta"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "8Hsuff0pzjU"
+    },
+    {
+      "id": "Z-4_dwZtO-U"
+    },
+    {
+      "id": "BFQU9NXvwjw"
+    },
+    {
+      "id": "CRmoBTuB4J0"
+    }
+  ],
+  "sources": [
+    "https://eldiario.es/viajes/demonios-mascaras-lluvia-nabos-siete-fiestas-conocer-tradiciones-singulares-enero_1_13755774.html",
+    "https://jcyl.es/jcyl/patrimoniocultural/mascaradas/fichas/zamora/21%20ZA%20montamartas.pdf"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

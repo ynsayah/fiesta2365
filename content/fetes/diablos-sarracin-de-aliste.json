@@ -1,0 +1,71 @@
+{
+  "slug": "diablos-sarracin-de-aliste",
+  "name": {
+    "fr": "Les Diables de Sarracín de Aliste",
+    "en": "The Devils of Sarracín de Aliste",
+    "es": "Los Diablos de Sarracín de Aliste",
+    "pt": "Os Diabos de Sarracín de Aliste",
+    "de": "Die Teufel von Sarracín de Aliste",
+    "ru": "Черти из Сарракин-де-Алисте",
+    "zh": "萨拉辛-德阿利斯特的魔鬼",
+    "hi": "सर्रासिन दे आलिस्ते के शैतान",
+    "ar": "شياطين سراسين دي أليستي",
+    "bn": "সাররাসিন দে আলিস্তের শয়তান"
+  },
+  "description": {
+    "fr": "Le jour de l'An, dans ce village de l'Aliste, le Diable Grand et le Diable Petit, masqués et armés de tenailles, fondent sur les habitants à la sortie de la messe. Autour d'eux s'agite toute une troupe — Filandorra, Ciego, Madama, Galán, pauvres au sac — qui quête de maison en maison en chantant des couplets grivois, avant un goûter partagé autour d'un feu.",
+    "en": "On New Year's Day in this Aliste village, the Big Devil and the Little Devil, masked and armed with tongs, swoop on villagers as they leave Mass. Around them bustles a whole troupe — Filandorra, Ciego, Madama, Galán, the poor men with sacks — collecting from house to house while singing saucy verses, before a shared snack around a bonfire.",
+    "es": "El día de Año Nuevo, el Diablo Grande y el Chiquito atacan con tenazas a la salida de misa, mientras Filandorra, Ciego, Madama y Galán piden el aguinaldo con coplas pícaras.",
+    "pt": "No dia de Ano-Novo, o Diabo Grande e o Pequeno atacam com tenazes à saída da missa, enquanto Filandorra, Cego, Madama e Galã pedem o aguinaldo com quadras picantes.",
+    "de": "Am Neujahrstag stürzen sich der Große und der Kleine Teufel mit Zangen auf die Kirchgänger, während Filandorra, Blinder, Madama und Galan mit derben Versen von Haus zu Haus sammeln.",
+    "ru": "В Новый год Большой и Малый черти с клещами набрасываются на выходящих с мессы, а Филандорра, Слепой, Мадама и Галан обходят дома с озорными куплетами.",
+    "zh": "元旦这天，大魔鬼和小魔鬼手持火钳在弥撒散场时扑向村民，菲兰多拉、盲人、夫人和情郎等角色则唱着俏皮歌谣挨家讨赏。",
+    "hi": "नववर्ष के दिन बड़ा और छोटा शैतान चिमटे लेकर प्रार्थना से निकलते लोगों पर झपटते हैं, जबकि फ़िलांदोर्रा, अंधा, मदामा और गालान शरारती गीत गाकर घर-घर भेंट माँगते हैं।",
+    "ar": "في يوم رأس السنة ينقضّ الشيطان الكبير والصغير بملاقطهما على الخارجين من القداس، بينما تجمع شخصيات فيلاندورا والأعمى والمدام والعاشق الهدايا بأغانٍ ماجنة.",
+    "bn": "নববর্ষের দিনে বড় ও ছোট শয়তান চিমটা হাতে গির্জা থেকে বেরোনো মানুষের ওপর ঝাঁপিয়ে পড়ে, আর ফিলান্দোররা, অন্ধ, মাদামা ও গালান রসিক গান গেয়ে বাড়ি বাড়ি উপহার চায়।"
+  },
+  "country": {
+    "fr": "Espagne (Castille-et-León)",
+    "en": "Spain (Castile and León)"
+  },
+  "place": "Sarracín de Aliste, Zamora",
+  "geo": {
+    "lat": 41.876,
+    "lng": -6.073
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "1er janvier (mascarade d'hiver de l'Aliste)",
+  "photos": [],
+  "videos": [
+    {
+      "id": "Yn8R0FIf3w4"
+    }
+  ],
+  "sources": [
+    "https://www.terranostrum.es/calendario-castilla-y-leon/eventos/detalle/calendario-zamora/el-diablo-grande-de-sarracin-de-aliste",
+    "https://www.turismocastillayleon.com/es/patrimonio-cultura/mascaradas-provincia-zamora"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

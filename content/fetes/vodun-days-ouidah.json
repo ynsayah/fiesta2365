@@ -1,0 +1,105 @@
+{
+  "slug": "vodun-days-ouidah",
+  "name": {
+    "fr": "Vodun Days de Ouidah",
+    "en": "Vodun Days of Ouidah",
+    "es": "Vodun Days de Ouidah",
+    "pt": "Vodun Days de Uidá",
+    "de": "Vodun Days in Ouidah",
+    "ru": "Дни водун в Уиде",
+    "zh": "维达伏都日",
+    "hi": "उइदा के वोडुन डेज़",
+    "ar": "أيام الفودون في ويدا",
+    "bn": "উইদার ভোদুন ডেজ"
+  },
+  "description": {
+    "fr": "Autour de la fête nationale des religions endogènes, Ouidah, berceau du vodun et ancien port négrier, accueille huit jours de cérémonies : sorties des Zangbeto gardiens de la nuit et des revenants Egungun, temple des Pythons, forêt sacrée de Kpassè et grands spectacles dans l'Arène jusqu'à la Porte du Non-Retour. Pour la première fois en 2027, la célébration s'étend du 2 au 9 janvier.",
+    "en": "Around the national day of endogenous religions, Ouidah, cradle of vodun and former slave port, hosts eight days of ceremonies: outings of the Zangbeto night guardians and Egungun ghosts, the Python Temple, the sacred forest of Kpassè and big shows in the Arena down to the Door of No Return. For the first time in 2027, the celebration runs from 2 to 9 January.",
+    "es": "Ouidah, cuna del vudú, celebra ocho días de ceremonias con Zangbeto, Egungun, el templo de las Pitones y espectáculos en la Arena; en 2027 del 2 al 9 de enero.",
+    "pt": "Uidá, berço do vodum, celebra oito dias de cerimônias com Zangbeto, Egungun, o templo das Pítons e espetáculos na Arena; em 2027 de 2 a 9 de janeiro.",
+    "de": "Ouidah, Wiege des Vodun, feiert acht Tage lang Zeremonien mit Zangbeto, Egungun, dem Pythontempel und Shows in der Arena; 2027 vom 2. bis 9. Januar.",
+    "ru": "Уида, колыбель водун, восемь дней празднует церемонии с зангбето, эгунгун, храмом питонов и шоу на Арене; в 2027 году — со 2 по 9 января.",
+    "zh": "伏都教发源地维达举行为期八天的仪式：夜之守护者赞贝托、亡灵埃贡贡、蟒蛇神庙和竞技场大型演出；2027年为1月2日至9日。",
+    "hi": "वोडुन की जन्मभूमि उइदा में आठ दिनों तक ज़ांगबेतो, एगुनगुन, अजगर मंदिर और एरीना में भव्य प्रदर्शन होते हैं; 2027 में 2 से 9 जनवरी तक।",
+    "ar": "تحتفل ويدا، مهد الفودون، بثمانية أيام من الطقوس مع الزانغبيتو والإيغونغون ومعبد الثعابين وعروض الحلبة؛ في 2027 من 2 إلى 9 يناير.",
+    "bn": "ভোদুনের জন্মভূমি উইদায় আট দিন ধরে জাংবেতো, এগুনগুন, অজগর মন্দির ও এরিনায় বড় অনুষ্ঠান; ২০২৭-এ ২ থেকে ৯ জানুয়ারি।"
+  },
+  "country": {
+    "fr": "Bénin",
+    "en": "Benin"
+  },
+  "place": "Ouidah, Atlantique (Arène, Porte du Non-Retour, forêt de Kpassè)",
+  "geo": {
+    "lat": 6.3631,
+    "lng": 2.0851
+  },
+  "continent": "afrique",
+  "category": "religieuse",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-02",
+      "end": "2027-01-09"
+    }
+  ],
+  "rule": "Autour du 10 janvier (fête du Vodun) ; édition 2027 du 2 au 9 janvier",
+  "photos": [
+    {
+      "file": "Festival Vodoun days 2025 25.jpg",
+      "caption": {
+        "fr": "Vodun Days 2025 à Ouidah"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Vodun Days - Sagbohan Danialou.jpg",
+      "caption": {
+        "fr": "Concert de Sagbohan Danialou aux Vodun Days"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "ZANGBETO 01.jpg",
+      "caption": {
+        "fr": "Un Zangbeto, gardien de la nuit"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "aaapmbWY45s"
+    },
+    {
+      "id": "VBsMOEZIaCE"
+    },
+    {
+      "id": "tB_KrqBk7_g"
+    },
+    {
+      "id": "5LtKnkKZKfU"
+    }
+  ],
+  "sources": [
+    "https://lanouvelletribune.info/2026/12/vodun-days-2027-le-programme-officiel-devoile-voici-les-dates-et-les-grandes-attractions/",
+    "https://www.gouv.bj/article/3788/vodun-days-2027-semaine-celebration-transmission-rayonnement-patrimoine-vodun-ouidah/"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

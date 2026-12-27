@@ -1,0 +1,63 @@
+{
+  "slug": "bosingak-cloche-seoul",
+  "name": {
+    "fr": "La cloche de Bosingak sonne la nouvelle année",
+    "en": "Bosingak bell-ringing ceremony"
+  },
+  "description": {
+    "fr": "À minuit le 31 décembre, au cœur de Jongno, la grande cloche du pavillon Bosingak est frappée 33 fois, chiffre qui renvoie aux 33 cieux du bouddhisme et à l'ancienne sonnerie qui ouvrait les portes de Séoul sous les Joseon. Ce sont des citoyens ordinaires choisis pour leur parcours — douze « héros du quotidien » pour 2027 — qui actionnent le tronc de bois devant une foule immense.",
+    "en": "At midnight on 31 December, in the heart of Jongno, the great bell of the Bosingak pavilion is struck 33 times, a number referring to Buddhism's 33 heavens and to the old ringing that opened Seoul's gates under the Joseon. Ordinary citizens chosen for their life stories — twelve 'everyday heroes' for 2027 — swing the wooden log before a huge crowd."
+  },
+  "country": {
+    "fr": "Corée du Sud",
+    "en": "South Korea"
+  },
+  "place": "Pavillon Bosingak, Jongno, Séoul",
+  "geo": {
+    "lat": 37.57,
+    "lng": 126.9834
+  },
+  "continent": "asie",
+  "category": "nationale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque 31 décembre à minuit (33 coups)",
+  "photos": [
+    {
+      "file": "Korea-Seoul-Bosingak-02.jpg",
+      "caption": {
+        "fr": "Le pavillon Bosingak à Jongno"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "zYQgSETNEzs"
+    },
+    {
+      "id": "B-A3xZ8jZlc"
+    },
+    {
+      "id": "7r1nofpTIAY"
+    },
+    {
+      "id": "cG1Lc6hHCsQ"
+    }
+  ],
+  "sources": [
+    "https://koreatimes.co.kr/southkorea/others/20261224/12-everyday-heroes-to-ring-in-2027-at-seouls-bosingak-bell",
+    "https://en.wikipedia.org/wiki/Bosingak"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent"
+}

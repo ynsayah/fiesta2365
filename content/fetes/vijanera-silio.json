@@ -1,0 +1,99 @@
+{
+  "slug": "vijanera-silio",
+  "name": {
+    "fr": "La Vijanera de Silió, zamarracos contre l'ours",
+    "en": "La Vijanera of Silió, zamarracos against the bear",
+    "es": "La Vijanera de Silió, zamarracos contra el oso",
+    "pt": "A Vijanera de Silió, zamarracos contra o urso",
+    "de": "Die Vijanera von Silió: Zamarracos gegen den Bären",
+    "ru": "Вихинера в Силио: самарракос против медведя",
+    "zh": "锡利奥的维哈内拉：铃铛人斗熊",
+    "hi": "सिलियो की विहानेरा: ज़ामाराको बनाम भालू",
+    "ar": "فيخانيرا سيليو: الزاماراكوس في مواجهة الدب",
+    "bn": "সিলিওর ভিহানেরা: জামারাকো বনাম ভালুক"
+  },
+  "description": {
+    "fr": "Le premier dimanche de l'année, plus de cent hommes masqués envahissent le petit village de Silió, dans la vallée d'Iguña : les zamarracos, ceints d'énormes sonnailles, chassent les mauvais esprits de l'année écoulée. Au fil de la journée, l'ours est traqué, capturé puis « tué » sur la place, des couplets satiriques racontent l'actualité du village, et l'on présente cette mascarade comme le premier carnaval d'Europe.",
+    "en": "On the first Sunday of the year, more than a hundred masked men take over the small village of Silió in the Iguña valley: the zamarracos, girded with huge cowbells, drive out the bad spirits of the year gone by. During the day the bear is hunted, captured and 'killed' in the square, satirical verses recount the village's news, and the masquerade is billed as the first carnival of Europe.",
+    "es": "El primer domingo del año, más de cien enmascarados recorren Silió con grandes campanos para ahuyentar los males del año viejo; el oso es perseguido, capturado y «muerto» en la plaza.",
+    "pt": "No primeiro domingo do ano, mais de cem mascarados percorrem Silió com enormes chocalhos para expulsar os males do ano velho; o urso é caçado, capturado e «morto» na praça.",
+    "de": "Am ersten Sonntag des Jahres ziehen über hundert maskierte Männer mit riesigen Kuhglocken durch Silió, um die Übel des alten Jahres zu vertreiben; der Bär wird gejagt, gefangen und auf dem Platz „getötet“.",
+    "ru": "В первое воскресенье года более ста ряженых с огромными колокольцами проходят по деревне Силио, изгоняя злых духов уходящего года; медведя выслеживают, ловят и «убивают» на площади.",
+    "zh": "每年第一个星期日，上百名戴面具、系巨大牛铃的男子涌入锡利奥村，驱赶旧年的厄运；熊被追捕、擒获，并在广场上被象征性地“杀死”。",
+    "hi": "साल के पहले रविवार को सौ से अधिक नकाबपोश पुरुष बड़ी घंटियाँ बाँधकर सिलियो गाँव में बुरी आत्माओं को भगाते हैं; भालू का पीछा कर उसे पकड़ा और चौक में प्रतीकात्मक रूप से 'मारा' जाता है।",
+    "ar": "في أول أحد من العام يجوب أكثر من مئة رجل مقنّع قرية سيليو بأجراس ضخمة لطرد شرور العام المنصرم، ويُطارد الدب ويُقبض عليه ثم «يُقتل» رمزياً في الساحة.",
+    "bn": "বছরের প্রথম রবিবার শতাধিক মুখোশধারী পুরুষ বিশাল ঘণ্টা বেঁধে সিলিও গ্রামে অশুভ আত্মা তাড়ায়; ভালুককে ধাওয়া করে ধরা হয় এবং চত্বরে প্রতীকীভাবে 'মারা' হয়।"
+  },
+  "country": {
+    "fr": "Espagne (Cantabrie)",
+    "en": "Spain (Cantabria)"
+  },
+  "place": "Silió, commune de Molledo, vallée d'Iguña, Cantabrie",
+  "geo": {
+    "lat": 43.152,
+    "lng": -4.012
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-03",
+      "end": "2027-01-03"
+    }
+  ],
+  "rule": "Premier dimanche de janvier (reporté au dimanche suivant si c'est le 1er janvier)",
+  "photos": [
+    {
+      "file": "La Vijanera.jpg",
+      "caption": {
+        "fr": "La Vijanera à Silió"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "La vijanera Asociación cultural amigos de la vijanera de silio.jpg",
+      "caption": {
+        "fr": "Personnages de la Vijanera, association des amis de la Vijanera"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "5VlMZlwIJO8"
+    },
+    {
+      "id": "NP_Po4kUAsQ"
+    },
+    {
+      "id": "C3LuOPMl5p4"
+    },
+    {
+      "id": "_XbU_dAI5Jw"
+    }
+  ],
+  "sources": [
+    "https://icalendario.net/fiestas-populares/fiestas-de-la-vijanera",
+    "https://www.spain.info/fr/evenements/fetes-la-vijanera/",
+    "https://eldiario.es/viajes/demonios-mascaras-lluvia-nabos-siete-fiestas-conocer-tradiciones-singulares-enero_1_13755774.html",
+    "https://ich.unesco.org/en/activities/la-vijanera-identity-of-a-town-00662"
+  ],
+  "featured": true,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "dande-aruba",
+  "name": {
+    "fr": "Le Dande, chants du Nouvel An à Aruba",
+    "en": "Dande, Aruba's New Year songs",
+    "es": "El Dande, cantos de Año Nuevo en Aruba",
+    "pt": "O Dande, cantos de Ano-Novo em Aruba",
+    "de": "Dande – Neujahrslieder auf Aruba",
+    "ru": "Данде — новогодние песни Арубы",
+    "zh": "阿鲁巴的“丹德”新年歌",
+    "hi": "अरूबा का दांदे नववर्ष गीत",
+    "ar": "داندي، أغاني رأس السنة في أروبا",
+    "bn": "আরুবার দান্দে নববর্ষের গান"
+  },
+  "description": {
+    "fr": "Après les feux d'artifice de minuit, des groupes de musiciens arubais vont de maison en maison avec tambu, wiri, accordéon et cuatro pour chanter le Dande, souhaiter la bonne année et bénir chaque famille, qui leur offre à boire et à manger. Cette tradition, liée selon la tradition orale à l'abolition de l'esclavage vers 1880, a désormais son festival juste avant le réveillon.",
+    "en": "After the midnight fireworks, groups of Aruban musicians go from house to house with tambu, wiri, accordion and cuatro to sing the Dande, wish a happy new year and bless each family, who offer them food and drink. This tradition, linked by oral history to the abolition of slavery around 1880, now has its own festival just before New Year's Eve.",
+    "es": "Tras los fuegos de medianoche, grupos de músicos van de casa en casa con tambu, wiri y cuatro para cantar el Dande y bendecir a cada familia por el nuevo año.",
+    "pt": "Depois dos fogos da meia-noite, grupos de músicos vão de casa em casa com tambu, wiri e cuatro para cantar o Dande e abençoar cada família pelo novo ano.",
+    "de": "Nach dem Mitternachtsfeuerwerk ziehen Musikgruppen mit Tambu, Wiri und Cuatro von Haus zu Haus, singen den Dande und segnen jede Familie für das neue Jahr.",
+    "ru": "После полуночного салюта группы музыкантов с тамбу, вири и куатро ходят от дома к дому, поют данде и благословляют каждую семью на новый год.",
+    "zh": "午夜烟花过后，乐手们带着坦布鼓、刮葫和夸特罗琴挨家挨户唱“丹德”，为每户人家祈福迎新年。",
+    "hi": "आधी रात की आतिशबाज़ी के बाद संगीतकारों की टोलियाँ तांबू, विरी और कुआत्रो लेकर घर-घर जाती हैं, दांदे गाती हैं और हर परिवार को नए साल का आशीर्वाद देती हैं।",
+    "ar": "بعد ألعاب منتصف الليل النارية تجول فرق موسيقية بالطبول والويري والكواترو من بيت إلى بيت لتغني الداندي وتبارك كل عائلة بالعام الجديد.",
+    "bn": "মধ্যরাতের আতশবাজির পর বাদকদল তাম্বু, উইরি ও কুয়াত্রো নিয়ে বাড়ি বাড়ি গিয়ে দান্দে গায় ও প্রতিটি পরিবারকে নতুন বছরের আশীর্বাদ দেয়।"
+  },
+  "country": {
+    "fr": "Aruba (Pays-Bas)",
+    "en": "Aruba (Netherlands)"
+  },
+  "place": "Toute l'île ; festival à Tanki Leendert, Noord",
+  "geo": {
+    "lat": 12.565,
+    "lng": -70.03
+  },
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Nuit du 31 décembre au 1er janvier, de maison en maison ; festival Dande les 27 et 28 décembre",
+  "photos": [],
+  "videos": [
+    {
+      "id": "FX_PwZYimUo"
+    },
+    {
+      "id": "KLDegcZaHho"
+    }
+  ],
+  "sources": [
+    "https://www.visitaruba.com/aruba-dande-celebration",
+    "https://www.aruba.com/us/calendar/dande-festival"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

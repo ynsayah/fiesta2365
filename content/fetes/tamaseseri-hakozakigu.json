@@ -1,0 +1,97 @@
+{
+  "slug": "tamaseseri-hakozakigu",
+  "name": {
+    "fr": "Tamaseseri, la mêlée pour la boule sacrée de Hakozaki",
+    "en": "Tamaseseri, the scramble for Hakozaki's sacred ball",
+    "es": "Tamaseseri, la lucha por la bola sagrada de Hakozaki",
+    "pt": "Tamaseseri, a disputa pela bola sagrada de Hakozaki",
+    "de": "Tamaseseri – das Gerangel um die heilige Kugel",
+    "ru": "Тамасэсэри — схватка за священный шар",
+    "zh": "箱崎宫玉取祭",
+    "hi": "तामासेसेरी, पवित्र गेंद के लिए होड़",
+    "ar": "تاماسيسيري، صراع الكرة المقدسة",
+    "bn": "তামাসেসেরি, পবিত্র বলের লড়াই"
+  },
+  "description": {
+    "fr": "Chaque 3 janvier au sanctuaire Hakozaki-gū de Fukuoka, des centaines d'hommes en pagne, aspergés d'eau glacée, se disputent une boule de bois sacrée de 8 kg. Deux camps s'affrontent, les gens de la terre (paysans) et ceux de la mer (pêcheurs) : celui qui remet la boule au prêtre assure à son camp une bonne récolte ou une pêche abondante pour l'année.",
+    "en": "Every 3 January at Hakozaki-gū shrine in Fukuoka, hundreds of men in loincloths, doused with icy water, fight over a sacred 8 kg wooden ball. Two sides clash, the people of the land (farmers) and of the sea (fishermen): whoever hands the ball to the priest secures a good harvest or an abundant catch for their side for the year.",
+    "es": "Cada 3 de enero, cientos de hombres en taparrabos, empapados de agua helada, se disputan una bola sagrada de madera en Fukuoka: gente de la tierra contra gente del mar.",
+    "pt": "Todo 3 de janeiro, centenas de homens de tanga, encharcados de água gelada, disputam uma bola sagrada de madeira em Fukuoka: gente da terra contra gente do mar.",
+    "de": "Jedes Jahr am 3. Januar ringen in Fukuoka hunderte Männer im Lendenschurz, mit Eiswasser übergossen, um eine heilige Holzkugel: Bauern gegen Fischer.",
+    "ru": "Каждое 3 января в Фукуоке сотни мужчин в набедренных повязках, обливаемых ледяной водой, борются за священный деревянный шар: люди земли против людей моря.",
+    "zh": "每年1月3日，福冈箱崎宫数百名只系兜裆布的男子在冰水浇淋中争夺神圣木球，分为“陆组”农民和“海组”渔民对决。",
+    "hi": "हर 3 जनवरी को फ़ुकुओका में लंगोट पहने सैकड़ों पुरुष बर्फ़ीले पानी से भीगते हुए पवित्र लकड़ी की गेंद के लिए भिड़ते हैं: ज़मीन वाले बनाम समुद्र वाले।",
+    "ar": "في الثالث من يناير يتنازع مئات الرجال بالمآزر، تحت رشّ الماء المثلج، كرة خشبية مقدسة في فوكوكا: أهل البر ضد أهل البحر.",
+    "bn": "প্রতি ৩ জানুয়ারি ফুকুওকায় নেংটি পরা শত শত পুরুষ বরফজলে ভিজে পবিত্র কাঠের বলের জন্য লড়ে: স্থলের মানুষ বনাম সমুদ্রের মানুষ।"
+  },
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "place": "Hakozaki-gū, Higashi-ku, Fukuoka",
+  "geo": {
+    "lat": 33.6146,
+    "lng": 130.4237
+  },
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-03",
+      "end": "2027-01-03"
+    }
+  ],
+  "rule": "Chaque 3 janvier, l'après-midi",
+  "photos": [
+    {
+      "file": "Hakozakigu01.jpg",
+      "caption": {
+        "fr": "Le sanctuaire Hakozaki-gū"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Hakozaki-miya090806a.jpg",
+      "caption": {
+        "fr": "Le portail du Hakozaki-gū"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "V2Po-DfJeI8"
+    },
+    {
+      "id": "F5veySwAqHs"
+    },
+    {
+      "id": "-6SNJgFLgBg"
+    },
+    {
+      "id": "5fpa649AK4c"
+    }
+  ],
+  "sources": [
+    "https://www.crossroadfukuoka.jp/en/event/12608",
+    "https://www.fukuoka-now.com/en/tamaseseri-warding-off-the-years-bad-spirits/"
+  ],
+  "featured": true,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

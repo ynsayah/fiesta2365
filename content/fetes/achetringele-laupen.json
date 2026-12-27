@@ -1,0 +1,83 @@
+{
+  "slug": "achetringele-laupen",
+  "name": {
+    "fr": "L'Achetringele de Laupen",
+    "en": "Achetringele of Laupen",
+    "es": "El Achetringele de Laupen",
+    "pt": "O Achetringele de Laupen",
+    "de": "Achetringele in Laupen",
+    "ru": "Ахетрингеле в Лаупене",
+    "zh": "劳彭的阿赫特林格勒",
+    "hi": "लाउपेन का आख़ेट्रिंगेले",
+    "ar": "أخيترينغيله في لاوبن",
+    "bn": "লাউপেনের আখেট্রিঙ্গেলে"
+  },
+  "description": {
+    "fr": "Le soir de la Saint-Sylvestre, la petite cité médiévale de Laupen, au bord de la Singine, résonne de cloches de vache : des garçons masqués, les « Blatere- et Besemannli », armés de balais de genévrier et de vessies de porc gonflées, descendent du château pour chasser les mauvais esprits de l'année. Seuls les enfants et les jeunes du bourg y participent, comme depuis 1923 sous sa forme actuelle.",
+    "en": "On New Year's Eve, the small medieval town of Laupen on the Sense river rings with cowbells: masked boys, the 'Blatere- and Besemannli', armed with juniper brooms and inflated pig bladders, come down from the castle to drive out the year's evil spirits. Only the town's children and youth take part, as they have done in its current form since 1923.",
+    "es": "En Nochevieja, chicos enmascarados con escobas de enebro, vejigas de cerdo y cencerros bajan del castillo de Laupen para expulsar a los malos espíritus del año.",
+    "pt": "Na noite de São Silvestre, rapazes mascarados com vassouras de zimbro, bexigas de porco e chocalhos descem do castelo de Laupen para expulsar os maus espíritos do ano.",
+    "de": "An Silvester ziehen maskierte Knaben mit Wacholderbesen, Schweinsblasen und Kuhglocken vom Schloss Laupen durch das Städtchen, um die bösen Geister des Jahres zu vertreiben.",
+    "ru": "В новогоднюю ночь мальчики в масках с можжевеловыми мётлами, свиными пузырями и коровьими колокольцами спускаются от замка Лаупена, чтобы изгнать злых духов года.",
+    "zh": "除夕夜，戴面具的男孩手持杜松扫帚、猪膀胱和牛铃，从劳彭城堡出发穿过小镇，驱赶一年的恶灵。",
+    "hi": "नववर्ष की पूर्व संध्या पर नकाबपोश लड़के जुनिपर की झाड़ू, सूअर के ब्लैडर और घंटियाँ लेकर लाउपेन के किले से उतरते हैं और साल की बुरी आत्माओं को भगाते हैं।",
+    "ar": "ليلة رأس السنة ينزل فتيان مقنّعون من قلعة لاوبن بمكانس العرعر ومثانات الخنازير والأجراس لطرد الأرواح الشريرة من البلدة.",
+    "bn": "নববর্ষের আগের রাতে মুখোশধারী ছেলেরা জুনিপারের ঝাড়ু, শূকরের ব্লাডার ও ঘণ্টা নিয়ে লাউপেন দুর্গ থেকে নেমে বছরের অশুভ আত্মা তাড়ায়।"
+  },
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "place": "Vieille ville de Laupen, canton de Berne (départ du château)",
+  "geo": {
+    "lat": 46.9024,
+    "lng": 7.2393
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Chaque 31 décembre, à partir de 20 h",
+  "photos": [
+    {
+      "file": "Schloss Laupen Südansicht.jpg",
+      "caption": {
+        "fr": "Le château de Laupen, point de départ du cortège"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Vw1syRlYVvQ"
+    },
+    {
+      "id": "J4YrWj5_o-Q"
+    }
+  ],
+  "sources": [
+    "https://www.myswitzerland.com/en/experiences/events/achetringele/",
+    "https://www.guidle.com/de/veranstaltungen/top-veranstaltungen/achetringele-laupen-be_AQg8ex5"
+  ],
+  "featured": true,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

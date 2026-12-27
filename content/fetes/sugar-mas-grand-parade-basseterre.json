@@ -1,0 +1,63 @@
+{
+  "slug": "sugar-mas-grand-parade-basseterre",
+  "name": {
+    "fr": "Grande parade et Last Lap du Sugar Mas",
+    "en": "Sugar Mas Grand Parade and Last Lap"
+  },
+  "description": {
+    "fr": "Le carnaval de Saint-Kitts, né de la culture de la canne à sucre, culmine le jour de l'An avec la grande parade : troupes costumées, moko jumbies sur échasses, masqueraders aux coiffes de miroirs et clowns aux grelots défilent dans Basseterre au son de la soca. Le lendemain, le « Last Lap » entraîne toute l'île dans une ultime déambulation avant la fin de la saison.",
+    "en": "Saint Kitts' carnival, born of sugar cane culture, peaks on New Year's Day with the Grand Parade: costumed troupes, stilt-walking moko jumbies, masqueraders with mirrored headdresses and bell-covered clowns parade through Basseterre to soca. The next day, the 'Last Lap' sweeps the whole island into a final procession before the season closes."
+  },
+  "country": {
+    "fr": "Saint-Christophe-et-Niévès",
+    "en": "Saint Kitts and Nevis"
+  },
+  "place": "Basseterre, Saint-Kitts",
+  "geo": {
+    "lat": 17.2955,
+    "lng": -62.7261
+  },
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Grande parade le 1er janvier, Last Lap le 2 janvier (Sugar Mas 55 du 11 décembre au 2 janvier)",
+  "photos": [
+    {
+      "file": "St. Kitts, Karibik - The Berkeley Memorial - Circus in Basseterre - panoramio.jpg",
+      "caption": {
+        "fr": "Le Circus de Basseterre, cœur du parcours"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "tj13ja_3aXM"
+    },
+    {
+      "id": "iszT_TqDkE8"
+    },
+    {
+      "id": "yar1tRnnrAQ"
+    },
+    {
+      "id": "EFhK_9vHJjo"
+    }
+  ],
+  "sources": [
+    "https://www.riotimesonline.com/sugar-mas-55-st-kitts-and-nevis-carnival-2026/",
+    "https://wicnews.com/saint-kitts-nevis/st-kitts-and-nevis-to-mark-55th-sugar-mas-carnival-with-major-celebrations"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent"
+}

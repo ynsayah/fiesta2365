@@ -1,0 +1,105 @@
+{
+  "slug": "carnaval-negros-y-blancos-pasto",
+  "name": {
+    "fr": "Carnaval des Noirs et des Blancs de Pasto",
+    "en": "Blacks and Whites' Carnival of Pasto",
+    "es": "Carnaval de Negros y Blancos de Pasto",
+    "pt": "Carnaval de Negros e Brancos de Pasto",
+    "de": "Karneval der Schwarzen und Weißen in Pasto",
+    "ru": "Карнавал чёрных и белых в Пасто",
+    "zh": "帕斯托黑白狂欢节",
+    "hi": "पास्तो का काले और सफ़ेद का कार्निवल",
+    "ar": "كرنفال السود والبيض في باستو",
+    "bn": "পাস্তোর কালো ও সাদার কার্নিভাল"
+  },
+  "description": {
+    "fr": "Au pied du volcan Galeras, Pasto vit cinq jours de carnaval inscrit au patrimoine de l'Unesco : défilé des enfants, Canto a la Tierra des danses andines, arrivée de la burlesque « famille Castañeda », puis le jour des Noirs où l'on se barbouille de cirage et le Grand Défilé du 6 janvier avec ses chars géants en papier mâché. L'édition 2027 célèbre le centenaire de la fête.",
+    "en": "At the foot of Galeras volcano, Pasto lives five days of a UNESCO-listed carnival: children's parade, the Canto a la Tierra of Andean dances, the arrival of the burlesque 'Castañeda family', then Blacks' Day when everyone smears each other with black paint, and the Grand Parade of 6 January with giant papier-mâché floats. The 2027 edition celebrates the festival's centenary.",
+    "es": "Cinco días de carnaval patrimonio de la Unesco al pie del Galeras: Carnavalito, Canto a la Tierra, llegada de la Familia Castañeda, día de Negros y Desfile Magno con carrozas gigantes; en 2027 celebra su centenario.",
+    "pt": "Cinco dias de carnaval, patrimônio da Unesco, ao pé do vulcão Galeras: desfiles andinos, a chegada da família Castañeda, o dia dos Negros e o grande desfile de carros alegóricos gigantes; em 2027 celebra o centenário.",
+    "de": "Fünf Tage UNESCO-Karneval am Fuß des Vulkans Galeras: Andentänze, Ankunft der Familie Castañeda, Tag der Schwarzen und große Parade mit riesigen Pappmaché-Wagen; 2027 feiert er sein hundertjähriges Bestehen.",
+    "ru": "Пять дней карнавала из списка ЮНЕСКО у подножия вулкана Галерас: андские танцы, прибытие «семьи Кастаньеда», день чёрных и большой парад гигантских платформ из папье-маше; в 2027 году — столетие праздника.",
+    "zh": "加莱拉斯火山脚下为期五天的联合国教科文组织非遗狂欢节：安第斯舞蹈游行、“卡斯塔涅达一家”驾到、黑人日，以及1月6日巨型纸浆彩车大游行；2027年迎来百年庆典。",
+    "hi": "गलेरास ज्वालामुखी के तल पर यूनेस्को सूचीबद्ध पाँच दिन का कार्निवल: एंडियन नृत्य, 'कास्तान्येदा परिवार' का आगमन, काले रंग का दिन और विशाल झाँकियों की भव्य परेड; 2027 में इसकी शताब्दी।",
+    "ar": "خمسة أيام من كرنفال مدرج في اليونسكو عند سفح بركان غاليراس: رقصات أنديزية، وصول «عائلة كاستانيدا»، يوم السود، والموكب الكبير بعربات ورقية عملاقة؛ ويحتفل في 2027 بمئويته.",
+    "bn": "গালেরাস আগ্নেয়গিরির পাদদেশে ইউনেস্কো-তালিকাভুক্ত পাঁচ দিনের কার্নিভাল: আন্দিয়ান নাচ, 'কাস্তানিয়েদা পরিবার'-এর আগমন, কালো রঙের দিন ও বিশাল ঝাঁকির মহাশোভাযাত্রা; ২০২৭-এ শতবর্ষ।"
+  },
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "place": "San Juan de Pasto, Nariño",
+  "geo": {
+    "lat": 1.2136,
+    "lng": -77.2811
+  },
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "celebre",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-02",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Du 2 au 6 janvier ; jour des Noirs le 5, Grand Défilé (Desfile Magno) le 6",
+  "photos": [
+    {
+      "file": "Desfile Magno 2024 - Carnaval de Negros y Blancos 2024 (San Juan de Pasto).jpg",
+      "caption": {
+        "fr": "Char du Grand Défilé 2024"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Canto a la Tierra 2024 - Carnaval de Negros y Blancos 2024 Pasto.jpg",
+      "caption": {
+        "fr": "Le Canto a la Tierra, défilé des danses andines"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Talco en Carnaval de Blancos y Negros.jpg",
+      "caption": {
+        "fr": "Talc et mousse dans les rues de Pasto"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "rgar_bQVrBk"
+    },
+    {
+      "id": "n6tIcwVxGAY"
+    },
+    {
+      "id": "l1oHFitEgl8"
+    },
+    {
+      "id": "J1o6ajOFY58"
+    }
+  ],
+  "sources": [
+    "https://www.elheraldo.co/sociedad/2026/12/23/el-carnaval-de-negros-y-blancos-en-pasto-ya-tiene-programacion-oficial-2027-desmiente-supuesta-cancelacion-por-orden-publico/",
+    "https://www.eltiempo.com/colombia/cali/el-carnaval-de-blancos-y-negros-en-pasto-ya-tiene-su-programacion-oficial-nos-preparamos-para-vivir-la-fiesta-del-centenario-3611212"
+  ],
+  "featured": false,
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}
