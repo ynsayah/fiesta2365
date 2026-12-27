@@ -59,7 +59,14 @@
   "sources": [
     "https://www.goodnewsfromindonesia.id/indonesiana/sosial-budaya/hela-rotan-tradisi-unik-warga-aboru-sambut-tahun-baru",
     "https://www.thejakartapost.com/paper/2022/12/30/10-unique-indonesian-traditions-to-ring-in-the-new-year",
-    "https://www.infobudaya.net/2025/04/manifestation-of-badendang-rotang-tradition-as-a-shared-tradition-ahead-of-christmas-and-new-year/"
+    "https://www.infobudaya.net/2025/04/manifestation-of-badendang-rotang-tradition-as-a-shared-tradition-ahead-of-christmas-and-new-year/",
+    "https://www.goodnewsfromindonesia.id/2024/12/29/hela-rotan-tradisi-unik-warga-aboru-sambut-tahun-baru",
+    "https://warisanbangsa.com/hela-rotan-aboru-tradisi-tarik-rotan-yang-menjaga-persatuan-masyarakat-maluku/",
+    "https://ketik.com/berita/tradisi-unik-badendang-rotan-cara-warga-pulau-haruku-sambut-tahun-baru",
+    "https://tribratanews.maluku.polri.go.id/index.php/informasi/berita/baca/aparat-gabungan-lakukan-pengamanan-pastikan-keamanan-dalam-pembukaan-adat-hela-rotan-di-negeri-aboru",
+    "https://voinews.id/index.php/component/k2/item/27693-badendang-rotan-tradition-maluku",
+    "https://www.youtube.com/watch?v=1OjPbHZiPO0",
+    "https://www.youtube.com/watch?v=BsKntr-sj20"
   ],
   "featured": false,
   "added": "2026-12-26",
@@ -74,5 +81,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "hela-rotan-aboru.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "Sur la route principale d'Aboru, des centaines d'habitants arc-boutés tirent de chaque côté l'immense câble de rotin, au rythme des tifa et des chants kapata."
+    },
+    "palette": [
+      "#c8a165",
+      "#7a4e2d",
+      "#2a9d8f",
+      "#f4a259",
+      "#264653"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pour le premier jour de l'an, tout un village des Moluques tire sur un câble de rotin long d'environ 300 mètres, puis le rend à la mer.",
+      "type": "Rite coutumier du Nouvel An (tir à la corde communautaire)",
+      "lieu": {
+        "ville": "Negeri Aboru",
+        "region": "Île de Haruku, kabupaten de Maluku Tengah, province des Moluques",
+        "pays": "Indonésie",
+        "contexte": "Village côtier d'une petite île tropicale des Moluques centrales, entre forêt de collines (le mont Hatuasa, où l'on coupe le rotin) et plage. Climat chaud et humide en fin d'année."
+      },
+      "dates": {
+        "texte": "Vendredi 1er janvier 2027 (tir du rotin, de l'après-midi jusqu'au soir) et samedi 2 janvier 2027 (repas commun et immersion du rotin en mer). Une cérémonie d'ouverture peut avoir lieu dès la mi-décembre (le 18 décembre en 2024) : date 2026 à confirmer.",
+        "regle": "Date fixe : le 1er janvier, après environ deux semaines de préparation ; la mise à l'eau a lieu le lendemain."
+      },
+      "resume": "Le Hela Rotan (« tirer le rotin ») est le tir à la corde du Nouvel An de Negeri Aboru, sur l'île de Haruku. Pendant deux semaines, les habitants coupent collectivement le rotin sur le mont Hatuasa, après une prière, puis en nouent environ 500 brins en un câble d'à peu près 300 mètres posé sur la route principale du village. Le 1er janvier, deux camps tirent chacun un bout pour déplacer la marque de bois placée au centre, sans limite de temps, encouragés par les chants « kapata » et le tambour tifa. Le rite célèbre le pardon des rancunes de l'année écoulée et l'union des quatre petuanan de Haruku : Latu Sinai (Aboru), Latuconsina (Pelauw), Latu Marawakan (Oma) et Latu Surinai (Rohomoni).",
+      "moment": "Sur la route principale d'Aboru, des centaines d'habitants arc-boutés tirent de chaque côté l'immense câble de rotin, au rythme des tifa et des chants kapata.",
+      "moments": [
+        {
+          "quand": "Environ deux semaines avant",
+          "titre": "La récolte du rotin",
+          "texte": "Après une prière collective, les habitants coupent le rotin dans la forêt de Hatuasa et Wemakel, puis trient, attachent et tressent les quelque 500 brins."
+        },
+        {
+          "quand": "Nuit du 31 décembre au 1er janvier",
+          "titre": "Le Badendang",
+          "texte": "À minuit, familles, proches et voisins chantent et dansent le badendang, la danse collective des Moluques rythmée par le tifa."
+        },
+        {
+          "quand": "1er janvier, après-midi",
+          "titre": "L'ouverture coutumière",
+          "texte": "Les anciens annoncent le début de la cérémonie ; lors de l'ouverture observée en 2024, les capitaines coutumiers ont inspecté le rotin et le chef du village a donné le signal en frappant le tifa."
+        },
+        {
+          "quand": "1er janvier, de l'après-midi à la nuit",
+          "titre": "Le grand tir",
+          "texte": "Deux camps de force équilibrée tirent le câble sur la route principale, guidés par un maître de cérémonie ; gagne celui qui fait bouger la marque de bois centrale, et la lutte peut durer jusqu'à la nuit."
+        },
+        {
+          "quand": "2 janvier",
+          "titre": "Patita et retour à la mer",
+          "texte": "Tout le village partage la « patita » sur de longues tables, avec poisson grillé, kohu-kohu, riz à la noix de coco et sambal colo-colo, puis le rotin est porté en cortège jusqu'à la plage et immergé : aucun morceau ne doit rester."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Aboru se trouve sur l'île de Haruku, dans les Moluques centrales ; l'accès se fait par bateau depuis l'île d'Ambon (itinéraire et horaires à confirmer localement)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "L'après-midi du 1er janvier pour le tir, et le lendemain pour le cortège vers la plage et l'immersion du rotin."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un rite coutumier communautaire, pas un spectacle : aucune source ne précise l'accueil des visiteurs extérieurs, il faut donc demander l'accord des autorités coutumières du village avant de venir ou de photographier (à confirmer)."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers et couvrants adaptés à la chaleur humide et à un rassemblement coutumier, chaussures fermées pour la route et la plage."
+        }
+      ],
+      "le_saviez_vous": "Chaque nœud du câble réunit neuf brins : quatre pour les quatre grandes petuanan de Haruku et cinq pour la communauté coutumière Pata Siwa, d'après le média indonésien Ketik."
+    }
+  }
 }

@@ -54,10 +54,99 @@
   ],
   "sources": [
     "https://koreatimes.co.kr/southkorea/others/20261224/12-everyday-heroes-to-ring-in-2027-at-seouls-bosingak-bell",
-    "https://en.wikipedia.org/wiki/Bosingak"
+    "https://en.wikipedia.org/wiki/Bosingak",
+    "https://view.asiae.co.kr/en/article/2026122414000399514",
+    "https://thesoulofseoul.net/ring-the-bosingak-bell-seoul/",
+    "https://en.fnnews.com/news/202512300948291680",
+    "https://www.theseoulguide.com/bosingak-belfry/",
+    "https://wikiwand.com/en/Bosingak",
+    "https://gpsmycity.com/attractions/bosingak-pavilion-22621.html",
+    "https://world.nol.com/en/content/festas/019b4434-9e7a-71c8-b639-c59c91d8ceb8",
+    "https://www.nmas.com.mx/cultura/asi-es-la-historia-de-los-33-cielos-en-corea-del-sur-para-recibir-el-ano-nuevo-y-disipar-la-mala-suerte",
+    "https://www.koreatimes.co.kr/southkorea/globalcommunity/20211228/joseon-images-ringing-in-the-new-year",
+    "https://www.youtube.com/watch?v=GyMQZyhBTxM",
+    "https://www.youtube.com/watch?v=PbVIs3GIHfI"
   ],
   "featured": false,
   "added": "2026-12-27",
   "updated": "2026-12-27",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "bosingak-cloche-seoul.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "Le premier coup de minuit, quand les sonneurs lancent le battant de bois contre la cloche et que la foule hurle « Bonne année » sous les écrans du compte à rebours."
+    },
+    "palette": [
+      "#0d1b2a",
+      "#2e6e5e",
+      "#b22d2d",
+      "#c9a227",
+      "#e8eef2"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À minuit pile, au cœur de Séoul, une cloche de bronze sonne 33 fois et des dizaines de milliers de personnes basculent ensemble dans la nouvelle année.",
+      "type": "cérémonie publique du Nouvel An (sonnerie de la cloche du Jour de l'An, « jeya-ui jong »)",
+      "lieu": {
+        "ville": "Séoul (arrondissement de Jongno-gu, 54 Jong-ro)",
+        "region": "Séoul, capitale",
+        "pays": "Corée du Sud",
+        "contexte": "Un pavillon de bois traditionnel posé au milieu des tours de verre du centre-ville, sur l'avenue Jongno dont le nom signifie « rue de la Cloche ». La cérémonie se déroule en pleine nuit d'hiver, dans une foule dense contenue par des barrières de sécurité."
+      },
+      "dates": {
+        "texte": "Nuit du jeudi 31 décembre 2026 au vendredi 1er janvier 2027, sonnerie à minuit ; affluence attendue de 23 h 50 à 0 h 30 environ.",
+        "regle": "Chaque 31 décembre à minuit (Nouvel An du calendrier solaire), à l'initiative de la Ville de Séoul ; les sonneurs sont désignés et annoncés quelques jours avant (le 24 décembre pour l'édition 2026-2027)."
+      },
+      "resume": "Le Bosingak est le pavillon de la cloche de Séoul, élevé dès le début de la dynastie Joseon pour donner l'heure officielle et ouvrir ou fermer les portes de la ville. Chaque 31 décembre à minuit, sa cloche est frappée 33 fois pour accueillir l'année nouvelle, un rituel suivi en direct par les chaînes de télévision coréennes. Pour 2027, la Ville de Séoul a choisi 12 citoyens « héros du quotidien », d'un coiffeur bénévole à un pompier volontaire en passant par l'archer quintuple champion olympique Kim Woojin, pour sonner la cloche. Autour du pavillon, compte à rebours, spectacles et art numérique accompagnent la soirée.",
+      "moment": "Le premier coup de minuit, quand les sonneurs lancent le battant de bois contre la cloche et que la foule hurle « Bonne année » sous les écrans du compte à rebours.",
+      "moments": [
+        {
+          "quand": "31 décembre, en soirée",
+          "titre": "Le quartier se ferme aux voitures",
+          "texte": "Lors de l'édition précédente, la circulation était restreinte dans le secteur de Jongno de 18 h à 7 h du matin et la police découpait la place en 12 secteurs à jauge contrôlée ; un dispositif comparable est probable cette année (à confirmer)."
+        },
+        {
+          "quand": "31 décembre, avant minuit",
+          "titre": "Compte à rebours et spectacles",
+          "texte": "Le programme annoncé ces dernières années comprend un compte à rebours citoyen, des spectacles de célébration et une performance d'art numérique autour du pavillon (programme 2026 détaillé à confirmer)."
+        },
+        {
+          "quand": "Minuit",
+          "titre": "Les 33 coups",
+          "texte": "La cloche est frappée 33 fois. Le chiffre renvoie aux 33 cieux de la cosmologie bouddhique, et c'est aussi le nombre de coups qui, sous Joseon, annonçait à l'aube l'ouverture des portes de la ville (le « paru »)."
+        },
+        {
+          "quand": "Minuit",
+          "titre": "Les héros du quotidien sur scène",
+          "texte": "Les 12 citoyens choisis pour 2027, parmi lesquels un policier qui a déjoué une arnaque téléphonique pendant son jour de congé, un chauffeur de taxi de nuit bénévole et l'acteur Kim Min, montent sur l'estrade du Bosingak pour sonner aux côtés des officiels."
+        },
+        {
+          "quand": "1er janvier, vers 0 h 30",
+          "titre": "La foule se disperse",
+          "texte": "Après la sonnerie, la foule reflue vers les stations voisines ; l'an dernier, la station Jonggak, toute proche, n'était pas desservie de 23 h à 1 h pour cause d'affluence."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Le pavillon est au 54 Jong-ro, à une minute de la sortie 4 de la station Jonggak (ligne 1), mais les métros ne s'y arrêtent pas autour de minuit le soir du réveillon : prévoyez de descendre à une station voisine et de finir à pied. La police recommande le métro plutôt que la voiture."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez bien avant 23 h 50 pour trouver une place dans un secteur ouvert ; l'accès est limité dès qu'un secteur atteint sa jauge. On parle d'environ 100 000 personnes certaines années."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La sonnerie du 31 décembre est réservée aux personnes désignées : le public regarde, il ne sonne pas. Suivez les consignes des agents et des barrières, la gestion de foule est très encadrée depuis plusieurs années."
+        },
+        {
+          "titre": "Sonner soi-même",
+          "texte": "Le reste de l'année, une sonnerie participative gratuite a lieu à midi du mardi au dimanche, sur réservation (accueil sans réservation pour les visiteurs étrangers les mardis et mercredis selon le guide Explore Seoul). Elle est suspendue du 26 décembre 2026 au 2 janvier 2027."
+        }
+      ],
+      "le_saviez_vous": "La cloche que l'on frappe aujourd'hui n'a été fondue qu'en 1985 : l'originale, coulée en 1468 et pesant près de 20 tonnes, est conservée au Musée national de Corée, à Yongsan."
+    }
+  }
 }

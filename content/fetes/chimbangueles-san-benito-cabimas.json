@@ -33,8 +33,8 @@
     "bn": "কাবিমাসে সান বেনিতোর চিম্বাঙ্গেলেস"
   },
   "description": {
-    "fr": "Le 27 décembre, la statue de San Benito, le saint noir de Palerme, sort de son église portée par les fidèles et une vingtaine de groupes de chimbangueles, ces batteries de tambours afro-vénézuéliens. On danse le saint en le faisant tournoyer, on l'arrose de rhum et l'on chante en dialogue tambour contre tambour toute la journée.",
-    "en": "On 27 December the statue of San Benito, the black saint of Palermo, leaves its church carried by devotees and some twenty chimbangueles, Afro-Venezuelan drum ensembles. The saint is danced and spun, sprinkled with rum, and drums answer each other in call-and-response all day long.",
+    "fr": "Chaque 27 décembre, Cabimas (Zulia, Venezuela) porte en procession la statue de San Benito, le « Saint Noir », sur une douzaine de kilomètres, au son de 15 à 20 groupes de tambours chimbángueles ; le saint ressort le 6 janvier. Les « bains de rhum » offerts à l'image sont une tradition populaire que l'Église demande désormais d'abandonner.",
+    "en": "Every 27 December, Cabimas (Zulia, Venezuela) carries the statue of Saint Benedict the Moor, the « Black Saint », in a procession of about twelve kilometres to the beat of 15 to 20 chimbángueles drum groups; the saint comes out again on 6 January. Dousing the image with rum is a popular custom that the Church now asks devotees to give up.",
     "es": "El 27 de diciembre la imagen de San Benito, el santo negro de Palermo, sale de su iglesia llevada por sus devotos y una veintena de grupos de chimbangueles, baterías de tambores afrovenezolanos. Al santo se le baila y se le hace girar, se le rocía con ron y los tambores se responden todo el día.",
     "pt": "Em 27 de dezembro, a imagem de São Benedito, o santo negro de Palermo, sai da igreja carregada pelos devotos e por cerca de vinte grupos de chimbangueles, conjuntos de tambores afro-venezuelanos. O santo é dançado e girado, regado com rum, e os tambores dialogam o dia inteiro.",
     "de": "Am 27. Dezember verlässt die Statue des heiligen Benedikt, des schwarzen Heiligen von Palermo, ihre Kirche – getragen von Gläubigen und rund zwanzig Chimbangueles, afrovenezolanischen Trommelgruppen. Der Heilige wird getanzt und gedreht, mit Rum besprengt, und die Trommeln antworten einander den ganzen Tag.",
@@ -89,10 +89,99 @@
   "sources": [
     "https://eldiario.com/2025/12/30/zulia-merida-falcon-celebraron-san-benito/",
     "https://ground.news/article/procession-of-san-benito-in-cabimas-will-have-more-than-20-chimbangueles",
-    "https://www.aporrea.org/cultura/a348104.html"
+    "https://www.aporrea.org/cultura/a348104.html",
+    "https://primeraedicioncol.com/cabimas-celebrara-a-san-benito-de-palermo-este-27-de-diciembre-iglesia-promueve-santificar-la-celebracion/",
+    "https://primeraedicioncol.com/miles-de-devotos-a-san-benito-de-palermo-en-cabimas-acompanaron-la-tradicional-procesion/",
+    "https://prensamercosur.org/2026/11/27/cuenta-regresiva-san-benito-se-alista-para-bendecir-a-ambrosio/",
+    "https://2001online.com/comunidad/tambores-fe-y-familia-la-costa-oriental-del-lago-se-viste-de-fiesta-para-honrar-a-san-benito-20261227132200",
+    "https://laverdad.com/cabimenses-recorren-las-calles-al-son-de-los-chimbangueles-para-venerar-a-san-benito-de-palermo/",
+    "https://laverdad.com/san-benito-se-escapo-de-la-catedral-y-recorrio-ambrosio/",
+    "https://elpepazo.com/la-mujer-de-la-rosa-vieja-que-bano-con-ron-a-san-benito/",
+    "https://asiesnoticias.com/cabimas-vive-su-tradicion-fiesta-de-san-benito-llena-de-color-y-fervor-este-27dic/",
+    "https://folkways-media.si.edu/docs/folkways/artwork/UNES08318.pdf",
+    "https://www.youtube.com/watch?v=J-Dl-kEo2oo",
+    "https://www.youtube.com/watch?v=khSDKnvtSJE"
   ],
   "featured": false,
   "added": "2026-12-20",
-  "updated": "2026-12-20",
-  "by": "agent"
+  "updated": "2026-12-27",
+  "by": "agent",
+  "illustration": {
+    "file": "chimbangueles-san-benito-cabimas.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "Au son des chimbángueles, les porteurs font danser la statue du Saint Noir sur leurs épaules au milieu de la foule qui crie « ¡Ajé, Benito! »."
+    },
+    "palette": [
+      "#1b1b1b",
+      "#f2c14e",
+      "#d62828",
+      "#3a86ff",
+      "#f7ede2"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Sous le soleil du lac de Maracaibo, des milliers de fidèles portent le « Saint Noir » à travers Cabimas au grondement des tambours chimbángueles, en criant « ¡Ajé, Benito! ».",
+      "type": "Fête patronale afro-vénézuélienne (procession et tambours)",
+      "lieu": {
+        "ville": "Cabimas",
+        "region": "Côte orientale du lac de Maracaibo, État de Zulia",
+        "pays": "Venezuela",
+        "contexte": "Ville de la rive est du lac de Maracaibo, dans l'ouest du Venezuela, au climat tropical chaud. La procession parcourt de longues avenues urbaines en plein soleil."
+      },
+      "dates": {
+        "texte": "Mercredi 6 janvier 2027 (procession vers La Rosa Vieja, au sud) ; puis lundi 27 décembre 2027 (grande procession, secteur à confirmer). La procession du 27 décembre 2026 vers Ambrosio a eu lieu aujourd'hui.",
+        "regle": "Dates fixes : le 27 décembre et le 6 janvier (jour des Rois). Le parcours alterne entre le nord (Ambrosio) et le sud (La Rosa Vieja) de la ville ; les fêtes s'ouvrent mi-novembre avec la descente de l'image du monument de San Benito vers la cathédrale."
+      },
+      "resume": "Chaque 27 décembre, Cabimas sort en procession l'image de San Benito de Palermo, saint noir sicilien du XVIe siècle, copatron du diocèse et de la Côte orientale du lac. Après une messe en plein air devant la cathédrale Nuestra Señora del Rosario, plus de soixante porteurs se relaient pour emmener la statue, qui pèse au moins 115 kg, sur onze à treize kilomètres. Quinze à vingt groupes de chimbángueles, ces tambours d'origine africaine portés en bandoulière et frappés avec des baguettes, rythment la marche, tandis que vasallos et promeseros dansent, chantent et s'arrêtent à des dizaines de points pour accomplir leurs promesses. Le 6 janvier, le saint ressort, cette fois vers l'autre moitié de la ville.",
+      "moment": "Au son des chimbángueles, les porteurs font danser la statue du Saint Noir sur leurs épaules au milieu de la foule qui crie « ¡Ajé, Benito! ».",
+      "moments": [
+        {
+          "quand": "Mi-novembre",
+          "titre": "La descente de l'image",
+          "texte": "Les fêtes s'ouvrent avec la descente de la statue depuis le monument de San Benito, avenue Carnevalli, jusqu'à la cathédrale (le 15 novembre en 2026)."
+        },
+        {
+          "quand": "27 décembre, 7 h",
+          "titre": "La messe en plein air",
+          "texte": "La journée commence par une messe célébrée devant la cathédrale Nuestra Señora del Rosario, en plein air à cause de l'affluence."
+        },
+        {
+          "quand": "27 décembre, vers 8 h 20",
+          "titre": "Le départ du Saint Noir",
+          "texte": "La statue quitte la cathédrale sur les épaules des cargadores et prend l'avenue Andrés Bello, escortée par les groupes de chimbángueles."
+        },
+        {
+          "quand": "27 décembre, toute la journée",
+          "titre": "Promesses et tambours",
+          "texte": "Pendant une dizaine d'heures, la procession s'arrête à des dizaines de points où les fidèles touchent l'image, dansent et remercient pour les faveurs reçues, jusqu'au secteur de destination."
+        },
+        {
+          "quand": "6 janvier",
+          "titre": "La sortie des Rois",
+          "texte": "Le saint repart en procession vers l'autre secteur de la ville : en 2027, La Rosa Vieja, au sud."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Cabimas se trouve sur la côte orientale du lac de Maracaibo, dans l'État de Zulia. Vérifier avant tout voyage les conseils officiels de son pays sur le Venezuela."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Être devant la cathédrale dès 7 h pour la messe et le départ ; ensuite, suivre un tronçon du parcours plutôt que les quelque 12 km."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une dévotion religieuse : on laisse passer porteurs et promeseros. La tradition populaire des « bains de rhum » existe, mais l'Église demande de ne plus asperger l'image d'alcool et d'offrir plutôt des dons aux plus pauvres."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers, chapeau, eau et chaussures de marche pour une longue journée au soleil dans la foule."
+        }
+      ],
+      "le_saviez_vous": "La coutume d'offrir de l'alcool au saint à Cabimas viendrait, selon la tradition locale, d'une femme du quartier de La Rosa Vieja qui lui aurait versé de l'aguardiente pendant une procession."
+    }
+  }
 }

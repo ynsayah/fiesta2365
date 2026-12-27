@@ -5,8 +5,8 @@
     "en": "The Chocalheiro of Bemposta"
   },
   "description": {
-    "fr": "À Bemposta, sur les hauteurs du Douro international, un personnage masqué couvert de sonnailles, le Chocalheiro, parcourt le village pendant les fêtes d'hiver : le Manso au masque souriant le 26 décembre, le Bravo au masque furieux le 1er janvier. Il poursuit les habitants, réclame des offrandes et fait tinter ses cloches pour conjurer le mauvais sort ; le plus ancien masque est conservé au musée d'ethnologie de Lisbonne.",
-    "en": "In Bemposta, above the international Douro, a masked character covered in bells, the Chocalheiro, roams the village during the winter festivities: the Manso with a smiling mask on 26 December, the Bravo with an angry mask on 1 January. He chases villagers, demands offerings and rings his bells to ward off bad luck; the oldest mask is kept at Lisbon's ethnology museum."
+    "fr": "Le Chocalheiro de Bemposta (Mogadouro, Trás-os-Montes) : un « Diable » masqué, cornu et ceint de sonnailles, quête de maison en maison pour l'autel de Notre-Dame le 26 décembre et le 1er janvier ; chaque jour, le rôle est incarné par un habitant différent, désigné aux enchères.",
+    "en": "The Chocalheiro of Bemposta (Mogadouro, Trás-os-Montes): a masked, horned \"Devil\" girdled with cowbells goes house to house collecting alms for Our Lady's altar on December 26 and January 1; each day a different villager plays the role, chosen at auction."
   },
   "country": {
     "fr": "Portugal",
@@ -39,10 +39,91 @@
   ],
   "sources": [
     "https://passaportenobolso.com/en/ancestral-rituals-bemposta/",
-    "https://www.rotaterrafria.com/rotaterrafria/uploads/writer_file/document/304/festas_de_inverno_2024_25_folheto_2.pdf"
+    "https://www.rotaterrafria.com/rotaterrafria/uploads/writer_file/document/304/festas_de_inverno_2024_25_folheto_2.pdf",
+    "https://www.carnivalkingofeurope.it/pdf/2021Territorio%20ZOELA_Mascaradas_Inventario_96pp.pdf",
+    "https://www.apagina.pt/Download/PAGINA/SM_Doc/Mid_2/Doc_11593/Doc/Página_11593.pdf",
+    "https://loja.patrimoniocultural.gov.pt/en/product/chocalheiro-bag/",
+    "https://mogadouro.pt/cmmogadouro/uploads/document/file/2888/agenda_dezembro_2024_2025.pdf",
+    "https://unveilingthemasks.uva.es/wp-content/uploads/2024/06/MASKS_UVa_dissemination_academia-2-24-2-24-Bemposta.pdf",
+    "https://artsandculture.google.com/asset/who-is-chocalheiro-from-bemposta-sandra-fátima-castro-nobre/dAGtong9OOY9zQ",
+    "https://www.youtube.com/watch?v=3LwFqJyfK_c",
+    "https://www.youtube.com/watch?v=d6eNOtD82GM"
   ],
   "featured": false,
   "added": "2026-12-27",
   "updated": "2026-12-27",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "chocalheiro-bemposta.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "Le Chocalheiro, masque de diable cornu planté de deux oranges, secoue ses sonnailles devant une porte du village pour réclamer l'aumône destinée à Notre-Dame."
+    },
+    "palette": [
+      "#2b2b2b",
+      "#8c1c13",
+      "#f28c28",
+      "#6b6b5e",
+      "#d9d4c7"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dans un village du nord-est du Portugal, le « Diable » en personne fait tinter ses sonnailles de porte en porte pour quêter au profit de la Vierge et de l'Enfant Jésus.",
+      "type": "rite masqué d'hiver (fêtes du solstice, quête rituelle)",
+      "lieu": {
+        "ville": "Bemposta",
+        "region": "Concelho de Mogadouro, district de Bragance, Trás-os-Montes (Terre froide transmontaine, plateau mirandais)",
+        "pays": "Portugal",
+        "contexte": "Village rural du nord-est du Portugal, dans la région des rites masqués d'hiver qui s'étendent de la Sainte-Luce (13 décembre) aux Rois (6 janvier) ; ruelles de village au cœur de l'hiver."
+      },
+      "dates": {
+        "texte": "Samedi 26 décembre 2026 (Saint-Étienne, déjà passé à la date de rédaction) et vendredi 1er janvier 2027 (Jour de l'An). Mise aux enchères du rôle le 25 décembre au soir.",
+        "regle": "Dates fixes : le Chocalheiro sort le 26 décembre et le 1er janvier, deux des « douze jours magiques » entre Noël et les Rois ; l'agenda municipal de Mogadouro les inscrit aux « Festas de Solstício de Inverno »."
+      },
+      "resume": "Le Chocalheiro de Bemposta est une figure masquée que les habitants appellent affectueusement le Diable, mais qu'ils tiennent pour un être sacré. Son nom vient des « chocalhos », les sonnailles accrochées à sa taille. Selon la légende, le Diable, condamné pour avoir tenté Notre-Dame, doit mendier pour elle et pour l'Enfant Jésus : c'est pourquoi, accompagné du « mordomo » et d'un cortège, il parcourt le village pour la quête destinée à l'autel de la Vierge. Le rôle, très disputé, est mis aux enchères et souvent acheté pour accomplir un vœu.",
+      "moment": "Le Chocalheiro, masque de diable cornu planté de deux oranges, secoue ses sonnailles devant une porte du village pour réclamer l'aumône destinée à Notre-Dame.",
+      "moments": [
+        {
+          "quand": "25 décembre, avant minuit",
+          "titre": "Les enchères du masque",
+          "texte": "Le mordomo met aux enchères le droit d'incarner le Chocalheiro ; les candidats sont souvent des habitants qui veulent honorer une promesse, et la mise est close à minuit. Le prix grimpe presque chaque année."
+        },
+        {
+          "quand": "26 décembre, tôt le matin",
+          "titre": "La sortie du Diable",
+          "texte": "Le jour de la Saint-Étienne, le Chocalheiro sort avec le mordomo et sa suite pour « l'apanha da esmola », la quête de maison en maison au profit de l'autel de Notre-Dame."
+        },
+        {
+          "quand": "26 décembre, en fin de quête",
+          "titre": "Le repas chez le mordomo",
+          "texte": "La tournée s'achève chez le mordomo, où le vœu de celui qui portait le masque est accompli et où un repas est offert aux quêteurs. Ce repas est un moment communautaire, pas un événement public."
+        },
+        {
+          "quand": "1er janvier",
+          "titre": "Le second Chocalheiro",
+          "texte": "Le Jour de l'An, les mêmes rites se répètent avec un autre habitant, désigné lui aussi par une enchère. On décrit le personnage tantôt « manso » (doux) tantôt « bravo » (sauvage) ; l'attribution de chaque caractère à une date précise reste à confirmer."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Bemposta se trouve dans la commune de Mogadouro, dans le nord-est du Portugal ; la voiture est indispensable, les transports publics locaux étant très limités (taxis de circuit et ramassage scolaire en semaine). Les horaires ne sont pas publiés : renseignez-vous auprès de la Junta de Freguesia de Bemposta ou de l'association Maschocalheiro."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 1er janvier 2027 au matin, puisque la sortie du 26 décembre est déjà passée ; la quête commence tôt."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un rite religieux et communautaire avant d'être un spectacle : la quête, le repas chez le mordomo et les enchères concernent les habitants. Observez avec discrétion, donnez si on vous sollicite, et acceptez d'être taquiné ou poursuivi par le masque, cela fait partie du jeu."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements chauds et chaussures pour marcher dans les rues du village en plein hiver."
+        }
+      ],
+      "le_saviez_vous": "Les deux oranges plantées sur les cornes du masque seraient un symbole de vie au temps de la mort et des fruits espérés pour l'année nouvelle."
+    }
+  }
 }

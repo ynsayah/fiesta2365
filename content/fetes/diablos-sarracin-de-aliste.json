@@ -13,8 +13,8 @@
     "bn": "সাররাসিন দে আলিস্তের শয়তান"
   },
   "description": {
-    "fr": "Le jour de l'An, dans ce village de l'Aliste, le Diable Grand et le Diable Petit, masqués et armés de tenailles, fondent sur les habitants à la sortie de la messe. Autour d'eux s'agite toute une troupe — Filandorra, Ciego, Madama, Galán, pauvres au sac — qui quête de maison en maison en chantant des couplets grivois, avant un goûter partagé autour d'un feu.",
-    "en": "On New Year's Day in this Aliste village, the Big Devil and the Little Devil, masked and armed with tongs, swoop on villagers as they leave Mass. Around them bustles a whole troupe — Filandorra, Ciego, Madama, Galán, the poor men with sacks — collecting from house to house while singing saucy verses, before a shared snack around a bonfire.",
+    "fr": "Le 1er janvier à Sarracín de Aliste (Zamora), le Diablo Grande, masque noir et rouge à défenses de sanglier, attaque avec ses tenailles articulées rouges, tandis que le Diablo Chiquito, caché sous une longue perruque, brandit une pique à cornes de bélier. La Filandorra et le Rullón jettent la cendre, le Ciego et Molacillo chantent leurs couplets, le Galán et la Madama dansent, et la troupe fait la quête avant d'enterrer symboliquement l'Enfant.",
+    "en": "On 1 January in Sarracín de Aliste (Zamora), the Diablo Grande, in a black-and-red mask with boar tusks, attacks with red jointed tongs, while the Diablo Chiquito, face hidden under a long wig, wields a pike tipped with ram's horns. The Filandorra and the Rullón throw ashes, the blind Ciego and his guide Molacillo sing satirical verses, the Galán and the Madama dance, and the troupe collects New Year gifts before the symbolic burial of the Child.",
     "es": "El día de Año Nuevo, el Diablo Grande y el Chiquito atacan con tenazas a la salida de misa, mientras Filandorra, Ciego, Madama y Galán piden el aguinaldo con coplas pícaras.",
     "pt": "No dia de Ano-Novo, o Diabo Grande e o Pequeno atacam com tenazes à saída da missa, enquanto Filandorra, Cego, Madama e Galã pedem o aguinaldo com quadras picantes.",
     "de": "Am Neujahrstag stürzen sich der Große und der Kleine Teufel mit Zangen auf die Kirchgänger, während Filandorra, Blinder, Madama und Galan mit derben Versen von Haus zu Haus sammeln.",
@@ -52,7 +52,11 @@
   ],
   "sources": [
     "https://www.terranostrum.es/calendario-castilla-y-leon/eventos/detalle/calendario-zamora/el-diablo-grande-de-sarracin-de-aliste",
-    "https://www.turismocastillayleon.com/es/patrimonio-cultura/mascaradas-provincia-zamora"
+    "https://www.turismocastillayleon.com/es/patrimonio-cultura/mascaradas-provincia-zamora",
+    "https://jcyl.es/jcyl/patrimoniocultural/mascaradas/fichas/zamora/30 ZA Sarracin.pdf",
+    "https://www.festivalesdeespana.com/festival/los-diablos-de-sarracin-de-aliste-la-obisparra-san-vicente-de-la-cabeza",
+    "https://www.youtube.com/watch?v=b-OmqXmvobw",
+    "https://www.youtube.com/watch?v=Yn8R0FIf3w4"
   ],
   "featured": false,
   "added": "2026-12-27",
@@ -67,5 +71,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "diablos-sarracin-de-aliste.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "À la sortie de la messe, vers 9 h 30, le Diablo Grande déploie ses tenailles rouges pour le premier affrontement contre l'aveugle et la foule."
+    },
+    "palette": [
+      "#111111",
+      "#c1121f",
+      "#8a8f98",
+      "#d9cbb0",
+      "#5b4636"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le matin du Nouvel An, dans un hameau gelé d'Aliste, un diable noir aux tenailles rouges sort de l'église pour pincer les passants et réclamer l'étrenne.",
+      "type": "Mascarade d'hiver (rite masqué du Nouvel An)",
+      "lieu": {
+        "ville": "Sarracín de Aliste (commune de San Vicente de la Cabeza)",
+        "region": "Comarque d'Aliste, province de Zamora, Castille-et-León",
+        "pays": "Espagne",
+        "contexte": "Petit hameau rural de l'ouest de la province de Zamora, près de la frontière portugaise, à environ 70 km de Zamora. Début janvier, les températures y sont souvent négatives et le temps froid et humide."
+      },
+      "dates": {
+        "texte": "Vendredi 1er janvier 2027, toute la journée (départ vers 9 h 30).",
+        "regle": "Date fixe : chaque 1er janvier, jour de l'An."
+      },
+      "resume": "Chaque 1er janvier, Sarracín de Aliste fait sortir sa mascarade des Diablos, aussi appelée « La Obisparra ». Le Diablo Grande, tout en noir, masque noir rehaussé de rouge et défenses de sanglier, attaque avec de grandes tenailles articulées rouges, tandis que le Diablo Chiquito, visage caché sous une longue perruque, brandit une pique à cornes de bélier. Autour d'eux, la Filandorra et son frère le Rullón jettent de la cendre, l'aveugle (Ciego) et son guide Molacillo récitent des couplets satiriques, le Galán et la Madama dansent, et les musiciens accompagnent la quête de l'étrenne de maison en maison. La journée culmine avec la mort et l'enterrement symbolique de l'Enfant de la Filandorra.",
+      "moment": "À la sortie de la messe, vers 9 h 30, le Diablo Grande déploie ses tenailles rouges pour le premier affrontement contre l'aveugle et la foule.",
+      "moments": [
+        {
+          "quand": "Vers 9 h 30, sortie de la messe",
+          "titre": "Présentation et premier assaut",
+          "texte": "Près de l'église paroissiale San Miguel Arcángel, les personnages se présentent, le maire donne son autorisation et le premier affrontement contre le Ciego commence."
+        },
+        {
+          "quand": "Matinée",
+          "titre": "La quête de l'étrenne",
+          "texte": "La troupe passe de maison en maison au son de la dulzaine (ou de la cornemuse) et du tambourin pour recueillir « l'aguinaldo », pendant que les Diablos poursuivent les enfants et que la cendre vole."
+        },
+        {
+          "quand": "Au fil de la journée",
+          "titre": "Les couplets satiriques",
+          "texte": "Le Ciego et Molacillo chantent des couplets qui commentent avec malice les événements de l'année ; après que la Filandorra a allaité l'Enfant, on danse la jota."
+        },
+        {
+          "quand": "Vers 16 h 30",
+          "titre": "Reprise de la quête et nouveaux combats",
+          "texte": "Après le repas, la quête reprend avec de nouveaux affrontements, selon la fiche de la Junta de Castilla y León (une autre source situe la fin vers midi : horaire à confirmer sur place)."
+        },
+        {
+          "quand": "Fin de journée",
+          "titre": "Mort et enterrement de l'Enfant",
+          "texte": "Le Diablo Grande creuse une tombe dans un tas de sable versé dans une rue, le Ciego et Molacillo jouent l'évêque et l'enfant de chœur, puis le Diablo Chiquito brise la croix et se roule dans le sable ; un repas communautaire clôt la fête."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "La voiture est indispensable : depuis Zamora, suivre la N-122 jusqu'à Alcañices puis une route locale. On peut dormir en maison rurale à Alcañices ou à San Vicente de la Cabeza, en réservant à l'avance."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver avant 9 h 30 pour se placer près de l'église et voir la présentation et le premier affrontement. Le même jour, la mascarade des Carochos a lieu à Riofrío de Aliste."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La fête est gratuite et se déroule dans la rue, mais c'est un rite villageois : on se laisse pincer ou cendrer avec bonne humeur, on ne gêne pas les personnages et l'on contribue volontiers à la quête."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements chauds qui ne craignent pas la cendre et chaussures adaptées au froid et à l'humidité : le gel est fréquent début janvier."
+        }
+      ],
+      "le_saviez_vous": "La fiche patrimoniale de la Junta de Castilla y León précise qu'aucune trace écrite de cette fête n'a été retrouvée dans les archives consultées : la légende du Diable qui tue son propre fils pour épouser la Madama, puis le pleure sur sa tombe, n'a été recueillie qu'oralement, en 2008."
+    }
+  }
 }

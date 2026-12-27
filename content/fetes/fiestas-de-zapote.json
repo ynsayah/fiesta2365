@@ -54,10 +54,97 @@
   ],
   "sources": [
     "https://observador.cr/toros-de-zapote-2026-2027-habra-19-corridas-entradas-desde-5-000-y-transmision-por-canal-8/",
-    "https://ticotimes.net/2025/12/21/costa-ricas-zapote-festival-returns-dates-times-and-music-lineup"
+    "https://ticotimes.net/2025/12/21/costa-ricas-zapote-festival-returns-dates-times-and-music-lineup",
+    "https://miprensacr.com/los-toros-de-zapote-tendran-19-corridas-durante-10-dias-de-tradicion-y-entretenimiento/",
+    "https://peopleofcostarica.com/es/agenda/fiestas-de-zapote-2026-2027-redondel-chinamos-y-juegos-mecanicos-ya-tienen-concesionario/",
+    "https://observador.cr/zapote-del-atardecer-a-la-noche-el-ritual-que-marca-el-cierre-del-ano/",
+    "https://crhoy.com/entretenimiento/desde-la-mirada-de-un-extranjero-toros-de-zapote-ponen-la-tauromaquia-al-reves/",
+    "https://ticotimes.net/2022/12/31/costa-rica-bullfighting-toros-a-la-tica",
+    "https://www.nacion.com/revista-dominical/zapote-sigue-enfiestado-50-anos-despues/2P5TZDASF5HULPLVCGKLV6L574/story/",
+    "https://theculturetrip.com/north-america/central-america/costa-rica/articles/a-brief-introduction-to-costa-ricas-tico-style-bullfighting",
+    "https://www.youtube.com/watch?v=sak6nHiOhaI",
+    "https://www.youtube.com/watch?v=81VMZqZ3nsg"
   ],
   "featured": false,
   "added": "2026-12-27",
   "updated": "2026-12-27",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "fiestas-de-zapote.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "La corrida du soir, quand un taureau charge un groupe d'improvisados en baskets et soulève l'un d'eux dans un « levantín » sous les cris des gradins."
+    },
+    "palette": [
+      "#3b2a1e",
+      "#c8a165",
+      "#e63946",
+      "#ffd166",
+      "#1d3557"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Zapote, chaque fin d'année, des milliers de Costariciens viennent voir des inconnus en baskets défier un taureau dans l'arène, sans épée ni sang, avant de finir la soirée entre manèges et néons.",
+      "type": "fête foraine populaire de fin d'année et corridas « a la tica » (sans mise à mort)",
+      "lieu": {
+        "ville": "Zapote, San José",
+        "region": "province de San José, Vallée centrale",
+        "pays": "Costa Rica",
+        "contexte": "Un quartier de l'est de San José, dans la Vallée centrale. La fête se tient au « campo ferial » municipal, avec le « redondel » (arène) au centre, entouré de manèges, de stands de nourriture (« chinamos ») et d'une scène de concerts ; fin décembre, c'est le début de la saison sèche, avec soirées douces et souvent ventées (à confirmer selon l'année)."
+      },
+      "dates": {
+        "texte": "Du vendredi 25 décembre 2026 au dimanche 3 janvier 2027 ; 19 corridas, à 15 h et à 19 h, sauf le 31 décembre (corrida de l'après-midi seulement)",
+        "regle": "Fête de fin d'année organisée par la municipalité de San José, qui ouvre traditionnellement le 25 décembre ; la date de clôture et le nombre de corridas sont fixés chaque saison."
+      },
+      "resume": "Les fêtes de Zapote sont la grande fête foraine de fin d'année de San José, née sur ce terrain municipal le 25 décembre 1969. Leur cœur est le « redondel », où se jouent les « toros a la tica » : la loi interdit de tuer le taureau, il n'y a ni matador ni picador, et des dizaines d'« improvisados » (amateurs) entrent dans l'arène pour esquiver l'animal, tandis que des « montadores » tentent de le monter. Autour, le campo ferial vit de midi à une heure du matin, avec manèges, stands de chop suey, de vigorón et de pommes caramélisées, et un concert chaque soir à 20 h. Les corridas sont retransmises en direct à la télévision et font partie du rituel de fin d'année de nombreux Costariciens.",
+      "moment": "La corrida du soir, quand un taureau charge un groupe d'improvisados en baskets et soulève l'un d'eux dans un « levantín » sous les cris des gradins.",
+      "moments": [
+        {
+          "quand": "25 décembre",
+          "titre": "L'ouverture",
+          "texte": "Première corrida de la saison l'après-midi, puis première soirée sur le campo ferial, avec le concert de Buena Calle annoncé à 20 h."
+        },
+        {
+          "quand": "Chaque jour, 15 h et 19 h",
+          "titre": "Les corridas a la tica",
+          "texte": "Dix à douze taureaux par corrida, une vingtaine ou une trentaine d'improvisados qui tentent de les « recortar » (esquiver) avec à peine un bout de cape, et des numéros de monte ; la corrida du soir, sous les projecteurs, est la plus courue."
+        },
+        {
+          "quand": "Au coucher du soleil",
+          "titre": "Le campo ferial s'allume",
+          "texte": "À la tombée de la nuit, néons et LED transforment le terrain en ville parallèle : carrousel aux chevaux blancs, « La Tagada », stands de chop suey, de vigorón, de maïs bouilli et de pommes d'amour, que l'on mange debout en marchant."
+        },
+        {
+          "quand": "31 décembre",
+          "titre": "La Saint-Sylvestre à Zapote",
+          "texte": "Une seule corrida, l'après-midi à 15 h, puis concert de Stefany Rivera et Héctor Grande à 20 h pour finir l'année sur le campo ferial."
+        },
+        {
+          "quand": "3 janvier",
+          "titre": "La clôture",
+          "texte": "Dernières corridas et dernier concert, avec Rina Vega, Gregory Cabrera et l'Orquesta Son Mayor (programme municipal susceptible de changer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Évitez la voiture, car la fête sature la Circunvalación ; le train ne circule pas avant la fin des fêtes, et en taxi ou VTC il vaut mieux fixer un point de rendez-vous à quelques rues du campo ferial."
+        },
+        {
+          "titre": "Billets",
+          "texte": "Entrées au redondel à partir de 9 000 colones pour un adulte et 5 000 colones pour un enfant, en vente sur kuikpei.com et au guichet officiel ; les loges (« palcos ») sont réservées aux plus de 18 ans."
+        },
+        {
+          "titre": "Entrer dans l'arène",
+          "texte": "Descendre comme improvisado est gratuit mais réservé aux plus de 18 ans, sur présentation d'une pièce d'identité ou d'un passeport et après signature de documents d'assurance le jour même ; les blessures sont fréquentes, c'est un vrai risque."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver en fin d'après-midi pour la corrida de 19 h, puis rester pour le concert de 20 h et la fête foraine illuminée, ouverte jusqu'à 1 h du matin."
+        }
+      ],
+      "le_saviez_vous": "Le record de hauteur d'un « levantín » dans l'arène actuelle, inaugurée le 25 décembre 2007, appartient au taureau « El Cangreja », qui a projeté un improvisado à 3,5 mètres le 25 décembre 2008."
+    }
+  }
 }

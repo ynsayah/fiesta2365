@@ -25,8 +25,8 @@
     "en": "Igba Mmanwu, the December masquerades of Anambra"
   },
   "description": {
-    "fr": "Pendant « Onwa Dezemba », quand la diaspora igbo rentre au village, les sociétés de masques sortent à Awka, Onitsha, Nnewi et Ekwulobia : esprits ancestraux aux costumes de raphia, de tissus et de miroirs, dont l'immense Ijele reconnu par l'UNESCO. Danses, poursuites et musique d'ogene remplissent les places entre Noël et le Nouvel An.",
-    "en": "During 'Onwa Dezemba', when the Igbo diaspora returns home, masquerade societies come out in Awka, Onitsha, Nnewi and Ekwulobia: ancestral spirits in raffia, cloth and mirrors, including the towering UNESCO-listed Ijele. Dances, chases and ogene music fill the squares between Christmas and New Year."
+    "fr": "Igba Mmanwu, festival de mascarades de fin d'année organisé par l'État d'Anambra (Nigeria) dans le cadre d'« Onwa Dezemba », à Awka, Ekwulobia et Onitsha, entre le 26 et le 29 décembre (dates 2026 à confirmer ; en 2025 : 27 déc. Awka, 28 déc. Ekwulobia, 29 déc. Onitsha). Agaba, Ulaga, Igaliga et autres esprits masqués, jusqu'à l'Ijele (UNESCO, 2009), haut de quatre mètres, orné de figurines et d'un miroir.",
+    "en": "Igba Mmanwu, the end-of-year masquerade festival staged by Anambra State (Nigeria) as part of \"Onwa Dezemba\", in Awka, Ekwulobia and Onitsha between 26 and 29 December (2026 dates to be confirmed; in 2025: 27 Dec Awka, 28 Dec Ekwulobia, 29 Dec Onitsha). Agaba, Ulaga, Igaliga and other masked spirits, up to the Ijele (UNESCO, 2009), four metres tall, adorned with figurines and a mirror."
   },
   "translations_machine": [],
   "photos": [
@@ -60,10 +60,101 @@
   ],
   "sources": [
     "https://thearthubng.com/onwa-dezemba-through-masquerade-theatres-anambra-unveils-core-values-to-the-world/",
-    "https://ozikoro.com/traditional-festivals-and-masquerades-how-they-connect-to-christmas-in-eastern-nigeria/"
+    "https://ozikoro.com/traditional-festivals-and-masquerades-how-they-connect-to-christmas-in-eastern-nigeria/",
+    "https://ich.unesco.org/en/RL/ijele-masquerade-00194",
+    "https://www.vanguardngr.com/?p=2784398",
+    "https://brandspurng.com/2025/12/16/onwa-dezemba-2025-anambras-unique-festive-extravaganza-beckons/",
+    "https://www.thecable.ng/onwa-dezemba-soludos-government-rolls-out-programme-for-a-christmas-like-no-other",
+    "https://thearthubng.com/?p=15076",
+    "https://championnews.com.ng/anambra-govt-kicks-off-onwa-dezember-festivities/",
+    "https://religioninpublic.leeds.ac.uk/2025/01/22/agaba-masquerade-in-yorkshire/",
+    "https://newsecho.com.ng/culture/arts/understanding-masquerades-in-lgboland",
+    "https://www.arise.tv/anambra-government-okays-awka-festival-bans-masquerades-from-carrying-dangerous-weapons/",
+    "https://anambrastate.gov.ng/imo-awka-festival-draws-crowds-as-masquerades-take-over-streets-in-celebration-of-culture/",
+    "https://en.wikipedia.org/wiki/Masquerade_Festival_in_Igboland",
+    "https://www.youtube.com/watch?v=A73gzmJNGVE",
+    "https://www.youtube.com/watch?v=MbPYKU6b1JQ"
   ],
   "featured": false,
   "added": "2026-12-22",
-  "updated": "2026-12-22",
-  "by": "agent"
+  "updated": "2026-12-27",
+  "by": "agent",
+  "illustration": {
+    "file": "igba-mmanwu-anambra.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "L'Ijele, haut comme une maison, entre lentement sur la place au milieu de la foule, ses étages de tissus colorés et de figurines oscillant au rythme des chants."
+    },
+    "palette": [
+      "#c1272d",
+      "#f2c230",
+      "#f5f1e6",
+      "#1f6f50",
+      "#8a4b2a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Quand décembre ramène au pays les Igbo de la diaspora, les esprits masqués d'Anambra sortent danser sur les places, jusqu'à l'Ijele, haut de quatre mètres.",
+      "type": "festival de mascarades traditionnelles (mmanwu) de fin d'année",
+      "lieu": {
+        "ville": "Awka, Ekwulobia, Onitsha (et Nnewi selon les sources)",
+        "region": "État d'Anambra, pays igbo",
+        "pays": "Nigeria",
+        "contexte": "Sud-est du Nigeria, villes animées et villages entourés de palmiers. Décembre est en pleine saison sèche : chaleur, poussière rouge des routes et ciel voilé par l'harmattan."
+      },
+      "dates": {
+        "texte": "Fin décembre 2026, entre le 26 et le 29 décembre (dates exactes de l'édition 2026 à confirmer). En 2025, le festival a eu lieu le 27 décembre à Awka, le 28 à Ekwulobia et le 29 à Onitsha.",
+        "regle": "Le festival fait partie d'« Onwa Dezemba », programme de fêtes de fin d'année lancé en 2025 par le gouvernement de l'État d'Anambra ; les dates sont fixées chaque année par l'État, dans la semaine qui suit Noël."
+      },
+      "resume": "« Igba Mmanwu » signifie en igbo la sortie ou la danse des mascarades. Dans le cadre d'« Onwa Dezemba », le « mois de décembre » d'Anambra, l'État réunit sur de grandes places des mascarades venues des communautés : Agaba aux cornes enrubannées, Ulaga, Igaliga, Okwomma et bien d'autres. Le clou est l'Ijele, inscrit en 2009 au patrimoine culturel immatériel de l'UNESCO, immense masque de quatre mètres décoré de figurines et d'un miroir. Ces mascarades, liées à la religion traditionnelle igbo, sont aussi devenues depuis l'arrivée du christianisme un spectacle attendu de Noël.",
+      "moment": "L'Ijele, haut comme une maison, entre lentement sur la place au milieu de la foule, ses étages de tissus colorés et de figurines oscillant au rythme des chants.",
+      "moments": [
+        {
+          "quand": "Mi-décembre",
+          "titre": "Le retour au pays",
+          "texte": "Le programme « Onwa Dezemba » s'ouvre par des chants de Noël à l'Alex Ekwueme Square d'Awka (en 2026, le Carol and Praise Night a lancé les festivités) et accueille les Igbo revenus pour les fêtes."
+        },
+        {
+          "quand": "Premier jour du festival",
+          "titre": "Awka, Alex Ekwueme Square",
+          "texte": "Sur la grande place de la capitale de l'État, les troupes de mascarades se succèdent, accompagnées de tambourinaires, de chanteurs et de suiveurs en tenue traditionnelle."
+        },
+        {
+          "quand": "Jour suivant",
+          "titre": "Ekwulobia, Township Stadium",
+          "texte": "Le stade d'Ekwulobia accueille à son tour les mascarades des communautés du sud de l'État, chacune avec ses pas de danse et ses rythmes propres."
+        },
+        {
+          "quand": "Dernier jour",
+          "titre": "Onitsha",
+          "texte": "La grande ville commerçante au bord du Niger clôt le cycle ; en 2025, le rendez-vous était fixé à l'école primaire Ezechima."
+        },
+        {
+          "quand": "Au sommet de chaque journée",
+          "titre": "La sortie de l'Ijele",
+          "texte": "Selon l'UNESCO, l'Ijele danse au point culminant d'une série d'autres mascarades, escorté de six « policiers », pendant que garçons et filles chantent et dansent sur la musique Akunechenyi."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Awka est la capitale de l'État d'Anambra ; Onitsha est la grande ville du fleuve Niger. Le programme est annoncé par le gouvernement de l'État peu avant Noël : vérifiez les dates et les lieux de l'édition 2026, qui restent à confirmer."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le jour le plus fourni est celui où l'Ijele sort, en fin de série. En dehors du festival, des mascarades sortent aussi dans les villages pendant toute la période de Noël, lors de fêtes propres à chaque communauté."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les mascarades incarnent des esprits ou des ancêtres : l'identité des porteurs est un secret réservé aux hommes, et certaines cérémonies d'initiation ne sont pas ouvertes au public. On ne touche pas les masques, on ne cherche pas à les démasquer et on demande avant de photographier de près."
+        },
+        {
+          "titre": "Sécurité",
+          "texte": "Les sorties de mascarades attirent des foules très denses, et des jeunes portent parfois des cannes. Pour l'Imo Awka de mai 2026, l'État a interdit armes, blocages de routes et coups de fouet aux passants ; restez sur le côté et suivez les consignes des services de sécurité."
+        }
+      ],
+      "le_saviez_vous": "Selon l'UNESCO, préparer le costume de l'Ijele et construire la case où il est abrité demande environ six mois de travail à une centaine d'hommes, et ses porteurs, tirés au sort, vivent trois mois à l'écart avec un régime spécial pour avoir la force de le porter."
+    }
+  }
 }

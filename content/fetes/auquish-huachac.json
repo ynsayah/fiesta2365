@@ -69,7 +69,14 @@
     }
   ],
   "sources": [
-    "https://andina.pe/agencia/noticia-los-auquish-danza-tradicional-marcara-navidad-y-ano-nuevo-junin-1104917.aspx"
+    "https://andina.pe/agencia/noticia-los-auquish-danza-tradicional-marcara-navidad-y-ano-nuevo-junin-1104917.aspx",
+    "https://diariocorreo.pe/edicion/huancayo/chupaca-la-tradicional-fiesta-de-los-awkish-que-reune-a-los-anexos-fotos-noticia/",
+    "https://www.bitacorarevista.com/los-auquish-celebran-navidad-en-huachac/",
+    "https://ddcjunin.wordpress.com/2019/12/18/3-distritos-presentan-la-festividad-de-los-auquish/",
+    "https://elauquish.wordpress.com/los-auquish-el-auquish/",
+    "https://larepublica.pe/cultural/2020/01/04/mujer-auquish-sonaly-tuesta-la-costumbre",
+    "https://www.youtube.com/watch?v=K26PmTOX9vE",
+    "https://www.youtube.com/watch?v=cF_S1JwixZ4"
   ],
   "featured": false,
   "added": "2026-12-27",
@@ -84,5 +91,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "auquish-huachac.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "L'« escaramuza », quand deux caporaux lancent leurs figures acrobatiques et que toute la troupe de vieillards masqués les reprend au son des quenas et du tambour tinya."
+    },
+    "palette": [
+      "#c1272d",
+      "#1f2a44",
+      "#f2c14e",
+      "#8a5a3c",
+      "#6b8f4e"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Huáchac, des « grands-pères » masqués au visage de bois ridé dansent, bâton noueux à la main, pour fêter l'Enfant Jésus et chasser l'année qui s'achève.",
+      "type": "danse masquée de Noël et du Nouvel An, patrimoine culturel de la Nation (Pérou)",
+      "lieu": {
+        "ville": "Huáchac",
+        "region": "province de Chupaca, région de Junín, vallée du Mantaro",
+        "pays": "Pérou",
+        "contexte": "Un district rural des Andes centrales, dans la vallée du Mantaro, près de Chupaca et de Huancayo. La fête tombe en plein été austral, qui correspond dans les Andes à la saison des pluies : averses d'après-midi et nuits fraîches en altitude (à confirmer selon l'année)."
+      },
+      "dates": {
+        "texte": "Du jeudi 24 décembre 2026 au lundi 4 janvier 2027 (temps forts attendus le 24, le 25 et du 31 décembre au 3 ou 4 janvier ; programme 2026-2027 à confirmer auprès de la municipalité de Huáchac)",
+        "regle": "Dates fixes liées au cycle de Noël et du Nouvel An : de la veille de Noël jusqu'au début de janvier. Certaines sources donnent le 25 décembre comme ouverture."
+      },
+      "resume": "Les Auquish (ou Awkish) sont des danseurs qui incarnent des « grands-pères », les anciens sages respectés des communautés andines. Masqués de bois, coiffés d'un chapeau multicolore pointu et appuyés sur un bâton taillé dans une racine, ils dansent en « pandillas » (troupes) par quartiers pour célébrer la naissance de l'Enfant Jésus et dire adieu à l'année. La tradition locale rattache aussi la danse aux jeunes paysans qui, déguisés en vieillards, auraient rejoint les troupes d'Andrés Avelino Cáceres pendant la campagne de la Breña contre l'armée chilienne. Le ministère de la Culture du Pérou a déclaré la danse Patrimoine culturel de la Nation le 19 novembre 2014.",
+      "moment": "L'« escaramuza », quand deux caporaux lancent leurs figures acrobatiques et que toute la troupe de vieillards masqués les reprend au son des quenas et du tambour tinya.",
+      "moments": [
+        {
+          "quand": "24 décembre",
+          "titre": "L'arrivée des troupes",
+          "texte": "La veille de Noël, Huáchac accueille les « pandillas » de danseurs ; la fête mêle adorations de l'Enfant Jésus, offrandes à la terre (« pagapu ») et défilés (programme exact 2026 à confirmer)."
+        },
+        {
+          "quand": "25 décembre, après-midi",
+          "titre": "Le concours de danse",
+          "texte": "Les troupes rivalisent devant le public et un jury ; en 2019, le concours commençait à 15 h, et en 2025 onze délégations se sont présentées selon la presse régionale."
+        },
+        {
+          "quand": "Du 31 décembre au 3 janvier",
+          "titre": "Les quartiers en fête",
+          "texte": "Les troupes des huit quartiers de Huáchac dansent dans les rues pour accompagner le passage à la nouvelle année, en enchaînant « pasacalle » (trot de déplacement), salut du coude et de la tête, puis « escaramuza »."
+        },
+        {
+          "quand": "Pendant la fête",
+          "titre": "Le baptême des nouveaux Auquish",
+          "texte": "Les nouveaux membres sont baptisés : leurs parrains leur versent un petit filet de bière sur la tête sous les applaudissements, ce qui leur donne le droit de porter le masque l'année suivante."
+        },
+        {
+          "quand": "Fin de fête",
+          "titre": "Le « vol du condor »",
+          "texte": "La figure du « cóndor muyuy » imite le vol du condor, oiseau sacré messager du Soleil chez les Incas ; la troupe de Huáchac clôt par une chanson moqueuse liée au quartier d'Era Pampa."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Huáchac se rejoint depuis Huancayo et Chupaca, d'où viennent beaucoup de visiteurs pendant la fête ; renseignez-vous sur le programme auprès de la municipalité du district ou de la direction régionale du tourisme de Junín, car il n'est pas publié longtemps à l'avance."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 25 décembre pour le concours, qui réunit les troupes au même endroit, ou la période du 31 décembre au 3 janvier pour voir les quartiers danser dans les rues."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une fête religieuse et communautaire : le baptême des nouveaux danseurs et les offrandes sont des moments internes, que l'on regarde à distance ; demandez avant de photographier un danseur de près et ne touchez ni masques ni bâtons."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Prévoyez des couches chaudes pour les soirées, un vêtement de pluie et de bonnes chaussures : on est en altitude, en pleine saison des pluies andine."
+        }
+      ],
+      "le_saviez_vous": "Les nouveaux Auquish ne reçoivent pas tout de suite leur masque : ils sont d'abord « baptisés » d'un filet de bière versé sur la tête par leur parrain, et n'ont le droit de le porter que l'année suivante. Certains danseurs, comme un caporal interrogé en 2025, dansent depuis près de trente ans, avec trois générations d'Auquish dans la même famille."
+    }
+  }
 }

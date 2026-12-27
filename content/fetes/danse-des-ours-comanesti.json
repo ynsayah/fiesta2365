@@ -88,10 +88,99 @@
   ],
   "sources": [
     "https://rove.me/to/romania/new-year-bears",
-    "https://www.aljazeera.com/gallery/2023/12/30/photos-romanias-annual-dancing-bears-festival-to-ward-off-evil-spirits"
+    "https://www.aljazeera.com/gallery/2023/12/30/photos-romanias-annual-dancing-bears-festival-to-ward-off-evil-spirits",
+    "https://www.aol.com/ap-photos-romania-hundreds-dance-051006151.html",
+    "https://www.malaymail.com/news/life/2022/12/31/bearskin-dance-reconnects-romania-youth-with-tradition/47891",
+    "https://www.euronews.com/culture/2024/01/02/in-pictures-take-a-look-at-romanias-spectacular-dancing-bears-festival",
+    "https://www.digi24.ro/stiri/actualitate/social/unic-in-lume-ritualul-ursilor-obicei-mostenit-de-la-geto-daci-641185",
+    "https://www.lensculture.com/projects/624547-chasing-spirits",
+    "https://stirileprotv.ro/divers/cand-se-merge-cu-ursul.html",
+    "https://jurnalul.ro/special-jurnalul/mos-martin-de-comanesti-112950.html",
+    "https://www.puterea.ro/?p=302792",
+    "https://pixidia.com/exp-act/danse-de-lours-de-comanesti/",
+    "https://www.youtube.com/watch?v=7baW1sATh0o",
+    "https://www.youtube.com/watch?v=tzuRU-JUmEQ"
   ],
   "featured": false,
   "added": "2026-12-22",
-  "updated": "2026-12-22",
-  "by": "agent"
+  "updated": "2026-12-27",
+  "by": "agent",
+  "illustration": {
+    "file": "danse-des-ours-comanesti.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "Dans le parc central, sous les coups des tambours, des dizaines d'ours s'effondrent ensemble au sol puis se redressent d'un bond, symbole de la mort et de la renaissance de l'année."
+    },
+    "palette": [
+      "#4a3222",
+      "#b3121b",
+      "#1c1c1c",
+      "#c9cdd2",
+      "#e0b04a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Entre Noël et le Nouvel An, des centaines d'ours de chair et de fourrure envahissent les rues de Comănești au son des tambours pour chasser l'année qui s'en va.",
+      "type": "rite masqué d'hiver et défilé du Nouvel An",
+      "lieu": {
+        "ville": "Comănești",
+        "region": "vallée du Trotuș, județ de Bacău, Moldavie roumaine",
+        "pays": "Roumanie",
+        "contexte": "Petite ville industrielle au pied des Carpates orientales, dans une vallée de collines boisées. Fin décembre, il fait froid (un site de voyage annonce de 0 à 5 °C, à confirmer selon l'année), souvent sous un ciel gris et parfois la neige."
+      },
+      "dates": {
+        "texte": "Visites des « cete » d'ours de maison en maison entre Noël et le 31 décembre 2026 ; grand défilé et spectacle à Comănești le mercredi 30 décembre 2026 (horaires à confirmer par la mairie).",
+        "regle": "Coutume des fêtes de fin d'année : les troupes d'ours sortent entre Noël et le Nouvel An, et la grande finale de Comănești a lieu chaque année le 30 décembre."
+      },
+      "resume": "Dans la vallée du Trotuș, des troupes appelées « cete », souvent organisées par quartier, se glissent dans de vraies peaux d'ours transmises de génération en génération, qui peuvent peser jusqu'à 50 kg. Au rythme des tambours et des fifres, les ours grognent, frappent le sol, tombent comme morts puis se relèvent, pour chasser les mauvais esprits et souhaiter une bonne année. Les habitants font remonter la coutume à l'époque préchrétienne. Le 30 décembre, toutes les troupes défilent dans Comănești puis dansent dans le parc central devant un jury.",
+      "moment": "Dans le parc central, sous les coups des tambours, des dizaines d'ours s'effondrent ensemble au sol puis se redressent d'un bond, symbole de la mort et de la renaissance de l'année.",
+      "moments": [
+        {
+          "quand": "Automne",
+          "titre": "Les préparatifs",
+          "texte": "Les troupes répètent dès l'automne. Les peaux, entretenues toute l'année avec soin, sont sorties et ajustées : un porteur explique qu'on y entre en passant d'abord le bras, puis en tirant la tête."
+        },
+        {
+          "quand": "Entre Noël et le 31 décembre",
+          "titre": "De porte en porte",
+          "texte": "Les « cete » vont de maison en maison dans les villages de la vallée, frappent aux portes, dansent la « danse de l'ours » et adressent leurs vœux de chance et de bonne année aux habitants."
+        },
+        {
+          "quand": "30 décembre, fin de matinée",
+          "titre": "Le défilé des troupes",
+          "texte": "Les troupes de Comănești et des villages voisins défilent dans les rues au son des tambours, précédées de leurs dompteurs, avant de rejoindre le parc central. Des panneaux indiquent le village d'origine de chaque groupe."
+        },
+        {
+          "quand": "30 décembre, midi",
+          "titre": "La danse dans le parc central",
+          "texte": "Chaque troupe danse devant le jury : les dompteurs mènent les ours, qui grognent, piétinent, roulent au sol comme morts puis ressuscitent. Peaux, costumes et danse sont notés et des prix récompensent les meilleures troupes."
+        },
+        {
+          "quand": "Autour du spectacle",
+          "titre": "Mici et vacarme",
+          "texte": "Spectateurs et danseurs mangent des « mici », petites saucisses grillées. Certaines troupes font tonner des canons artisanaux à carbure, dont les détonations ponctuent la fête."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Comănești se trouve dans le județ de Bacău, dans l'est de la Roumanie. Un site de voyage conseille d'arriver vers 11 h 15 pour se garer et rejoindre le parc central (Parcul Central) ; le programme officiel est publié par la mairie peu avant la date, à confirmer."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 30 décembre est le jour du grand défilé et de la danse au parc. Les jours précédents, on peut croiser des troupes dans les villages, mais les visites de maison en maison sont d'abord destinées aux familles qui les reçoivent."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le spectacle en plein air est gratuit. Les ours font parfois mine d'attaquer les spectateurs, pour rire : on garde ses distances et on ne touche pas les peaux, précieuses et souvent héritées."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Prévoyez des vêtements chauds et des chaussures imperméables pour rester environ trois heures dehors dans le froid, et des protections d'oreilles si vous êtes sensible au bruit des tambours et des canons à carbure."
+        }
+      ],
+      "le_saviez_vous": "Les peaux portées pour la danse sont souvent héritées : un jeune danseur de 17 ans raconte à l'AFP que la sienne, de 40 kg, « appartenait à [son] grand-père ». Depuis 2016, la chasse à l'ours est interdite en Roumanie, ce qui rend ces fourrures anciennes encore plus précieuses."
+    }
+  }
 }

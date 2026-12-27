@@ -13,8 +13,8 @@
     "bn": "লাউপেনের আখেট্রিঙ্গেলে"
   },
   "description": {
-    "fr": "Le soir de la Saint-Sylvestre, la petite cité médiévale de Laupen, au bord de la Singine, résonne de cloches de vache : des garçons masqués, les « Blatere- et Besemannli », armés de balais de genévrier et de vessies de porc gonflées, descendent du château pour chasser les mauvais esprits de l'année. Seuls les enfants et les jeunes du bourg y participent, comme depuis 1923 sous sa forme actuelle.",
-    "en": "On New Year's Eve, the small medieval town of Laupen on the Sense river rings with cowbells: masked boys, the 'Blatere- and Besemannli', armed with juniper brooms and inflated pig bladders, come down from the castle to drive out the year's evil spirits. Only the town's children and youth take part, as they have done in its current form since 1923.",
+    "fr": "Le soir du 31 décembre, à partir de 20 h, un cortège d'écoliers de Laupen (garçons et désormais filles) descend du château vers la vieille ville : les « Bäsemanne » aux masques de bois et costumes de fourrure, armés de balais de genévrier, les « Blaateremannli » avec leurs vessies animales gonflées (de porc selon les offices du tourisme, de bœuf selon d'autres sources) et les « Glöggeler » vêtus de blanc qui agitent de grosses cloches, pour chasser les mauvais esprits de l'année.",
+    "en": "On the evening of 31 December, from 8 pm, a procession of Laupen schoolchildren (boys and now also girls) walks down from the castle into the old town: the \"Bäsemanne\" in wooden masks and fur costumes carrying juniper brooms, the \"Blaateremannli\" with inflated animal bladders (pig's according to tourist offices, cattle according to other sources) and the white-clad \"Glöggeler\" swinging large bells, to drive out the evil spirits of the old year.",
     "es": "En Nochevieja, chicos enmascarados con escobas de enebro, vejigas de cerdo y cencerros bajan del castillo de Laupen para expulsar a los malos espíritus del año.",
     "pt": "Na noite de São Silvestre, rapazes mascarados com vassouras de zimbro, bexigas de porco e chocalhos descem do castelo de Laupen para expulsar os maus espíritos do ano.",
     "de": "An Silvester ziehen maskierte Knaben mit Wacholderbesen, Schweinsblasen und Kuhglocken vom Schloss Laupen durch das Städtchen, um die bösen Geister des Jahres zu vertreiben.",
@@ -64,7 +64,15 @@
   ],
   "sources": [
     "https://www.myswitzerland.com/en/experiences/events/achetringele/",
-    "https://www.guidle.com/de/veranstaltungen/top-veranstaltungen/achetringele-laupen-be_AQg8ex5"
+    "https://www.guidle.com/de/veranstaltungen/top-veranstaltungen/achetringele-laupen-be_AQg8ex5",
+    "https://www.myfarm.ch/en/events/achetringele_AQg8ex5",
+    "https://prod.bern.com/en/news/event-calendar/events/achetringele-laupen",
+    "https://www.myswitzerland.com/en/experiences/events/traditional-events-winter-fruehling/achetringele-in-laupen-be/",
+    "https://www.chgemeinden.ch/wAssets/docs/fachartikel/deutsch/verschiedenes/2017/D_17_12_Fokus-BE.pdf",
+    "https://www.swissinfo.ch/eng/a-customary-new-year/1812838",
+    "https://www.routard.com/fr/agenda/a/achetringele-a-laupen",
+    "https://www.youtube.com/watch?v=Vw1syRlYVvQ",
+    "https://www.youtube.com/watch?v=J4YrWj5_o-Q"
   ],
   "featured": true,
   "added": "2026-12-27",
@@ -79,5 +87,78 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "achetringele-laupen.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "La descente du château dans la nuit, quand les hommes-balais masqués ouvrent la marche et que les sonneurs en blanc font hurler leurs cloches dans les ruelles."
+    },
+    "palette": [
+      "#0f1b2d",
+      "#f4f1ea",
+      "#5a4632",
+      "#2f4f3a",
+      "#e0a44a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir de la Saint-Sylvestre, des hommes-balais aux masques de bois et des sonneurs vêtus de blanc descendent du château de Laupen dans un fracas de cloches pour chasser les mauvais esprits de l'année.",
+      "type": "cortège bruyant et masqué de la Saint-Sylvestre (coutume d'hiver)",
+      "lieu": {
+        "ville": "Laupen",
+        "region": "canton de Berne",
+        "pays": "Suisse",
+        "contexte": "Une petite ville historique du Plateau suisse, à l'ouest de Berne, dominée par son château, avec une vieille ville aux rues et ruelles étroites. Le 31 décembre au soir, il fait froid et nuit noire ; la neige est possible mais pas garantie (à confirmer selon l'année)."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026, départ à 20 h du château de Laupen (bar ouvert dès 19 h, entrée libre)",
+        "regle": "Tous les ans le 31 décembre au soir. La coutume avait autrefois lieu le jour de Noël ; elle a été reportée à la Saint-Sylvestre au XIXe siècle à la suite des plaintes du curé et d'une interdiction du conseil communal en 1827."
+      },
+      "resume": "L'Achetringele est un cortège d'écoliers de Laupen qui, chaque Saint-Sylvestre, descend du château vers la vieille ville pour chasser les mauvais esprits de l'année qui s'achève. En tête marchent les « Bäsemanne » (hommes-balais), aux masques de bois effrayants et aux costumes de fourrure hirsute, armés de longs balais de genévrier ; suivent les « Blaateremannli », qui portent des vessies animales gonflées, puis les « Glöggeler », vêtus de blanc, qui agitent de grosses cloches. À plusieurs places, le meneur récite un poème rimé d'adieu à l'année et de vœux pour la nouvelle. La coutume, sans doute héritée de rites du solstice d'hiver, existe sous sa forme actuelle depuis 1923.",
+      "moment": "La descente du château dans la nuit, quand les hommes-balais masqués ouvrent la marche et que les sonneurs en blanc font hurler leurs cloches dans les ruelles.",
+      "moments": [
+        {
+          "quand": "Dès 19 h",
+          "titre": "L'attente au pied du château",
+          "texte": "Le public se rassemble, un bar est ouvert, et l'on attend le dernier coup de cloche qui donne le signal du départ."
+        },
+        {
+          "quand": "20 h",
+          "titre": "La descente du château",
+          "texte": "Le cortège part du château et descend vers la vieille ville : les Bäsemanne masqués en tête avec leurs balais de genévrier, puis les Blaateremannli, puis les Glöggeler en blanc qui balancent leurs cloches."
+        },
+        {
+          "quand": "Pendant le cortège",
+          "titre": "Les vers de la Saint-Sylvestre",
+          "texte": "À cinq places de la vieille ville, dont la Läubliplatz et la Bärenplatz, le cortège forme un cercle et le meneur déclame un poème rimé qui fait ses adieux à l'année et souhaite une bonne année au public."
+        },
+        {
+          "quand": "Fin du cortège",
+          "titre": "Les masques tombent",
+          "texte": "Le meneur salue l'année nouvelle, les masques sont retirés, puis balais et vessies gonflées s'abattent sur les spectateurs, surtout les jeunes filles, jusqu'à être réduits en lambeaux : c'est bruyant mais sans douleur."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Laupen se trouve à l'ouest de Berne ; le cortège part du château et traverse la vieille ville, où les ruelles sont étroites, donc mieux vaut arriver avant 20 h pour trouver une place sur le parcours."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le départ au château, pour voir le cortège se former dans le vacarme des cloches, puis l'une des places où le meneur récite ses vers."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le cortège est réservé aux enfants et adolescents de Laupen et des villages voisins (filles comprises depuis peu) ; le public regarde, laisse passer et accepte d'un bon esprit les coups de balai et de vessie de la fin."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements chauds, bonnet, gants et chaussures adaptées aux pavés froids ou mouillés ; si vous vous placez au premier rang à la fin, attendez-vous à être un peu bousculé."
+        }
+      ],
+      "le_saviez_vous": "Les masques de bois des hommes-balais sont toujours les originaux : dessinés par le peintre Ernst Ruprecht, ils ont été sculptés en 1924 à l'école de sculpture sur bois de Brienz, et l'on se contente de les repeindre."
+    }
+  }
 }

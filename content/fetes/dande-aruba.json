@@ -13,8 +13,8 @@
     "bn": "আরুবার দান্দে নববর্ষের গান"
   },
   "description": {
-    "fr": "Après les feux d'artifice de minuit, des groupes de musiciens arubais vont de maison en maison avec tambu, wiri, accordéon et cuatro pour chanter le Dande, souhaiter la bonne année et bénir chaque famille, qui leur offre à boire et à manger. Cette tradition, liée selon la tradition orale à l'abolition de l'esclavage vers 1880, a désormais son festival juste avant le réveillon.",
-    "en": "After the midnight fireworks, groups of Aruban musicians go from house to house with tambu, wiri, accordion and cuatro to sing the Dande, wish a happy new year and bless each family, who offer them food and drink. This tradition, linked by oral history to the abolition of slavery around 1880, now has its own festival just before New Year's Eve.",
+    "fr": "Le Dande, chants de vœux du Nouvel An à Aruba : dès minuit le 31 décembre et jusqu'au 6 janvier, des groupes (tambu, wiri, raspa, cuatro, accordéon) chantent de maison en maison une bénédiction pour chaque membre de la famille. Le Festival di Dande, fin décembre, couronne le roi et la reine du Dande (dates et lieu 2026 à confirmer).",
+    "en": "Dande, Aruba's New Year blessing songs: from midnight on December 31 until January 6, groups (tambu, wiri, raspa, cuatro, accordion) go house to house singing a blessing for each family member. The Festival di Dande in late December crowns the King and Queen of Dande (2026 dates and venue to be confirmed).",
     "es": "Tras los fuegos de medianoche, grupos de músicos van de casa en casa con tambu, wiri y cuatro para cantar el Dande y bendecir a cada familia por el nuevo año.",
     "pt": "Depois dos fogos da meia-noite, grupos de músicos vão de casa em casa com tambu, wiri e cuatro para cantar o Dande e abençoar cada família pelo novo ano.",
     "de": "Nach dem Mitternachtsfeuerwerk ziehen Musikgruppen mit Tambu, Wiri und Cuatro von Haus zu Haus, singen den Dande und segnen jede Familie für das neue Jahr.",
@@ -55,7 +55,18 @@
   ],
   "sources": [
     "https://www.visitaruba.com/aruba-dande-celebration",
-    "https://www.aruba.com/us/calendar/dande-festival"
+    "https://www.aruba.com/us/calendar/dande-festival",
+    "https://www.arubatoday.com/?p=85933",
+    "https://www.aruba.com/uk/calendar/dande-festival",
+    "https://www.aruba.com/us/calendar/new-years-eve",
+    "https://www.aruba.com/us/blog/the-holidays-in-aruba-food-family-and-festivities",
+    "https://www.arubabank.com/About-Us/News/Latest-News/12292025-News-Aruba-Bank-Celebrates-Culture-and-Tradition",
+    "https://arubabank.com/About-Us/News/Latest-News/12312024-News-Aruba-Bank-participates-in-the-52nd-edition-of-the-Festival-di-Dande-Adulto",
+    "https://arubanews.ca/national-dande-parade-brings-joy-across-aruba/",
+    "https://www.gocultura.org/event/paranda-nacional-di-dande-2025-2",
+    "https://en.wikipedia.org/wiki/Festivals_in_Aruba",
+    "https://www.youtube.com/watch?v=FX_PwZYimUo",
+    "https://www.youtube.com/watch?v=zTu0QhP9SoU"
   ],
   "featured": false,
   "added": "2026-12-27",
@@ -70,5 +81,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "dande-aruba.svg",
+    "added": "2026-12-27",
+    "alt": {
+      "fr": "Le chanteur de Dande, chapeau à la main devant le seuil d'une maison, improvise son couplet pour le chef de famille tandis que le tambu et le wiri lancent le refrain « Ay nobe »."
+    },
+    "palette": [
+      "#14213d",
+      "#f4a261",
+      "#e63946",
+      "#2a9d8f",
+      "#fefae0"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Sitôt les feux d'artifice de minuit éteints, des musiciens frappent à votre porte et un chanteur, chapeau à la main, improvise une bénédiction pour chaque membre de la famille.",
+      "type": "tradition musicale du Nouvel An (chant de bénédiction de maison en maison) et festival-concours",
+      "lieu": {
+        "ville": "Toute l'île ; festival à Tanki Leendert (Noord)",
+        "region": "Aruba",
+        "pays": "Aruba (pays constitutif du Royaume des Pays-Bas, Caraïbes)",
+        "contexte": "Île caribéenne au climat chaud et sec toute l'année ; fin décembre, quartiers résidentiels décorés de lumières, rues ponctuées des détonations des « pagara » et ciel illuminé de feux d'artifice de Noord à San Nicolas."
+      },
+      "dates": {
+        "texte": "Festival di Dande fin décembre 2026 (les 27 et 28 décembre selon notre fiche, à confirmer) ; parcours de rue les jours précédant le réveillon ; tournées de maison en maison dès minuit le 31 décembre et jusqu'au 6 janvier 2027 (Dia di Tres Rey).",
+        "regle": "Les visites commencent après minuit le soir du Nouvel An et peuvent se poursuivre jusqu'à l'Épiphanie ; le festival a lieu dans la dernière semaine de décembre, à des dates fixées chaque année par les organisateurs."
+      },
+      "resume": "Le Dande est le chant de vœux du Nouvel An à Aruba : de petits groupes vont de maison en maison pour souhaiter pluie abondante, santé, paix et prospérité. Né vers 1880 selon les historiens, il est joué en 6/8 au tambu (tambour) et au wiri (racloir métallique), rejoints plus tard par la raspa, le cuatro, la guitare, la mandoline, l'accordéon et le violon. Le chanteur ôte son chapeau en signe de respect et adresse un couplet au chef de famille, puis à la maîtresse de maison, puis à chaque enfant jusqu'au plus jeune. Chaque fin décembre, le Festival di Dande, dont la 53e édition adulte a eu lieu en 2025, couronne un « roi » et une « reine » du Dande.",
+      "moment": "Le chanteur de Dande, chapeau à la main devant le seuil d'une maison, improvise son couplet pour le chef de famille tandis que le tambu et le wiri lancent le refrain « Ay nobe ».",
+      "moments": [
+        {
+          "quand": "Dernière semaine de décembre",
+          "titre": "Le Festival di Dande",
+          "texte": "Plus de 50 chanteurs présentent leurs compositions et le Dande traditionnel avec des groupes « típico » ; le jury désigne le roi et la reine du Dande (en 2025 : Robert Maduro et Maria-Elena Croes). Le site officiel du tourisme situe l'événement au 182 Tanki Leendert ; en 2024, il s'était tenu le 29 décembre au Club Caiquetio, en entrée libre."
+        },
+        {
+          "quand": "Fin décembre, en après-midi et soirée",
+          "titre": "La parade nationale",
+          "texte": "Un groupe de Dande juché sur une remorque sonorisée sillonne les quartiers, l'aéroport et les places publiques ; en 2025, la Paranda Nacional di Dande circulait du 28 au 30 décembre de 16 h à 22 h (édition 2026 à confirmer)."
+        },
+        {
+          "quand": "30 et 31 décembre, en journée",
+          "titre": "La pagara et les vœux au bureau",
+          "texte": "Commerces et familles allument de longues guirlandes de pétards, les « pagara », pour chasser les mauvais esprits ; les entreprises engagent souvent un groupe de Dande pour chanter pour leurs employés juste après."
+        },
+        {
+          "quand": "Nuit du 31 décembre au 1er janvier",
+          "titre": "De porte en porte",
+          "texte": "Après les feux d'artifice de minuit, les groupes visitent proches, amis et voisins ; ils jouent dans l'entrée ou la cour et n'entrent que si on les y invite, sinon ils repartent sans s'en offusquer."
+        },
+        {
+          "quand": "Jusqu'au 6 janvier",
+          "titre": "Jusqu'aux Rois",
+          "texte": "Les tournées peuvent se prolonger jusqu'au Dia di Tres Rey, et une édition jeunesse de la parade a eu lieu le 7 janvier 2026."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Le festival et la parade publique sont les moyens les plus simples pour un visiteur d'entendre le Dande ; les visites nocturnes de maison en maison se font dans les familles et ne sont pas un spectacle ouvert au public."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les jours qui précèdent le réveillon pour le festival et la parade, puis le 31 décembre en journée pour les pagara des commerces, suivies souvent d'un Dande."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Un chapeau ou sombrero circule et l'on y glisse quelques billets ; les sources locales rappellent toutefois que le chanteur se découvre d'abord par respect pour la maison. Gardez vos distances avec les pagara, dont le bruit effraie aussi les animaux."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Beaucoup d'Arubais s'habillent pour le réveillon, même à la maison ; tenue légère mais soignée."
+        }
+      ],
+      "le_saviez_vous": "Le refrain « Ay nobe » viendrait de l'espagnol « Año Nuevo », le papiamento n'ayant pas d'équivalent direct ; certains anciens faisaient même leur tournée de vœux à dos d'âne."
+    }
+  }
 }
