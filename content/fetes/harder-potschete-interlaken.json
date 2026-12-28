@@ -1,0 +1,79 @@
+{
+  "slug": "harder-potschete-interlaken",
+  "name": {
+    "fr": "La Harder Potschete d'Interlaken",
+    "en": "Harder Potschete, Interlaken",
+    "es": "La Harder Potschete de Interlaken",
+    "pt": "A Harder Potschete de Interlaken",
+    "de": "Harder-Potschete in Interlaken",
+    "ru": "Хардер-Почете в Интерлакене",
+    "zh": "因特拉肯哈德尔面具游行",
+    "hi": "इंटरलाकेन का हार्डर पोचेटे",
+    "ar": "هاردر بوتشيته في إنترلاكن",
+    "bn": "ইন্টারলাকেনের হার্ডার পোচেটে"
+  },
+  "description": {
+    "fr": "Le 2 janvier (Berchtoldstag), un cortège de « Potschen », créatures masquées et hirsutes, descend dans les rues d'Interlaken derrière le « Hardermännli », le petit homme légendaire du mont Harder, et poursuit les spectateurs, accompagné de fanfares Guggenmusik. Une coutume de l'Oberland bernois qui existe depuis plus de cinquante ans.",
+    "en": "On 2 January (Berchtold's Day), a procession of 'Potschen', shaggy masked creatures, takes to the streets of Interlaken behind the 'Hardermännli', the legendary little man of Mount Harder, chasing onlookers to the sound of Guggenmusik bands. A Bernese Oberland custom that has run for more than fifty years.",
+    "es": "El 2 de enero, criaturas enmascaradas siguen al legendario «Hardermännli» por Interlaken y persiguen al público entre charangas.",
+    "pt": "A 2 de janeiro, criaturas mascaradas seguem o lendário «Hardermännli» pelas ruas de Interlaken e perseguem o público ao som de fanfarras.",
+    "de": "Am Berchtoldstag ziehen maskierte „Potschen“ hinter dem Hardermännli durch Interlaken und jagen die Zuschauer, begleitet von Guggenmusiken.",
+    "ru": "2 января косматые ряженые «почен» идут по Интерлакену за легендарным «Хардерменли» и гоняются за зрителями под звуки духовых оркестров.",
+    "zh": "1月2日，戴面具的毛怪“Potschen”跟随传说中的“哈德尔小人”走上因特拉肯街头，追逐观众。",
+    "hi": "2 जनवरी को मुखौटाधारी झबरे 'पोचेन' पौराणिक 'हार्डरमैनली' के पीछे इंटरलाकेन की सड़कों पर दर्शकों का पीछा करते हैं।",
+    "ar": "في الثاني من يناير تسير مخلوقات مقنّعة كثيفة الشعر خلف «هاردرمنلي» الأسطوري في شوارع إنترلاكن وتطارد المتفرجين.",
+    "bn": "২ জানুয়ারি মুখোশধারী লোমশ 'পোচেন'রা কিংবদন্তির 'হার্ডারমেনলি'র পিছু পিছু ইন্টারলাকেনের পথে দর্শকদের তাড়া করে।"
+  },
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "place": "Interlaken, Oberland bernois",
+  "geo": {
+    "lat": 46.6863,
+    "lng": 7.8632
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-02",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Chaque 2 janvier (Berchtoldstag)",
+  "photos": [],
+  "videos": [
+    {
+      "id": "L-56YqoaTqI"
+    },
+    {
+      "id": "qkQVX0Qdeko"
+    },
+    {
+      "id": "HF0lydPWIzs"
+    },
+    {
+      "id": "O-VXf9o-pEw"
+    }
+  ],
+  "sources": [
+    "https://www.newlyswissed.com/living-traditions-to-start-the-new-year-in-switzerland/"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

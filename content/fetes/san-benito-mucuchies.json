@@ -1,0 +1,97 @@
+{
+  "slug": "san-benito-mucuchies",
+  "name": {
+    "fr": "La San Benito des Andes à Mucuchíes",
+    "en": "San Benito feast in Mucuchíes",
+    "es": "Fiesta de San Benito en Mucuchíes",
+    "pt": "Festa de São Benedito em Mucuchíes",
+    "de": "San-Benito-Fest in Mucuchíes",
+    "ru": "Праздник Сан-Бенито в Мукучиесе",
+    "zh": "穆库奇耶斯圣贝尼托节",
+    "hi": "मुकुचीएस में सान बेनितो पर्व",
+    "ar": "عيد سان بينيتو في موكوتشييس",
+    "bn": "মুকুচিয়েসে সান বেনিতোর উৎসব"
+  },
+  "description": {
+    "fr": "À plus de 2 900 m d'altitude dans les Andes vénézuéliennes, Mucuchíes fête saint Benoît le Maure : plus de 2 000 « trabuqueros » (artilleurs) et comparsas costumés accompagnent l'image fleurie du saint noir en faisant tonner leurs tromblons, entre danses, musique et procession. En 2025, la fête a eu lieu le 29 décembre.",
+    "en": "At over 2,900 m in the Venezuelan Andes, Mucuchíes celebrates Saint Benedict the Moor: more than 2,000 'trabuqueros' (gunners) and costumed comparsas escort the flower-decked image of the Black saint, firing their blunderbusses amid dancing, music and procession. In 2025 the feast took place on 29 December.",
+    "es": "En los Andes merideños, más de dos mil trabuqueros y comparsas acompañan a San Benito con estruendo de trabucos, danzas y procesión.",
+    "pt": "Nos Andes venezuelanos, mais de dois mil «trabuqueros» e grupos fantasiados acompanham São Benedito com estrondo de bacamartes, danças e procissão.",
+    "de": "In den venezolanischen Anden begleiten über 2000 „Trabuqueros“ und Masken­gruppen den heiligen Benedikt den Mohren mit Donnerbüchsen, Tänzen und Prozession.",
+    "ru": "В венесуэльских Андах более двух тысяч «трабукерос» и ряженых сопровождают образ святого Бенедикта Мавра под грохот мушкетонов, танцы и процессию.",
+    "zh": "在委内瑞拉安第斯山区，两千多名火枪手和化装队伍伴随黑人圣徒圣贝尼托像游行，鸣枪起舞。",
+    "hi": "वेनेज़ुएला के एंडीज़ में दो हज़ार से अधिक 'त्राबुकेरोस' और वेशधारी टोलियाँ बंदूकों की गूँज, नृत्य और जुलूस के साथ संत बेनेडिक्ट की प्रतिमा के साथ चलती हैं।",
+    "ar": "في جبال الأنديز الفنزويلية يرافق أكثر من ألفي «تراباكيرو» وفرق متنكرة تمثال القديس بنديكت المغربي بطلقات البنادق والرقص والموكب.",
+    "bn": "ভেনেজুয়েলার আন্দিজে দুই হাজারের বেশি 'ত্রাবুকেরো' ও ছদ্মবেশী দল বন্দুকের গর্জন, নাচ ও শোভাযাত্রায় সন্ত বেনেদিক্তের মূর্তির সঙ্গে চলে।"
+  },
+  "country": {
+    "fr": "Venezuela",
+    "en": "Venezuela"
+  },
+  "place": "Mucuchíes, municipio Rangel, État de Mérida",
+  "geo": {
+    "lat": 8.7497,
+    "lng": -70.9175
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-29",
+      "end": "2026-12-29"
+    }
+  ],
+  "rule": "Fin décembre, traditionnellement le 29 décembre (29 décembre en 2025) ; date 2026 à confirmer",
+  "photos": [
+    {
+      "file": "Mucuchíes Mérida 2023.jpg",
+      "caption": {
+        "fr": "Mucuchíes, dans les Andes de Mérida"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Casa Colonial Mucuchies.jpg",
+      "caption": {
+        "fr": "Maison coloniale de Mucuchíes"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Yx6U6pjnlDE"
+    },
+    {
+      "id": "5Q31C9HhBVg"
+    },
+    {
+      "id": "Z5RYreAi0sU"
+    },
+    {
+      "id": "y0li_AdjHhU"
+    }
+  ],
+  "sources": [
+    "https://eldiario.com/2025/12/30/zulia-merida-falcon-celebraron-san-benito/",
+    "https://www.youtube.com/watch?v=Yx6U6pjnlDE"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

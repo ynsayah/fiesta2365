@@ -1,0 +1,40 @@
+{
+  "slug": "notte-della-luce-sorano",
+  "name": {
+    "fr": "La Nuit de la lumière de Sorano",
+    "en": "Night of Light in Sorano"
+  },
+  "description": {
+    "fr": "Chaque 30 décembre, le village perché de Sorano, dans la Maremme, rallume l'esprit des feux paysans d'autrefois : à 17 h 30 on embrase une « pira augurale » sur la piazza Busatti, au son des cornemuses, avec conteurs, concert et cuisine de rue, avant des feux d'artifice à 22 h 30.",
+    "en": "Every 30 December, the hilltop village of Sorano in the Maremma revives the spirit of old peasant bonfires: at 5:30 pm a 'pira augurale' (good-luck pyre) is lit in Piazza Busatti to the sound of bagpipes, with storytellers, a concert and street food, followed by fireworks at 10:30 pm."
+  },
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "place": "Piazza Busatti, Sorano, province de Grosseto, Toscane",
+  "geo": {
+    "lat": 42.6806,
+    "lng": 11.7153
+  },
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-30",
+      "end": "2026-12-30"
+    }
+  ],
+  "rule": "Chaque 30 décembre selon les organisateurs ; édition 2026 à confirmer",
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.lanazione.it/grosseto/cronaca/domani-di-scena-la-58220cd5"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent"
+}

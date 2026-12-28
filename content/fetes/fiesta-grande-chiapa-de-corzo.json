@@ -1,0 +1,105 @@
+{
+  "slug": "fiesta-grande-chiapa-de-corzo",
+  "name": {
+    "fr": "La Fiesta Grande de janvier et les Parachicos de Chiapa de Corzo",
+    "en": "Great Feast of January and the Parachicos of Chiapa de Corzo",
+    "es": "Fiesta Grande de Enero y Parachicos de Chiapa de Corzo",
+    "pt": "Grande Festa de Janeiro e os Parachicos de Chiapa de Corzo",
+    "de": "Große Januarfest und Parachicos von Chiapa de Corzo",
+    "ru": "Большой январский праздник и парачикос в Чьяпа-де-Корсо",
+    "zh": "恰帕德科尔索一月大节与帕拉奇科舞者",
+    "hi": "चियापा दे कोर्सो का जनवरी महोत्सव और पाराचिकोस",
+    "ar": "عيد يناير الكبير وراقصو باراتشيكوس في تشيابا دي كورسو",
+    "bn": "চিয়াপা দে কোর্সোর জানুয়ারির মহোৎসব ও পারাচিকোস"
+  },
+  "description": {
+    "fr": "Du 4 au 23 janvier, Chiapa de Corzo honore le Seigneur d'Esquipulas, saint Antoine Abbé et saint Sébastien : les Parachicos, danseurs aux masques de bois laqué, perruques d'ixtle et hochets de fer-blanc, parcourent les rues au son du tambour et de la flûte, accompagnés des « Chiapanecas » en robes brodées. La fête, inscrite au patrimoine immatériel de l'UNESCO en 2010, culmine avec un combat naval aux feux d'artifice sur le fleuve Grijalva.",
+    "en": "From 4 to 23 January, Chiapa de Corzo honours the Lord of Esquipulas, Saint Anthony Abbot and Saint Sebastian: the Parachicos, dancers in lacquered wooden masks, ixtle wigs and tin rattles, roam the streets to drum and flute, joined by 'Chiapanecas' in embroidered dresses. The feast, inscribed on UNESCO's intangible heritage list in 2010, climaxes with a fireworks naval battle on the Grijalva river.",
+    "es": "Del 4 al 23 de enero, los Parachicos con máscaras de madera y chinchines recorren Chiapa de Corzo junto a las Chiapanecas, en una fiesta patrimonio de la UNESCO.",
+    "pt": "De 4 a 23 de janeiro, os Parachicos com máscaras de madeira e chocalhos percorrem Chiapa de Corzo com as Chiapanecas, numa festa património da UNESCO.",
+    "de": "Vom 4. bis 23. Januar ziehen die Parachicos mit lackierten Holzmasken und Rasseln durch Chiapa de Corzo, begleitet von den Chiapanecas – UNESCO-Kulturerbe.",
+    "ru": "С 4 по 23 января парачикос в лакированных деревянных масках с погремушками танцуют на улицах Чьяпа-де-Корсо вместе с «чьяпанеками» — праздник в списке ЮНЕСКО.",
+    "zh": "1月4日至23日，戴漆木面具、摇锡铃的帕拉奇科舞者与身着刺绣长裙的恰帕斯女子穿行街头，这一节日已列入联合国教科文组织非遗名录。",
+    "hi": "4 से 23 जनवरी तक लकड़ी के मुखौटे और झुनझुने वाले पाराचिकोस चियापानेकास के साथ सड़कों पर नाचते हैं — यूनेस्को अमूर्त धरोहर।",
+    "ar": "من 4 إلى 23 يناير يجوب راقصو باراتشيكوس بأقنعتهم الخشبية وخشخيشاتهم شوارع تشيابا دي كورسو مع «التشيابانيكاس»، في عيد مدرج على قائمة اليونسكو.",
+    "bn": "৪ থেকে ২৩ জানুয়ারি কাঠের মুখোশ ও ঝুমঝুমি হাতে পারাচিকোরা চিয়াপানেকাদের সঙ্গে রাস্তায় নাচে — ইউনেস্কোর অধরা ঐতিহ্য।"
+  },
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "place": "Chiapa de Corzo, Chiapas",
+  "geo": {
+    "lat": 16.7069,
+    "lng": -93.0167
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "celebre",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-04",
+      "end": "2027-01-23"
+    }
+  ],
+  "rule": "Chaque année du 4 au 23 janvier",
+  "photos": [
+    {
+      "file": "Parachicos en la Fiesta Grande de Chiapa de Corzo.jpg",
+      "caption": {
+        "fr": "Parachicos pendant la Fiesta Grande de Chiapa de Corzo"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Los Parachicos Y Las Chiapanecas.jpg",
+      "caption": {
+        "fr": "Parachicos et Chiapanecas"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "San Sebastian Mártir y Parachicos Chiapa de Corzo.jpg",
+      "caption": {
+        "fr": "Saint Sébastien et les Parachicos"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Y2PcvUrVAfE"
+    },
+    {
+      "id": "1ijqul7DBpQ"
+    },
+    {
+      "id": "zcSnP8pGxnQ"
+    },
+    {
+      "id": "TcvCZjTgk1o"
+    }
+  ],
+  "sources": [
+    "https://www.zonaturistica.com/eventos/2027/enero",
+    "https://www.publimetro.com.mx/plus/2025/01/09/que-es-la-fiesta-grande-de-chiapa-de-corzo-historia-y-programacion"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

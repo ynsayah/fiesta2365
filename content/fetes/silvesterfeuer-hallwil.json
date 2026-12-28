@@ -1,0 +1,40 @@
+{
+  "slug": "silvesterfeuer-hallwil",
+  "name": {
+    "fr": "Battage de la Saint-Sylvestre et feu du Bruderhübel à Hallwil",
+    "en": "New Year's Eve threshing and bonfire, Hallwil"
+  },
+  "description": {
+    "fr": "Le soir du 31 décembre, dix hommes allument un grand feu sur le Bruderhübel, colline au sud-ouest de Hallwil réputée ancien lieu de culte païen, tandis que d'autres frappent en cadence une planche de bois avec des fléaux pour chasser la vieille année. Les spectateurs se réchauffent de soupe à la farine et de punch en se souhaitant « Es guets Nöis ».",
+    "en": "On the evening of 31 December, ten men light a big fire on the Bruderhübel, a hill southwest of Hallwil thought to be an ancient pagan cult site, while others beat a wooden board in rhythm with flails to drive out the old year. Onlookers warm up with flour soup and punch, wishing each other 'Es guets Nöis'."
+  },
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "place": "Bruderhübel, Hallwil, canton d'Argovie",
+  "geo": {
+    "lat": 47.31,
+    "lng": 8.172
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Chaque 31 décembre au soir",
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.luzern.com/de/poi/historischer-brauch-das-silvester-dreschen-und-silvesterfeuer-in-hallwil"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent"
+}

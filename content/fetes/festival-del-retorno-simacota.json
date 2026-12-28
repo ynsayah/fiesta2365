@@ -1,0 +1,70 @@
+{
+  "slug": "festival-del-retorno-simacota",
+  "name": {
+    "fr": "Festival du Retour de Simacota",
+    "en": "Festival of the Return, Simacota",
+    "es": "Festival del Retorno de Simacota",
+    "pt": "Festival do Retorno de Simacota",
+    "de": "Fest der Rückkehr in Simacota",
+    "ru": "Фестиваль возвращения в Симакоте",
+    "zh": "西马科塔归乡节",
+    "hi": "सिमाकोटा का वापसी उत्सव",
+    "ar": "مهرجان العودة في سيماكوتا",
+    "bn": "সিমাকোটার প্রত্যাবর্তন উৎসব"
+  },
+  "description": {
+    "fr": "Pour sa 42e édition, ce village de montagne du Santander accueille ses enfants partis vivre ailleurs : du 31 décembre au 4 janvier, défilés de reines et de matachines (danseurs masqués traditionnels), « colonias » de familles revenues, verbenas, tournois et cuisine paysanne. Une fête du retour typique des Andes colombiennes, loin des circuits touristiques.",
+    "en": "For its 42nd edition, this mountain village in Santander welcomes back its emigrant children: from 31 December to 4 January, parades of queens and matachines (traditional masked dancers), 'colonias' of returning families, street dances, tournaments and country cooking. A typical Colombian Andean homecoming feast, far from tourist routes.",
+    "es": "Del 31 de diciembre al 4 de enero, Simacota recibe a sus hijos ausentes con desfiles de reinas y matachines, verbenas y comida típica.",
+    "pt": "De 31 de dezembro a 4 de janeiro, Simacota recebe os filhos ausentes com desfiles de rainhas e matachines, bailes populares e comida típica.",
+    "de": "Vom 31. Dezember bis 4. Januar empfängt Simacota seine ausgewanderten Kinder mit Umzügen von Königinnen und maskierten Matachines, Straßenfesten und Landküche.",
+    "ru": "С 31 декабря по 4 января Симакота встречает уехавших земляков шествиями королев и ряженых-матачинов, гуляньями и деревенской кухней.",
+    "zh": "12月31日至1月4日，西马科塔以选后游行、面具舞者马塔钦、街头舞会和乡村美食迎接游子归乡。",
+    "hi": "31 दिसंबर से 4 जनवरी तक सिमाकोटा अपने प्रवासी बच्चों का रानी और मुखौटाधारी माताचिनों की परेड, नृत्य और देसी भोजन से स्वागत करता है।",
+    "ar": "من 31 ديسمبر إلى 4 يناير تستقبل سيماكوتا أبناءها المغتربين بمواكب الملكات وراقصي الماتاتشين المقنعين وحفلات الشارع والمأكولات الريفية.",
+    "bn": "৩১ ডিসেম্বর থেকে ৪ জানুয়ারি সিমাকোটা প্রবাসী সন্তানদের রানি ও মুখোশধারী মাতাচিনদের শোভাযাত্রা, নাচ আর গ্রামীণ খাবারে স্বাগত জানায়।"
+  },
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "place": "Simacota, département de Santander",
+  "geo": {
+    "lat": 6.4436,
+    "lng": -73.3367
+  },
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-04"
+    }
+  ],
+  "rule": "42e édition du 31 décembre 2026 au 4 janvier 2027",
+  "photos": [],
+  "videos": [
+    {
+      "id": "ZkgctuKQM4U"
+    }
+  ],
+  "sources": [
+    "https://www.vanguardia.com/santander/2026/12/25/ferias-y-fiestas-en-santander-5-municipios-tendran-celebraciones-de-fin-de-ano/"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

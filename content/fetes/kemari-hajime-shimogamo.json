@@ -1,0 +1,98 @@
+{
+  "slug": "kemari-hajime-shimogamo",
+  "name": {
+    "fr": "Kemari Hajime, premier match de kemari au sanctuaire Shimogamo",
+    "en": "Kemari Hajime at Shimogamo Shrine",
+    "es": "Kemari Hajime en el santuario Shimogamo",
+    "pt": "Kemari Hajime no santuário Shimogamo",
+    "de": "Kemari Hajime am Shimogamo-Schrein",
+    "ru": "Кэмари-хадзимэ в святилище Симогамо",
+    "zh": "下鸭神社蹴鞠初",
+    "hi": "शिमोगामो तीर्थ में केमारी हाजिमे",
+    "ar": "كيماري هاجيمي في معبد شيموغامو",
+    "bn": "শিমোগামো মন্দিরে কেমারি হাজিমে"
+  },
+  "description": {
+    "fr": "Chaque 4 janvier vers 13 h 30, les membres de l'association de sauvegarde du kemari, vêtus des costumes de la cour de Heian (suikan et chapeau eboshi), se passent en cercle un ballon de peau de cerf d'environ 150 g devant le sanctuaire principal de Shimogamo. Le but n'est pas de marquer mais de garder le ballon en l'air le plus longtemps possible, avec des cris rituels, comme le faisaient les nobles il y a plus de mille ans.",
+    "en": "Every 4 January at about 1:30 pm, members of the Kemari Preservation Society, dressed in Heian court costume (suikan jacket and eboshi hat), pass a deerskin ball of about 150 g in a circle in front of Shimogamo's main sanctuary. The aim is not to score but to keep the ball in the air as long as possible, with ritual calls, as court nobles did over a thousand years ago.",
+    "es": "Cada 4 de enero, jugadores con trajes de la corte Heian se pasan en círculo un balón de piel de ciervo ante el santuario de Shimogamo, intentando que nunca toque el suelo.",
+    "pt": "Todo 4 de janeiro, jogadores com trajes da corte Heian passam em roda uma bola de pele de cervo diante do santuário Shimogamo, tentando que nunca toque o chão.",
+    "de": "Jedes Jahr am 4. Januar spielen Männer in Hofgewändern der Heian-Zeit vor dem Shimogamo-Schrein im Kreis einen Hirschlederball, der den Boden nie berühren soll.",
+    "ru": "Каждое 4 января игроки в придворных костюмах эпохи Хэйан передают по кругу мяч из оленьей кожи перед святилищем Симогамо, стараясь не уронить его.",
+    "zh": "每年1月4日，身着平安时代宫廷服饰的选手在下鸭神社前围成圆圈踢鹿皮球，力求球不落地。",
+    "hi": "हर 4 जनवरी को हेयान दरबारी वेशभूषा में खिलाड़ी शिमोगामो तीर्थ के सामने हिरण की खाल की गेंद को घेरे में उछालते हैं ताकि वह ज़मीन न छुए।",
+    "ar": "في الرابع من يناير كل عام يتقاذف لاعبون بأزياء بلاط هييان كرة من جلد الغزال في دائرة أمام معبد شيموغامو دون أن تلمس الأرض.",
+    "bn": "প্রতি ৪ জানুয়ারি হেইয়ান রাজদরবারের পোশাকে খেলোয়াড়রা শিমোগামো মন্দিরের সামনে বৃত্তে হরিণের চামড়ার বল মাটিতে না ফেলে খেলে।"
+  },
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "place": "Sanctuaire Shimogamo (Kamo-mioya-jinja), Sakyō, Kyoto",
+  "geo": {
+    "lat": 35.0389,
+    "lng": 135.7727
+  },
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-04",
+      "end": "2027-01-04"
+    }
+  ],
+  "rule": "Chaque 4 janvier, vers 13 h 30",
+  "photos": [
+    {
+      "file": "Shimogamo Jinja no Torii.jpg",
+      "caption": {
+        "fr": "Le torii du sanctuaire Shimogamo, où se joue le kemari"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Tadasu-no-Mori.jpg",
+      "caption": {
+        "fr": "La forêt sacrée de Tadasu no Mori qui entoure le sanctuaire"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "AcyySGlg3ww"
+    },
+    {
+      "id": "58zEU_wFxKI"
+    },
+    {
+      "id": "_JSDxAw3Jcs"
+    },
+    {
+      "id": "FkzJSosn6Os"
+    }
+  ],
+  "sources": [
+    "https://jal.japantravel.com/kyoto/kemari-hajime-in-kyoto-2027/34434",
+    "https://www.nippon.com/en/guide-to-japan/cs00057/",
+    "https://www.youtube.com/watch?v=AcyySGlg3ww"
+  ],
+  "featured": true,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

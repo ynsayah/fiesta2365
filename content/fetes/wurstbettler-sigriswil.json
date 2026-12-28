@@ -1,0 +1,49 @@
+{
+  "slug": "wurstbettler-sigriswil",
+  "name": {
+    "fr": "Les Wurstbettler (mendiants de saucisses) de Schwanden ob Sigriswil",
+    "en": "Wurstbettler of Schwanden ob Sigriswil"
+  },
+  "description": {
+    "fr": "Le 2 janvier dès 5 h du matin, les jeunes célibataires costumés de Schwanden, au-dessus du lac de Thoune, réveillent les habitants maison par maison pour « mendier » saucisses et dons : une tournée bruyante et bon enfant du Berchtoldstag.",
+    "en": "On 2 January from 5 am, the costumed young bachelors of Schwanden, above Lake Thun, wake residents house by house to 'beg' for sausages and donations: a noisy, good-natured Berchtold's Day round."
+  },
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "place": "Schwanden ob Sigriswil, au-dessus du lac de Thoune, canton de Berne",
+  "geo": {
+    "lat": 46.7236,
+    "lng": 7.7375
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-02",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Chaque 2 janvier, dès 5 h du matin",
+  "photos": [
+    {
+      "file": "Sigriswil Panorama Bridge.jpg",
+      "caption": {
+        "fr": "Le pont panoramique de Sigriswil, près de Schwanden"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://www.newlyswissed.com/living-traditions-to-start-the-new-year-in-switzerland/"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent"
+}

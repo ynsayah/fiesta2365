@@ -1,0 +1,66 @@
+{
+  "slug": "christmas-in-chorkor",
+  "name": {
+    "fr": "Christmas in Chorkor, fête du village de pêcheurs d'Accra",
+    "en": "Christmas in Chorkor",
+    "es": "Christmas in Chorkor, fiesta del pueblo pesquero de Accra",
+    "pt": "Christmas in Chorkor, festa da vila piscatória de Acra",
+    "de": "Christmas in Chorkor, Fest des Fischerdorfs von Accra",
+    "ru": "«Рождество в Чоркоре», праздник рыбацкой деревни Аккры",
+    "zh": "乔尔科尔圣诞节——阿克拉渔村节庆",
+    "hi": "क्रिसमस इन चोरकोर — अक्रा के मछुआरा गाँव का उत्सव",
+    "ar": "عيد الميلاد في تشوركور، احتفال قرية الصيادين في أكرا",
+    "bn": "ক্রিসমাস ইন চোরকোর — আক্রার জেলেপাড়ার উৎসব"
+  },
+  "description": {
+    "fr": "Dans le vieux quartier de pêcheurs ga de Chorkor, à Accra, la communauté célèbre la fin d'année du 24 décembre au 2 janvier : régate de pirogues, danses de rue, feu de joie, chants « Minla » et tournoi de football, pour montrer ses traditions de pêche. La fête se clôt le 2 janvier 2027 par la grande déambulation « KolikoKoliko Street Walk ».",
+    "en": "In the old Ga fishing quarter of Chorkor in Accra, the community celebrates the year's end from 24 December to 2 January: canoe regatta, street dance, bonfire, 'Minla' singing and a football cup, showcasing its fishing traditions. The festival closes on 2 January 2027 with the big 'KolikoKoliko Street Walk'.",
+    "es": "En el barrio pesquero de Chorkor (Accra), regata de piraguas, danzas callejeras y hoguera del 24 de diciembre al 2 de enero, con el gran desfile KolikoKoliko de cierre.",
+    "pt": "No bairro piscatório de Chorkor (Acra), regata de canoas, danças de rua e fogueira de 24 de dezembro a 2 de janeiro, terminando com o grande desfile KolikoKoliko.",
+    "de": "Im Fischerviertel Chorkor in Accra gibt es vom 24. Dezember bis 2. Januar Kanuregatta, Straßentanz und Freudenfeuer; zum Abschluss zieht der KolikoKoliko-Umzug durch die Gassen.",
+    "ru": "В рыбацком квартале Чоркор в Аккре с 24 декабря по 2 января проходят регата пирог, уличные танцы и костёр, а завершает праздник шествие «КоликоКолико».",
+    "zh": "阿克拉乔尔科尔渔村12月24日至1月2日举行独木舟赛、街舞和篝火，最后以“KolikoKoliko”街头巡游收尾。",
+    "hi": "अक्रा के चोरकोर मछुआरा मोहल्ले में 24 दिसंबर से 2 जनवरी तक डोंगी दौड़, सड़क नृत्य और अलाव होते हैं, और समापन 'कोलिकोकोलिको' जुलूस से होता है।",
+    "ar": "في حي الصيادين تشوركور بأكرا تُقام من 24 ديسمبر إلى 2 يناير سباقات زوارق ورقصات شوارع ونار احتفالية، ويُختتم بمسيرة «كوليكوكوليكو».",
+    "bn": "আক্রার চোরকোর জেলেপাড়ায় ২৪ ডিসেম্বর থেকে ২ জানুয়ারি নৌকাবাইচ, পথনৃত্য ও অগ্নিকুণ্ড, শেষে 'কোলিকোকোলিকো' শোভাযাত্রা।"
+  },
+  "country": {
+    "fr": "Ghana",
+    "en": "Ghana"
+  },
+  "place": "Chorkor, Accra (région du Grand Accra)",
+  "geo": {
+    "lat": 5.528,
+    "lng": -0.239
+  },
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-24",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Édition 2026 du 24 décembre au 2 janvier (activités les 24, 26, 28 et 31 décembre, finale le 2 janvier)",
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.myjoyonline.com/christmas-in-chorkor-2026-to-feature-street-dance-canoe-regatta/"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

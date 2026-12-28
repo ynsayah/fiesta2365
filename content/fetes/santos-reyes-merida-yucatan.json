@@ -1,0 +1,47 @@
+{
+  "slug": "santos-reyes-merida-yucatan",
+  "name": {
+    "fr": "Fête patronale des Saints Rois, quartier Los Reyes de Mérida",
+    "en": "Patronal feast of the Holy Kings, Los Reyes, Mérida"
+  },
+  "description": {
+    "fr": "Depuis plus de trente ans, la petite église des Santos Reyes, à l'est de Mérida, fête Gaspard, Melchior et Balthazar du 27 décembre au 9 janvier : alborada aux lanternes en habit régional, kermesse, gremios avec bannières et fanfares et la danse maya de la « cabeza de cochino » (tête de cochon), jusqu'à la procession du 6 janvier et la remontée des images le 9.",
+    "en": "For more than thirty years, the small Santos Reyes church east of Mérida has honoured Caspar, Melchior and Balthazar from 27 December to 9 January: lantern-lit alborada in regional dress, kermesse, gremios with banners and brass bands and the Maya 'cabeza de cochino' (pig's head) dance, up to the 6 January procession and the raising of the images on the 9th."
+  },
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "place": "Église des Santos Reyes, colonia Los Reyes, Mérida, Yucatán",
+  "geo": {
+    "lat": 20.985,
+    "lng": -89.6
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-27",
+      "end": "2027-01-09"
+    }
+  ],
+  "rule": "Programme 2026-2027 du dimanche 27 décembre au samedi 9 janvier ; solennité le 6 janvier",
+  "photos": [],
+  "videos": [
+    {
+      "id": "jIaWiifweB0"
+    },
+    {
+      "id": "KnhJGbn7sbo"
+    }
+  ],
+  "sources": [
+    "https://www.yucatan.com.mx/imagen/2026/12/16/honrara-a-sus-patrones.html"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent"
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "santos-reyes-tizimin",
+  "name": {
+    "fr": "La fête des Trois Saints Rois de Tizimín",
+    "en": "Feast of the Three Holy Kings of Tizimín",
+    "es": "Fiesta de los Tres Santos Reyes de Tizimín",
+    "pt": "Festa dos Três Santos Reis de Tizimín",
+    "de": "Fest der Heiligen Drei Könige in Tizimín",
+    "ru": "Праздник Трёх святых королей в Тисимине",
+    "zh": "蒂西明三圣王节",
+    "hi": "तिज़िमिन के तीन पवित्र राजाओं का पर्व",
+    "ar": "عيد الملوك الثلاثة القديسين في تيزيمين",
+    "bn": "তিজিমিনের তিন পবিত্র রাজার উৎসব"
+  },
+  "description": {
+    "fr": "Grand pèlerinage du Yucatán : le 28 décembre, les images des Rois mages descendent de leur niche au sanctuaire de Tizimín, puis gremios (confréries) en costume régional, processions et la célèbre Feria de Reyes (foire, corridas, jarana) animent la ville jusqu'à la remontée des images le 17 janvier. Le 1er janvier au matin, les images pèlerines visitent l'arène taurine.",
+    "en": "A great Yucatán pilgrimage: on 28 December the images of the Magi are brought down at the Tizimín sanctuary, then gremios (guilds) in regional dress, processions and the famous Kings' Fair (fair, bullfights, jarana dancing) fill the town until the images are raised again on 17 January. On the morning of 1 January, the pilgrim images visit the bullring.",
+    "es": "Del 28 de diciembre al 17 de enero, bajada de los Reyes, gremios, procesiones y la Feria de Reyes animan Tizimín, gran santuario de Yucatán.",
+    "pt": "De 28 de dezembro a 17 de janeiro, a descida dos Reis, confrarias, procissões e a Feira de Reis animam Tizimín, grande santuário do Iucatã.",
+    "de": "Vom 28. Dezember bis 17. Januar beleben die Herabnahme der Königsbilder, Zünfte, Prozessionen und die Feria de Reyes Tizimín, das große Heiligtum Yucatáns.",
+    "ru": "С 28 декабря по 17 января в Тисимине — снятие образов волхвов, шествия гильдий, процессии и ярмарка Королей с корридой и харана.",
+    "zh": "12月28日至1月17日，蒂西明举行三王像降座、行会巡游、宗教游行和国王集市，是尤卡坦重要朝圣地。",
+    "hi": "28 दिसंबर से 17 जनवरी तक तिज़िमिन में राजाओं की मूर्तियाँ उतारी जाती हैं, गिल्डों के जुलूस निकलते हैं और प्रसिद्ध राजा मेला लगता है।",
+    "ar": "من 28 ديسمبر إلى 17 يناير تُنزَل صور المجوس وتسير الطوائف والمواكب ويُقام «سوق الملوك» الشهير في تيزيمين.",
+    "bn": "২৮ ডিসেম্বর থেকে ১৭ জানুয়ারি তিজিমিনে রাজাদের মূর্তি নামানো, গিল্ডের শোভাযাত্রা আর বিখ্যাত রাজাদের মেলা চলে।"
+  },
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "place": "Sanctuaire des Trois Saints Rois, Tizimín, Yucatán",
+  "geo": {
+    "lat": 21.1428,
+    "lng": -88.1514
+  },
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-28",
+      "end": "2027-01-17"
+    }
+  ],
+  "rule": "Bajada des images le 28 décembre, solennité le 6 janvier, subida le 17 janvier",
+  "photos": [],
+  "videos": [
+    {
+      "id": "sloK7XtAsUs"
+    },
+    {
+      "id": "DNRqTtptPAM"
+    },
+    {
+      "id": "4kbKmta5IZ4"
+    }
+  ],
+  "sources": [
+    "https://www.yucatan.com.mx/imagen/2026/12/22/el-santuario-prepara-los-festejos.html",
+    "https://www.yucatan.com.mx/yucatan/2026/12/14/feria-reyes-tizimin-2027-ocupacion-hotelera-expo-precios-hospedaje-rentas.html",
+    "https://yucatantoday.com/en/blog/how-to-fully-enjoy-the-kings-fair-in-tizimin"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

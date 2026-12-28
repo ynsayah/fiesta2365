@@ -1,0 +1,47 @@
+{
+  "slug": "matachines-contratacion",
+  "name": {
+    "fr": "Fêtes et festival du Matachín de Contratación",
+    "en": "Fairs and Matachín festival of Contratación"
+  },
+  "description": {
+    "fr": "Petite ville de montagne du Santander, Contratación ouvre l'année par ses ferias : le 31 décembre, grand défilé de la « parranda » en costumes typiques avec « piquete » (plat paysan), puis du 1er au 3 janvier un festival du Matachín, ces danseurs masqués et bariolés des fêtes andines, un festival gastronomique et un concours d'habileté des paysans.",
+    "en": "A small mountain town in Santander, Contratación opens the year with its fair: on 31 December a big 'parranda' parade in traditional dress with 'piquete' (peasant dish), then from 1 to 3 January a Matachín festival featuring the colourful masked dancers of Andean feasts, a food festival and a farmers' skills contest."
+  },
+  "country": {
+    "fr": "Colombie",
+    "en": "Colombia"
+  },
+  "place": "Contratación, département de Santander",
+  "geo": {
+    "lat": 6.2906,
+    "lng": -73.4744
+  },
+  "continent": "ameriques",
+  "category": "foire",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-03"
+    }
+  ],
+  "rule": "Défilé le 31 décembre ; festival du Matachín et concours les 1er, 2 et 3 janvier",
+  "photos": [],
+  "videos": [
+    {
+      "id": "xQhJZtudMxM"
+    },
+    {
+      "id": "RaNO0NLYVGc"
+    }
+  ],
+  "sources": [
+    "https://www.vanguardia.com/santander/2026/12/25/ferias-y-fiestas-en-santander-5-municipios-tendran-celebraciones-de-fin-de-ano/"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent"
+}

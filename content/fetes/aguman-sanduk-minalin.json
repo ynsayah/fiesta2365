@@ -1,0 +1,89 @@
+{
+  "slug": "aguman-sanduk-minalin",
+  "name": {
+    "fr": "Aguman Sanduk, la confrérie de la louche à Minalin",
+    "en": "Aguman Sanduk festival, Minalin",
+    "es": "Festival Aguman Sanduk de Minalin",
+    "pt": "Festival Aguman Sanduk de Minalin",
+    "de": "Aguman-Sanduk-Fest in Minalin",
+    "ru": "Фестиваль Агуман Сандук в Миналине",
+    "zh": "米纳林“勺子兄弟会”节",
+    "hi": "मिनालिन का अगुमान सांदुक उत्सव",
+    "ar": "مهرجان أغومان ساندوك في مينالين",
+    "bn": "মিনালিনের আগুমান সান্দুক উৎসব"
+  },
+  "description": {
+    "fr": "Le 1er janvier, les hommes mariés de Minalin (Pampanga) défilent travestis, maquillés et vêtus des robes les plus extravagantes, louche (sanduk) à la main, et l'on couronne celui qui porte « la robe la plus laide ». Née en 1932 d'une parade de deux hommes en habits de femmes pendant une sécheresse, cette « confrérie de la louche » est devenue une fête d'action de grâce pour la récolte et l'année nouvelle.",
+    "en": "On 1 January, the married men of Minalin (Pampanga) parade in drag, made up and wearing the most outlandish dresses, ladle (sanduk) in hand, and whoever wears 'the ugliest dress' is crowned. Born in 1932 from two men parading in women's clothes during a drought, this 'fellowship of the ladle' has become a thanksgiving for the harvest and the new year.",
+    "es": "El 1 de enero, los hombres casados de Minalin desfilan travestidos con cucharones y se corona al de «el vestido más feo», en una fiesta de acción de gracias nacida en 1932.",
+    "pt": "No dia 1º de janeiro, os homens casados de Minalin desfilam travestidos com conchas de cozinha e coroa-se quem usa «o vestido mais feio», numa festa de ação de graças nascida em 1932.",
+    "de": "Am 1. Januar ziehen die verheirateten Männer von Minalin in schrillen Frauenkleidern mit Schöpfkellen durch den Ort; gekrönt wird, wer das hässlichste Kleid trägt – ein Dankfest seit 1932.",
+    "ru": "1 января женатые мужчины Миналина шествуют в женских платьях с половниками, а самое некрасивое платье получает корону — праздник благодарения с 1932 года.",
+    "zh": "每年1月1日，米纳林的已婚男子身穿夸张女装、手持勺子游行，评选“最丑裙装”，这一感恩节庆始于1932年。",
+    "hi": "1 जनवरी को मिनालिन के विवाहित पुरुष करछी लेकर महिलाओं के भड़कीले कपड़ों में जुलूस निकालते हैं और 'सबसे बदसूरत पोशाक' वाले को ताज मिलता है — 1932 से चला आ रहा धन्यवाद उत्सव।",
+    "ar": "في الأول من يناير يسير رجال مينالين المتزوجون بفساتين نسائية صاخبة حاملين المغارف، ويُتوَّج صاحب «أقبح فستان» في عيد شكر بدأ عام 1932.",
+    "bn": "১ জানুয়ারি মিনালিনের বিবাহিত পুরুষেরা হাতা হাতে মেয়েদের জমকালো পোশাকে শোভাযাত্রা করে, 'সবচেয়ে কুৎসিত পোশাক'-এর জন্য মুকুট দেওয়া হয় — ১৯৩২ থেকে চলা কৃতজ্ঞতার উৎসব।"
+  },
+  "country": {
+    "fr": "Philippines",
+    "en": "Philippines"
+  },
+  "place": "Minalin, province de Pampanga, Luçon centrale",
+  "geo": {
+    "lat": 14.9667,
+    "lng": 120.6833
+  },
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque 1er janvier (programme 2027 à confirmer)",
+  "photos": [
+    {
+      "file": "Minalinpampangajf2520 04.JPG",
+      "caption": {
+        "fr": "Minalin, Pampanga"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "dRFW84koIVQ"
+    },
+    {
+      "id": "FIP6efoFK8A"
+    },
+    {
+      "id": "IDpj3Fd9hVE"
+    },
+    {
+      "id": "sHCTgDjgFNI"
+    }
+  ],
+  "sources": [
+    "https://medium.com/experience-philippines/15-fun-philippine-festivals-in-january-f85850fd517",
+    "https://www.youtube.com/watch?v=FIP6efoFK8A"
+  ],
+  "featured": true,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

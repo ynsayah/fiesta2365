@@ -1,0 +1,74 @@
+{
+  "slug": "baerzelitag-hallwil",
+  "name": {
+    "fr": "Le Bärzelitag de Hallwil",
+    "en": "Bärzeli Day in Hallwil",
+    "es": "El Bärzelitag de Hallwil",
+    "pt": "O Bärzelitag de Hallwil",
+    "de": "Bärzelitag in Hallwil",
+    "ru": "Бэрцели-таг в Халльвиле",
+    "zh": "哈尔维尔的贝尔策利节",
+    "hi": "हॉलविल का बेर्त्सेली दिवस",
+    "ar": "يوم بيرتسيلي في هالفيل",
+    "bn": "হালভিলের বের্ৎসেলি দিবস"
+  },
+  "description": {
+    "fr": "Le 2 janvier, quinze jeunes célibataires masqués, les « Bärzeli-Buebe », sortent vers 14 h du « Metzghüsli » et courent à travers le village en costumes faits main (feuilles, paille, toile de jute), saluant bruyamment la nouvelle année. Leurs farces sont censées porter bonheur ; la coutume, rattachée à la fin des Rauhnächte, remonterait au XIVe siècle.",
+    "en": "On 2 January, fifteen masked young bachelors, the 'Bärzeli-Buebe', burst out of the 'Metzghüsli' at about 2 pm and run through the village in handmade costumes, loudly greeting the new year. Their pranks are said to bring luck; the custom, linked to the end of the Rauhnächte, is said to date back to the 14th century.",
+    "es": "El 2 de enero, quince jóvenes solteros enmascarados recorren Hallwil con trajes hechos a mano, gastando bromas que traen suerte.",
+    "pt": "A 2 de janeiro, quinze jovens solteiros mascarados percorrem Hallwil com fatos feitos à mão, pregando partidas que dão sorte.",
+    "de": "Am 2. Januar rennen fünfzehn maskierte Junggesellen, die Bärzeli-Buebe, in selbst gemachten Kostümen durch Hallwil und begrüßen lautstark das neue Jahr.",
+    "ru": "2 января пятнадцать холостяков в масках и самодельных костюмах бегают по Халльвилю, шумно приветствуя новый год.",
+    "zh": "1月2日，十五名戴面具的单身青年身着手工服装在哈尔维尔村中奔跑，大声迎接新年。",
+    "hi": "2 जनवरी को पंद्रह नकाबपोश कुँवारे युवक हाथ से बनी पोशाकों में हॉलविल गाँव में दौड़ते हुए नए साल का स्वागत करते हैं।",
+    "ar": "في الثاني من يناير يركض خمسة عشر شابًا أعزب مقنّعًا بأزياء يدوية في قرية هالفيل محتفين بالعام الجديد.",
+    "bn": "২ জানুয়ারি পনেরো জন মুখোশধারী অবিবাহিত তরুণ হাতে-বানানো পোশাকে হালভিল গ্রামে দৌড়ে নতুন বছরকে স্বাগত জানায়।"
+  },
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "place": "Hallwil, Seetal argovien (canton d'Argovie)",
+  "geo": {
+    "lat": 47.3133,
+    "lng": 8.1794
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-02",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Chaque 2 janvier (Berchtoldstag) ; sortie des Bärzeli-Buebe vers 14 h",
+  "photos": [],
+  "videos": [
+    {
+      "id": "-yxibzxeYEo"
+    },
+    {
+      "id": "O3YmhZs5klg"
+    }
+  ],
+  "sources": [
+    "https://www.luzern.com/de/poi/ein-fest-der-tradition-und-freude-baerzeli-tag-in-hallwil",
+    "https://www.newlyswissed.com/living-traditions-to-start-the-new-year-in-switzerland/"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent",
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ]
+}

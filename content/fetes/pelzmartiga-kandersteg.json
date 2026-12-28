@@ -1,0 +1,49 @@
+{
+  "slug": "pelzmartiga-kandersteg",
+  "name": {
+    "fr": "Les Pelzmartiga de Kandersteg",
+    "en": "Pelzmartiga of Kandersteg"
+  },
+  "description": {
+    "fr": "Le 1er janvier, de midi jusque tard, des personnages costumés envahissent Kandersteg : ils incarnent les dangers d'autrefois, comme le « Grossmarti » (sorte de yéti) ou le « Chindlifrässer » (l'ogre mangeur d'enfants), et font un vacarme destiné à les effrayer pour l'année nouvelle.",
+    "en": "On 1 January, from noon until late, costumed figures take over Kandersteg: they embody the dangers of old, such as the 'Grossmarti' (a kind of yeti) or the 'Chindlifrässer' (child-eating ogre), and make a racket meant to scare them away for the new year."
+  },
+  "country": {
+    "fr": "Suisse",
+    "en": "Switzerland"
+  },
+  "place": "Kandersteg, Oberland bernois",
+  "geo": {
+    "lat": 46.4947,
+    "lng": 7.6736
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    }
+  ],
+  "rule": "Chaque 1er janvier, de midi jusqu'au soir",
+  "photos": [
+    {
+      "file": "OeschinenseeGefroren.JPG",
+      "caption": {
+        "fr": "Le lac d'Oeschinen gelé, au-dessus de Kandersteg"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://www.newlyswissed.com/living-traditions-to-start-the-new-year-in-switzerland/"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "falo-capodanno-germignaga",
+  "name": {
+    "fr": "« Se brüsa ul vécc », le feu de la Saint-Sylvestre de Germignaga",
+    "en": "'Se brüsa ul vécc' New Year bonfire, Germignaga"
+  },
+  "description": {
+    "fr": "Au bord du lac Majeur, les jeunes de Germignaga collectent de maison en maison des fagots pour le grand feu du 31 décembre, dressé dans le lit du torrent San Giovanni : on y « brûle le vieux » (l'année écoulée). Quand le feu faiblit, on lance les braises en l'air au trident en criant « Tante plüe, tanti cuchèt », vœu d'abondance hérité des feux paysans de Lombardie.",
+    "en": "On the shores of Lake Maggiore, the young people of Germignaga collect faggots house to house for the great bonfire of 31 December, built in the bed of the San Giovanni stream: here they 'burn the old one' (the passing year). As the fire dies down, embers are tossed into the air with a pitchfork to the cry 'Tante plüe, tanti cuchèt', a wish for plenty inherited from Lombard peasant fires."
+  },
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "place": "Lit du torrent San Giovanni, Germignaga, province de Varèse, Lombardie",
+  "geo": {
+    "lat": 46.0003,
+    "lng": 8.7272
+  },
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2026-12-31"
+    }
+  ],
+  "rule": "Chaque 31 décembre au soir, vers minuit (organisation Pro Loco)",
+  "photos": [],
+  "videos": [],
+  "sources": [
+    "https://www.milanofree.it/milano/tradizioni/il-falo-di-capodanno-rito-della-fine-dellanno-in-lombardia-e-non-solo.html"
+  ],
+  "featured": false,
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "by": "agent"
+}
