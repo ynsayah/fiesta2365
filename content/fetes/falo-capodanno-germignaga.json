@@ -5,8 +5,8 @@
     "en": "'Se brüsa ul vécc' New Year bonfire, Germignaga"
   },
   "description": {
-    "fr": "Au bord du lac Majeur, les jeunes de Germignaga collectent de maison en maison des fagots pour le grand feu du 31 décembre, dressé dans le lit du torrent San Giovanni : on y « brûle le vieux » (l'année écoulée). Quand le feu faiblit, on lance les braises en l'air au trident en criant « Tante plüe, tanti cuchèt », vœu d'abondance hérité des feux paysans de Lombardie.",
-    "en": "On the shores of Lake Maggiore, the young people of Germignaga collect faggots house to house for the great bonfire of 31 December, built in the bed of the San Giovanni stream: here they 'burn the old one' (the passing year). As the fire dies down, embers are tossed into the air with a pitchfork to the cry 'Tante plüe, tanti cuchèt', a wish for plenty inherited from Lombard peasant fires."
+    "fr": "Au bord du lac Majeur, Germignaga brûle chaque 31 décembre « ul vécc », le Vieux : un géant en papier mâché souvent haut de plus de quatre mètres, construit par des bénévoles sur un thème qui change chaque année, et dressé dans le lit du torrent San Giovanni. Vers 18 h, les jeunes descendent avec des flambeaux et l'allument pour chasser les malheurs de l'année, puis viennent un petit feu d'artifice et le vin chaud.",
+    "en": "On the shores of Lake Maggiore, every 31 December Germignaga burns 'ul vécc', the Old Man: a papier-mâché giant, often over four metres tall, built by volunteers around a new theme each year and set up in the bed of the San Giovanni stream. Around 6 pm, young torch-bearers come down and set it alight to drive away the year's misfortunes, followed by small fireworks and mulled wine."
   },
   "country": {
     "fr": "Italie",
@@ -27,14 +27,98 @@
       "end": "2026-12-31"
     }
   ],
-  "rule": "Chaque 31 décembre au soir, vers minuit (organisation Pro Loco)",
+  "rule": "Chaque 31 décembre en début de soirée (vers 18 h), report début janvier en cas de mauvais temps (organisation Pro Loco).",
   "photos": [],
   "videos": [],
   "sources": [
-    "https://www.milanofree.it/milano/tradizioni/il-falo-di-capodanno-rito-della-fine-dellanno-in-lombardia-e-non-solo.html"
+    "https://www.milanofree.it/milano/tradizioni/il-falo-di-capodanno-rito-della-fine-dellanno-in-lombardia-e-non-solo.html",
+    "https://varesenews.it/2024/12/a-germignaga-sa-brusa-ul-vecc-volano-via-i-mali-del-vecchio-anno/1810756/?output=pdf",
+    "https://www.verbanonews.it/canali-tematici/tempo-libero/2026/01/01/se-brusa-ul-vecc-successo-per-ledizione-2025-a-germignaga/1015882/?output=pdf",
+    "https://verbanonews.it/aree-geografiche/lombardia/2024/01/07/a-germignaga-sa-brusa-ul-vecc-volano-via-i-mali-del-vecchio-anno/972727/?output=pdf",
+    "https://www.varesenews.it/2023/12/germignaga-capodanno-brusa-ul-vecc/1531545/?output=pdf",
+    "https://www.varesenews.it/2009/12/fuochi-e-vin-brule-per-il-fine-anno-di-germignaga/160231/?output=pdf",
+    "https://www.varesenews.it/notizie-sponsorizzate/31-dicembre-germignaga-brusa-ul-vecc/?output=pdf"
   ],
   "featured": false,
   "added": "2026-12-28",
   "updated": "2026-12-28",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "falo-capodanno-germignaga.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "Dans le lit du torrent San Giovanni à Germignaga, de jeunes porteurs de flambeaux mettent le feu à un Vieux géant en papier mâché devant les habitants massés sur les berges."
+    },
+    "palette": [
+      "#0f1b2d",
+      "#ff7a1a",
+      "#ffd166",
+      "#3a4a5c",
+      "#c0392b"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir du 31 décembre, au bord du lac Majeur, tout Germignaga se presse sur les berges du torrent San Giovanni pour voir partir en flammes « ul vécc », le Vieux qui emporte avec lui les malheurs de l'année.",
+      "type": "rite du feu de fin d'année, fête populaire de village",
+      "lieu": {
+        "ville": "Germignaga",
+        "region": "province de Varèse, Lombardie",
+        "pays": "Italie",
+        "contexte": "Village de la rive lombarde du lac Majeur, à côté de Luino. Le bûcher se dresse dans le lit caillouteux du torrent San Giovanni, en amont de la passerelle piétonne, près du vieux quartier du « Cantun ». La nuit tombe tôt en hiver, il fait froid et humide, et le public s'installe sur les berges et les petits ponts du torrent."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026, en fin d'après-midi (vers 18 h les années précédentes, à confirmer). En cas de mauvais temps, la fête est reportée début janvier.",
+        "regle": "Le 31 décembre, organisé par la Pro Loco avec la commune. Le feu est allumé vers 18 h, pas à minuit. S'il pleut, il est reporté à une date de début janvier (le 6 janvier 2024, avec le samedi 4 janvier 2025 prévu en réserve en 2024)."
+      },
+      "resume": "« Se brüsa ul vécc » veut dire « on brûle le Vieux » en dialecte lombard. Chaque Saint-Sylvestre, Germignaga met le feu à un grand personnage en papier mâché (souvent plus de quatre mètres), qui représente l'année écoulée et ses mauvaises habitudes. Depuis des années, ce sont les frères Nino et Renzo Fazio qui le construisent, avec un thème qui change chaque fois : un « vieux » alité pendant la grippe H1N1 en 2009, un aviateur à bord d'un biplan baptisé « Spirit of cantun » pour l'édition fêtée en janvier 2024. Les jeunes descendent avec des flambeaux jusqu'au lit du torrent et allument le bûcher, puis un petit feu d'artifice, de la musique et des stands prolongent la soirée. Selon la presse locale, la tradition existe depuis 1982.",
+      "moment": "Les jeunes porteurs de flambeaux, descendus dans le lit du torrent San Giovanni, mettent le feu au Vieux géant en papier mâché sous les yeux du village massé sur les berges.",
+      "moments": [
+        {
+          "quand": "Après-midi du 31",
+          "titre": "Ambiance de village",
+          "texte": "Les années précédentes, le programme proposait polenta et saucisses, châtaignes grillées et vin chaud (vin brulé), puis la fanfare municipale ou un groupe local. Le détail change chaque année et reste à confirmer pour 2026."
+        },
+        {
+          "quand": "Vers 17 h 40",
+          "titre": "La fiaccolata",
+          "texte": "Les jeunes du club de football (Calcio Germignaga) et de la société d'aviron (Canottieri Germignaga) partent avec des flambeaux du parking des écoles moyennes, via ai Ronchi, et rejoignent le torrent."
+        },
+        {
+          "quand": "Avant l'allumage",
+          "titre": "Les Mastini della Torre",
+          "texte": "Depuis 2023, ce groupe de reconstitution d'escrime, fondé à Mesenzana, joue une petite mise en scène qui symbolise la lutte contre le mal."
+        },
+        {
+          "quand": "Vers 18 h",
+          "titre": "Se brüsa ul vécc",
+          "texte": "On met le feu au Vieux, en amont de la passerelle piétonne, sous la surveillance de la Protection civile. Le brûler, c'est chasser tout le négatif de l'année qui se termine."
+        },
+        {
+          "quand": "Vers 18 h 20",
+          "titre": "Feu d'artifice et musique",
+          "texte": "Un petit feu d'artifice suit le bûcher, puis une soirée disco. En 2024, le programme annonçait une fin vers 20 h."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Germignaga est collée à Luino, sur la rive est du lac Majeur. La gare de Luino est desservie par la ligne Gallarate–Luino–Bellinzone. Le feu se trouve au centre du village, sur le lit du torrent San Giovanni, avec des accès par via Toti et via Baracca. Les années passées, l'entrée était gratuite."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver avant le départ des flambeaux (vers 17 h 30, à confirmer) pour avoir une place sur les berges ou sur un petit pont, des deux côtés du torrent. Vérifier la veille sur les sites de la Pro Loco ou de la presse locale (VareseNews, VerbanoNews) que la fête n'est pas reportée pour cause de météo."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête de village faite par des bénévoles. Rester derrière les limites fixées par la Protection civile, ne pas descendre dans le lit du torrent et ne pas toucher au bûcher."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements chauds et chaussures fermées : soirée d'hiver au bord du lac, berges humides, et des escarbilles peuvent tomber près du feu."
+        }
+      ],
+      "le_saviez_vous": "Le Vieux n'a jamais la même tête : il suit l'actualité. En 2009, en pleine grippe H1N1, il était cloué au lit et la Pro Loco offrait au public un « vaccin sans contre-indications » (chocolat chaud et vin chaud). En 2021, il devait symboliser la fin de la pandémie."
+    }
+  }
 }

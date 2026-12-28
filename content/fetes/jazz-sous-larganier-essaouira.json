@@ -77,10 +77,96 @@
   ],
   "sources": [
     "https://lematin.ma/culture/le-festival-jazz-sous-larganier-revient-a-essaouira-du-27-au-29-decembre/382283",
-    "https://fr.le360.ma/culture/jazz-sous-larganier-fete-ses-dix-ans-et-son-centieme-concert-a-essaouira_ZCK6D3NB4FE5PDG2FDD7PKO3DY/"
+    "https://fr.le360.ma/culture/jazz-sous-larganier-fete-ses-dix-ans-et-son-centieme-concert-a-essaouira_ZCK6D3NB4FE5PDG2FDD7PKO3DY/",
+    "https://snrtnews.com/fr/article/jazz-sous-larganier-fete-sa-10-edition-et-son-100-concert-164575",
+    "https://aujourdhui.ma/culture/10-concerts-au-programme-jazz-sous-larganier-souffle-sa-10eme-bougie-sur-fond-de-metissage-musical",
+    "https://www.lecourrierdelatlas.com/a-essaouira-jazz-sous-larganier-fait-tomber-les-frontieres-musicales/",
+    "https://fr.allafrica.com/stories/202412290032.html",
+    "https://snrtnews.com/fr/article/sous-larganier-dessaouira-le-jazz-fait-racine-143729",
+    "https://www.youtube.com/watch?v=ytMJt197slk",
+    "https://www.youtube.com/watch?v=tYB309szZhs",
+    "https://www.youtube.com/watch?v=y5c1UEavhsI"
   ],
   "featured": false,
   "added": "2026-12-23",
-  "updated": "2026-12-23",
-  "by": "agent"
+  "updated": "2026-12-28",
+  "by": "agent",
+  "illustration": {
+    "file": "jazz-sous-larganier-essaouira.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "Jam-session de minuit sous les voûtes de Dar Souiri à Essaouira, où une maâlma gnaoua au guembri improvise avec des musiciens de jazz et un joueur de kora."
+    },
+    "palette": [
+      "#1f2a44",
+      "#c8743a",
+      "#e8d9b5",
+      "#2e6f8e",
+      "#8a2f2a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Fin décembre, quand l'Atlantique gronde au pied des remparts, Essaouira fait dialoguer kora, guembri et saxophone sous les voûtes de Dar Souiri, puis improvise jusqu'au bout de la nuit.",
+      "type": "festival de jazz et de musiques du monde",
+      "lieu": {
+        "ville": "Essaouira (Mogador)",
+        "region": "Marrakech-Safi",
+        "pays": "Maroc",
+        "contexte": "Médina fortifiée blanche et bleue au bord de l'Atlantique. En fin décembre, il fait doux en journée, plus frais le soir, et le vent souffle souvent du large. Les concerts se tiennent en salle, sous les voûtes de Dar Souiri."
+      },
+      "dates": {
+        "texte": "10e édition du 27 au 29 décembre 2026 (en cours). Prochaine édition attendue fin décembre 2027, dates à confirmer.",
+        "regle": "Chaque année, les trois derniers jours de décembre avant le Nouvel An (27-29 décembre en 2024, 2025 et 2026). Les dates sont fixées par l'Association Essaouira-Mogador."
+      },
+      "resume": "Créé en 2016 par l'Association Essaouira-Mogador, Jazz sous l'Arganier est un festival intime qui fait se rencontrer le jazz, la tradition gnaoua et les musiques d'Afrique et d'Orient. Le premier soir, une parade part de Bab Sbaâ. Ensuite, chaque soir à 20 h, des concerts ont lieu à Dar Souiri, et des jam-sessions gratuites suivent après minuit. La 10e édition (2026) a pour thème « Le Baobab et l'Arganier, de Tombouctou à Essaouira Mogador ». On y entend notamment Ablaye Cissoko, Vieux Farka Touré et les maâlmas gnaoua Fatima Zahra Jebli et Hind Ennaira.",
+      "moment": "La jam-session de minuit à Dar Souiri, quand des musiciens d'Essaouira et d'ailleurs improvisent ensemble, guembri et kora à côté des instruments du jazz.",
+      "moments": [
+        {
+          "quand": "27 décembre, 19 h 30",
+          "titre": "Parade d'ouverture à Bab Sbaâ",
+          "texte": "Le festival s'ouvre par une parade depuis Bab Sbaâ, une des portes de la médina, juste avant le premier concert."
+        },
+        {
+          "quand": "Chaque soir, dès 20 h",
+          "titre": "Concerts à Dar Souiri",
+          "texte": "Dix concerts en trois soirs, sous les voûtes de l'espace culturel Dar Souiri. En 2026 : la kora d'Ablaye Cissoko (Sénégal), la guitare de Vieux Farka Touré (Mali), le projet « Tamzaj » de Younes Fakhar (naï, oud, qanoun, percussions), l'accordéon de Cyrille Brotto…"
+        },
+        {
+          "quand": "Après minuit",
+          "titre": "Midnight Jam Sessions",
+          "texte": "Entrée libre. Les musiciens du festival et ceux d'Essaouira se retrouvent pour improviser ensemble jusque tard dans la nuit."
+        },
+        {
+          "quand": "Pendant le festival",
+          "titre": "Femmes maâlmas du gnaoua",
+          "texte": "En 2026, le festival met en avant les maâlmas Fatima Zahra Jebli et Hind Ennaira, au guembri, dans une tradition longtemps réservée aux hommes."
+        },
+        {
+          "quand": "Pendant le festival",
+          "titre": "Rencontres inattendues",
+          "texte": "Le Barban-D-Quintet, venu d'Andalousie, joue pour la première fois hors d'Espagne un mélange de jazz, de flamenco et de danse cubaine."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Essaouira se trouve à environ 3 h de route de Marrakech. On circule à pied dans la médina, Bab Sbaâ et Dar Souiri sont tout proches. L'entrée aux concerts coûte 200 DH (tarif 2026). Les billets sont vendus à l'accueil de Dar Souiri et sur Tidar.ma. Les jams sont gratuites."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 27 décembre au soir, pour la parade de 19 h 30 et le premier concert. La salle est petite : réservez tôt, et restez pour la jam après minuit."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les musiques gnaoua viennent de rituels de confrérie : écoutez-les avec attention et demandez avant de filmer de près les musiciens. Pensez aussi aux riverains de la médina en rentrant tard."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Prenez une veste chaude et un coupe-vent : les nuits de décembre sont fraîches et humides au bord de l'océan."
+        }
+      ],
+      "le_saviez_vous": "Avec sa 10e édition en 2026, Jazz sous l'Arganier atteint son 100e concert depuis sa création en 2016."
+    }
+  }
 }

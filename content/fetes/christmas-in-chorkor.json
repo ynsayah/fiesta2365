@@ -47,7 +47,14 @@
   "photos": [],
   "videos": [],
   "sources": [
-    "https://www.myjoyonline.com/christmas-in-chorkor-2026-to-feature-street-dance-canoe-regatta/"
+    "https://www.myjoyonline.com/christmas-in-chorkor-2026-to-feature-street-dance-canoe-regatta/",
+    "https://www.myjoyonline.com/?p=10033255455",
+    "https://www.ghanaweb.com/GhanaHomePage/entertainment/GTA-CEO-urges-promotion-of-diversity-at-Christmas-in-Chorkor-festival-2015159",
+    "https://origin-production.wikiwand.com/en/Chorkor",
+    "https://www.fao.org/4/T3536E/T3536E07.htm",
+    "https://www.graphic.com.gh/news/general-news/ama-to-revive-kpaashimo-festival-in-new-improved-form-mce-assures-chorkor-fisherfolk.html",
+    "https://www.youtube.com/watch?v=aKY9nynyGNs",
+    "https://www.youtube.com/channel/UCNFJ_h-oMRWQJgWkJdbd_Iw"
   ],
   "featured": false,
   "added": "2026-12-28",
@@ -62,5 +69,88 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "christmas-in-chorkor.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "La foule de la KolikoKoliko Street Walk défile dans une ruelle de Chorkor, avec au bout de la rue la plage et des pirogues de pêche peintes."
+    },
+    "palette": [
+      "#e8a33d",
+      "#c8102e",
+      "#006b3f",
+      "#fcd116",
+      "#2b6f9e"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Entre Noël et le Nouvel An, le vieux village de pêcheurs de Chorkor, à Accra, se change en « village de la culture » et finit la fête dans la rue, en marchant tous ensemble.",
+      "type": "festival communautaire de fin d'année (fête de quartier, culture et tourisme)",
+      "lieu": {
+        "ville": "Chorkor, Accra",
+        "region": "Grand Accra (circonscription d'Ablekuma South)",
+        "pays": "Ghana",
+        "contexte": "Quartier de pêcheurs très dense sur la côte du golfe de Guinée, à l'ouest du centre d'Accra : plage où l'on tire les pirogues, ruelles serrées, fumoirs à poisson. Fin décembre, c'est la saison sèche, chaude, souvent voilée par l'harmattan (à confirmer selon l'année)."
+      },
+      "dates": {
+        "texte": "Du jeudi 24 décembre 2026 au samedi 2 janvier 2027 (activités les 24, 26, 28 et 31 décembre, finale le 2 janvier)",
+        "regle": "Calendrier annoncé chaque année par les organisateurs, autour des fêtes de Noël et du Nouvel An ; en 2025 l'édition allait du 24 au 27 décembre."
+      },
+      "resume": "Christmas in Chorkor est un festival annuel de quartier qui veut faire de ce village de pêcheurs d'Accra une destination touristique des fêtes. L'édition 2026, appelée « Black Star Experience », se présente comme un « village de la culture » : danses de rue, feu de joie, cuisine locale (Chorkor Cooks), village de Noël pour les enfants, régate de pirogues, concours de chant « Minla » et coupe de football Aponkye. Le but affiché est de montrer le mode de vie de Chorkor, ses traditions de pêche et ses créateurs, et de faire vivre les commerces locaux. Tout se termine le 2 janvier par la grande marche dans les rues, la KolikoKoliko Street Invasion Walk.",
+      "moment": "La KolikoKoliko Street Invasion Walk du 2 janvier : une foule qui défile à pied dans les ruelles de Chorkor, le moment qui attire le plus de monde.",
+      "moments": [
+        {
+          "quand": "24 décembre 2026",
+          "titre": "Ouverture : Street Dance Thrills",
+          "texte": "Le festival démarre par des danses de rue. Chorkor est connu au Ghana comme le berceau de la danse azonto."
+        },
+        {
+          "quand": "Soirées de fin décembre",
+          "titre": "Feu de joie",
+          "texte": "Un grand feu réunit le quartier le soir. En 2025, la « Bonfire Night » avait lieu le 24 décembre."
+        },
+        {
+          "quand": "26 décembre (Boxing Day, d'après l'édition 2025)",
+          "titre": "Coupe de football Aponkye",
+          "texte": "Un tournoi de foot sur petits buts oppose les différents coins de Chorkor. En 2025, les vainqueurs ont reçu des chèvres comme trophées. « Aponkye » veut dire chèvre."
+        },
+        {
+          "quand": "Entre le 26 et le 31 décembre (jour exact à confirmer)",
+          "titre": "Régate de pirogues",
+          "texte": "Les pêcheurs font la course à bord de leurs pirogues, au large de la plage de Chorkor."
+        },
+        {
+          "quand": "Entre le 26 et le 31 décembre",
+          "titre": "Chorkor Minla, Chorkor Cooks et village des enfants",
+          "texte": "Il y a un concours de chant (« Minla » veut dire « chante »), des plats du quartier et un village de Noël pour les enfants."
+        },
+        {
+          "quand": "2 janvier 2027",
+          "titre": "KolikoKoliko Street Invasion Walk",
+          "texte": "C'est la grande finale : une marche festive à travers les rues de Chorkor, l'activité la plus suivie. C'est pour cela qu'on parle d'un « festival à pied »."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Chorkor se trouve à l'ouest du centre d'Accra, en bord de mer. On y va en taxi ou en trotro. Les activités étaient gratuites en 2025. Les lieux et horaires précis sont annoncés par les organisateurs (Playhouse.kom, Chorkor Republik)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 2 janvier pour la marche KolikoKoliko, et le jour de la régate pour voir les pirogues sur la plage."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un quartier où l'on vit et où l'on travaille, pas un décor. Demandez avant de photographier, surtout les pêcheurs et les femmes qui fument le poisson. Achetez aux vendeurs du coin. Ne montez pas sur les pirogues sans y être invité."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Portez des vêtements légers et des chaussures fermées pour marcher dans les ruelles et sur le sable. Prévoyez de l'eau et un chapeau, car il fait très chaud. Pour la soirée « All White » de 2025, il fallait venir tout en blanc."
+        }
+      ],
+      "le_saviez_vous": "Le quartier a donné son nom au « four Chorkor ». Ce fumoir à poisson à plateaux empilés a été mis au point à Chorkor en 1970 avec un projet de la FAO, puis adopté dans toute l'Afrique de l'Ouest."
+    }
+  }
 }

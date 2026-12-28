@@ -16,17 +16,17 @@
     {
       "year": 2026,
       "start": "2026-12-24",
-      "end": "2027-01-06"
+      "end": "2027-01-19"
     }
   ],
-  "rule": "Fin estimée au 6 janvier 2027 (la page source indique seulement « jusqu’en janvier ») : date à confirmer.",
+  "rule": "Dates fixes : du 24 décembre au 19 janvier (jour central le troisième dimanche de janvier).",
   "name": {
     "fr": "Negritos de Huánuco",
     "en": "Negritos of Huánuco"
   },
   "description": {
-    "fr": "Plus de cent cofradías de danseurs masqués, héritiers des esclaves des haciendas, défilent en pasacalles au son des bandas : la « Noël la plus longue du monde ».",
-    "en": "More than a hundred cofradías of masked dancers, heirs of the hacienda slaves, parade through the streets in pasacalles to the sound of brass bands: “the longest Christmas in the world”."
+    "fr": "Du 24 décembre au 19 janvier, une centaine de cofradías de danseurs masqués, chaînes dorées et plumes, défilent en pasacalles au son des bandas : la « Noël la plus longue du Pérou ».",
+    "en": "From 24 December to 19 January, about a hundred cofradías of masked dancers, with golden chains and plumes, parade in pasacalles to brass bands: “Peru's longest Christmas”."
   },
   "translations_machine": [],
   "photos": [
@@ -51,10 +51,101 @@
     }
   ],
   "sources": [
-    "https://andina.pe/agencia/noticia-peru-festeja-conoce-las-principales-festividades-celebradas-diciembre-el-pais-1053633.aspx"
+    "https://andina.pe/agencia/noticia-peru-festeja-conoce-las-principales-festividades-celebradas-diciembre-el-pais-1053633.aspx",
+    "https://andina.pe/agencia/noticia-que-fiesta-costumbrista-del-peru-celebra-navidad-y-es-las-mas-prolongada-del-pais-1104302.aspx",
+    "https://busquedas.elperuano.pe/normaslegales/declaran-patrimonio-cultural-de-la-nacion-a-la-danza-los-neg-resolucion-vice-ministerial-n-000166-2021-vmpcicmc-1970405-1/",
+    "https://andina.pe/AGENCIA/noticia-huanuco-fin-fiesta-festival-los-negritos-sera-maraton-dancistico-12-horas-970443.aspx",
+    "https://www.elperuano.pe/noticia/286546-danzas-mestizas-festival-de-los-negritos-de-huanuco",
+    "https://larepublica.pe/domingo/2020/01/13/fe-y-farra-con-los-negritos",
+    "https://www.youtube.com/watch?v=hjEtjzSty3A",
+    "https://www.youtube.com/watch?v=7F2rezVEfkY",
+    "https://www.youtube.com/watch?v=V7itOlV44So"
   ],
   "featured": false,
   "added": "2026-12-18",
-  "updated": "2026-12-18",
-  "by": "agent"
+  "updated": "2026-12-28",
+  "by": "agent",
+  "illustration": {
+    "file": "negritos-huanuco.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "Pasacalle d'une cuadrilla de Negritos de Huánuco sur la Plaza de Armas, caporales en tête, masques noirs et coiffes à plumes."
+    },
+    "palette": [
+      "#111111",
+      "#d4a52a",
+      "#b3202a",
+      "#f5f1e8",
+      "#2f6b3a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Masques noirs à barbe de perles, chaînes dorées qui tintent et cuivres en fa majeur : pendant près d'un mois, Huánuco danse pour l'Enfant Jésus.",
+      "type": "fête de Noël et danse de cofradías (danza de negritos), patrimoine culturel de la Nation",
+      "lieu": {
+        "ville": "Huánuco",
+        "region": "Région de Huánuco",
+        "pays": "Pérou",
+        "contexte": "Ville de vallée andine sur le versant oriental des Andes, entre cordillère et Amazonie ; les cofradías défilent sur la Plaza de Armas et dans les rues des vieux quartiers (Huallayco, San Juan…). Décembre-janvier tombe en saison des pluies andine (averses possibles, à confirmer selon l'année)."
+      },
+      "dates": {
+        "texte": "Du jeudi 24 décembre 2026 au mardi 19 janvier 2027 ; temps fort le troisième dimanche de janvier (17 janvier 2027, calculé)",
+        "regle": "Dates fixes : du 24 décembre (veille de Noël) au 19 janvier, selon la résolution du ministère de la Culture ; l'événement central a lieu le troisième dimanche de janvier. Le programme officiel (festival, despedida) varie chaque année."
+      },
+      "resume": "La Festividad del Niño Jesús de Huánuco est réputée être la Noël la plus longue du Pérou : du 24 décembre au 19 janvier, une centaine de cuadrillas (cofradías) de quartiers et de districts dansent en l'honneur de l'Enfant Jésus. Chaque cuadrilla de 25 à 30 membres réunit les negritos pampas masqués, deux caporales qui mènent la danse, le turco et la dama, les corochanos caricaturant l'hidalgo espagnol et les abanderados. La tradition rattache la danse à l'époque coloniale et à la mémoire de l'esclavage, mais ces récits d'origine ne sont pas tous confirmés historiquement. La danse a été déclarée Patrimoine culturel de la Nation le 7 juillet 2021.",
+      "moment": "Le pasacalle des cuadrillas sur la Plaza de Armas : caporales en tête, negritos aux masques noirs et coiffes à plumes faisant sonner leurs chicotillos dorés au rythme de la fanfare.",
+      "moments": [
+        {
+          "quand": "24-25 décembre",
+          "titre": "Ouverture devant l'Enfant Jésus",
+          "texte": "La fête commence la veille de Noël ; au pied de l'autel de l'Enfant Jésus, les danses prennent un caractère d'adoration et de pénitence, sur une tonada en 3/8."
+        },
+        {
+          "quand": "Chaque jour",
+          "titre": "Appel des caporales et trucay",
+          "texte": "Chaque journée s'ouvre par l'appel des caporales ; les mayordomos, qui financent musique et repas, changent chaque jour lors du rite du trucay, et un gatillín annonce l'arrivée de la cuadrilla chez eux et chez les autorités."
+        },
+        {
+          "quand": "Tout au long de la fête",
+          "titre": "Pasacalles et mudanzas",
+          "texte": "Dans les rues, les cuadrillas enchaînent les figures (mano a mano, pillco mozo, sapo, caimán, chicotillo enganchado, tirabuzón…) au son de clarinettes, saxophones, trompettes, trombones, tuba et percussions."
+        },
+        {
+          "quand": "Feux d'artifice",
+          "titre": "La Salaverrina des corochanos",
+          "texte": "Les corochanos, masque blanc à grand nez, haut-de-forme et matraca, dansent sur l'air traditionnel « Salaverrina », joué pendant les feux d'artifice."
+        },
+        {
+          "quand": "Troisième dimanche de janvier (17 janv. 2027)",
+          "titre": "Le grand jour",
+          "texte": "L'événement central de la festivité ; les autorités organisent aussi un grand festival des cofradías dont le lieu et la date exacte changent selon les années (à confirmer pour 2027)."
+        },
+        {
+          "quand": "19 janvier",
+          "titre": "Despedida et ayhuallá",
+          "texte": "Le dernier jour, les danseurs ôtent peu à peu leurs costumes ; lors de l'ayhuallá, danseurs et public dansent ensemble main dans la main, symbole d'égalité. En 2024, la clôture a pris la forme d'un marathon de danse de 12 heures et du spectacle « Chin Tata Chin – La Despedida »."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Huánuco est à plus de 300 km de Lima, par la route ou par avion. Les pasacalles et les spectacles sur la Plaza de Armas sont gratuits et ouverts à tous ; le festival de clôture de 2024 l'était aussi."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le troisième dimanche de janvier et les derniers jours (despedida du 19 janvier) concentrent le plus de cuadrillas ; les jours ordinaires, les cuadrillas se relaient tous les quatre jours. Vérifiez le programme de l'année auprès de la région ou de la municipalité."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une dévotion à l'Enfant Jésus : restez discret dans les églises et devant les autels. Les repas et réceptions chez les mayordomos sont privés : on y entre seulement sur invitation. Laissez passer les cuadrillas et ne retirez pas les masques des danseurs."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Chaussures confortables pour suivre les défilés, protection contre le soleil d'altitude et vêtement de pluie léger : c'est la saison des averses dans les Andes."
+        }
+      ],
+      "le_saviez_vous": "Le personnage du corochano porterait le nom de Fermín García Corrochano (ou Gorrochano), un Espagnol qui, selon la tradition, aurait réorganisé vers 1620 les danses de ses esclaves en hommage à l'Enfant Jésus ; les historiens rappellent que ce récit n'est pas confirmé."
+    }
+  }
 }

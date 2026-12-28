@@ -13,16 +13,8 @@
     "bn": "সিমাকোটার প্রত্যাবর্তন উৎসব"
   },
   "description": {
-    "fr": "Pour sa 42e édition, ce village de montagne du Santander accueille ses enfants partis vivre ailleurs : du 31 décembre au 4 janvier, défilés de reines et de matachines (danseurs masqués traditionnels), « colonias » de familles revenues, verbenas, tournois et cuisine paysanne. Une fête du retour typique des Andes colombiennes, loin des circuits touristiques.",
-    "en": "For its 42nd edition, this mountain village in Santander welcomes back its emigrant children: from 31 December to 4 January, parades of queens and matachines (traditional masked dancers), 'colonias' of returning families, street dances, tournaments and country cooking. A typical Colombian Andean homecoming feast, far from tourist routes.",
-    "es": "Del 31 de diciembre al 4 de enero, Simacota recibe a sus hijos ausentes con desfiles de reinas y matachines, verbenas y comida típica.",
-    "pt": "De 31 de dezembro a 4 de janeiro, Simacota recebe os filhos ausentes com desfiles de rainhas e matachines, bailes populares e comida típica.",
-    "de": "Vom 31. Dezember bis 4. Januar empfängt Simacota seine ausgewanderten Kinder mit Umzügen von Königinnen und maskierten Matachines, Straßenfesten und Landküche.",
-    "ru": "С 31 декабря по 4 января Симакота встречает уехавших земляков шествиями королев и ряженых-матачинов, гуляньями и деревенской кухней.",
-    "zh": "12月31日至1月4日，西马科塔以选后游行、面具舞者马塔钦、街头舞会和乡村美食迎接游子归乡。",
-    "hi": "31 दिसंबर से 4 जनवरी तक सिमाकोटा अपने प्रवासी बच्चों का रानी और मुखौटाधारी माताचिनों की परेड, नृत्य और देसी भोजन से स्वागत करता है।",
-    "ar": "من 31 ديسمبر إلى 4 يناير تستقبل سيماكوتا أبناءها المغتربين بمواكب الملكات وراقصي الماتاتشين المقنعين وحفلات الشارع والمأكولات الريفية.",
-    "bn": "৩১ ডিসেম্বর থেকে ৪ জানুয়ারি সিমাকোটা প্রবাসী সন্তানদের রানি ও মুখোশধারী মাতাচিনদের শোভাযাত্রা, নাচ আর গ্রামীণ খাবারে স্বাগত জানায়।"
+    "fr": "Chaque année, ce village de montagne du Santander accueille ses enfants partis vivre ailleurs : du 31 décembre au 4 janvier, retrouvailles des « colonias » de familles revenues, cavalcade, défilé de matachines (personnages masqués traditionnels), foire paysanne, verbenas et cuisine régionale. Une fête du retour typique des Andes colombiennes, loin des circuits touristiques.",
+    "en": "Every year, this mountain village in Santander welcomes back its children who moved away: from 31 December to 4 January, reunions of returning family 'colonias', a horseback parade, matachines (traditional masked figures), a country fair, street dances and regional cooking. A typical Colombian Andean homecoming feast, far from tourist routes."
   },
   "country": {
     "fr": "Colombie",
@@ -51,7 +43,11 @@
     }
   ],
   "sources": [
-    "https://www.vanguardia.com/santander/2026/12/25/ferias-y-fiestas-en-santander-5-municipios-tendran-celebraciones-de-fin-de-ano/"
+    "https://www.vanguardia.com/santander/2026/12/25/ferias-y-fiestas-en-santander-5-municipios-tendran-celebraciones-de-fin-de-ano/",
+    "https://www.agronegocios.co/ferias/desde-el-viernes-en-simacota-inicia-el-xxiii-festival-del-retorno-con-cabalgata-con-300-jinetes-2622367",
+    "https://www.vanguardia.com/santander/2026/01/08/santander-esta-de-fiesta-conozca-la-programacion-de-los-12-municipios-que-celebran-sus-ferias/",
+    "https://www.vanguardia.com/santander/2026/11/22/los-matachines-la-tradicion-que-se-resiste-a-quitarse-la-careta/",
+    "https://www.youtube.com/watch?v=ZkgctuKQM4U"
   ],
   "featured": false,
   "added": "2026-12-28",
@@ -66,5 +62,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "festival-del-retorno-simacota.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "Défilé de matachines masqués dans les rues d'un village de montagne du Santander, devant les familles revenues pour le Festival del Retorno de Simacota."
+    },
+    "palette": [
+      "#f2ede4",
+      "#b5532f",
+      "#c9a24a",
+      "#4f7a3a",
+      "#3a6fa8"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au tournant de l'année, Simacota, un village de montagne du Santander, rouvre grand ses portes à ceux qui sont partis : cavaliers, matachines masqués et bals de rue fêtent le retour au pays.",
+      "type": "fête du retour (fiesta del retorno), ferias y fiestas municipales",
+      "lieu": {
+        "ville": "Simacota",
+        "region": "Département de Santander",
+        "pays": "Colombie",
+        "contexte": "Une commune rurale des Andes orientales de Colombie, dans le Santander : un bourg colonial avec sa place centrale, entouré de collines vertes, d'élevages et de cultures. Le passage de l'année tombe pendant la saison sèche du début d'année dans les Andes colombiennes (à confirmer pour le microclimat local)."
+      },
+      "dates": {
+        "texte": "Du jeudi 31 décembre 2026 au lundi 4 janvier 2027 (annoncé par la presse régionale ; à confirmer auprès de la mairie)",
+        "regle": "La fête suit le calendrier des congés de fin d'année : en 2017 elle avait lieu du 6 au 9 janvier, au premier pont férié de l'année (pont des Rois). En 2026, les fêtes ont commencé le 8 janvier. Pour l'édition 2026-2027, elle est annoncée du 31 décembre au 4 janvier."
+      },
+      "resume": "Le Festival del Retorno de Simacota célèbre le retour des enfants du village partis vivre en ville ou ailleurs : les « colonias », groupes de familles originaires de Simacota, s'y retrouvent chaque année. Le programme mêle traditions paysannes et grande fête populaire : cavalcade de plusieurs centaines de cavaliers, défilé de matachines, foire agricole et d'élevage, olympiades paysannes, tournoi de minitejo, cuisine régionale et verbenas (bals populaires) avec des orchestres. C'est une fête de village authentique, pensée d'abord pour les habitants et leurs familles revenues.",
+      "moment": "Le défilé des matachines, ces personnages masqués en costumes de fibre ou de toile de jute, qui parcourent les rues du village devant les familles revenues pour la fête.",
+      "moments": [
+        {
+          "quand": "Pendant toute la fête",
+          "titre": "Le retour des colonias",
+          "texte": "Les familles originaires de Simacota reviennent pour la fête et se retrouvent lors de l'encuentro de colonias, le cœur même du festival."
+        },
+        {
+          "quand": "Pendant la fête (jour à confirmer)",
+          "titre": "La cavalcade",
+          "texte": "Une grande cabalgata traverse le village : en 2017, elle avait réuni plus de 300 cavaliers."
+        },
+        {
+          "quand": "Pendant la fête (jour à confirmer)",
+          "titre": "Le défilé des matachines",
+          "texte": "Les matachines, personnages masqués typiques des fêtes du Santander, défilent dans les rues. Le défilé figurait au programme des fêtes de janvier 2026."
+        },
+        {
+          "quand": "En journée",
+          "titre": "Foire paysanne et jeux",
+          "texte": "Foire agricole et d'élevage, olympiades paysannes, tournoi éclair de minitejo (version réduite du tejo, sport national) et stands de cuisine régionale."
+        },
+        {
+          "quand": "Le soir",
+          "titre": "Verbenas et feu d'artifice",
+          "texte": "Bals populaires avec orchestres sur la place ; en 2017, un grand feu d'artifice avait été tiré le dimanche soir à 20 h."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Simacota se trouve dans le département de Santander ; Bucaramanga, la capitale du département, est la grande ville de référence pour l'aéroport et les bus. Les routes de montagne sont chargées pendant les fêtes : partez tôt et réservez votre logement à l'avance, l'offre est réduite dans un petit village."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les journées de cavalcade et de défilés, puis les verbenas du soir. Le programme jour par jour est publié par la mairie peu avant la fête : à vérifier sur place ou sur ses réseaux."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une fête de retrouvailles familiales : demandez avant de photographier les gens de près et laissez le passage aux chevaux pendant la cavalcade. Lors des jeux de matachines, les spectateurs peuvent être visés pour s'amuser : restez au bord si vous ne voulez pas participer."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Chaussures fermées pour les rues pentues, chapeau et crème solaire pour la journée, une veste légère pour les soirées, plus fraîches en montagne."
+        }
+      ],
+      "le_saviez_vous": "Au Santander, les masques des matachines sont faits à la main : on modèle une forme en argile, puis on y colle huit à douze couches de papier avec une colle à base d'amidon de manioc, avant de les peindre. Un seul masque demande environ quatre jours de travail."
+    }
+  }
 }

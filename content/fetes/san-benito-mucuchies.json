@@ -78,7 +78,13 @@
   ],
   "sources": [
     "https://eldiario.com/2025/12/30/zulia-merida-falcon-celebraron-san-benito/",
-    "https://www.youtube.com/watch?v=Yx6U6pjnlDE"
+    "https://www.youtube.com/watch?v=Yx6U6pjnlDE",
+    "https://diariodelosandes.com/fiesta-de-san-benito-de-palermo-los-giros-del-paramo-y-chimbangueles-trujillanos-por-betty-araujo-g",
+    "https://www.redalyc.org/journal/5636/563660237018/563660237018.pdf",
+    "https://www.wikiwand.com/en/articles/Mucuch%C3%ADes",
+    "https://www.wallpaperfusion.com/Image/kaboom/4957/",
+    "https://www.youtube.com/watch?v=5Q31C9HhBVg",
+    "https://www.youtube.com/watch?v=Z5RYreAi0sU"
   ],
   "featured": false,
   "added": "2026-12-28",
@@ -93,5 +99,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "san-benito-mucuchies.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "La procession de l'image fleurie de San Benito à Mucuchíes, escortée par des trabuqueros qui tirent au tromblon dans un nuage de poudre noire."
+    },
+    "palette": [
+      "#2f5d3a",
+      "#f2efe6",
+      "#b23a2e",
+      "#1e1b18",
+      "#5b8fc7"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À près de 3 000 m dans les Andes de Mérida, les tromblons tonnent par milliers pour saluer l'image fleurie de saint Benoît le Maure.",
+      "type": "fête patronale, procession et salves de trabucos (tromblons)",
+      "lieu": {
+        "ville": "Mucuchíes (municipio Rangel)",
+        "region": "État de Mérida, Andes vénézuéliennes",
+        "pays": "Venezuela",
+        "contexte": "Village de montagne à 2 983 m d'altitude, au bord du páramo andin : climat frais toute l'année (environ 11 °C en moyenne), saison sèche en décembre, ciel souvent limpide le matin et nuits froides ; maisons coloniales et église Santa Lucía."
+      },
+      "dates": {
+        "texte": "Mardi 29 décembre 2026 (date traditionnelle ; programme 2026 non publié à ce jour, à confirmer)",
+        "regle": "Chaque année le 29 décembre, jour consacré à San Benito dans les Andes de Mérida (Mucuchíes, Timotes) ; la dévotion au saint court d'octobre à début janvier dans l'ouest du Venezuela."
+      },
+      "resume": "Mucuchíes célèbre en décembre ses patrons, sainte Lucie et San Benito de Palermo, le « saint noir » d'origine africaine, franciscain sicilien du XVIe siècle. Le 29 décembre, plus de 2 000 trabuqueros (artilleurs) et comparsas costumées ont accompagné son image en 2025, faisant éclater la poudre noire de leurs tromblons tout au long du parcours. Dévotion apportée dans l'ouest vénézuélien par les franciscains au XVIIe siècle, la fête mêle héritages indigène, africain et espagnol : danseurs aux rubans, visages noircis, maracas, violon et cuatro. C'est une fête de promesse et de foi autant qu'un spectacle de rue.",
+      "moment": "La procession de l'image fleurie de San Benito, escortée par les trabuqueros qui font tonner leurs tromblons dans un nuage de poudre noire au cœur du village andin.",
+      "moments": [
+        {
+          "quand": "29 décembre, matin",
+          "titre": "Rassemblement des comparsas",
+          "texte": "Trabuqueros, danseurs (giros ou vasallos vêtus de blanc à rubans de soie, « negros » au visage noirci, « marrones » en brun) se retrouvent avant la messe. Horaires précis à confirmer sur place."
+        },
+        {
+          "quand": "29 décembre",
+          "titre": "Messe en l'honneur de San Benito",
+          "texte": "La célébration religieuse précède la sortie de l'image du saint, ornée de fleurs et de rubans."
+        },
+        {
+          "quand": "29 décembre, journée",
+          "titre": "Procession et salves de trabucos",
+          "texte": "Les artilleurs tirent à la poudre noire avec leurs trabucos, sortes de petits mousquets, en marchant devant et autour de l'image : un vacarme et une fumée qui font la réputation de la fête."
+        },
+        {
+          "quand": "Pendant le parcours",
+          "titre": "Danses et giros",
+          "texte": "Danses aux rubans tressés autour d'un mât au son du tambour, du violon, du cuatro et des maracas ; les promeseros s'acquittent de leurs vœux."
+        },
+        {
+          "quand": "Fin décembre – janvier",
+          "titre": "Les giros du páramo",
+          "texte": "La saison de San Benito se prolonge dans les villages voisins du páramo (Timotes, Chachopo, Apartaderos, San Rafael de Mucuchíes) avec leurs propres sorties."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Mucuchíes se trouve sur la route transandine, au nord-est de la ville de Mérida, dans la montée vers le páramo. Vérifier la situation sécuritaire et les conseils aux voyageurs avant tout déplacement au Venezuela."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 29 décembre, dès la matinée : la procession et les salves occupent une bonne partie de la journée. Arriver la veille, l'hébergement est limité."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête de dévotion : ne pas gêner la procession ni les promeseros, demander avant de photographier de près. Les détonations sont très fortes : protections auditives conseillées, garder ses distances avec les tireurs et suivre les consignes des organisateurs."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements chauds et coupe-vent : à près de 3 000 m, il fait frais le jour et froid la nuit ; chaussures confortables, crème solaire contre le soleil d'altitude."
+        }
+      ],
+      "le_saviez_vous": "San Benito de Palermo, surnommé « l'Africain » ou « le Maure », né vers 1526 à San Fratello en Sicile et mort à Palerme en 1589, n'a été canonisé qu'en 1807 ; il est aujourd'hui l'un des saints les plus fêtés de l'ouest vénézuélien, des Andes au Zulia."
+    }
+  }
 }

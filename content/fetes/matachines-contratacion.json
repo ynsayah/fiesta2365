@@ -38,10 +38,98 @@
     }
   ],
   "sources": [
-    "https://www.vanguardia.com/santander/2026/12/25/ferias-y-fiestas-en-santander-5-municipios-tendran-celebraciones-de-fin-de-ano/"
+    "https://www.vanguardia.com/santander/2026/12/25/ferias-y-fiestas-en-santander-5-municipios-tendran-celebraciones-de-fin-de-ano/",
+    "https://www.vanguardia.com/entretenimiento/turismo/2025/12/26/macaravita-valle-de-san-jose-y-contratacion-despiden-el-2025-con-sus-ferias-y-fiestas-en-santander/",
+    "https://www.radionacional.co/cultura/los-matachines-alegran-y-pintan-la-navidad-de-santander",
+    "https://www.vanguardia.com/santander/2026/11/22/los-matachines-la-tradicion-que-se-resiste-a-quitarse-la-careta/",
+    "https://www.vanguardia.com/santander/region/2026/12/23/navidad-y-tradicion-asi-brilla-contratacion-con-su-festival-de-faroles/",
+    "https://www.colombia.com/turismo/noticias/cerro-de-maria-auxiliadora-paz-consuelo-y-turismo-en-la-bella-geografia-de-contratacion-santander-326591",
+    "https://www.vanguardia.com/area-metropolitana/bucaramanga/lepra-una-historia-que-deja-llaga-en-santander-LD8306850",
+    "https://radionacional.co/cultura/historia-colombiana/historia-contratacion-santander-muneco-de-la-felicidad",
+    "https://www.youtube.com/watch?v=MUlqr3PVhJs",
+    "https://www.youtube.com/watch?v=_i8vGw1nB5E",
+    "https://www.youtube.com/watch?v=skMYDifU3Jo"
   ],
   "featured": false,
   "added": "2026-12-28",
   "updated": "2026-12-28",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "matachines-contratacion.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "Le 31 décembre à Contratación, des matachines aux masques de papier peints et aux costumes de toile de jute défilent avec la Gran Parranda dans une rue de montagne décorée de lanternes de papier."
+    },
+    "palette": [
+      "#2f6b3a",
+      "#c8a165",
+      "#e94f37",
+      "#f6e7c1",
+      "#2b3a67"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au bout d'une route de montagne du Santander, Contratación passe d'une année à l'autre derrière des masques de papier peint et au son des orchestres de la Gran Parranda.",
+      "type": "foire et fêtes municipales de fin d'année, mascarade de matachines",
+      "lieu": {
+        "ville": "Contratación",
+        "region": "département de Santander (province comunera)",
+        "pays": "Colombie",
+        "contexte": "Petite ville isolée entre des cordillères abruptes et une végétation dense, près de la forêt de l'Opón. Les journées y sont chaudes et les nuits très fraîches. Le Cerro de María Auxiliadora, couronné d'une grande statue de la Vierge, domine la ville. En décembre, le parc principal s'illumine des faroles (lanternes de papier) de Noël."
+      },
+      "dates": {
+        "texte": "Du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 (programme 2026-2027 à confirmer)",
+        "regle": "Les ferias municipales ouvrent toujours le 31 décembre avec le défilé de la Gran Parranda Contrateña et se poursuivent dans les premiers jours de janvier (jusqu'au 4 janvier pour l'édition 2025-2026)."
+      },
+      "resume": "Chaque fin d'année, Contratación lance ses Ferias y Fiestas le 31 décembre. Au programme : une alborada musicale, une course à pied, l'ouverture officielle, puis le défilé de la Gran Parranda Contrateña, qui met à l'honneur l'identité locale. Le festival du Matachín réunit les personnages masqués et costumés de la tradition de Noël du Santander. Ensuite, des bals populaires et des concerts d'orchestres font danser la ville pendant les premiers jours de janvier.",
+      "moment": "Le 31 décembre, le défilé de la Gran Parranda Contrateña et de ses matachines masqués traverse les rues de la ville jusqu'au bal du Nouvel An.",
+      "moments": [
+        {
+          "quand": "31 décembre, au matin",
+          "titre": "Alborada et course La Coscoja",
+          "texte": "Une alborada musicale réveille la ville, puis vient la course de 5 km « La Coscoja ». Son nom rappelle la monnaie propre aux anciens lazarets de Colombie."
+        },
+        {
+          "quand": "31 décembre",
+          "titre": "Défilé de la Gran Parranda Contrateña",
+          "texte": "Après l'ouverture officielle des fêtes, le grand défilé célèbre l'identité contrateña en costumes traditionnels. Selon la description actuelle de la fiche, on y partage aussi le piquete, un plat paysan (à confirmer)."
+        },
+        {
+          "quand": "31 décembre et premiers jours de janvier (à confirmer)",
+          "titre": "Festival du Matachín",
+          "texte": "Des personnages masqués et costumés, typiques des fêtes de Noël du Santander, se produisent. D'après Radio Nacional, les masques de Contratación ont un style qui leur est propre."
+        },
+        {
+          "quand": "Nuit du 31 décembre",
+          "titre": "Verbena du Nouvel An",
+          "texte": "Un grand bal populaire avec DJ et orchestre accueille la nouvelle année."
+        },
+        {
+          "quand": "1er au 3-4 janvier",
+          "titre": "Concerts et bals",
+          "texte": "Chaque soir, des groupes régionaux et nationaux se succèdent. En 2025-2026, la clôture revenait à l'orchestre La Monarkía. Selon la fiche, il y a aussi un festival gastronomique et un concours d'habileté paysanne (à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Contratación est une ville isolée et d'accès difficile. On y arrive par la route depuis Bucaramanga ou Bogotá, ou par Oiba et El Socorro. Prévoyez des routes de montagne lentes et réservez tôt : il y a peu d'hébergements."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 31 décembre, de l'alborada du matin au bal du Nouvel An. C'est le jour du défilé de la Parranda et des matachines. Arrivez quelques jours avant pour voir les faroles de Noël du parc principal."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La ville a accueilli pendant plus d'un siècle des malades de la lèpre (maladie de Hansen), et d'anciens patients y vivent encore. Le sujet reste sensible. N'en faites pas un objet de curiosité, et ne photographiez pas les résidents ou le sanatorium sans permission. Pour les matachines, demandez avant de photographier de près, et ne leur demandez jamais d'ôter leur masque."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers pour les journées chaudes, une couche chaude pour les nuits fraîches, et de bonnes chaussures pour les rues en pente et le sentier dallé du Cerro de María Auxiliadora."
+        }
+      ],
+      "le_saviez_vous": "Selon la tradition orale, un magicien de cirque a enterré sous une dalle du parc principal un « muñeco de la felicidad » (poupée du bonheur) : quiconque marche sur la pierre est condamné à revenir à Contratación. La poupée a été retrouvée en 2011 lors de travaux, puis a disparu. Les habitants ont alors choisi par vote un nouveau gardien, « Chemita », enterré à son tour sur la place."
+    }
+  }
 }

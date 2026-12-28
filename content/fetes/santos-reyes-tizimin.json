@@ -59,7 +59,16 @@
   "sources": [
     "https://www.yucatan.com.mx/imagen/2026/12/22/el-santuario-prepara-los-festejos.html",
     "https://www.yucatan.com.mx/yucatan/2026/12/14/feria-reyes-tizimin-2027-ocupacion-hotelera-expo-precios-hospedaje-rentas.html",
-    "https://yucatantoday.com/en/blog/how-to-fully-enjoy-the-kings-fair-in-tizimin"
+    "https://yucatantoday.com/en/blog/how-to-fully-enjoy-the-kings-fair-in-tizimin",
+    "https://www.poresto.com/yucatan/2025/12/27/tizimin-se-prepara-para-la-bajada-de-los-santos-reyes-y-el-arranque-de-su-feria-patronal.html",
+    "https://www.poresto.com/yucatan/2025/12/28/con-la-danza-del-pavo-inician-las-visperas-de-la-feria-de-reyes-en-tizimin.html",
+    "https://www.yucatan.com.mx/yucatan/2023/12/30/llegan-los-devotos-a-tizimin-integran-un-nuevo-gremio-con-los-palqueros.html",
+    "https://www.poresto.com/yucatan/2025/11/10/entre-jarana-fe-y-tradicion-tizimin-revive-su-espiritu-festivo-rumbo-a-la-feria-de-reyes.html",
+    "https://yucatanmagazine.com/tizimin-fair-2025/",
+    "https://www.mexicodesconocido.com.mx/leyenda-de-los-tres-reyes-magos-que-llegaron-solos-a-tizimin.html",
+    "https://www.youtube.com/watch?v=DNRqTtptPAM",
+    "https://www.youtube.com/watch?v=4kbKmta5IZ4",
+    "https://www.youtube.com/watch?v=vDuxbAuG53U"
   ],
   "featured": false,
   "added": "2026-12-28",
@@ -74,5 +83,88 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "santos-reyes-tizimin.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "Le 28 décembre à Tizimín, les images des trois Rois mages descendues de leur niche sont entourées de fidèles qui les oignent de rue et y déposent leurs milagritos."
+    },
+    "palette": [
+      "#f4efe6",
+      "#c9a227",
+      "#3f7d3a",
+      "#b5452f",
+      "#5a3e2b"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pendant trois semaines, Tizimín vit au rythme de Melchior, Gaspard et Balthazar : on descend leurs images de leur niche, on les frotte de rue, et toute la ville danse la jarana.",
+      "type": "fête patronale et pèlerinage, avec foire agricole et taurine",
+      "lieu": {
+        "ville": "Tizimín",
+        "region": "Yucatán (est de l'État)",
+        "pays": "Mexique",
+        "contexte": "Ville d'élevage de l'est du Yucatán, au cœur de terres plates de pâturages et de forêt basse, dans l'arrière-pays de Río Lagartos. Fin décembre-janvier, c'est la saison sèche : journées chaudes et lumineuses, soirées plus douces."
+      },
+      "dates": {
+        "texte": "Du 28 décembre 2026 (bajada des images à 10 h 30) au 17 janvier 2027 (subida après la célébration de 19 h) ; temps fort le mercredi 6 janvier 2027 (Épiphanie, messe à midi).",
+        "regle": "Dates fixes : bajada le 28 décembre, solennité le 6 janvier (Épiphanie), subida le 17 janvier. Les dates de la Feria (foire) sont fixées chaque année par les organisateurs."
+      },
+      "resume": "Les Trois Saints Rois sont les patrons de Tizimín, et leur sanctuaire diocésain est l'un des grands lieux de pèlerinage du Yucatán, une tradition que les historiens locaux font remonter au XVIe siècle. Le 28 décembre, les images de Melchior, Gaspard et Balthazar sont descendues de leur niche : les fidèles peuvent alors s'en approcher, les oindre de rue et y laisser des milagritos, petits ex-voto de métal. Jusqu'au 17 janvier, les gremios (confréries) en costume régional défilent vers le sanctuaire avec bannières, ramilletes et fanfare, tandis que la Feria de Reyes réunit exposition de bétail, corridas dans l'arène de bois, vaquerías et concerts. La presse locale a compté un peu plus de 150 000 pèlerins entrés oindre les images lors de l'édition 2025-2026.",
+      "moment": "Le 28 décembre au matin, les images des trois Rois mages, descendues de leur niche, sont entourées de fidèles qui les oignent de rue et y déposent leurs milagritos.",
+      "moments": [
+        {
+          "quand": "27 décembre, 19 h",
+          "titre": "L'entrée de l'Alborada",
+          "texte": "Le gremio de l'Alborada (« de Velas y Ramilletes », cierges et bouquets), chargé de préparer la bajada, fait son entrée au sanctuaire. Dans les jours qui précèdent, des familles accomplissent aussi des promesses comme la danza del pavo, où l'on danse la jarana avec des dindons avant de cuisiner un relleno negro partagé."
+        },
+        {
+          "quand": "28 décembre, 10 h 30",
+          "titre": "La bajada des Rois",
+          "texte": "Après une messe solennelle, les images de Melchior, Gaspard et Balthazar sont descendues de leur niche. La fête est ouverte : les fidèles font la queue pour s'approcher, frotter les images avec des brins de rue qu'ils rapportent chez eux comme bénédiction, et laisser des milagritos."
+        },
+        {
+          "quand": "Fin décembre – mi-janvier",
+          "titre": "Les gremios",
+          "texte": "Chaque jour, des confréries (métiers, quartiers, groupes de fidèles) partent en procession vers le sanctuaire derrière une charanga (fanfare), hommes, femmes et enfants en costume régional, avec bannières, ramilletes et compositions florales. Certaines portent des répliques des trois images."
+        },
+        {
+          "quand": "1er janvier, 8 h",
+          "titre": "Les Rois à l'arène",
+          "texte": "Les images pèlerines visitent le coso taurino, l'arène de bois montée pour la Feria, rappel que la foire et ses corridas restent placées sous la protection des patrons."
+        },
+        {
+          "quand": "5 et 6 janvier",
+          "titre": "Sérénade et Épiphanie",
+          "texte": "Sérénade la veille au soir, puis messe solennelle à midi le 6 janvier, présidée en 2027 par l'archevêque de Yucatán, Mgr Gustavo Rodríguez Vega. C'est le jour de plus grande affluence ; d'autres processions et messes suivent les 8 et 12 janvier."
+        },
+        {
+          "quand": "17 janvier, 19 h",
+          "titre": "La subida",
+          "texte": "Dernière célébration, puis les images remontent dans leur niche, clôturant la fête. Le même jour se court la course « Reyes o Reconquista 2027 » au départ du Centre diocésain des Trois Saints Rois."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Tizimín se trouve dans l'est du Yucatán ; des bus de pèlerins arrivent de Mérida pendant la fête. L'hébergement est très demandé pendant la Feria : réservez tôt ou logez dans une ville voisine (distances et liaisons à vérifier avant le départ)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 28 décembre pour la bajada, le 6 janvier pour l'ambiance la plus fervente (foule maximale), ou un jour de semaine début janvier pour voir passer les gremios plus tranquillement. Le sanctuaire ouvre de 6 h à 21 h le jour de la bajada, avec des horaires élargis annoncés pour les jours les plus chargés."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le sanctuaire est un lieu de culte : file d'attente, silence et pas de photo pendant la messe ni pendant que les fidèles prient devant les images. Les processions des gremios sont publiques, mais on ne coupe pas le cortège. Les corridas font partie de la Feria : libre à chacun de ne pas y assister."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue correcte pour entrer au sanctuaire (épaules couvertes), vêtements légers, chapeau et eau contre le soleil de midi, chaussures fermées pour la foule et le champ de foire."
+        }
+      ],
+      "le_saviez_vous": "Les Rois de Tizimín ne descendent pas qu'une fois par an : les images sont aussi descendues le 17 juin pour demander la pluie et le 17 octobre pour remercier des récoltes ; certains fidèles, après une grâce obtenue, s'engagent à revenir au sanctuaire trois années de suite."
+    }
+  }
 }

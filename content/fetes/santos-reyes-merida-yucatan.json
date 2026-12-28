@@ -38,10 +38,99 @@
     }
   ],
   "sources": [
-    "https://www.yucatan.com.mx/imagen/2026/12/16/honrara-a-sus-patrones.html"
+    "https://www.yucatan.com.mx/imagen/2026/12/16/honrara-a-sus-patrones.html",
+    "https://www.nmas.com.mx/yucatan/cultura/foro-tv-video-kupol-la-tradicion-de-yucatan-donde-bailan-con-un-cerdo-de-hasta-160-kilos/",
+    "https://yucatanmagazine.com/5-yucatan-traditions-get-heritage-status-in-unanimous-vote/",
+    "https://www.yucatan.com.mx/imagen/2025/01/14/finaliza-la-fiesta-en-honor-de-los-tres-reyes-magos.html",
+    "https://www.youtube.com/watch?v=KnhJGbn7sbo",
+    "https://www.youtube.com/watch?v=U_jrOT_B2Wo",
+    "https://www.youtube.com/watch?v=7JKAdCQVN5w"
   ],
   "featured": false,
   "added": "2026-12-28",
   "updated": "2026-12-28",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "santos-reyes-merida-yucatan.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "Le soir du 6 janvier, les images des trois Rois mages sortent en procession dans les rues de la colonia Los Reyes, à Mérida, entourées des gremios et de leurs étendards."
+    },
+    "palette": [
+      "#14213d",
+      "#f2a541",
+      "#f7f3e8",
+      "#c1121f",
+      "#2a9d8f"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À l'est de Mérida, une petite église de quartier fête Gaspard, Melchior et Balthazar pendant deux semaines : lanternes dans la nuit, gremios en habit régional, charangas et procession des Rois mages le soir du 6 janvier.",
+      "type": "fête patronale de quartier (Épiphanie), avec gremios",
+      "lieu": {
+        "ville": "Mérida (église des Santos Reyes, calle 40 x 15, colonia Los Reyes)",
+        "region": "Yucatán",
+        "pays": "Mexique",
+        "contexte": "Quartier résidentiel populaire de l'est de Mérida, aux rues droites et maisons basses colorées. La chapelle se trouve à côté d'un terrain de sport et d'un parc. Fin décembre et début janvier, c'est la saison sèche : journées chaudes, soirées plus douces, parfois rafraîchies par un « norte »."
+      },
+      "dates": {
+        "texte": "Du dimanche 27 décembre 2026 au samedi 9 janvier 2027 (l'alborada ouvre la fête le samedi 26 décembre à 23 h). Solennité le mercredi 6 janvier 2027, avec procession à 21 h.",
+        "regle": "La fête est calée sur l'Épiphanie (6 janvier). Une neuvaine et les entrées de gremios encadrent cette date. Les images descendent de leur niche au début de la fête et y remontent à la fin. Le programme est fixé chaque année par la chapelle, qui dépend de la paroisse Cristo Rey y Santa María de Guadalupe."
+      },
+      "resume": "Depuis plus de trente ans, la chapelle des Santos Reyes de la colonia Los Reyes honore les Rois mages. Selon la presse locale, c'est la fête des Rois la plus fréquentée après celle de Tizimín, grand sanctuaire de l'est du Yucatán. La fête a commencé par une neuvaine devant des images venues de Tizimín. Il y a eu aussi des corridas, supprimées depuis. Chaque soir, un gremio (confrérie de quartier, de métier ou de famille) entre à l'église avec étendards et charanga. Les membres sont en costume régional et dansent la « cabeza de cochino ». Le 6 janvier, la journée commence par les Mañanitas à l'aube et se termine par la procession des Rois dans les rues.",
+      "moment": "Le soir du 6 janvier, à 21 h, les images des trois Rois mages sortent en procession dans les rues de la colonia Los Reyes, entourées des gremios et de leurs étendards.",
+      "moments": [
+        {
+          "quand": "Samedi 26 décembre, 23 h",
+          "titre": "Alborada aux lanternes",
+          "texte": "Rendez-vous à l'angle des calles 19 et 38. Les participants viennent en tenue régionale, avec un petit farol (lanterne) ou une veladora blanche, pour ouvrir la fête dans la nuit."
+        },
+        {
+          "quand": "Dimanche 27 décembre",
+          "titre": "Kermesse et bajada des saints",
+          "texte": "Kermesse dès 7 h : tortas, tacos de carne asada, cochinita, relleno negro. À 10 h, couronnement de l'ambassadrice. À 11 h, messe de « bajada », où les images descendent de leur niche. Ensuite, groupes jaraneros et bal."
+        },
+        {
+          "quand": "28 décembre – 7 janvier, chaque soir à 20 h",
+          "titre": "Entrées des gremios",
+          "texte": "Après la neuvaine (18 h 30), un gremio différent entre chaque soir : Misioneros del Divino Niño Jesús, San Gaspar, Servidores, Familias Unidas, Comerciantes, San Baltazar, Señores, Santos Patronos, puis San Melchor le 6. Chacun vient avec étendards, charanga et costumes régionaux, et ressort le lendemain à la messe de 11 h."
+        },
+        {
+          "quand": "Mardi 5 janvier, 23 h",
+          "titre": "Sérénade aux Rois mages",
+          "texte": "La veille de la solennité, après un spectacle pour enfants à 21 h, les fidèles chantent une sérénade aux trois Rois."
+        },
+        {
+          "quand": "Mercredi 6 janvier",
+          "titre": "Solennité et procession",
+          "texte": "Messe et Mañanitas dès 6 h. Le temple est ouvert de 7 h à 21 h. Entrée du gremio San Melchor à 20 h, puis procession dans les rues à 21 h."
+        },
+        {
+          "quand": "Samedi 9 janvier, 19 h",
+          "titre": "Subida des images",
+          "texte": "Messe de « subida » : les images remontent dans leur niche. Une procession de clôture suit."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "L'église est à l'angle des calles 40 et 15, colonia Los Reyes, dans l'est de Mérida, à quelques minutes en taxi ou en VTC du centre historique. La fête est gratuite et vit d'abord pour les habitants du quartier : ce n'est pas un spectacle touristique."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le soir du 6 janvier (entrée du gremio à 20 h, procession à 21 h). Pour une ambiance plus intime, une entrée de gremio n'importe quel soir à 20 h. Pour manger, la kermesse du 27 décembre au matin."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ce sont des messes et des processions religieuses. Restez discret pendant les offices, ne coupez pas les cortèges et demandez avant de photographier de près les porteurs ou les membres des gremios. L'alborada demande une tenue régionale et une lanterne ou une bougie blanche : les visiteurs peuvent y assister en spectateurs respectueux."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers mais couvrant les épaules pour entrer dans l'église. Prévoyez une petite laine pour les soirées de « norte ». Les participants portent le costume régional : terno ou hipil brodé pour les femmes, guayabera et pantalon blanc pour les hommes."
+        }
+      ],
+      "le_saviez_vous": "La fête de Los Reyes est née d'une neuvaine devant des images venues de Tizimín, le grand sanctuaire des Rois mages du Yucatán. Les fêtes de Tizimín et les gremios du Yucatán ont été proposés en 2025 au titre du patrimoine culturel de l'État."
+    }
+  }
 }

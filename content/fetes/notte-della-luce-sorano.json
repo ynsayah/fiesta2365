@@ -5,8 +5,8 @@
     "en": "Night of Light in Sorano"
   },
   "description": {
-    "fr": "Chaque 30 décembre, le village perché de Sorano, dans la Maremme, rallume l'esprit des feux paysans d'autrefois : à 17 h 30 on embrase une « pira augurale » sur la piazza Busatti, au son des cornemuses, avec conteurs, concert et cuisine de rue, avant des feux d'artifice à 22 h 30.",
-    "en": "Every 30 December, the hilltop village of Sorano in the Maremma revives the spirit of old peasant bonfires: at 5:30 pm a 'pira augurale' (good-luck pyre) is lit in Piazza Busatti to the sound of bagpipes, with storytellers, a concert and street food, followed by fireworks at 10:30 pm."
+    "fr": "Chaque 30 décembre, le village perché de Sorano, dans la Maremme, rallume l'esprit des feux paysans d'autrefois : vers 17 h 30, on embrase une « pira augurale » sur la piazza Busatti au son des cornemuses, puis musique, cuisine de rue et vin chaud précèdent un feu d'artifice vers 22 h 30.",
+    "en": "Every 30 December, the hilltop village of Sorano in the Maremma revives the spirit of old peasant bonfires: around 5:30 pm a 'pira augurale' (good-luck pyre) is lit in Piazza Busatti to the sound of bagpipes, followed by music, street food and mulled wine before fireworks around 10:30 pm."
   },
   "country": {
     "fr": "Italie",
@@ -31,10 +31,93 @@
   "photos": [],
   "videos": [],
   "sources": [
-    "https://www.lanazione.it/grosseto/cronaca/domani-di-scena-la-58220cd5"
+    "https://www.lanazione.it/grosseto/cronaca/domani-di-scena-la-58220cd5",
+    "https://www.comune.sorano.gr.it/it/news/1788292",
+    "https://www.comune.sorano.gr.it/it/news/134966/a-sorano-si-accende-il-natale",
+    "https://maremmanews.it/attualita/2025-12-09/natale-a-sorano-dal-14-dicembre-prendono-il-via-gli-eventi-dedicati-alle-festivita-natalizie",
+    "https://www.ilgiunco.net/dal-territorio/feste-di-natale-a-sorano-tanti-eventi-e-grande-attesa-per-la-notte-della-luce/",
+    "https://www.ilgiunco.net/evento/sorano-da-laddio-allanno-vecchio-con-la-notte-della-luce/",
+    "https://www.quotidiano.net/cronaca/capodanno-sorano-notte-luce-1.532247",
+    "https://maremma-magazine.it/in-evidenza/la-magia-del-fuoco-la-notte-della-luce-illumina-e-scalda-sorano/",
+    "https://oazis.app/en/event/la-notte-della-luce",
+    "https://www.cosafareintoscana.it/manifestazioni-toscana/notte-della-luce-a-sorano-2026-mercoledi-30-dicembre/",
+    "https://www.youtube.com/watch?v=XxE4hYU_Bac"
   ],
   "featured": false,
   "added": "2026-12-28",
   "updated": "2026-12-28",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "notte-della-luce-sorano.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "La pira augurale s'embrase à la tombée de la nuit sur la piazza Busatti, au son des zampogne, devant les façades de tuf de Sorano."
+    },
+    "palette": [
+      "#0f1a33",
+      "#e8741c",
+      "#ffc35a",
+      "#a8744a",
+      "#5b3a29"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "La veille de la Saint-Sylvestre, Sorano, village de tuf accroché à sa falaise, allume un grand bûcher de vœux et fête son « Nouvel An en avance ».",
+      "type": "fête de fin d'année, rite du feu (bûcher de vœux)",
+      "lieu": {
+        "ville": "Sorano",
+        "region": "Maremme, province de Grosseto, Toscane",
+        "pays": "Italie",
+        "contexte": "Bourg médiéval aux ruelles et maisons qui semblent sortir de la roche de tuf, parfois surnommé la « Matera de la Toscane », dominé par la forteresse des Orsini. Fin décembre, nuits froides et précoces dans l'arrière-pays de la Maremme."
+      },
+      "dates": {
+        "texte": "Mercredi 30 décembre 2026 (annoncé par des agendas d'événements ; programme officiel 2026 à confirmer). Prochaine édition probable : jeudi 30 décembre 2027.",
+        "regle": "Chaque 30 décembre, veille de la Saint-Sylvestre, organisée par la commune de Sorano avec la Pro Loco."
+      },
+      "resume": "Chaque 30 décembre depuis le début des années 2000, Sorano salue l'année qui s'achève un jour avant tout le monde. Sur la piazza Busatti, une « pira augurale », un bûcher de vœux, est allumée en fin d'après-midi au son des cornemuses (zampogne). La fête rappelle les feux que les familles paysannes allumaient au crépuscule pour signaler aux voisins que tout allait bien. La soirée continue avec musique itinérante, cuisine de rue et vin chaud, puis un feu d'artifice vers 22 h 30.",
+      "moment": "La pira augurale s'embrase à la tombée de la nuit sur la piazza Busatti, au son des zampogne, devant les façades de tuf de Sorano.",
+      "moments": [
+        {
+          "quand": "Vers 17 h (horaire de 2024)",
+          "titre": "Arrivée des zampognari",
+          "texte": "Les joueurs de cornemuse ouvrent la soirée sur la piazza Busatti avec des airs de fêtes."
+        },
+        {
+          "quand": "Vers 17 h 30 (horaires de 2023 à 2025)",
+          "titre": "Allumage de la pira augurale",
+          "texte": "Le grand bûcher de vœux s'embrase pour souhaiter une bonne nouvelle année, en souvenir des feux des fermes."
+        },
+        {
+          "quand": "En soirée",
+          "titre": "Musique et cuisine de rue",
+          "texte": "Musique itinérante, conteurs ou spectacles selon les années, stands de cuisine de rue et vin chaud dans les ruelles du village."
+        },
+        {
+          "quand": "Vers 22 h 30",
+          "titre": "Feu d'artifice",
+          "texte": "Un spectacle pyrotechnique clôt la soirée. En 2025, il était suivi d'un vin chaud et d'un spumante offerts pour un toast collectif."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Sorano se trouve dans le sud de la province de Grosseto, près de Pitigliano. Il faut y aller en voiture. La fête a lieu dans le centre historique, autour de la piazza Busatti. Office du tourisme : +39 0564 633099."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez avant la tombée de la nuit pour voir l'allumage du bûcher, vers 17 h 30 les dernières années. Les horaires de 2026 restent à confirmer auprès de la commune."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête de village, gratuite et ouverte à tous. Gardez vos distances avec le bûcher et suivez les consignes des organisateurs, surtout pendant le feu d'artifice."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Manteau chaud et chaussures confortables : les nuits de fin décembre sont froides et les ruelles de tuf pavées sont en pente."
+        }
+      ],
+      "le_saviez_vous": "Autrefois, selon la tradition locale, si le feu d'une ferme ne s'allumait pas au crépuscule, les voisins accouraient : les hommes partaient de nuit pour porter secours."
+    }
+  }
 }

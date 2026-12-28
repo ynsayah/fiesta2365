@@ -19,14 +19,14 @@
       "end": "2027-01-01"
     }
   ],
-  "rule": "Chaque année du 27 décembre au 1er janvier (programme 2026-27 à confirmer).",
+  "rule": "Chaque année du 27 décembre au 1er janvier (39e édition 2026-27 confirmée).",
   "name": {
     "fr": "Festival folk de Woodford",
     "en": "Woodford Folk Festival"
   },
   "description": {
-    "fr": "Six jours et six nuits de musiques du monde, de débats et d'ateliers dans une colline reboisée au nord de Brisbane. Le festival culmine le jour de l'An avec une cérémonie au lever du soleil et le « Fire Event », où d'immenses sculptures de lanternes sont livrées aux flammes devant des milliers de spectateurs.",
-    "en": "Six days and nights of world music, talks and workshops on a reforested hillside north of Brisbane. It peaks on New Year's Day with a sunrise ceremony and the 'Fire Event', when giant lantern sculptures are set ablaze before thousands of spectators."
+    "fr": "Six jours et six nuits de musiques du monde, de débats et d'ateliers sur une colline reboisée au nord de Brisbane. Le jour de l'An, le soleil se lève au son des chants des moines tibétains, puis la cérémonie de clôture, « The Renewal », réunit des milliers de spectateurs dans la danse, la musique et la lumière.",
+    "en": "Six days and nights of world music, talks and workshops on a reforested hillside north of Brisbane. On New Year's Day, Tibetan monks chant in the sunrise, and the 'Renewal' closing ceremony then gathers thousands of spectators for dance, music and light."
   },
   "translations_machine": [],
   "photos": [],
@@ -42,10 +42,102 @@
     }
   ],
   "sources": [
-    "https://en.wikipedia.org/wiki/Woodford_Folk_Festival"
+    "https://en.wikipedia.org/wiki/Woodford_Folk_Festival",
+    "https://www.weekendnotes.com/woodford-folk-festival-2026sol27/",
+    "https://gohub.com/events/woodford-folk-festival",
+    "https://woodfordfolkfestival.com/wp-content/uploads/2025/12/WFF-Day-Guide-Grids-2526.pdf",
+    "https://woodfordfolkfestival.com/photo-gallery/ceremony/",
+    "https://www.artshub.com.au/news/features/woodfords-renewed-approach-to-ritual-2696989/",
+    "https://www.inkl.com/news/from-paddock-to-forest-how-a-music-festival-led-to-the-planting-of-100-000-trees",
+    "https://www.youtube.com/watch?v=96AjAXG9U5I",
+    "https://www.youtube.com/watch?v=Aj4w2DTptJ8",
+    "https://www.youtube.com/watch?v=iXhDAhjvduY"
   ],
   "featured": false,
   "added": "2026-12-20",
-  "updated": "2026-12-20",
-  "by": "agent"
+  "updated": "2026-12-28",
+  "by": "agent",
+  "illustration": {
+    "file": "woodford-folk-festival.svg",
+    "added": "2026-12-28",
+    "alt": {
+      "fr": "À l'aube du 1er janvier, la foule réunie sur la colline de Woodfordia accueille le premier soleil de l'année au son des chants des moines tibétains."
+    },
+    "palette": [
+      "#1f2a44",
+      "#f2a65a",
+      "#c4572e",
+      "#8c1c2b",
+      "#3f5e3a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Six jours de musique sur une colline du Queensland rendue à la forêt, puis l'an nouveau salué à l'aube par les chants de moines tibétains.",
+      "type": "festival de musiques folk et du monde, rituels du Nouvel An",
+      "lieu": {
+        "ville": "Woodford (site de Woodfordia)",
+        "region": "Queensland, région de Moreton Bay",
+        "pays": "Australie",
+        "contexte": "Un domaine d'environ 200 hectares (500 acres) dans l'arrière-pays, à environ 72 km au nord de Brisbane : une ancienne ferme laitière reboisée en forêt sèche et humide. Fin décembre, c'est le plein été austral, chaud et humide, avec des orages possibles."
+      },
+      "dates": {
+        "texte": "Du dimanche 27 décembre 2026 au vendredi 1er janvier 2027 (39e édition)",
+        "regle": "Chaque année du 27 décembre au 1er janvier, pendant six jours et six nuits."
+      },
+      "resume": "Le festival est né en 1987 à Maleny sous le nom de Maleny Folk Festival. Il s'est installé en 1994 sur une ancienne ferme laitière de Woodford, devenue Woodfordia. Chaque année, environ 2 000 artistes et plus de 120 000 visiteurs s'y retrouvent : un vrai village éphémère, avec scènes, débats, ateliers, cirque et campings. L'événement est ponctué de rituels collectifs : une cérémonie d'accueil avec un Welcome to Country des gardiens traditionnels Jinibara, trois minutes de silence aux bougies le soir du Nouvel An, une cérémonie au lever du soleil sur la colline le 1er janvier, puis une grande cérémonie de clôture le soir même.",
+      "moment": "À l'aube du 1er janvier, la foule réunie sur la colline (Hilltop) de Woodfordia accueille le premier soleil de l'année au son des chants des moines tibétains.",
+      "moments": [
+        {
+          "quand": "27 décembre, soir",
+          "titre": "Cérémonie d'accueil",
+          "texte": "Sur la grande scène Amphigrande, la cérémonie d'ouverture commence par un Welcome to Country des gardiens traditionnels Jinibara (en 2025-26, elle s'appelait « Welcome Ceremony: Yari Gari », de 19 h 30 à 20 h 30)."
+        },
+        {
+          "quand": "27 décembre – 1er janvier",
+          "titre": "Le village en musique",
+          "texte": "Des concerts folk et de musiques du monde sur les scènes Amphigrande et Luna, mais aussi des débats, du cirque, des bals brésiliens ou colombiens et un atelier de fabrication de lanternes."
+        },
+        {
+          "quand": "31 décembre, soir",
+          "titre": "Trois minutes de silence",
+          "texte": "Pendant la nuit du Nouvel An, la plus fréquentée du festival, des milliers de personnes partagent trois minutes de silence, chacune avec une petite flamme."
+        },
+        {
+          "quand": "1er janvier, avant l'aube",
+          "titre": "Cérémonie du lever du soleil",
+          "texte": "Sur la colline (Hilltop), des moines tibétains chantent pour accueillir le soleil. En 2025-26, la cérémonie avait lieu de 4 h 15 à 5 h 15 ; une méditation suit sur le Green."
+        },
+        {
+          "quand": "1er janvier, journée",
+          "titre": "Lanternes",
+          "texte": "Sous la tente de fabrication des lanternes, la journée « Lantern Making and Ceremony » avait lieu de 9 h à 16 h en 2025-26."
+        },
+        {
+          "quand": "1er janvier, soir",
+          "titre": "The Renewal, la clôture",
+          "texte": "La cérémonie de clôture réunit danse, musique, théâtre et lumières sur la colline de l'Amphigrande. Depuis 2023-24, elle remplace le « Fire Event » historique. En 2025-26, elle avait lieu de 20 h à 21 h sous le titre « The Renewal: The Beginning Is Now »."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Woodfordia se trouve à environ 72 km au nord de Brisbane. Des navettes payantes partent de Brisbane (Festival Express) et de la gare de Caboolture : vérifiez les horaires 2026-27 sur le site officiel. Les billets se prennent à la journée (à partir d'environ 145 $ AU par adulte) ou pour tout le festival, avec ou sans camping."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La nuit du 31 décembre est la plus festive et la plus chargée (jusqu'à environ 100 000 personnes). Pour la cérémonie de l'aube du 1er janvier, il faut monter sur la colline très tôt, vers 4 h."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La cérémonie d'accueil se déroule sur les terres des Jinibara : écoutez le Welcome to Country avec respect. Pendant les trois minutes de silence et les chants des moines, on se tait et on évite flashs et téléphones."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "C'est l'été austral : chapeau, crème solaire, gourde et vêtements légers. Prévoyez aussi un imperméable contre les orages, de bonnes chaussures pour les chemins de la colline et une petite lampe pour circuler la nuit."
+        }
+      ],
+      "le_saviez_vous": "Woodfordia était une ancienne ferme laitière si dégradée qu'on y trouvait difficilement de l'ombre. Depuis 1994, les bénévoles des « Woodford Treehuggers » y ont planté plus de 110 000 arbres de quelque 600 espèces."
+    }
+  }
 }
