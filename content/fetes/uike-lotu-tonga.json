@@ -1,0 +1,83 @@
+{
+  "slug": "uike-lotu-tonga",
+  "continent": "oceanie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -21.1394,
+    "lng": -175.2049
+  },
+  "place": "Églises de tout le royaume (Tongatapu, Vava'u, Ha'apai) et diaspora tongienne",
+  "country": {
+    "fr": "Tonga",
+    "en": "Tonga"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-03",
+      "end": "2027-01-09"
+    }
+  ],
+  "rule": "Première semaine de janvier, traditionnellement du premier dimanche de l'année ; dates 2027 à confirmer.",
+  "name": {
+    "fr": "Uike Lotu, la semaine de prière tongienne",
+    "en": "Uike Lotu, the Tongan Week of Prayer",
+    "es": "Uike Lotu, la semana de oración tongana",
+    "pt": "Uike Lotu, a semana de oração tonganesa",
+    "de": "Uike Lotu, die tongaische Gebetswoche",
+    "ru": "Уике Лоту, тонганская неделя молитвы",
+    "zh": "汤加祈祷周",
+    "hi": "उइके लोटू, टोंगा का प्रार्थना सप्ताह",
+    "ar": "أويكي لوتو، أسبوع الصلاة التونغي",
+    "bn": "উইকে লোতু, টোঙ্গার প্রার্থনা সপ্তাহ"
+  },
+  "description": {
+    "fr": "Aux Tonga, l'année ne commence vraiment qu'avec l'Uike Lotu : pendant une semaine, villages et familles se retrouvent à l'église deux fois par jour, à l'aube et le soir, pour des prières dites à voix haute et à l'unisson et des hymnes polyphoniques puissants. Chaque office est suivi d'un repas partagé, et les communautés tongiennes de la diaspora perpétuent ce rendez-vous.",
+    "en": "In Tonga the year only truly begins with Uike Lotu: for a week, villages and families meet at church twice a day, at dawn and in the evening, for prayers said aloud in unison and powerful polyphonic hymns. Each service is followed by a shared meal, and Tongan diaspora communities keep the custom alive.",
+    "es": "Durante la primera semana del año, los tonganos rezan en voz alta al alba y al anochecer, con himnos polifónicos y comidas compartidas.",
+    "pt": "Na primeira semana do ano, os tonganeses rezam em voz alta ao amanhecer e ao anoitecer, com hinos polifónicos e refeições partilhadas.",
+    "de": "In der ersten Januarwoche beten die Tongaer morgens und abends laut im Chor, mit mehrstimmigen Hymnen und gemeinsamen Mahlzeiten.",
+    "ru": "В первую неделю года тонганцы молятся вслух на рассвете и вечером, с многоголосыми гимнами и общими трапезами.",
+    "zh": "每年第一周，汤加人在黎明和傍晚齐声祈祷，唱多声部圣诗并共享餐食。",
+    "hi": "साल के पहले सप्ताह में टोंगा के लोग भोर और शाम को एक स्वर में ज़ोर से प्रार्थना करते हैं, बहुस्वरीय भजन गाते और साथ भोजन करते हैं।",
+    "ar": "في الأسبوع الأول من العام يصلي التونغيون بصوت عالٍ عند الفجر والمساء، مع تراتيل متعددة الأصوات ووجبات مشتركة.",
+    "bn": "বছরের প্রথম সপ্তাহে টোঙ্গার মানুষ ভোর ও সন্ধ্যায় সমস্বরে উচ্চস্বরে প্রার্থনা করে, বহুস্বর স্তোত্র গায় ও একসঙ্গে খায়।"
+  },
+  "photos": [
+    {
+      "file": "FWC chapel 'utulau.JPG",
+      "caption": {
+        "fr": "Chapelle de l'Église wesleyenne libre à 'Utulau"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Church of Tonga.jpg",
+      "caption": {
+        "fr": "Église aux Tonga"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://calpacumc.org/news-events/news/news-archive/uike-lotu-a-tongan-kick-off-of-the-new-year-with-week-of-prayer/"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "by": "agent"
+}

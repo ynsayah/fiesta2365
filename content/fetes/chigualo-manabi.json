@@ -1,0 +1,81 @@
+{
+  "slug": "chigualo-manabi",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -1.0546,
+    "lng": -80.4545
+  },
+  "place": "Campagnes montubias de Manabí (Portoviejo, Calceta, Tosagua…)",
+  "country": {
+    "fr": "Équateur",
+    "en": "Ecuador"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-25",
+      "end": "2027-02-02"
+    }
+  ],
+  "rule": "De Noël au 2 février (Chandeleur), dans les maisons et villages ; chaque famille fixe sa veillée.",
+  "name": {
+    "fr": "Les chigualos de Manabí",
+    "en": "Chigualos of Manabí",
+    "es": "Los chigualos de Manabí",
+    "pt": "Os chigualos de Manabí",
+    "de": "Die Chigualos von Manabí",
+    "ru": "Чигуало в Манаби",
+    "zh": "马纳比的奇瓜洛",
+    "hi": "मनाबी के चिगुआलो",
+    "ar": "احتفالات التشيغوالو في مانابي",
+    "bn": "মানাবির চিগুয়ালো"
+  },
+  "description": {
+    "fr": "Dans les campagnes montubias de la côte équatorienne, de Noël à la Chandeleur, les familles veillent devant la crèche de l'Enfant Jésus : on y récite des décimas improvisées, chante des chigualos (les « villancicos » manabites), danse en ronde et joue à des jeux de gages, entre biscuits et liqueurs maison. Ce patrimoine rural, aujourd'hui en voie de reconnaissance, se clôt par le « dépouillement » de la crèche.",
+    "en": "In the montubio countryside of Ecuador's coast, from Christmas to Candlemas, families keep vigil before the Christ Child's crib, reciting improvised décimas, singing chigualos (Manabí's carols), dancing in rounds and playing forfeit games over home-made biscuits and liqueurs. This rural heritage, now on its way to official recognition, ends with the 'undressing' of the crib.",
+    "es": "De Navidad a la Candelaria, las familias montubias de Manabí velan al Niño Dios con décimas, cantos de chigualo, rondas y juegos.",
+    "pt": "Do Natal à Candelária, as famílias montubias de Manabí velam o Menino Jesus com décimas, cantos de chigualo, rodas e jogos.",
+    "de": "Von Weihnachten bis Mariä Lichtmess wachen Montubio-Familien in Manabí beim Christkind mit Dezimen, Chigualo-Liedern, Reigentänzen und Spielen.",
+    "ru": "От Рождества до Сретения семьи монтубио в Манаби бодрствуют у яслей Младенца с децимами, песнями чигуало, хороводами и играми.",
+    "zh": "从圣诞到圣烛节，马纳比的蒙图维奥家庭在圣婴马槽前守夜，吟诵十行诗、唱奇瓜洛、跳圆圈舞。",
+    "hi": "क्रिसमस से कैंडलमस तक मनाबी के मोंटुबियो परिवार बाल यीशु की झाँकी के आगे दशपदी कविताओं, चिगुआलो गीतों, घेरा नृत्य और खेलों के साथ जागरण करते हैं।",
+    "ar": "من الميلاد حتى عيد الشموع تسهر عائلات المونتوبيو في مانابي أمام مغارة الطفل يسوع بالأشعار والأغاني والرقص الدائري والألعاب.",
+    "bn": "বড়দিন থেকে ক্যান্ডেলমাস পর্যন্ত মানাবির মন্টুবিও পরিবারগুলো শিশু যিশুর গোশালার সামনে কবিতা, চিগুয়ালো গান, বৃত্তনৃত্য ও খেলায় রাত জাগে।"
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "iTN8t6qL6SA"
+    },
+    {
+      "id": "U_V8liNLT-0"
+    },
+    {
+      "id": "Z7YJK6RVCaE"
+    },
+    {
+      "id": "oXLHPFEYQlo"
+    }
+  ],
+  "sources": [
+    "https://www.elcomercio.com/tendencias/chigualo-navidad-manabi-patrimoniointangible-intercultural",
+    "https://www.elcomercio.com/tendencias/celebraciones-findeano-imbabura-indigenas-sierranorte",
+    "https://www.eldiario.ec/manabi/chigualo-manabita-avanza-en-su-proceso-para-ser-reconocido-como-patrimonio-cultural-inmaterial-03122025/"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "by": "agent"
+}

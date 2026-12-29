@@ -1,0 +1,79 @@
+{
+  "slug": "gloecklerlauf-ebensee",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 47.8086,
+    "lng": 13.7728
+  },
+  "place": "Ebensee am Traunsee (Salzkammergut, Haute-Autriche)",
+  "country": {
+    "fr": "Autriche",
+    "en": "Austria"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-05",
+      "end": "2027-01-05"
+    }
+  ],
+  "rule": "Chaque 5 janvier, veille de l'Épiphanie ; départ au coup de canon à 18 h, par tous les temps.",
+  "name": {
+    "fr": "Le Glöcklerlauf d'Ebensee",
+    "en": "Ebensee Glöcklerlauf",
+    "es": "El Glöcklerlauf de Ebensee",
+    "pt": "O Glöcklerlauf de Ebensee",
+    "de": "Ebenseer Glöcklerlauf",
+    "ru": "Глёклерлауф в Эбензее",
+    "zh": "埃本塞铃铛人游行",
+    "hi": "एबेनज़े का ग्लॉकलरलाउफ़",
+    "ar": "موكب حاملي الأجراس في إيبنزي",
+    "bn": "এবেনজের গ্লকলারলাউফ"
+  },
+  "description": {
+    "fr": "Le soir du 5 janvier, dernière des « nuits rauques », des groupes d'hommes en blanc courent dans les rues d'Ebensee, coiffés de chapeaux géants en papier de soie découpé, éclairés de l'intérieur comme des vitraux, jusqu'à 2 m de haut et 20 kg. Les cloches à leur ceinture chassent les mauvais esprits et appellent la bénédiction sur les maisons ; le rite est inscrit au patrimoine immatériel autrichien.",
+    "en": "On the evening of 5 January, the last of the 'rough nights', groups of men in white run through the streets of Ebensee wearing giant caps of cut tissue paper, lit from inside like stained glass, up to 2 m tall and 20 kg. The bells on their belts drive away evil spirits and call down blessings on the houses; the rite is on Austria's intangible heritage list.",
+    "es": "La noche del 5 de enero, hombres de blanco corren con enormes gorros de papel iluminados desde dentro y cencerros para ahuyentar a los malos espíritus.",
+    "pt": "Na noite de 5 de janeiro, homens de branco correm com enormes chapéus de papel iluminados por dentro e chocalhos para afastar os maus espíritos.",
+    "de": "Am Abend des 5. Januar laufen weiß gekleidete Glöckler mit riesigen, von innen beleuchteten Papierkappen und Glocken durch Ebensee, um böse Geister zu vertreiben.",
+    "ru": "Вечером 5 января мужчины в белом бегут по Эбензее в огромных светящихся бумажных колпаках и с колокольчиками, изгоняя злых духов.",
+    "zh": "1月5日夜，身着白衣的男子头戴内部点亮的巨型纸帽、腰系铃铛奔跑过街，驱逐恶灵。",
+    "hi": "5 जनवरी की शाम सफ़ेद वस्त्रों में पुरुष भीतर से रोशन विशाल काग़ज़ी टोपियाँ और घंटियाँ पहनकर बुरी आत्माओं को भगाने दौड़ते हैं।",
+    "ar": "مساء 5 يناير يجري رجال بالأبيض بقبعات ورقية عملاقة مضاءة من الداخل وأجراس لطرد الأرواح الشريرة.",
+    "bn": "৫ জানুয়ারি সন্ধ্যায় সাদা পোশাকের পুরুষেরা ভেতর থেকে আলোকিত বিশাল কাগজের টুপি ও ঘণ্টা নিয়ে অশুভ আত্মা তাড়াতে দৌড়ায়।"
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "gIaXNeUCU3E"
+    },
+    {
+      "id": "9BbxlvWbKMc"
+    },
+    {
+      "id": "OwfHtUZdilk"
+    },
+    {
+      "id": "oG0iKQiCXVE"
+    }
+  ],
+  "sources": [
+    "https://www.salzkammergut.at/en/oesterreich-veranstaltung/detail/430166061/ebenseer-gloecklerlauf-traditional-parade.html?type=2026"
+  ],
+  "featured": true,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "by": "agent"
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "festival-glace-neige-harbin",
+  "continent": "asie",
+  "category": "lumieres",
+  "fame": "celebre",
+  "geo": {
+    "lat": 45.7836,
+    "lng": 126.5694
+  },
+  "place": "Harbin (Heilongjiang) : Monde de glace et de neige, île du Soleil, parc Zhaolin",
+  "country": {
+    "fr": "Chine",
+    "en": "China"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-05",
+      "end": "2027-02-28"
+    }
+  ],
+  "rule": "Ouverture officielle chaque 5 janvier ; les sites restent ouverts jusqu'à fin février selon la météo.",
+  "name": {
+    "fr": "Festival international de glace et de neige de Harbin",
+    "en": "Harbin International Ice and Snow Festival",
+    "es": "Festival Internacional de Hielo y Nieve de Harbin",
+    "pt": "Festival Internacional de Gelo e Neve de Harbin",
+    "de": "Internationales Eis- und Schneefestival Harbin",
+    "ru": "Харбинский международный фестиваль льда и снега",
+    "zh": "哈尔滨国际冰雪节",
+    "hi": "हार्बिन अंतरराष्ट्रीय बर्फ़ और हिम महोत्सव",
+    "ar": "مهرجان هاربين الدولي للجليد والثلج",
+    "bn": "হারবিন আন্তর্জাতিক বরফ ও তুষার উৎসব"
+  },
+  "description": {
+    "fr": "Par −20 °C, Harbin bâtit chaque hiver une ville éphémère avec des blocs taillés dans la glace de la rivière Songhua : palais, pagodes et toboggans géants s'illuminent de LED la nuit. Né en 1963 des lanternes de glace des pêcheurs mandchous, le festival s'ouvre officiellement le 5 janvier avec feux d'artifice, sculpteurs du monde entier et baignades dans l'eau glacée.",
+    "en": "At −20 °C Harbin builds an ephemeral city each winter from blocks cut out of the frozen Songhua River: palaces, pagodas and giant slides glow with LEDs at night. Born in 1963 from the ice lanterns of Manchu fishermen, the festival officially opens on 5 January with fireworks, sculptors from around the world and winter swimming in icy water.",
+    "es": "A −20 °C, Harbin levanta una ciudad efímera con bloques de hielo del río Songhua, iluminada de noche; se inaugura cada 5 de enero.",
+    "pt": "A −20 °C, Harbin ergue uma cidade efémera com blocos de gelo do rio Songhua, iluminada à noite; abre a cada 5 de janeiro.",
+    "de": "Bei −20 °C baut Harbin aus Eisblöcken des Songhua-Flusses eine nachts leuchtende Stadt; offizielle Eröffnung ist jeden 5. Januar.",
+    "ru": "При −20 °C Харбин возводит из льда реки Сунгари светящийся по ночам город; официальное открытие — каждое 5 января.",
+    "zh": "零下二十度，哈尔滨用松花江冰块筑起夜晚灯火璀璨的冰城，每年1月5日正式开幕。",
+    "hi": "−20 °C में हार्बिन सोंगहुआ नदी की बर्फ़ से रात में जगमगाता शहर बनाता है; हर 5 जनवरी को औपचारिक उद्घाटन होता है।",
+    "ar": "في درجة −20 تبني هاربين مدينة مضيئة ليلاً من جليد نهر سونغهوا، ويُفتتح المهرجان رسمياً كل 5 يناير.",
+    "bn": "−২০ °সে-তে হারবিন সোংহুয়া নদীর বরফ দিয়ে রাতে ঝলমলে শহর গড়ে; প্রতি ৫ জানুয়ারি আনুষ্ঠানিক উদ্বোধন।"
+  },
+  "photos": [
+    {
+      "file": "Snow steam train, Harbin International Ice and Snow Sculpture Festival (3237649999).jpg",
+      "caption": {
+        "fr": "Locomotive sculptée dans la neige"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Harbin International Snow And Ice Festival (196186661).jpeg",
+      "caption": {
+        "fr": "Sculptures de glace illuminées"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Ice Snow World.jpg",
+      "caption": {
+        "fr": "Le Monde de glace et de neige"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "nCNiimh4MNU"
+    },
+    {
+      "id": "Gmx181yCHGM"
+    },
+    {
+      "id": "N0vSkGageq4"
+    },
+    {
+      "id": "YTfRDKPZoTY"
+    }
+  ],
+  "sources": [
+    "https://nationaltoday.com/harbin-ice-festival/",
+    "https://www.chinahighlights.com/harbin/attraction/harbin-international-ice-and-snow-festival.htm"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "by": "agent"
+}

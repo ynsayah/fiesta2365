@@ -1,0 +1,105 @@
+{
+  "slug": "liwa-international-festival",
+  "continent": "moyen-orient",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 22.98,
+    "lng": 54.03
+  },
+  "place": "Tal Moreeb, Liwa (région d'Al Dhafra, Abou Dhabi)",
+  "country": {
+    "fr": "Émirats arabes unis",
+    "en": "United Arab Emirates"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-11",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "Chaque hiver de mi-décembre au début janvier au pied de la dune de Moreeb ; édition 2027 du 11 décembre 2026 au 2 janvier 2027.",
+  "name": {
+    "fr": "Festival international de Liwa",
+    "en": "Liwa International Festival",
+    "es": "Festival Internacional de Liwa",
+    "pt": "Festival Internacional de Liwa",
+    "de": "Internationales Liwa-Festival",
+    "ru": "Международный фестиваль Лива",
+    "zh": "利瓦国际节",
+    "hi": "लिवा अंतरराष्ट्रीय महोत्सव",
+    "ar": "مهرجان ليوا الدولي",
+    "bn": "লিওয়া আন্তর্জাতিক উৎসব"
+  },
+  "description": {
+    "fr": "Au cœur du désert du Rub al-Khali, Tal Moreeb, l'une des plus hautes dunes du monde (environ 300 m), devient l'arène de courses de 4x4 et de motos qui escaladent sa pente vertigineuse. Autour, un village du patrimoine présente fauconnerie, poésie nabati, artisanat et café émirien, et les nuits s'illuminent de spectacles de drones et de feux d'artifice ; la finale des courses se joue du 30 décembre au 2 janvier.",
+    "en": "In the heart of the Empty Quarter, Tal Moreeb, one of the world's tallest dunes (about 300 m), becomes the arena for 4x4s and motorbikes racing up its dizzying slope. Around it a heritage village shows falconry, Nabati poetry, crafts and Emirati coffee, and the nights glow with drone shows and fireworks; the race finals run from 30 December to 2 January.",
+    "es": "En el Rub al-Jali, la gigantesca duna de Moreeb acoge carreras de 4x4 cuesta arriba, cetrería, poesía nabati y espectáculos nocturnos de drones.",
+    "pt": "No Rub al-Khali, a gigantesca duna de Moreeb recebe corridas de 4x4 encosta acima, falcoaria, poesia nabati e espetáculos noturnos de drones.",
+    "de": "In der Rub al-Chali wird die riesige Moreeb-Düne zur Arena für Bergrennen mit Geländewagen, ergänzt durch Falknerei, Nabati-Poesie und nächtliche Drohnenshows.",
+    "ru": "В пустыне Руб-эль-Хали гигантская дюна Мореб становится ареной гонок внедорожников вверх по склону, а также соколиной охоты, поэзии набати и ночных шоу дронов.",
+    "zh": "在鲁卜哈利沙漠，巨大的莫利卜沙丘上演越野车爬坡赛，还有猎鹰、纳巴蒂诗歌和夜间无人机表演。",
+    "hi": "रुब अल-ख़ाली रेगिस्तान में विशाल मोरीब टीले पर 4x4 चढ़ाई दौड़, बाज़बानी, नबती कविता और रात में ड्रोन शो होते हैं।",
+    "ar": "في الربع الخالي يتحول تل مرعب إلى حلبة لسباقات صعود السيارات، مع الصقارة والشعر النبطي وعروض الطائرات المسيّرة ليلاً.",
+    "bn": "রুব আল-খালি মরুভূমিতে বিশাল মোরিব বালিয়াড়িতে ৪x৪ গাড়ির চড়াই দৌড়, বাজপাখি শিকার, নাবাতি কবিতা ও রাতের ড্রোন শো হয়।"
+  },
+  "photos": [
+    {
+      "file": "Liwa Sports Club Car Sand Race in Liwa International Festival 2022.jpg",
+      "caption": {
+        "fr": "Course de voitures sur le sable, festival de Liwa 2022"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Moreeb dunes.jpg",
+      "caption": {
+        "fr": "Les dunes de Moreeb"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Moreeb.jpg",
+      "caption": {
+        "fr": "Tal Moreeb"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "JptHwUkNpsY"
+    },
+    {
+      "id": "Fq1zmXVFcH4"
+    },
+    {
+      "id": "D-wIE5L7GhE"
+    },
+    {
+      "id": "CHXgaQnHSrA"
+    }
+  ],
+  "sources": [
+    "https://tradearabia.com/News/488185/Liwa-International-Festival-2027-to-run-from-December-11-to-January-2",
+    "https://www.khaleejtimes.com/uae/uaes-liwa-festival-2027-guide-free-entry-6000-drone-shows-camping-fireworks"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "by": "agent"
+}

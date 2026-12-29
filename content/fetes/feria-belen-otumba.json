@@ -1,0 +1,73 @@
+{
+  "slug": "feria-belen-otumba",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 19.698,
+    "lng": -98.756
+  },
+  "place": "Belén, municipalité d'Otumba (État de Mexico)",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-04"
+    }
+  ],
+  "rule": "Début janvier, autour de la fête de l'Enfant Jésus ; édition 2027 du 1er au 4 janvier.",
+  "name": {
+    "fr": "La foire de Belén d'Otumba",
+    "en": "Belén Fair of Otumba",
+    "es": "Feria de Belén de Otumba",
+    "pt": "Feira de Belén de Otumba",
+    "de": "Belén-Messe von Otumba",
+    "ru": "Ярмарка Белен в Отумбе",
+    "zh": "奥通巴贝伦集市",
+    "hi": "ओतुम्बा का बेलेन मेला",
+    "ar": "معرض بيلين في أوتومبا",
+    "bn": "ওতুম্বার বেলেন মেলা"
+  },
+  "description": {
+    "fr": "Dans les plaines de maguey proches de Teotihuacan, le village de Belén fête chaque début janvier ses saints patrons, le Divino Niño Emmanuel et le Divino Niño Jesús. Processions, messes et mañanitas alternent avec bals populaires gratuits où se succèdent orchestres norteños et bandas, dans l'ambiance d'une fête villageoise du haut plateau mexicain.",
+    "en": "In the maguey plains near Teotihuacan, the village of Belén celebrates its patron saints, the Divino Niño Emmanuel and the Divino Niño Jesús, every early January. Processions, masses and mañanitas alternate with free open-air dances where norteño groups and bandas take turns, in the mood of a Mexican highland village fiesta.",
+    "es": "Cerca de Teotihuacan, Belén honra al Divino Niño Emmanuel y al Divino Niño Jesús con procesiones, misas y bailes gratuitos de norteño y banda.",
+    "pt": "Perto de Teotihuacan, Belén honra o Divino Niño Emmanuel e o Divino Niño Jesús com procissões, missas e bailes gratuitos de norteño e banda.",
+    "de": "Nahe Teotihuacan ehrt Belén das Divino Niño Emmanuel und das Divino Niño Jesús mit Prozessionen, Messen und kostenlosen Tanzabenden mit Norteño- und Banda-Musik.",
+    "ru": "Близ Теотиуакана село Белен чтит Божественного Младенца процессиями, мессами и бесплатными танцами под нортеньо и банду.",
+    "zh": "在特奥蒂瓦坎附近，贝伦村以游行、弥撒和免费的北部音乐舞会纪念圣婴。",
+    "hi": "तेओतिहुआकान के पास बेलेन गाँव दिव्य बालक की स्मृति में शोभायात्राएँ, मिस्सा और मुफ़्त नोर्तेनो-बांदा नृत्य आयोजित करता है।",
+    "ar": "قرب تيوتيهواكان تكرّم قرية بيلين الطفل الإلهي بالمواكب والقداسات وحفلات رقص مجانية على موسيقى النورتينيو والباندا.",
+    "bn": "তেওতিহুয়াকানের কাছে বেলেন গ্রাম দিব্য শিশুর সম্মানে শোভাযাত্রা, মিসা ও বিনামূল্যে নর্তেনো-বান্দা নাচের আয়োজন করে।"
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "lqK2KjT6ijc"
+    },
+    {
+      "id": "TQOUgNhvA7E"
+    }
+  ],
+  "sources": [
+    "https://www.chilango.com/que-hacer/donde-habra-ferias-en-cdmx-y-edomex-lanzate-a-estas-para-arrancar-el-2027/"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "by": "agent"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "santos-reyes-cajititlan",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 20.4317,
+    "lng": -103.315
+  },
+  "place": "Cajititlán, Tlajomulco de Zúñiga (Jalisco)",
+  "country": {
+    "fr": "Mexique",
+    "en": "Mexico"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-08"
+    }
+  ],
+  "rule": "Chaque année du 31 décembre au 8 janvier ; temps fort le 7 janvier avec la promenade des Rois sur la lagune.",
+  "name": {
+    "fr": "Les Rois mages de Cajititlán",
+    "en": "Feast of the Holy Kings of Cajititlán",
+    "es": "Fiesta de los Santos Reyes de Cajititlán",
+    "pt": "Festa dos Santos Reis de Cajititlán",
+    "de": "Fest der Heiligen Drei Könige von Cajititlán",
+    "ru": "Праздник Святых Царей в Кахититлане",
+    "zh": "卡希蒂特兰圣三王节",
+    "hi": "काहितित्लान का पवित्र राजाओं का पर्व",
+    "ar": "عيد الملوك المجوس في كاخيتيتلان",
+    "bn": "কাহিতিত্লানের পবিত্র রাজাদের উৎসব"
+  },
+  "description": {
+    "fr": "Depuis plus de 400 ans, les statues de Melchior, Gaspard et Balthazar, sculptées en bois de mezquite en 1587, quittent leur sanctuaire au bord de la lagune de Cajititlán. Dix jours de messes, danses et pèlerinages culminent le 7 janvier, quand les trois Rois embarquent sur des canots pour un tour de quatre heures de la lagune, bénissant pluie et pêche devant plus d'un million de fidèles.",
+    "en": "For over 400 years the statues of Melchior, Caspar and Balthazar, carved in mesquite wood in 1587, have left their sanctuary on the shore of Lake Cajititlán. Ten days of masses, dances and pilgrimages peak on 7 January, when the three Kings board canoes for a four-hour tour of the lake, blessing rain and fishing before more than a million faithful.",
+    "es": "Las imágenes de los tres Reyes, talladas en mezquite en 1587, recorren el pueblo y el 7 de enero navegan en lancha por la laguna de Cajititlán ante más de un millón de fieles.",
+    "pt": "As imagens dos três Reis, esculpidas em algaroba em 1587, percorrem a vila e, a 7 de janeiro, navegam de barco pela lagoa de Cajititlán diante de mais de um milhão de fiéis.",
+    "de": "Die 1587 aus Mesquiteholz geschnitzten Figuren der Drei Könige ziehen durch das Dorf und fahren am 7. Januar vor über einer Million Gläubigen im Boot über die Lagune von Cajititlán.",
+    "ru": "Статуи трёх волхвов, вырезанные из мескита в 1587 году, проходят по селу, а 7 января плывут на лодках по лагуне Кахититлан перед более чем миллионом паломников.",
+    "zh": "1587年用牧豆木雕成的三王像巡游村庄，1月7日乘船环游卡希蒂特兰湖，百万信众前来朝圣。",
+    "hi": "1587 में मेस्काइट लकड़ी से बनी तीन राजाओं की मूर्तियाँ गाँव में घूमती हैं और 7 जनवरी को दस लाख से अधिक श्रद्धालुओं के सामने नाव से झील की सैर करती हैं।",
+    "ar": "تجوب تماثيل الملوك الثلاثة المنحوتة من خشب المسكيت عام 1587 القرية، وفي 7 يناير تبحر بالقوارب في بحيرة كاخيتيتلان أمام أكثر من مليون حاج.",
+    "bn": "১৫৮৭ সালে মেসকিট কাঠে খোদাই করা তিন রাজার মূর্তি গ্রাম ঘোরে এবং ৭ জানুয়ারি দশ লক্ষাধিক ভক্তের সামনে নৌকায় লেগুন পরিক্রমা করে।"
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "MV8Nwa7wZeY"
+    },
+    {
+      "id": "UsLdWtcksJU"
+    },
+    {
+      "id": "svV6PL-fi0Y"
+    },
+    {
+      "id": "IZM4SJBk33I"
+    }
+  ],
+  "sources": [
+    "https://www.adn40.mx/tiempo-libre/2026-12-25/el-pueblo-de-jalisco-donde-los-reyes-magos-salen-a-pasear-en-lancha-la-fiesta-de-cajititlan-que-cumple-mas-de-400-anos/",
+    "https://www.milenio.com/politica/comunidad/origen-fiesta-reyes-magos-cajititlan-jalisco"
+  ],
+  "featured": true,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "by": "agent"
+}

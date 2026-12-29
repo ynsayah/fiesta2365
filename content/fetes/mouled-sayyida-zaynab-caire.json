@@ -1,0 +1,97 @@
+{
+  "slug": "mouled-sayyida-zaynab-caire",
+  "continent": "afrique",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 30.0335,
+    "lng": 31.242
+  },
+  "place": "Quartier et mosquée Sayyida Zaynab, Le Caire",
+  "country": {
+    "fr": "Égypte",
+    "en": "Egypt"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-30",
+      "end": "2027-01-05"
+    }
+  ],
+  "rule": "Mois hégirien de rajab ; nuit finale le dernier mardi de rajab (13 janvier en 2026). Pour 1448, estimée au 5 janvier 2027 : date à confirmer.",
+  "name": {
+    "fr": "Le mouled de Sayyida Zaynab",
+    "en": "Mawlid of Sayyida Zaynab",
+    "es": "El mawlid de Sayyida Zaynab",
+    "pt": "O mawlid de Sayyida Zaynab",
+    "de": "Mulid der Sayyida Zainab",
+    "ru": "Мулид Сайиды Зейнаб",
+    "zh": "赛义达·宰娜卜诞辰节",
+    "hi": "सैयदा ज़ैनब का मौलिद",
+    "ar": "مولد السيدة زينب",
+    "bn": "সাইয়্যেদা জয়নাবের মাওলিদ"
+  },
+  "description": {
+    "fr": "Chaque mois de rajab, le quartier populaire du Caire qui porte son nom célèbre Sayyida Zaynab, petite-fille du Prophète et « mère des faibles », par une semaine de mouled soufi. Tentes de confréries, cercles de dhikr, chantres, derviches tourneurs, manèges et sucreries (halawa et pois chiches) envahissent les rues jusqu'à la « grande nuit » finale, où des centaines de milliers de fidèles venus de toute l'Égypte se pressent autour de la mosquée.",
+    "en": "Every month of Rajab, the working-class Cairo district that bears her name celebrates Sayyida Zaynab, the Prophet's granddaughter and 'mother of the helpless', with a week-long Sufi mawlid. Brotherhood tents, dhikr circles, chanters, whirling dervishes, fairground rides and sweets fill the streets until the final 'big night', when hundreds of thousands of pilgrims from all over Egypt crowd around the mosque.",
+    "es": "Cada rajab, El Cairo celebra a Sayyida Zaynab, nieta del Profeta, con una semana de dhikr sufí, cantos, derviches y feria en torno a su mezquita.",
+    "pt": "Em cada rajab, o Cairo celebra Sayyida Zaynab, neta do Profeta, com uma semana de dhikr sufi, cânticos, dervixes e feira em torno da sua mesquita.",
+    "de": "Jeden Radschab feiert Kairo Sayyida Zainab, die Enkelin des Propheten, mit einer Woche Sufi-Dhikr, Gesängen, Derwischen und Jahrmarkt rund um ihre Moschee.",
+    "ru": "Каждый раджаб Каир чествует Сайиду Зейнаб, внучку Пророка, неделей суфийского зикра, песнопений, дервишей и ярмарки вокруг её мечети.",
+    "zh": "每逢拉贾布月，开罗以一周的苏菲赞念、吟唱、旋转舞与集市纪念先知外孙女赛义达·宰娜卜。",
+    "hi": "हर रजब में काहिरा पैग़ंबर की नवासी सैयदा ज़ैनब को उनकी मस्जिद के आसपास सूफ़ी ज़िक्र, क़व्वाली, दरवेशों और मेले के एक सप्ताह से याद करता है।",
+    "ar": "في كل رجب يحتفل حي السيدة زينب بالقاهرة بحفيدة النبي أسبوعاً من حلقات الذكر والإنشاد والدراويش والموالد حول مسجدها.",
+    "bn": "প্রতি রজবে কায়রো নবীর নাতনি সাইয়্যেদা জয়নাবকে তাঁর মসজিদ ঘিরে এক সপ্তাহের সুফি জিকির, গান, দরবেশ ও মেলায় স্মরণ করে।"
+  },
+  "photos": [
+    {
+      "file": "Mosque of Sayeda Zainab, Cairo.JPG",
+      "caption": {
+        "fr": "La mosquée Sayyida Zaynab"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Sayeda Zainab Mosque 025.JPG",
+      "caption": {
+        "fr": "Mosquée Sayyida Zaynab"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "E_ngkMz2ur8"
+    },
+    {
+      "id": "cyBWrRdH9N4"
+    },
+    {
+      "id": "zBv6kCoiVrw"
+    },
+    {
+      "id": "Xwzohj9_yVI"
+    }
+  ],
+  "sources": [
+    "https://www.egypttelegraph.com/article/211229/%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%AE%D8%AA%D8%A7%D9%85%D9%8A%D8%A9-%D9%84%D9%85%D9%88%D9%84%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A9-%D8%B2%D9%8A%D9%86%D8%A8-2026",
+    "https://gate.ahram.org.eg/News/5459759.aspx"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-29",
+  "updated": "2026-12-29",
+  "by": "agent"
+}
