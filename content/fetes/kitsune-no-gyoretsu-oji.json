@@ -33,8 +33,8 @@
     "bn": "ওজির শেয়াল শোভাযাত্রা"
   },
   "description": {
-    "fr": "Selon la légende d'Edo, peinte par Hiroshige, les renards messagers d'Inari se rassemblaient la nuit du Nouvel An sous un micocoulier d'Ōji, leurs feux follets annonçant la récolte. Depuis 1993, les habitants rejouent la scène : à minuit, un cortège masqué ou maquillé en renards, lanternes à la main, marche au son des clochettes jusqu'au sanctuaire Ōji Inari pour la première prière de l'année.",
-    "en": "According to an Edo legend painted by Hiroshige, Inari's fox messengers gathered on New Year's night under a hackberry tree in Ōji, their foxfires foretelling the harvest. Since 1993 locals have re-enacted the scene: at midnight a procession in fox masks or make-up, lanterns in hand, walks to the sound of bells to Ōji Inari shrine for the first prayer of the year.",
+    "fr": "Selon une légende d'Edo peinte par Hiroshige, les renards du Kantō se rassemblaient la nuit du Nouvel An sous un micocoulier d'Ōji pour revêtir leurs habits de cérémonie avant de monter au sanctuaire Ōji Inari, trahis par leurs feux follets. Depuis 1993, environ 250 participants inscrits, en tenue japonaise et masqués ou maquillés en renard, partent à minuit du sanctuaire Shōzoku Inari avec des lanternes jaunes jusqu'à Ōji Inari pour la première prière de l'année.",
+    "en": "According to an Edo legend painted by Hiroshige, the foxes of the Kantō gathered on New Year's Eve under a hackberry tree in Ōji to don their ceremonial robes before climbing to Ōji Inari shrine, betrayed by their will-o'-the-wisps. Since 1993, some 250 registered participants in Japanese dress, fox-masked or made up as foxes, leave Shōzoku Inari shrine at midnight with yellow lanterns and walk to Ōji Inari for the first prayer of the year.",
     "es": "A medianoche del 31 de diciembre, un cortejo con máscaras de zorro y faroles camina hasta el santuario Ōji Inari, recreando una leyenda pintada por Hiroshige.",
     "pt": "À meia-noite de 31 de dezembro, um cortejo com máscaras de raposa e lanternas caminha até ao santuário Ōji Inari, recriando uma lenda pintada por Hiroshige.",
     "de": "Um Mitternacht am 31. Dezember zieht eine Prozession mit Fuchsmasken und Laternen zum Ōji-Inari-Schrein und lässt eine von Hiroshige gemalte Legende aufleben.",
@@ -85,7 +85,16 @@
     }
   ],
   "sources": [
-    "https://www.gotokyo.org/en/spot/ev107/index.html"
+    "https://www.gotokyo.org/en/spot/ev107/index.html",
+    "https://san-tatsu.jp/news/591145/",
+    "https://san-tatsu.jp/news/492821/",
+    "https://www.gotokyo.org/jp/spot/ev107/index.html",
+    "https://www.timeout.com/tokyo/things-to-do/oji-fox-parade",
+    "https://www.tokyoweekender.com/things-to-do-in-tokyo/oji-fox-parade-new-year-tradition/",
+    "https://www.nippon.com/en/articles/-/16593",
+    "https://tokyo.digi-joho.com/travel/event-updates/fox-parade-at-oji.html",
+    "https://www.youtube.com/watch?v=MO0HUbBehdE",
+    "https://www.youtube.com/watch?v=LebDEF2iB7s"
   ],
   "featured": true,
   "translations_machine": [
@@ -100,5 +109,83 @@
   ],
   "added": "2026-12-29",
   "updated": "2026-12-29",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "kitsune-no-gyoretsu-oji.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "À minuit, le cortège des renards en kimono, masqués de blanc et lanternes jaunes à la main, quitte le petit sanctuaire Shōzoku Inari sous le grand micocoulier."
+    },
+    "palette": [
+      "#0E1726",
+      "#F2B33D",
+      "#C8102E",
+      "#F4EFE6",
+      "#2B2B2B"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À minuit pile, la nuit du Nouvel An, des centaines de renards en kimono, lanterne jaune à la main, sortent d'une estampe d'Hiroshige et traversent Ōji pour aller faire leur première prière de l'année.",
+      "type": "Procession nocturne du Nouvel An (tradition populaire née d'une légende d'Edo, relancée par les habitants en 1993)",
+      "lieu": {
+        "ville": "Ōji (arrondissement de Kita), Tokyo",
+        "region": "Kantō",
+        "pays": "Japon",
+        "contexte": "Ōji est un quartier tranquille et résidentiel du nord de Tokyo, posé au pied de la colline où se trouvent le parc Asukayama et le sanctuaire Ōji Inari. Le cortège part du minuscule sanctuaire Shōzoku Inari, abrité sous un micocoulier (enoki), puis suit les rues Kita-Honmachi-dōri et Morishita-dōri sur environ 1 km. Fin décembre à Tokyo, l'hiver est sec et le ciel souvent dégagé, et les nuits sont froides, autour de 0 à 5 °C. L'organisation conseille vivement de bien se couvrir."
+      },
+      "dates": {
+        "texte": "Nuit du jeudi 31 décembre 2026 au vendredi 1er janvier 2027 (34e édition). Départ à minuit, arrivée prévue vers 1 h 30. Édition suivante : nuit du 31 décembre 2027 au 1er janvier 2028.",
+        "regle": "Date fixe : chaque année, la nuit de la Saint-Sylvestre (ōmisoka). Le cortège part au moment du compte à rebours de minuit."
+      },
+      "resume": "Une légende d'Edo raconte que, la nuit du 31 décembre, les renards de tout le Kantō se réunissaient sous un grand enoki d'Ōji. Ils y revêtaient leurs habits de cérémonie, puis montaient au sanctuaire Ōji Inari, chef des sanctuaires Inari de la région, et des feux follets (kitsunebi) trahissaient leur passage. Hiroshige a peint cette scène dans ses Cent vues célèbres d'Edo. Depuis 1993, les habitants la font revivre : environ 250 participants en tenue japonaise, masqués ou maquillés en renard « à la mode d'Ōji », partent à minuit de Shōzoku Inari avec des lanternes jaunes qui figurent les feux de renard. Ils arrivent à Ōji Inari pour la première prière de l'année (hatsumōde), où la fête se termine en musique et par une danse du lion.",
+      "moment": "Minuit pile devant le petit sanctuaire Shōzoku Inari : le compte à rebours s'achève, et la file de renards en kimono, visages blancs maquillés ou masqués, lève ses lanternes jaunes et s'engage dans la rue sombre, sous l'enoki, comme les kitsunebi de l'estampe d'Hiroshige.",
+      "moments": [
+        {
+          "quand": "31 décembre, 23 h",
+          "titre": "Cérémonie à Shōzoku Inari",
+          "texte": "La soirée commence par une cérémonie au petit sanctuaire voisin de l'enoki. Time Out parle d'un feu de joie et de prières, Tokyo Weekender d'une cérémonie du riz. Les rues alentour sont déjà pleines bien avant 23 h."
+        },
+        {
+          "quand": "23 h 30 – minuit",
+          "titre": "Les renards se mettent en rang",
+          "texte": "Les participants, en kimonos de toutes époques (de Heian à Taishō), prennent place derrière le premier groupe, composé surtout d'habitants en tenue formelle. Certaines zones sont alors réservées au cortège."
+        },
+        {
+          "quand": "0 h 00",
+          "titre": "Départ au compte à rebours",
+          "texte": "Le Nouvel An est accueilli par le compte à rebours, et le cortège s'ébranle aussitôt, lanternes jaunes allumées."
+        },
+        {
+          "quand": "En chemin, vers le pont ferroviaire de Gongenzaka",
+          "titre": "L'échange des lanternes",
+          "texte": "Des renards venus du sanctuaire Ōji Inari viennent au-devant du cortège pour le rite de l'échange des lanternes (chōchin kōkan no gi)."
+        },
+        {
+          "quand": "Vers 1 h – 1 h 30",
+          "titre": "Arrivée à Ōji Inari et première prière",
+          "texte": "Le cortège arrive au sanctuaire Ōji Inari pour le hatsumōde. Les enfants jouent la musique kitsune-bayashi, puis viennent la danse du lion et le claquement de mains rituel en trois temps (sanbon-jime), qui clôt la fête. Les horaires d'arrivée annoncés varient selon les sources, de 0 h 45 à 1 h 30."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Gare d'Ōji, sur la ligne JR Keihin-Tōhoku (sortie nord) et sur la ligne de métro Tokyo Metro Namboku. Shōzoku Inari (2-30-13 Ōji, Kita-ku) est à 5–6 minutes à pied, Ōji Inari (1-12-26 Kishimachi) à environ 1 km. Après la fête, la ligne Namboku ne circule plus, les taxis sont rares et la file pour la JR peut déborder de la gare. Prévoyez d'attendre que la foule se disperse."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez bien avant 23 h près de Shōzoku Inari pour voir le départ de minuit : les bonnes places sont prises avant minuit. Vous pouvez aussi vous poster le long de Kita-Honmachi-dōri ou à l'arrivée à Ōji Inari (vers 1 h – 1 h 30). Regarder est gratuit. Pour défiler, il faut s'inscrire en ligne à l'avance, avec tirage au sort, sur le site officiel kitsune.tokyo-oji.jp. Il en coûte 2 000 ¥, et c'est gratuit pour les enfants accompagnés. Les inscriptions sont closes bien avant la date."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Restez hors des zones réservées au cortège et ne coupez pas la file. Au sanctuaire, faites la queue du hatsumōde dans le calme : saluez, faites votre offrande, deux révérences, deux claquements de mains, une révérence. Le soir du 31, Shōzoku Inari propose un goshuin (sceau) disponible ce soir-là seulement. Aucune source consultée ne confirme de stand de maquillage renard ouvert au public : le maquillage « style Ōji » est réservé aux participants inscrits. Les spectateurs peuvent acheter un masque de renard dans les boutiques et stands du quartier."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Habillez-vous très chaudement : doudoune, bonnet, gants, chaussures fermées et confortables. Vous resterez debout dehors plusieurs heures, en pleine nuit. Les participants portent obligatoirement une tenue japonaise (wafuku) et un masque ou un maquillage de renard, et beaucoup ajoutent tabi et couches thermiques sous le kimono. Pour les spectateurs, un masque de renard est un clin d'œil apprécié, mais rien n'est exigé."
+        }
+      ],
+      "le_saviez_vous": "L'estampe d'Hiroshige « Ōji Shōzoku enoki ōmisoka no kitsunebi » (Feux de renard la nuit du Nouvel An, sous l'enoki Shōzoku à Ōji) est la 118e et dernière vue de la série des Cent vues célèbres d'Edo (1856-1859). Le micocoulier d'origine, où les renards étaient censés changer de costume (shōzoku), a disparu au début de l'ère Shōwa. Celui qui pousse aujourd'hui près du sanctuaire Shōzoku Inari est le troisième. Et le premier « cortège » serait né d'une bande de commerçants qui, un soir bien arrosé, sont allés faire leur première prière en s'inspirant de la légende."
+    }
+  }
 }

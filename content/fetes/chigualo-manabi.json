@@ -15,11 +15,11 @@
   "dates": [
     {
       "year": 2026,
-      "start": "2026-12-25",
+      "start": "2026-12-16",
       "end": "2027-02-02"
     }
   ],
-  "rule": "De Noël au 2 février (Chandeleur), dans les maisons et villages ; chaque famille fixe sa veillée.",
+  "rule": "Du 16 décembre (neuvaine de l'Enfant Jésus) au 2 février (Chandeleur), avec reprise le 6 janvier ; chaque famille fixe ses veillées.",
   "name": {
     "fr": "Les chigualos de Manabí",
     "en": "Chigualos of Manabí",
@@ -33,8 +33,8 @@
     "bn": "মানাবির চিগুয়ালো"
   },
   "description": {
-    "fr": "Dans les campagnes montubias de la côte équatorienne, de Noël à la Chandeleur, les familles veillent devant la crèche de l'Enfant Jésus : on y récite des décimas improvisées, chante des chigualos (les « villancicos » manabites), danse en ronde et joue à des jeux de gages, entre biscuits et liqueurs maison. Ce patrimoine rural, aujourd'hui en voie de reconnaissance, se clôt par le « dépouillement » de la crèche.",
-    "en": "In the montubio countryside of Ecuador's coast, from Christmas to Candlemas, families keep vigil before the Christ Child's crib, reciting improvised décimas, singing chigualos (Manabí's carols), dancing in rounds and playing forfeit games over home-made biscuits and liqueurs. This rural heritage, now on its way to official recognition, ends with the 'undressing' of the crib.",
+    "fr": "Dans les campagnes montubias de Manabí, de la neuvaine de l'Enfant Jésus (16 décembre) à la Chandeleur (2 février), avec une reprise le 6 janvier, les familles veillent devant une petite crèche en bambou et chantent des chigualos : coplas, amorfinos et décimas souvent improvisées, suivis de rondes et de jeux chantés, avec rompope, mistelas et biscuits d'amidon. Cette Noël paysanne en recul fait l'objet d'un plan de sauvegarde en vue d'une reconnaissance comme patrimoine immatériel de l'Équateur.",
+    "en": "In the Montubio countryside of Manabí, from the Christ Child novena (16 December) to Candlemas (2 February), with a revival on 6 January, families keep vigil before a small bamboo crib and sing chigualos: coplas, amorfinos and often improvised décimas, followed by ring dances and singing games, with rompope, mistelas and starch biscuits. This fading rural Christmas is the subject of a safeguarding plan towards recognition as Ecuadorian intangible heritage.",
     "es": "De Navidad a la Candelaria, las familias montubias de Manabí velan al Niño Dios con décimas, cantos de chigualo, rondas y juegos.",
     "pt": "Do Natal à Candelária, as famílias montubias de Manabí velam o Menino Jesus com décimas, cantos de chigualo, rodas e jogos.",
     "de": "Von Weihnachten bis Mariä Lichtmess wachen Montubio-Familien in Manabí beim Christkind mit Dezimen, Chigualo-Liedern, Reigentänzen und Spielen.",
@@ -62,7 +62,22 @@
   "sources": [
     "https://www.elcomercio.com/tendencias/chigualo-navidad-manabi-patrimoniointangible-intercultural",
     "https://www.elcomercio.com/tendencias/celebraciones-findeano-imbabura-indigenas-sierranorte",
-    "https://www.eldiario.ec/manabi/chigualo-manabita-avanza-en-su-proceso-para-ser-reconocido-como-patrimonio-cultural-inmaterial-03122025/"
+    "https://www.eldiario.ec/manabi/chigualo-manabita-avanza-en-su-proceso-para-ser-reconocido-como-patrimonio-cultural-inmaterial-03122025/",
+    "https://www.eluniverso.com/guayaquil/2018/12/23/nota/7109778/alegria-navidena-se-vive-chigualos-manabitas/",
+    "https://www.eluniverso.com/noticias/2018/12/21/nota/7107321/costumbres-manabi-fiesta-chigualo/",
+    "https://www.eluniverso.com/2008/12/27/1/1447/BBDE094D19BC47B7A2D0E331754F36A1.html",
+    "https://www.elcomercio.com/tendencias/pesebres-influencia-montuvia-manabi-picoaza",
+    "https://museodelamoneda.bce.fin.ec/index.php/aprende-mas/conversatorios/item/110-los-chigualos-un-sello-de-la-navidad-manabita.html",
+    "https://quenoticias.com/noticias/chigualos-navidenos-cortos/",
+    "https://joselias2022.wordpress.com/2019/02/03/culmina-la-fiesta-del-chigualo/",
+    "https://primicias.ec/entretenimiento/cultura/chigualo-ritual-costa-ecuador-muerte-manabi-navidad-87432",
+    "https://eltelegrafo.com.ec/noticias/regional-manabi/1/los-chigualos-una-costumbre-que-pierde-espacio-en-cholos-y-montubios",
+    "https://www.eldiario.ec/portoviejo/itsup-organiza-simposio-cientifico-para-fortalecer-el-plan-de-salvaguardia-del-chigualo-manabita-13102025/",
+    "https://www.lifeder.com/chigualos/",
+    "https://www.espol.edu.ec/sites/default/files/docs_escribe/En%20Guayaquil%20se%20escenific%C3%B3%20El%20chigualo%20o%20Navidad%20montuvia.pdf",
+    "https://www.youtube.com/watch?v=U_V8liNLT-0",
+    "https://www.youtube.com/watch?v=Duw1rbSq8hY",
+    "https://www.youtube.com/watch?v=oXLHPFEYQlo"
   ],
   "featured": false,
   "translations_machine": [
@@ -77,5 +92,83 @@
   ],
   "added": "2026-12-29",
   "updated": "2026-12-29",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "chigualo-manabi.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "La nuit sous le porche d'une maison montubia, une famille chante des chigualos autour de la petite crèche en bambou blanchi illuminée, tandis que des jeunes forment une ronde."
+    },
+    "palette": [
+      "#1B2A4A",
+      "#F2B23E",
+      "#F5F0E1",
+      "#3E7B3A",
+      "#C0392B"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dans les campagnes de Manabí, des familles veillent devant une petite crèche en bambou et chantent jusqu'au petit matin des vers qu'elles improvisent pour l'Enfant Jésus : c'est la Noël montubia.",
+      "type": "Fête religieuse populaire de Noël (veillées familiales, chants, poésie orale et jeux)",
+      "lieu": {
+        "ville": "Portoviejo, Picoazá, Calceta, Tosagua, Chone, Jipijapa",
+        "region": "Province de Manabí (campagnes montubias)",
+        "pays": "Équateur",
+        "contexte": "Plaine côtière et collines du Pacifique équatorien. En décembre-janvier, la chaleur est humide et la saison des pluies commence : les collines sèches redeviennent vertes. Les veillées ont lieu sous les porches (portales) et dans les cours des maisons rurales. (Le climat vient de connaissances générales, pas des sources consultées.)"
+      },
+      "dates": {
+        "texte": "Neuvaine du 16 au 24 décembre 2026, reprise le mercredi 6 janvier 2027 pour la « bajada de Reyes » (la descente des Rois), puis clôture le mardi 2 février 2027 pour la Chandeleur (Las Candelarias). Les festivals publics, scolaires pour la plupart, n'ont pas de date fixe : en 2015, celui de Portoviejo avait lieu fin novembre. En 2018, celui de l'Unidad Educativa Olmedo avait lieu le 21 décembre.",
+        "regle": "Le calendrier liturgique fixe les grandes dates : neuvaine de l'Enfant Jésus à partir du 16 décembre, Épiphanie le 6 janvier, Chandeleur le 2 février. À l'intérieur de cette période, chaque famille ou communauté organise ses propres veillées, souvent presque improvisées, nuit après nuit."
+      },
+      "resume": "Le chigualo est la Noël des paysans montubios de Manabí. Le mot vient du verbe « chigualear », qui veut dire chanter en vers pour l'Enfant Jésus. Le soir, familles et voisins se réunissent devant la crèche installée sous le porche. On récite la neuvaine, puis on chante des chigualos : des vers rimés proches de l'amorfino, des coplas et des décimas souvent improvisées. Viennent ensuite les rondes et les jeux chantés, avec rompope, mistelas, chicha de maïs, biscuits d'amidon et huevos mollos. Selon les sources, la tradition aurait de 150 à 300 ans. Elle recule face au sapin de Noël. Un plan de sauvegarde est en cours pour la faire reconnaître comme patrimoine culturel immatériel de l'Équateur.",
+      "moment": "La nuit, sous le porche d'une maison de campagne, la famille entoure la petite crèche en bambou blanchi, à toit de palmes, qu'on vient d'éclairer, et chante à tour de rôle des vers pour l'Enfant Jésus.",
+      "moments": [
+        {
+          "quand": "16-24 décembre, le soir",
+          "titre": "La neuvaine de l'Enfant Jésus",
+          "texte": "On ouvre les crèches et on allume les lumières à la nuit tombée. Une femme mène souvent la prière en chantant des chigualos, et les enfants répètent ses vers. En 2015 à Santa Marianita (zone rurale de Manta), plus de 100 enfants le faisaient à l'église du quartier Bellavista."
+        },
+        {
+          "quand": "Pendant les veillées, tard dans la nuit",
+          "titre": "Décimas, amorfinos et contrepoint",
+          "texte": "Après les prières, les chanteurs improvisent des coplas et des décimas en l'honneur de l'Enfant Jésus et de la Vierge, parfois en duel de vers (contrepunto). Une thèse citée par Primicias résume l'enjeu : « chigualear era cuestión de lucirse », chanter des chigualos, c'était briller."
+        },
+        {
+          "quand": "Après les chants, jusqu'à l'aube",
+          "titre": "Rondes et jeux chantés",
+          "texte": "Viennent les jeux de ronde : la sortija, la pájara pinta, arroz con leche, la zapatilla. Dans la « granada », hommes et femmes s'affrontent aux devinettes, et l'équipe gagnante réclame un vêtement ou tire les cheveux des perdants. Ces veillées étaient aussi un lieu de rencontre pour les jeunes. Selon El Universo (2008), plusieurs de ces jeux avaient déjà disparu à l'époque."
+        },
+        {
+          "quand": "6 janvier",
+          "titre": "La « bajada de Reyes »",
+          "texte": "Les chigualos reprennent pour l'Épiphanie, après la pause du Nouvel An."
+        },
+        {
+          "quand": "2 février",
+          "titre": "Clôture à la Chandeleur",
+          "texte": "Le cycle se termine pour Las Candelarias, jour de la Présentation de Jésus au Temple. La fiche parle d'un « dépouillement » de la crèche. Les sources consultées ne décrivent pas ce rite de clôture : il est à confirmer."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Les veillées sont familiales et privées : on y entre seulement sur invitation, en passant par des proches ou des connaissances locales. Le public peut voir des festivals et concours de chigualos, surtout dans les écoles de Portoviejo (Unidad Educativa Olmedo) et entre collèges à Jipijapa. Ces festivals ont lieu entre fin novembre et fin décembre, mais leurs dates changent chaque année et sont à vérifier sur place. À Picoazá (canton de Portoviejo), on peut voir depuis la rue les crèches montubias des rues Venezuela, Tomás Larrea et 10 de Agosto, quand on les ouvre la nuit."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La neuvaine du 16 au 24 décembre, après la tombée de la nuit, quand les crèches s'ouvrent et s'illuminent. C'est le moment le plus intense."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Il s'agit d'une prière avant d'être une fête : selon les sources, « on y vient pour prier plutôt que pour manger ». Demandez avant de photographier une crèche ou une famille. Acceptez ce qu'on vous offre (café, rompope, biscuits) et n'interrompez pas les chanteurs qui improvisent."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Des vêtements légers et respirants pour la chaleur humide, un vêtement de pluie léger et un répulsif anti-moustiques pour les soirées. Pour les veillées et les églises, une tenue simple et correcte."
+        }
+      ],
+      "le_saviez_vous": "En 1967, la poste équatorienne (Correos del Ecuador) a émis un timbre « Chigualos de Manabí » à 2,50 sucres. Il appartient à une série consacrée aux Noëls de l'Équateur, avec le Pase del Niño de Cuenca et le villancico de Quito. Autre fait étonnant : sur la côte d'Esmeraldas et en Colombie, le même mot « chigualo » désigne au contraire les chants de veillée funèbre pour un enfant mort."
+    }
+  }
 }

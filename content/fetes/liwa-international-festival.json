@@ -86,7 +86,14 @@
   ],
   "sources": [
     "https://tradearabia.com/News/488185/Liwa-International-Festival-2027-to-run-from-December-11-to-January-2",
-    "https://www.khaleejtimes.com/uae/uaes-liwa-festival-2027-guide-free-entry-6000-drone-shows-camping-fireworks"
+    "https://www.khaleejtimes.com/uae/uaes-liwa-festival-2027-guide-free-entry-6000-drone-shows-camping-fireworks",
+    "https://gulfnews.com/uae/abu-dhabi/liwa-international-festival-2027-a-spectacular-blend-of-motorsport-heritage-and-family-fun-in-the-uae-desert-1.500787578",
+    "https://www.khaleejtimes.com/uae/liwa-festival-2027-opens-with-over-10000-drones-fireworks-show-tal-moreeb",
+    "https://madhyamamonline.com/middle-east/uae/nitro-circus-dune-racing-and-new-year-celebrations-whats-coming-up-at-liwa-international-festival-1585462",
+    "https://visitabudhabi.ae/en/campaign/liwa-international-festival-2026",
+    "https://www.youtube.com/watch?v=pLRmaBAYYKM",
+    "https://www.youtube.com/watch?v=Unnumar5wyQ",
+    "https://www.youtube.com/watch?v=SymRQHzBtUA"
   ],
   "featured": false,
   "translations_machine": [
@@ -101,5 +108,83 @@
   ],
   "added": "2026-12-29",
   "updated": "2026-12-29",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "liwa-international-festival.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "Au coucher du soleil, un 4x4 de course gravit dans une gerbe de sable la pente vertigineuse de la dune de Tal Moreeb, devant la foule massée au pied de la dune sous un faucon dessiné par les drones."
+    },
+    "palette": [
+      "#E8893B",
+      "#C4572A",
+      "#F4D9A6",
+      "#2B3A67",
+      "#FFFFFF"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au cœur du Rub al-Khali, des voitures attaquent à pleine vitesse la pente de Tal Moreeb, une dune de plus de 300 m, pendant que des milliers de drones dessinent des faucons dans le ciel du désert.",
+      "type": "Festival de sports mécaniques et de patrimoine émirien (désert)",
+      "lieu": {
+        "ville": "Liwa (site de Tal Moreeb et Liwa Village)",
+        "region": "Al Dhafra, émirat d'Abou Dhabi",
+        "pays": "Émirats arabes unis",
+        "contexte": "Lisière du Rub al-Khali (le « Quart vide ») : mer de dunes orange et ocre près de l'oasis de Liwa. Tal Moreeb, souvent présentée comme la plus haute dune des Émirats (plus de 300 m), forme une paroi de sable très raide qui sert de piste et de gradin naturel. En décembre, l'hiver du désert donne des journées douces et ensoleillées et des nuits nettement plus fraîches (pas de chiffres officiels relevés)."
+      },
+      "dates": {
+        "texte": "Du vendredi 11 décembre 2026 au samedi 2 janvier 2027 (23 jours), tous les jours de 16 h à minuit selon Visit Abu Dhabi. Championnat de voitures de Tal Moreeb du 30 décembre au 2 janvier, concert et feux du Nouvel An le 31 décembre.",
+        "regle": "Pas de date religieuse ni astronomique : les organisateurs émiriens fixent les dates chaque année pendant les vacances d'hiver, de mi-décembre à début janvier. Le festival existe depuis 2001."
+      },
+      "resume": "Né en 2001 avec quelques pilotes locaux, le festival s'est fait un nom grâce à la dune géante de Tal Moreeb, que voitures, buggys et motos tentent de gravir contre la montre. Pendant trois semaines, le programme enchaîne drift, drag racing à moto, burnout, Sand Show et, nouveauté 2026, les cascades du Nitro Circus. Côté tradition, on trouve un village du patrimoine inspiré du fareej (quartier émirien d'autrefois), des majlis, de la poésie nabati, des concours de fauconnerie et des ateliers de café, de henné, de tissage et de parfum. Chaque soir, des spectacles de drones, lasers et feux d'artifice illuminent la dune ; l'édition précédente a accueilli plus de 700 000 visiteurs.",
+      "moment": "La montée contre la montre d'une voiture sur la pente de Tal Moreeb pendant le championnat final (30 décembre – 2 janvier), sous les yeux de la foule massée au pied de la dune.",
+      "moments": [
+        {
+          "quand": "11 décembre 2026 (soirée d'ouverture)",
+          "titre": "Plus de 10 000 drones au-dessus de la dune",
+          "texte": "Pour l'ouverture, en présence du cheikh Hamdan bin Zayed Al Nahyan, les drones ont dessiné un fort, le drapeau émirien, un croissant de lune, un cheval parmi les étoiles et un faucon géant qui semblait battre des ailes. Des feux d'artifice ont clos la soirée."
+        },
+        {
+          "quand": "11 au 28 décembre (selon les dates)",
+          "titre": "Drift, drag racing et Sand Show",
+          "texte": "Trois manches de freestyle (11-12, 14-15 et 21-22 décembre), drag racing à moto sur sable (13 décembre), Sand Show (18-19 et 27-28 décembre), circuit UTV (20 décembre), Burnout Challenge (24 décembre) et Liwa Drift pro (26 décembre)."
+        },
+        {
+          "quand": "19-20 et 26-27 décembre",
+          "titre": "Nitro Circus au Grand Arena",
+          "texte": "Première venue au festival de la troupe de motocross et de BMX freestyle, au Grand Arena du Liwa Village. Ce spectacle est payant."
+        },
+        {
+          "quand": "30 décembre au 2 janvier",
+          "titre": "Championnat de voitures de Tal Moreeb",
+          "texte": "C'est la finale du festival : des courses contre la montre sur la pente de la dune de plus de 300 m. La première catégorie annoncée regroupe les voitures électriques et hybrides."
+        },
+        {
+          "quand": "31 décembre",
+          "titre": "Nouvel An dans le désert",
+          "texte": "Concert au Grand Arena avec Hamad Al Ameri et Majid Al Mohandis, puis compte à rebours et feux d'artifice. DJ et groupe khaleeji à Liwa Walk."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Il faut compter environ 3 h de route depuis la ville d'Abou Dhabi vers le sud-ouest, par Madinat Zayed et l'oasis de Liwa (estimation, aucun itinéraire officiel trouvé). L'accès général au site est gratuit. Le Liwa Village et le Nitro Circus sont payants, et les tarifs sont à vérifier sur les canaux officiels. Le site propose des zones de camping pour familles et pour individuels, des salles de prière, une clinique et des restaurants."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Venez du 30 décembre au 2 janvier pour la finale sur la dune, et arrivez avant le coucher du soleil. Le soir, les drones, lasers et feux reviennent. Les horaires varient selon les sources : 20 h et 22 h, ou 21 h et 23 h selon la période, avec feux le week-end. À vérifier sur l'application officielle."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les Émirats sont un pays musulman : demandez la permission avant de photographier quelqu'un, surtout les femmes et les familles. Respectez les espaces familiaux, les salles de prière et les majlis. Restez derrière les barrières des pistes, car la pente est un espace réservé aux pilotes. Pas d'alcool en public."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Portez une tenue couvrant épaules et genoux. Prenez des chaussures fermées adaptées au sable, une protection solaire pour l'après-midi et une veste chaude pour la nuit, nettement plus fraîche. Un foulard protège du sable soulevé par les moteurs."
+        }
+      ],
+      "le_saviez_vous": "En arabe, « Moreeb » (مرعب) signifie « terrifiant » : la « dune terrifiante » doit son nom à sa pente vertigineuse, que les pilotes affrontent chaque année depuis le premier festival en 2001."
+    }
+  }
 }

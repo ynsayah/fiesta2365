@@ -15,18 +15,18 @@
   "dates": [
     {
       "year": 2026,
-      "start": "2026-12-29",
+      "start": "2026-12-25",
       "end": "2026-12-31"
     }
   ],
-  "rule": "Fixe : du 29 au 31 décembre (programme du Tourist Reception Center à confirmer).",
+  "rule": "Dernière semaine de décembre jusqu'au 31 ; noyau traditionnel du 29 au 31, édition 2026 du 25 au 31 décembre.",
   "name": {
     "fr": "Festival d'hiver de Mount Abu",
     "en": "Mount Abu Winter Festival"
   },
   "description": {
-    "fr": "Dans la seule station d'altitude du Rajasthan, trois jours de musique et de danses populaires, de processions, de démonstrations de chameaux et d'artisanat marquent la fin de l'année. Le décor fait le charme : le lac Nakki, les collines des Aravalli et les temples jaïns de Dilwara tout proches.",
-    "en": "In Rajasthan's only hill station, three days of folk music and dance, processions, camel displays and crafts mark the end of the year. The setting is the charm: Nakki Lake, the Aravalli hills and the nearby Jain temples of Dilwara."
+    "fr": "Dans la seule station d'altitude du Rajasthan, le festival d'hiver (Sharad Mahotsav) marque la fin de l'année : procession d'ouverture, danses populaires rajasthanies (ghoomar, gair, daf), jeux traditionnels et concours, récital de poésie et bazar d'artisanat au Polo Ground. Il s'achève le 31 décembre par une course de bateaux sur le lac Nakki et des feux d'artifice, dans le décor des Aravalli et du Toad Rock.",
+    "en": "In Rajasthan's only hill station, the Winter Festival (Sharad Mahotsav) marks the end of the year: an opening procession, Rajasthani folk dances (ghoomar, gair, daf), traditional games and contests, a poetry recital and a craft bazaar at the Polo Ground. It ends on 31 December with a boat race on Nakki Lake and fireworks, against the backdrop of the Aravallis and Toad Rock."
   },
   "translations_machine": [],
   "photos": [
@@ -46,10 +46,95 @@
   ],
   "sources": [
     "https://www.incredibleindia.gov.in/en/festivals-and-events/rajasthan/winter-festival",
-    "https://en.wikipedia.org/wiki/Winter_Festival_at_Mount_Abu,_Rajasthan"
+    "https://en.wikipedia.org/wiki/Winter_Festival_at_Mount_Abu,_Rajasthan",
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/winter-festival-2025",
+    "https://www.patrika.com/sirohi-news/sirohi-mount-abu-sharad-festival-begins-prt-21305201",
+    "https://tourmyindia.com/states/rajasthan/winter-festival-mount-abu.html",
+    "https://www.mapsofindia.com/events/rajasthan/mount-abu-winter-festival.html",
+    "https://www.stayvista.com/blog/mount-abu-winter-festival-2026/",
+    "https://www.outlookindia.com/traveller/all-about-the-mount-abu-winter-festival",
+    "https://www.youtube.com/watch?v=Lt1ChgUCHv0"
   ],
   "featured": false,
   "added": "2026-12-22",
-  "updated": "2026-12-22",
-  "by": "agent"
+  "updated": "2026-12-29",
+  "by": "agent",
+  "illustration": {
+    "file": "winter-festival-mount-abu.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "Le soir du 31 décembre, les feux d'artifice de clôture éclatent au-dessus des collines granitiques et se reflètent dans le lac Nakki, devant la foule emmitouflée sur la promenade."
+    },
+    "palette": [
+      "#1B2A4A",
+      "#C8102E",
+      "#F28C28",
+      "#F2C14E",
+      "#6B7F5E"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dans la seule station d'altitude du Rajasthan, l'année se termine en fanfare : procession, danses du désert, course de barques sur le lac Nakki et feux d'artifice le soir de la Saint-Sylvestre.",
+      "type": "Festival culturel et touristique (Sharad Mahotsav), organisé par l'administration du district, le département du tourisme du Rajasthan et la municipalité",
+      "lieu": {
+        "ville": "Mount Abu",
+        "region": "District de Sirohi, Rajasthan",
+        "pays": "Inde",
+        "contexte": "Station perchée vers 1 200 m sur un plateau granitique des monts Aravalli, autour du lac Nakki, avec ses rochers sculptés par l'érosion (Toad Rock), ses forêts et ses temples jaïns de Dilwara en marbre blanc. Fin décembre, les journées sont ensoleillées et douces, mais les nuits sont froides : le thermomètre approche ou passe sous 0 °C et du givre se forme parfois au petit matin."
+      },
+      "dates": {
+        "texte": "Édition 2026 : du vendredi 25 au jeudi 31 décembre 2026 (sept jours). Édition 2027 : dernière semaine de décembre 2027, dates à confirmer (le temps fort reste du 29 au 31 décembre).",
+        "regle": "Chaque année, dans la dernière semaine de décembre, jusqu'au 31 décembre. Le noyau traditionnel s'étend du 29 au 31 décembre, mais le festival a duré sept jours en 2026 (25-31)."
+      },
+      "resume": "Chaque fin décembre, Mount Abu, l'unique station d'altitude du Rajasthan, fête l'hiver et la fin de l'année avec son Sharad Mahotsav. Le festival s'ouvre sur une procession (shobha yatra) dans les rues de la ville. Suivent plusieurs jours de jeux populaires, de concours et de soirées culturelles où se produisent des troupes de danse rajasthanies (ghoomar, gair, daf), avec un bazar d'artisanat au Polo Ground. Il se termine le 31 décembre par une course de bateaux sur le lac Nakki, une grande soirée musicale et un feu d'artifice de clôture.",
+      "moment": "Le 31 décembre au soir, au bord du lac Nakki : après la course de bateaux de l'après-midi, les feux d'artifice de clôture éclairent le ciel d'hiver au-dessus des collines des Aravalli et se reflètent dans le lac.",
+      "moments": [
+        {
+          "quand": "Premier jour (25 décembre en 2026), 11 h",
+          "titre": "La procession d'ouverture",
+          "texte": "Une shobha yatra en musique traverse la ville jusqu'aux abords du lac Nakki, avec troupes folkloriques et costumes rajasthanis. En 2026, elle partait de la station-service (Petrol Pump)."
+        },
+        {
+          "quand": "Jours intermédiaires (26-28 décembre en 2026)",
+          "titre": "Jeux, marche nature et poésie",
+          "texte": "Au programme 2026 : course « Run for Aburaj », chaise musicale, tir à la corde, marche nature de Toad Rock jusqu'au Sunset Point, course de lenteur à vélo, promenade patrimoniale à pied et grand récital de poésie (kavi sammelan)."
+        },
+        {
+          "quand": "29 décembre",
+          "titre": "Journée rajasthanie",
+          "texte": "Course de cruches (matka daud), concours de casse de cruches (matka phod), concours de nouage de turban (safa), puis soirée culturelle rajasthanie avec danses populaires (ghoomar, gair, daf) selon la tradition du festival."
+        },
+        {
+          "quand": "30 décembre",
+          "titre": "Fanfare militaire et « Miss Aravali »",
+          "texte": "Activité d'escalade, concert de la fanfare de l'armée et concours de beauté « Miss Aravali » (programme 2026)."
+        },
+        {
+          "quand": "31 décembre",
+          "titre": "Course sur le lac Nakki et feux d'artifice",
+          "texte": "Course de bateaux sur le lac Nakki, « Bollywood Mega Night », puis feux d'artifice de clôture pour accueillir la nouvelle année. Pendant tout le festival, le Polo Ground accueille un bazar, des stands de nourriture, des manèges et un spectacle laser."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "La gare la plus proche est Abu Road, à environ 28 km en contrebas, sur l'axe Delhi-Ahmedabad. Des bus et des taxis montent ensuite par une route de lacets. L'aéroport le plus proche est celui d'Udaipur, à environ 3 h 30 de route. Une taxe d'entrée est perçue à l'arrivée dans la station. Les hôtels sont pris d'assaut au Nouvel An : réservez longtemps à l'avance."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les 29, 30 et 31 décembre concentrent les soirées culturelles, la course de bateaux et les feux d'artifice. Pour profiter du lac Nakki sans la foule, venez tôt le matin. Le soir du 31, arrivez au bord du lac ou au Polo Ground bien avant la tombée de la nuit. Le programme est publié tardivement : renseignez-vous auprès du Tourist Reception Centre de Mount Abu."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Aux temples jaïns de Dilwara, on se déchausse et on laisse à l'extérieur les objets en cuir. Il est interdit de photographier à l'intérieur et une tenue couvrante est exigée. Demandez toujours avant de photographier les danseurs, les artisans ou les familles. L'alcool et les débordements sont mal vus dans les lieux publics et religieux."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Superposez les couches. T-shirt et lunettes de soleil suffisent l'après-midi, mais il faut une doudoune, un bonnet et une écharpe pour les soirées en plein air, qui peuvent descendre sous zéro. Prévoyez des chaussures faciles à retirer pour les temples et des chaussures de marche pour Toad Rock et le Sunset Point. Pour les femmes, une tenue couvrant épaules et genoux est la plus adaptée."
+        }
+      ],
+      "le_saviez_vous": "Selon la légende, le lac Nakki aurait été creusé par les dieux avec leurs seuls ongles (« nakh » en hindi), d'où son nom. Tout près, le Guru Shikhar culmine à environ 1 722 m : c'est le point le plus haut des Aravalli, l'une des plus vieilles chaînes de montagnes du monde."
+    }
+  }
 }

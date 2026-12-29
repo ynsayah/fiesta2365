@@ -33,8 +33,8 @@
     "bn": "ওতুম্বার বেলেন মেলা"
   },
   "description": {
-    "fr": "Dans les plaines de maguey proches de Teotihuacan, le village de Belén fête chaque début janvier ses saints patrons, le Divino Niño Emmanuel et le Divino Niño Jesús. Processions, messes et mañanitas alternent avec bals populaires gratuits où se succèdent orchestres norteños et bandas, dans l'ambiance d'une fête villageoise du haut plateau mexicain.",
-    "en": "In the maguey plains near Teotihuacan, the village of Belén celebrates its patron saints, the Divino Niño Emmanuel and the Divino Niño Jesús, every early January. Processions, masses and mañanitas alternate with free open-air dances where norteño groups and bandas take turns, in the mood of a Mexican highland village fiesta.",
+    "fr": "Dans les plaines de maguey d'Otumba, près de Teotihuacan, le village de Belén fête chaque début janvier ses saints patrons, le Divino Niño Emmanuel et le Divino Niño Jesús : messes, processions, rosaires et danses traditionnelles, foire avec manèges et stands, et soirées de norteño et de banda. La plupart des concerts sont payants ; celui de clôture, le 4 janvier 2027, est gratuit.",
+    "en": "On the maguey plains of Otumba, near Teotihuacan, the village of Belén celebrates its patron saints, the Divino Niño Emmanuel and the Divino Niño Jesús, each early January: masses, processions, rosaries and traditional dances, a fair with rides and stalls, and norteño and banda nights. Most concerts are ticketed; the closing one, on 4 January 2027, is free.",
     "es": "Cerca de Teotihuacan, Belén honra al Divino Niño Emmanuel y al Divino Niño Jesús con procesiones, misas y bailes gratuitos de norteño y banda.",
     "pt": "Perto de Teotihuacan, Belén honra o Divino Niño Emmanuel e o Divino Niño Jesús com procissões, missas e bailes gratuitos de norteño e banda.",
     "de": "Nahe Teotihuacan ehrt Belén das Divino Niño Emmanuel und das Divino Niño Jesús mit Prozessionen, Messen und kostenlosen Tanzabenden mit Norteño- und Banda-Musik.",
@@ -54,7 +54,13 @@
     }
   ],
   "sources": [
-    "https://www.chilango.com/que-hacer/donde-habra-ferias-en-cdmx-y-edomex-lanzate-a-estas-para-arrancar-el-2027/"
+    "https://www.chilango.com/que-hacer/donde-habra-ferias-en-cdmx-y-edomex-lanzate-a-estas-para-arrancar-el-2027/",
+    "https://www.chilango.com/que-hacer/ferias/huracanes-del-norte-los-rieleros-feria-de-belen-2027-en-edomex-cuando/",
+    "https://www.posta.com.mx/edomex/feria-de-belen-otumba-2026-cartelera-oficial-y-actividades-para-recibir-el-ano-nuevo-en-edomex/vl2130536",
+    "https://www.tusbuenasnoticias.com/noticias/buenas-noticias/2023/12/28/27347-feria-de-belen-otumba-2024-en-el-estado-de-mexico-lista-de-artistas-que-daran-concierto-y-el-precio-de-los-boletos",
+    "https://escapadas.mexicodesconocido.com.mx/estado-de-mexico/otumba/",
+    "https://www.youtube.com/watch?v=lqK2KjT6ijc",
+    "https://www.youtube.com/watch?v=TQOUgNhvA7E"
   ],
   "featured": false,
   "translations_machine": [
@@ -69,5 +75,83 @@
   ],
   "added": "2026-12-29",
   "updated": "2026-12-29",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "feria-belen-otumba.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "Dans la lumière dorée d'un après-midi de janvier, les fidèles portent l'image fleurie du Divino Niño dans la rue décorée, devant l'église du village et les champs de maguey."
+    },
+    "palette": [
+      "#2F6FB0",
+      "#E9B949",
+      "#7A9A8C",
+      "#C8693A",
+      "#F4EEE3"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pour commencer l'année, un village des plaines de maguey près de Teotihuacan fête l'Enfant Jésus : messes, processions et nuits de musique norteña.",
+      "type": "Fête patronale religieuse et foire populaire (feria) : culte, fête foraine, concerts",
+      "lieu": {
+        "ville": "Belén, municipalité d'Otumba",
+        "region": "État de Mexico (Edomex), nord-est de la vallée de Mexico",
+        "pays": "Mexique",
+        "contexte": "Haut plateau semi-aride, à plus de 2 300 m d'altitude environ, dans l'ancienne région du pulque, faite de champs de maguey et de haciendas, à quelques kilomètres à l'est de Teotihuacan. Début janvier, c'est la saison sèche : ciel souvent dégagé, journées douces et ensoleillées, matins et nuits froids, parfois proches de zéro. Altitude et climat sont des ordres de grandeur, non vérifiés dans une source consultée."
+      },
+      "dates": {
+        "texte": "Du vendredi 1er au lundi 4 janvier 2027. L'édition 2026 a eu lieu du 1er au 3 janvier, avec un cycle religieux qui a pu commencer plus tôt.",
+        "regle": "Chaque année dans les premiers jours de janvier, à partir du 1er janvier, sur 3 ou 4 jours selon les éditions (1er au 3 janvier en 2024 et 2026, 1er au 4 janvier en 2027)."
+      },
+      "resume": "Chaque début janvier, la communauté de Belén, dans la municipalité d'Otumba, honore ses saints patrons, le Divino Niño Emmanuel et le Divino Niño Jesús, deux images de l'Enfant Jésus. Le programme mêle une fête religieuse (messes solennelles, processions, rosaires, danses traditionnelles, rues décorées) et une grande foire avec manèges, stands et théâtre du peuple. Le soir, des groupes vedettes de musique norteña et de banda donnent des concerts. En 2027, l'affiche réunit Los Rieleros del Norte, Huracanes del Norte, Cardenales de Nuevo León, El Coyote y su banda et La Kumbre con K.",
+      "moment": "La procession des images du Divino Niño dans les rues décorées de Belén, portées par les fidèles entre l'église et le village, sous le ciel limpide d'un après-midi de janvier, avec les champs de maguey à l'horizon. Les processions sont attestées par la presse, mais l'heure et le parcours exacts ne sont pas documentés.",
+      "moments": [
+        {
+          "quand": "1er janvier (jour d'ouverture)",
+          "titre": "Ouverture et premier grand bal",
+          "texte": "La foire s'ouvre le jour de l'An. Le soir, Los Rieleros del Norte jouent en concert (prévente à 200 pesos selon Chilango)."
+        },
+        {
+          "quand": "Pendant toute la fête (jours et heures non précisés)",
+          "titre": "Messes et processions pour les Divinos Niños",
+          "texte": "Messes solennelles, rosaires et processions en l'honneur des patrons, rues décorées par les familles, danses traditionnelles. Ces éléments viennent de POSTA, sans programme horaire détaillé."
+        },
+        {
+          "quand": "2 janvier, soir",
+          "titre": "La grande nuit norteña",
+          "texte": "Affiche principale de 2027 : Huracanes del Norte et Cardenales de Nuevo León (prévente à 400 pesos)."
+        },
+        {
+          "quand": "3 janvier, soir",
+          "titre": "Soirée banda",
+          "texte": "El Coyote y su banda en concert (prévente à 400 pesos)."
+        },
+        {
+          "quand": "4 janvier, soir",
+          "titre": "Clôture gratuite",
+          "texte": "La Kumbre con K ferme la foire avec un concert en entrée libre, le seul annoncé comme gratuit en 2027."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Belén est un village de la municipalité d'Otumba (État de Mexico), au nord-est de Mexico, dans le secteur de Teotihuacan. On y va en voiture par l'autoroute Mexico–Pirámides, puis vers Otumba, ou en bus jusqu'à Otumba puis en transport local. Les billets des concerts se vendent en prévente dans des points autorisés de la région (Teotihuacán, Tecámac, Otumba, Texcoco, Tepetlaoxtoc, d'après POSTA pour 2026). On peut combiner la fête avec une visite des pyramides de Teotihuacan."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le jour, pour les messes, les processions et l'ambiance du village. Le soir, pour les concerts. Le 4 janvier est le seul soir à concert gratuit en 2027. Les horaires religieux précis ne sont pas publiés en ligne : à vérifier sur place auprès de la paroisse ou des organisateurs."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La fête reste d'abord religieuse et communautaire. Pendant les messes et les processions, restez discret, ne gênez pas le passage des images et demandez avant de photographier les fidèles de près. Les concerts sont payants (sauf le 4 janvier) : achetez vos billets dans les points officiels."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Superposez les couches : soleil fort à plus de 2 300 m le jour, froid vif le soir pendant les concerts en plein air. Prévoyez des chaussures confortables pour la foule et les rues de terre, et une tenue correcte pour entrer à l'église."
+        }
+      ],
+      "le_saviez_vous": "Le village porte le nom de Belén (Bethléem), la ville où est né Jésus, et il fête justement l'Enfant Jésus, sous deux vocables : Divino Niño Emmanuel et Divino Niño Jesús. La municipalité d'Otumba est par ailleurs connue au Mexique comme le « berceau de l'âne », avec sa Feria Nacional del Burro au mois de mai."
+    }
+  }
 }

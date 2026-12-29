@@ -33,8 +33,8 @@
     "bn": "শিবগিরি তীর্থযাত্রা"
   },
   "description": {
-    "fr": "Des centaines de milliers de pèlerins vêtus de jaune convergent vers la colline de Sivagiri, où repose le réformateur Sree Narayana Guru, après dix jours d'abstinence. Voulu par le Guru lui-même comme un pèlerinage de connaissance — hygiène, agriculture, artisanat, éducation — il est ouvert à tous, sans distinction de caste ni de religion.",
-    "en": "Hundreds of thousands of pilgrims dressed in yellow converge on Sivagiri hill, resting place of the reformer Sree Narayana Guru, after ten days of abstinence. Conceived by the Guru himself as a pilgrimage of knowledge — hygiene, farming, crafts, education — it is open to all, regardless of caste or religion.",
+    "fr": "Chaque année du 30 décembre au 1er janvier, des centaines de milliers de pèlerins vêtus de jaune montent sur la colline de Sivagiri, à Varkala, où repose le réformateur Sree Narayana Guru, après dix jours de purification. Approuvé par le Guru en 1928, ce pèlerinage ouvert à tous, sans distinction de caste ni de religion, poursuit huit buts (éducation, propreté, piété, organisation, agriculture, commerce, artisanat, technique) et culmine à l'aube du dernier jour avec la procession du pousse-pousse du Guru.",
+    "en": "Every year from 30 December to 1 January, hundreds of thousands of yellow-clad pilgrims climb Sivagiri hill in Varkala, resting place of the reformer Sree Narayana Guru, after ten days of purification. Approved by the Guru in 1928, this pilgrimage, open to all regardless of caste or religion, pursues eight goals (education, cleanliness, devotion, organisation, agriculture, trade, crafts, technical training) and culminates at dawn on the last day with the procession of the Guru's rickshaw.",
     "es": "Cientos de miles de peregrinos vestidos de amarillo llegan a la colina de Sivagiri, donde reposa el reformador Sree Narayana Guru, tras diez días de abstinencia. Concebida por el propio Guru como una peregrinación del conocimiento —higiene, agricultura, artesanía, educación—, está abierta a todos, sin distinción de casta ni religión.",
     "pt": "Centenas de milhares de peregrinos vestidos de amarelo convergem para a colina de Sivagiri, onde repousa o reformador Sree Narayana Guru, após dez dias de abstinência. Idealizada pelo próprio Guru como uma peregrinação do conhecimento — higiene, agricultura, artesanato, educação —, é aberta a todos, sem distinção de casta ou religião.",
     "de": "Hunderttausende gelb gekleidete Pilger strömen nach zehn Tagen Enthaltsamkeit zum Hügel von Sivagiri, der Ruhestätte des Reformers Sree Narayana Guru. Vom Guru selbst als Pilgerfahrt des Wissens gedacht – Hygiene, Landwirtschaft, Handwerk, Bildung –, steht sie allen offen, unabhängig von Kaste oder Religion.",
@@ -77,10 +77,101 @@
   ],
   "sources": [
     "https://www.keralakaumudi.com/en/kerala/general/sivagiri-pilgrimage-begins-in-10-days-1838689",
-    "https://templesofkerala.org/tvmfest/sivagiritheerthadanamvarkala.html"
+    "https://templesofkerala.org/tvmfest/sivagiritheerthadanamvarkala.html",
+    "https://www.keralakaumudi.com/en/kerala/general/94th-sivagiri-pilgrimage-chief-minister-to-inaugurate-on-december-30-1840538",
+    "https://keralakaumudi.com/web-news/en/2023/12/NMAN0461075/1.html",
+    "https://keralakaumudi.com/web-news/en/2018/12/NMAN0020926/1.html",
+    "https://keralakaumudi.com/en/news/news-amp.php?id=1451907",
+    "https://keralakaumudi.com/web-news/en/2022/12/NMAN0382972/1.html",
+    "https://keralakaumudi.com/en/news/news-amp.php?id=1672397",
+    "https://www.keralatourism.org/varkala/sivagiri-pilgrimage.php",
+    "https://www.keralatourism.org/sreenarayanaguru/sivagiri-pilgrimage/goal",
+    "https://www.keralatourism.org/varkala/sivagiri-mutt.php",
+    "https://en.wikipedia.org/wiki/Sivagiri,_Kerala",
+    "https://www.mangocabs.in/travel/varkala/sivagiri",
+    "https://www.youtube.com/watch?v=8JcDgpKNLLs",
+    "https://www.youtube.com/watch?v=eyjpyAR-Zsg"
   ],
   "featured": false,
   "added": "2026-12-23",
-  "updated": "2026-12-23",
-  "by": "agent"
+  "updated": "2026-12-29",
+  "by": "agent",
+  "illustration": {
+    "file": "pelerinage-sivagiri-varkala.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "À l'aube du dernier jour, une marée de pèlerins vêtus de jaune escorte le pousse-pousse fleuri du Guru et monte vers le Mahasamadhi blanc au sommet de la colline."
+    },
+    "palette": [
+      "#F2C12E",
+      "#E89F1C",
+      "#FAF7EF",
+      "#2E6B3F",
+      "#B5532E"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au tournant de l'année, la colline de Sivagiri se couvre de jaune : des foules de pèlerins viennent se recueillir au mausolée de Sree Narayana Guru, le réformateur qui disait « une caste, une religion, un Dieu pour l'humanité ».",
+      "type": "Pèlerinage spirituel et social (mouvement Sree Narayana)",
+      "lieu": {
+        "ville": "Varkala (colline de Sivagiri)",
+        "region": "Kerala, district de Thiruvananthapuram",
+        "pays": "Inde",
+        "contexte": "Sivagiri est une colline boisée qui domine la ville de Varkala, à environ 3 km du centre et à 6 km des falaises de latérite rouge qui tombent sur la mer d'Arabie. Le domaine du mutt est planté de cocotiers et de manguiers, et on y monte par des terrasses blanches. Fin décembre, c'est la saison sèche après la mousson du nord-est : ciel souvent dégagé, chaleur humide (environ 23 à 31 °C), nuits douces."
+      },
+      "dates": {
+        "texte": "94e pèlerinage : du mercredi 30 décembre 2026 au vendredi 1er janvier 2027. Les marches à pied (padayatras) arrivent le 29 décembre. Prochaine édition : du 30 décembre 2027 au 1er janvier 2028.",
+        "regle": "Dates fixes chaque année, du 30 décembre au 1er janvier. Le Guru voulait que le pèlerinage culmine au Nouvel An européen, qui tombe dans le mois malayalam de Dhanu. Il est précédé de dix jours de purification."
+      },
+      "resume": "Approuvé par Sree Narayana Guru en janvier 1928, peu avant sa mort, ce pèlerinage commence modestement en 1933. Aujourd'hui, il attire des centaines de milliers de fidèles, et les organisateurs en attendent 25 à 30 lakh (2,5 à 3 millions) pour 2026. Vêtus de jaune, les pèlerins arrivent après dix jours de « pancha shuddhi », les cinq puretés (corps, nourriture, esprit, parole, actes), et viennent s'incliner au Mahasamadhi, la tombe du Guru au sommet de la colline. Ce n'est pas seulement un acte de dévotion : le Guru voulait qu'on y apprenne. Pendant trois jours se tiennent donc des conférences sur les huit buts qu'il avait fixés : éducation, propreté, piété, organisation, agriculture, commerce, artisanat et formation technique.",
+      "moment": "À l'aube du dernier jour (le 1er janvier, départ vers 5 h selon les éditions récentes), la grande procession des pèlerins quitte le Mahasamadhi. Une marée de vêtements jaunes escorte le « Gurudeva rickshaw » décoré, le pousse-pousse associé au Guru. Le cortège descend par Sivagiri Prantham, le terrain de Varkala et la gare, puis remonte vers le mausolée, drapeaux du dharma en tête.",
+      "moments": [
+        {
+          "quand": "29 décembre",
+          "titre": "Arrivée des padayatras",
+          "texte": "Venus de tout le Kerala, d'autres États et même de l'étranger, les groupes de marcheurs en jaune convergent vers Sivagiri. Les marches officielles partent par exemple de l'ashram Advaita d'Aluva, de Vaikom ou du district de Pathanamthitta. Ils sont accueillis officiellement le soir."
+        },
+        {
+          "quand": "30 décembre, 4 h 30 – 7 h 30",
+          "titre": "Havan à l'aube et lever du drapeau du dharma",
+          "texte": "La journée s'ouvre par un rite du feu (Shanti Havan) au Parnashala, l'ancien ermitage du Guru, suivi d'une Guru puja au Mahasamadhi. Vers 7 h 30, le président du Sree Narayana Dharma Sangham Trust hisse le « drapeau du dharma » pendant que retentit le chant « Uyaruka Vidaruka »."
+        },
+        {
+          "quand": "30 décembre, 10 h",
+          "titre": "Ouverture officielle",
+          "texte": "Le ministre en chef du Kerala, V.D. Satheesan, inaugure le 94e pèlerinage sous la présidence de Swami Rithambharananda, président du Trust."
+        },
+        {
+          "quand": "31 décembre",
+          "titre": "Les conférences des huit buts",
+          "texte": "Le Guru voulait un pèlerinage qui instruise. Le ministre fédéral Gajendra Singh Shekhawat ouvre la conférence du pèlerinage à 10 h. Une dizaine de sessions thématiques suivent sur l'éducation, l'agriculture, le commerce, la technique et les autres buts."
+        },
+        {
+          "quand": "1er janvier, à l'aube",
+          "titre": "La grande procession",
+          "texte": "Partie du Mahasamadhi vers 5 h, la procession accompagne le Gurudeva rickshaw fleuri dans les rues de Varkala, puis revient au mausolée. C'est le temps fort qui clôt le pèlerinage."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "La gare de Varkala Sivagiri, sur la ligne Thiruvananthapuram–Kollam, est à environ 3 km du mutt. L'aéroport de Thiruvananthapuram est à une quarantaine de kilomètres, soit environ 1 h 30 par la NH 66. Pendant le pèlerinage, la foule est énorme : prévoyez de finir à pied et réservez votre hébergement à Varkala très tôt."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 30 décembre au matin pour le lever du drapeau (7 h 30), et surtout le 1er janvier avant l'aube pour la procession. Pendant le pèlerinage, le Mahasamadhi reste ouvert jour et nuit. Le reste de l'année, il ouvre à 4 h, ferme de midi à 16 h 30, et la lampe du soir est allumée vers 18 h 15–18 h 30."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ici, le culte est sobre, à l'image de la pensée du Guru : au temple de Sarada, ni offrande de nourriture ni abhishekam, on prie en récitant des hymnes. La propreté des lieux était une exigence du Guru. On se déchausse avant d'entrer dans les sanctuaires, et on demande la permission avant de photographier les moines et les fidèles en prière. Le pèlerinage est ouvert à tous, sans distinction de caste ni de religion."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Le jaune est la couleur que le Guru a demandée aux pèlerins. Inutile d'acheter du neuf ou de la soie : selon l'usage, un simple tissu blanc teint au curcuma suffit. Les visiteurs non pèlerins portent une tenue sobre qui couvre épaules et genoux."
+        }
+      ],
+      "le_saviez_vous": "Le premier pèlerinage, parti du village d'Elavumthitta, ne comptait que cinq jeunes hommes vêtus de jaune. En chemin, ils chantaient le « chant de la liberté » du poète Kumaran Asan et donnaient des conférences, comme le Guru le leur avait demandé. Au même endroit, le temple octogonal de Sarada (1912), dessiné par le Guru lui-même, passe pour le premier temple d'Inde percé de fenêtres pour l'aération."
+    }
+  }
 }

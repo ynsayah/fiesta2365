@@ -33,8 +33,8 @@
     "bn": "সাইয়্যেদা জয়নাবের মাওলিদ"
   },
   "description": {
-    "fr": "Chaque mois de rajab, le quartier populaire du Caire qui porte son nom célèbre Sayyida Zaynab, petite-fille du Prophète et « mère des faibles », par une semaine de mouled soufi. Tentes de confréries, cercles de dhikr, chantres, derviches tourneurs, manèges et sucreries (halawa et pois chiches) envahissent les rues jusqu'à la « grande nuit » finale, où des centaines de milliers de fidèles venus de toute l'Égypte se pressent autour de la mosquée.",
-    "en": "Every month of Rajab, the working-class Cairo district that bears her name celebrates Sayyida Zaynab, the Prophet's granddaughter and 'mother of the helpless', with a week-long Sufi mawlid. Brotherhood tents, dhikr circles, chanters, whirling dervishes, fairground rides and sweets fill the streets until the final 'big night', when hundreds of thousands of pilgrims from all over Egypt crowd around the mosque.",
+    "fr": "Chaque mois de rajab, le quartier populaire du Caire qui porte son nom célèbre Sayyida Zaynab, petite-fille du Prophète et « mère des humbles », par une semaine de mouled soufi : tentes de confréries, veillées de dhikr et d'inshad, derviches qui tournoient, distribution de repas et de sorbets, étals de halawa et de pois chiches. Tout culmine avec la « grande nuit » finale, qui rassemble des dizaines de milliers de fidèles autour de la mosquée.",
+    "en": "Every month of Rajab, the working-class Cairo district that bears her name celebrates Sayyida Zaynab, the Prophet's granddaughter and 'mother of the humble', with a week-long Sufi mawlid: brotherhood tents, dhikr and inshad vigils, whirling dervishes, free meals and sherbet, stalls of halawa and chickpeas. It all culminates in the final 'great night', which draws tens of thousands of devotees around the mosque.",
     "es": "Cada rajab, El Cairo celebra a Sayyida Zaynab, nieta del Profeta, con una semana de dhikr sufí, cantos, derviches y feria en torno a su mezquita.",
     "pt": "Em cada rajab, o Cairo celebra Sayyida Zaynab, neta do Profeta, com uma semana de dhikr sufi, cânticos, dervixes e feira em torno da sua mesquita.",
     "de": "Jeden Radschab feiert Kairo Sayyida Zainab, die Enkelin des Propheten, mit einer Woche Sufi-Dhikr, Gesängen, Derwischen und Jahrmarkt rund um ihre Moschee.",
@@ -78,7 +78,13 @@
   ],
   "sources": [
     "https://www.egypttelegraph.com/article/211229/%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%AE%D8%AA%D8%A7%D9%85%D9%8A%D8%A9-%D9%84%D9%85%D9%88%D9%84%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A9-%D8%B2%D9%8A%D9%86%D8%A8-2026",
-    "https://gate.ahram.org.eg/News/5459759.aspx"
+    "https://gate.ahram.org.eg/News/5459759.aspx",
+    "https://www.dar-alifta.org/ar/articles/details/12627/",
+    "https://www.youm7.com/story/2024/2/6/المصريون-يحتفلون-بالليلة-الختامية-لمولد-السيدة-زينب-صور/6471887",
+    "https://www.dailynewsegypt.com/2016/05/05/moulid-sayeda-zeinab-perform-sake-god/",
+    "https://www.egyptindependent.com/sayida-zeinab-moulid-draws-thousands/",
+    "https://www.youtube.com/watch?v=zBv6kCoiVrw",
+    "https://www.youtube.com/watch?v=Xwzohj9_yVI"
   ],
   "featured": false,
   "translations_machine": [
@@ -93,5 +99,83 @@
   ],
   "added": "2026-12-29",
   "updated": "2026-12-29",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "mouled-sayyida-zaynab-caire.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "La grande nuit du mouled : devant la mosquée Sayyida Zaynab illuminée et les tentes des confréries, un derviche tourne au milieu d'un cercle de dhikr."
+    },
+    "palette": [
+      "#0E1A3A",
+      "#F2B544",
+      "#1F7A4D",
+      "#C8382E",
+      "#E9DCC0"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Une semaine de chants soufis, de tentes et de foules ferventes autour de la mosquée Sayyida Zaynab, jusqu'à la « grande nuit » où tout le quartier veille.",
+      "type": "Fête religieuse populaire soufie (mouled, fête de sainte patronne)",
+      "lieu": {
+        "ville": "Le Caire",
+        "region": "Quartier de Sayyida Zaynab, près du centre-ville (gouvernorat du Caire)",
+        "pays": "Égypte",
+        "contexte": "L'un des quartiers les plus densément peuplés du Caire : ruelles commerçantes, place devant la mosquée qui abrite le mausolée de Sayyida Zaynab, petite-fille du Prophète. En décembre-janvier, l'hiver cairote est sec : journées douces et ensoleillées, nuits fraîches, assez pour qu'on porte une veste pendant la veillée."
+      },
+      "dates": {
+        "texte": "Du mercredi 30 décembre 2026 au mardi 5 janvier 2027. La grande nuit est le mardi 5 janvier 2027 au soir (date calculée, à confirmer par la presse égyptienne).",
+        "regle": "Le mouled a lieu pendant le mois hégirien de rajab. Sa nuit finale (al-layla al-kabira) tombe le dernier mardi de rajab, et les festivités commencent environ une semaine plus tôt. En 1448, Dar al-Ifta (Égypte) a fixé le 1er rajab au jeudi 10 décembre 2026 : le dernier mardi du mois est donc le 5 janvier 2027 (27 rajab)."
+      },
+      "resume": "Chaque année en rajab, le quartier cairote de Sayyida Zaynab fête la naissance de la petite-fille du Prophète, la « mère des humbles » (Umm al-Awagez) pour les Égyptiens. Pendant une semaine, les confréries soufies venues de tout le pays dressent leurs tentes autour de la mosquée. Les chantres (munshidin) y mènent des veillées d'inshad et de dhikr, et des derviches tournoient en transe. Dans les rues, les marchands vendent halawa, pois chiches et fèves germées, on distribue sorbets et repas, et les enfants profitent des jeux et des manèges, jusqu'à la grande nuit finale qui attire des dizaines de milliers de fidèles.",
+      "moment": "La layla kabira, le mardi soir : la mosquée Sayyida Zaynab illuminée, la place et les ruelles noires de monde, les tentes des confréries éclairées où chantent les munshidin, au son des tambours et du mizmar, tandis que des derviches tournent au milieu des cercles de dhikr.",
+      "moments": [
+        {
+          "quand": "Une semaine avant (à partir du 30 décembre 2026)",
+          "titre": "Les tentes s'installent",
+          "texte": "Les confréries soufies et des familles venues de province (Charqiya, Delta, Haute-Égypte) montent leurs tentes et leurs sono autour de la mosquée. Les vendeurs s'installent le long des rues et du mur de la mosquée."
+        },
+        {
+          "quand": "Chaque soir de la semaine",
+          "titre": "Veillées d'inshad et de dhikr",
+          "texte": "Sous les tentes, des chantres religieux mènent les veillées au son des haut-parleurs. Les fidèles se balancent en cadence et des derviches tournoient. Certains grands munshidin, comme le cheikh Mahmoud al-Tohamy, y donnent des soirées retransmises en direct."
+        },
+        {
+          "quand": "Toute la semaine",
+          "titre": "Partage et nourriture offerte",
+          "texte": "Les confréries et les fidèles distribuent gratuitement repas, verres de sorbet (charbat) et fèves germées (foul nabet), souvent en accomplissement d'un vœu (nadhr). La presse égyptienne le décrit chaque année."
+        },
+        {
+          "quand": "Dans les rues, en soirée",
+          "titre": "La fête foraine du mouled",
+          "texte": "Étals de halawa et de pois chiches grillés (« halawa wa hummus »), gaufres, jouets et jeux pour enfants : autour du sacré, le mouled est aussi une grande fête populaire de quartier."
+        },
+        {
+          "quand": "Mardi 5 janvier 2027, de la soirée jusque tard dans la nuit",
+          "titre": "La grande nuit (al-layla al-kabira)",
+          "texte": "C'est le point culminant : les foules convergent vers la mosquée, l'inshad dure toute la nuit au son des tambours et du mizmar, et des familles veillent sur des nattes autour de la mosquée."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "La mosquée se trouve au cœur du quartier Sayyida Zaynab, près du centre-ville du Caire. Le métro (ligne 1, station Saad Zaghloul ou Sayyida Zaynab) est le plus simple, car la circulation automobile est très chargée, voire coupée, les soirs de mouled. Finissez à pied."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La grande nuit du mardi 5 janvier 2027, après la prière du soir, pour l'ambiance maximale. Pour une découverte plus calme, préférez un soir de semaine, du 30 décembre au 4 janvier. Vérifiez la date annoncée par la presse égyptienne quelques jours avant."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord un moment de dévotion. Ne photographiez pas les fidèles en prière ou en transe sans leur accord, et n'entrez dans la mosquée qu'en dehors des prières, déchaussé. La foule est très dense : gardez vos objets de valeur près de vous et évitez de vous enfermer au milieu de la cohue. Acceptez avec gratitude ce qu'on vous offre. La mosquée a déjà été fermée certaines années pour travaux (en février 2024 par exemple) : renseignez-vous avant d'y aller."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue couvrante et discrète : épaules et genoux couverts pour tous, et un foulard pour les femmes qui entrent dans la mosquée. Prenez des chaussures fermées et faciles à enlever, et une veste chaude, car les nuits de janvier sont fraîches au Caire."
+        }
+      ],
+      "le_saviez_vous": "Les Égyptiens surnomment Sayyida Zaynab « Umm al-Awagez », la mère des humbles (littéralement « des impuissants »), et la considèrent comme une protectrice du Caire. Comme le mouled suit le calendrier lunaire hégirien, il recule d'environ onze jours chaque année : on l'a fêté en juillet en 2010, en mai en 2016, en février en 2024, et il tombe en janvier en 2027."
+    }
+  }
 }

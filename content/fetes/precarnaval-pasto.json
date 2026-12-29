@@ -15,18 +15,18 @@
   "dates": [
     {
       "year": 2026,
-      "start": "2026-12-28",
+      "start": "2026-12-27",
       "end": "2026-12-31"
     }
   ],
-  "rule": "Pré-carnaval du 28 au 31 décembre, avant le Carnaval de Negros y Blancos (2-7 janvier) ; programme 2026 à confirmer.",
+  "rule": "Pré-carnaval du 27 au 31 décembre (Arcoíris en el Asfalto le 28, défilé des Años Viejos le 31), avant le Carnaval de Negros y Blancos (2-6 janvier 2027).",
   "name": {
     "fr": "Pré-carnaval de Negros y Blancos",
     "en": "Pre-carnival of Negros y Blancos"
   },
   "description": {
-    "fr": "Le 28 décembre, jour des Innocents, Pasto ouvre la saison de son carnaval classé par l'UNESCO : course du carnaval, dessins à la craie dans les rues du centre historique, « bicicarnaval » en famille et rencontres d'orchestres. Jusqu'au 31, défilés de « años viejos », mannequins de l'année écoulée brûlés à minuit, préparent le grand carnaval de janvier.",
-    "en": "On 28 December, Holy Innocents' Day, Pasto opens the season of its UNESCO-listed carnival: a carnival race, chalk drawings in the historic centre, a family 'bicicarnaval' and orchestra gatherings. Until the 31st, parades of 'años viejos', effigies of the outgoing year burned at midnight, lead up to January's great carnival."
+    "fr": "Du 27 au 31 décembre, Pasto ouvre la saison de son carnaval classé par l'UNESCO : course nocturne, puis le 28, jour des Innocents, « Arcoíris en el Asfalto », où les habitants couvrent les rues de dessins à la craie, tradition née en 1997 pour remplacer l'ancien jeu de l'eau, et festival d'orchestres. Le 31 au matin, le défilé des Años Viejos fait passer des effigies satiriques de l'année, que la coutume veut qu'on brûle à minuit.",
+    "en": "From 27 to 31 December, Pasto opens the season of its UNESCO-listed carnival: a night race, then on the 28th, Holy Innocents' Day, 'Arcoíris en el Asfalto', when residents cover the streets with chalk drawings, a tradition born in 1997 to replace the old water game, plus a festival of bands. On the morning of the 31st, the Años Viejos parade brings out satirical effigies of the year, which custom has burned at midnight."
   },
   "translations_machine": [],
   "photos": [
@@ -60,10 +60,97 @@
   ],
   "sources": [
     "https://www.lafm.com.co/sociedad/carnaval-blanco-y-negros-pasto-386541",
-    "https://www.diariodelsur.com.co/noticias/carnaval-de-negros-y-blancos-2027-fechas-y-programacion"
+    "https://www.diariodelsur.com.co/noticias/carnaval-de-negros-y-blancos-2027-fechas-y-programacion",
+    "https://infobae.com/colombia/2026/12/26/carnaval-de-negros-y-blancos-2027-programacion-horarios-y-recorrido-de-cada-desfile-en-su-centenario",
+    "https://radionacional.co/cultura/arte/pasto-arcoiris-en-el-asfalto-fiesta-de-color-28-de-diciembre",
+    "https://radionacional.co/cultura/ferias-y-fiestas/inicia-el-pre-carnaval-de-negros-y-blancos-en-pasto",
+    "https://radionacional.co/noticias/pasto-festival-galeras-rock-2026",
+    "https://www.pulzo.com/nacion/aclaran-polemica-por-desfile-anos-viejos-pasto-responden-alegatos-PP5388637",
+    "https://elespectador.com/colombia/mas-regiones/carnaval-de-negros-y-blancos-la-controversia-por-un-ano-viejo-de-la-primera-dama",
+    "https://www.elheraldo.co/sociedad/2026/12/23/el-carnaval-de-negros-y-blancos-en-pasto-ya-tiene-programacion-oficial-2027-desmiente-supuesta-cancelacion-por-orden-publico/",
+    "https://www.youtube.com/watch?v=vFpRW3DMNIA",
+    "https://www.youtube.com/watch?v=foZaF53YaSI"
   ],
   "featured": false,
   "added": "2026-12-21",
-  "updated": "2026-12-21",
-  "by": "agent"
+  "updated": "2026-12-29",
+  "by": "agent",
+  "illustration": {
+    "file": "precarnaval-pasto.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "Le matin du 28 décembre, des familles agenouillées couvrent la chaussée de fresques à la craie et d'un grand arc-en-ciel pour Arcoíris en el Asfalto, sous le volcan Galeras."
+    },
+    "palette": [
+      "#3A3D42",
+      "#F2C230",
+      "#E8505B",
+      "#2FA4D9",
+      "#7BC67E"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Pasto, la dernière semaine de l'année pose déjà la couleur du carnaval : des rues couvertes de dessins à la craie le jour des Innocents, puis, le 31, un défilé d'effigies satiriques des « años viejos ».",
+      "type": "Pré-carnaval urbain : art de rue, musique et défilé satirique",
+      "lieu": {
+        "ville": "San Juan de Pasto",
+        "region": "Nariño",
+        "pays": "Colombie",
+        "contexte": "Ville andine à environ 2 500 m d'altitude, dans la vallée d'Atriz. À l'ouest, elle est dominée par le volcan Galeras (environ 4 270 m), toujours actif. Le climat est frais toute l'année : journées douces, nuits froides, ciel souvent changeant avec des averses possibles fin décembre. Le soleil d'altitude reste vif."
+      },
+      "dates": {
+        "texte": "Du dimanche 27 au jeudi 31 décembre 2026, avant le Carnaval de Negros y Blancos du 2 au 6 janvier 2027 (édition du centenaire). Temps forts : lundi 28 décembre, Arcoíris en el Asfalto ; jeudi 31 décembre, défilé des Años Viejos de 10 h à 13 h.",
+        "regle": "Dates fixes : la dernière semaine de décembre, du 27 ou 28 au 31. Le jour des Saints Innocents (28 décembre) ouvre l'art de rue, le 31 décembre clôt le pré-carnaval par le défilé des Años Viejos. Le programme est publié chaque année par Corpocarnaval et la mairie de Pasto."
+      },
+      "resume": "Le pré-carnaval ouvre la saison du Carnaval de Negros y Blancos, inscrit au patrimoine immatériel de l'UNESCO. Il commence par une course nocturne sur la Plaza del Carnaval. Le 28 décembre, c'est Arcoíris en el Asfalto : des milliers d'habitants et de visiteurs couvrent la chaussée de dessins à la craie, une tradition née il y a près de trente ans pour remplacer les jeux d'eau du jour des Innocents. Les jours suivants, concerts et sérénades se succèdent sur la Plaza de Nariño. Le 31 décembre, le défilé des Años Viejos fait passer sur la Senda del Carnaval des effigies qui caricaturent les personnages et les événements de l'année.",
+      "moment": "Le matin du 28 décembre, lors d'Arcoíris en el Asfalto : des familles accroupies sur le bitume du quartier d'El Colorado couvrent la rue de fresques à la craie aux couleurs vives, et le Galeras se dessine au loin dans la lumière d'altitude.",
+      "moments": [
+        {
+          "quand": "Dimanche 27 décembre, en soirée (départs à 18 h 30, 18 h 50 et 19 h 10)",
+          "titre": "La course nocturne du carnaval",
+          "texte": "Trois distances (15, 10 et 5 km) partent de la Plaza del Carnaval. Elles donnent le coup d'envoi sportif de la saison."
+        },
+        {
+          "quand": "Lundi 28 décembre, à partir de 8 h (El Colorado et rues du centre)",
+          "titre": "Arcoíris en el Asfalto",
+          "texte": "Le jour des Innocents, la craie, distribuée gratuitement, remplace depuis 1997 l'ancien jeu de l'eau, abandonné pour ne pas gaspiller l'eau. Enfants et adultes dessinent sur la chaussée des œuvres éphémères, que la circulation efface dès le lendemain."
+        },
+        {
+          "quand": "Lundi 28 décembre, de 11 h à 20 h (Plaza de Nariño)",
+          "titre": "Festival d'orchestres",
+          "texte": "Les orchestres se succèdent sur la place principale le même jour qu'une rencontre de chanteuses-compositrices (Plazoleta de San Felipe) et qu'un tournoi d'échecs."
+        },
+        {
+          "quand": "29 et 30 décembre, l'après-midi (Plaza de Nariño)",
+          "titre": "Musique romantique et « Serenata a Pasto »",
+          "texte": "Un concert de musique romantique le 29 à 15 h, puis une grande sérénade à la ville le 30 à 14 h 30."
+        },
+        {
+          "quand": "Jeudi 31 décembre, de 10 h à 13 h (Senda del Carnaval, départ carrera 27)",
+          "titre": "Défilé des Años Viejos",
+          "texte": "En 2026, 49 effigies sélectionnées sur appel à projets caricaturent les personnages et les faits marquants de l'année, avec la satire politique propre au carnaval. Le défilé de voitures anciennes suit à 11 h. Le soir, selon la coutume colombienne, on brûle les « años viejos » à minuit pour dire adieu à l'année."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Aéroport Antonio Nariño (Chachagüí), à environ 35 km au nord de Pasto, avec des vols depuis Bogotá et Cali. On peut aussi venir par la route Panaméricaine depuis Popayán ou Cali, ou depuis l'Équateur par Ipiales. Il faut réserver son hébergement très tôt pour les fêtes."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 28 décembre, le matin, pour voir les dessins se faire puis pour s'y mettre soi-même. Le 31 décembre, venir tôt (avant 10 h) près de la carrera 27 et de la Senda del Carnaval pour avoir une bonne place au défilé des Años Viejos."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ne pas marcher sur les dessins en cours et demander avant de photographier les artistes de près. La satire des Años Viejos fait partie de la tradition : on regarde avec humour. Le jeu de l'eau n'a plus cours le 28 : place à la craie."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Superposer plusieurs couches : il fait frais le matin et froid le soir, à environ 2 500 m. Prévoir une veste imperméable, un chapeau et de la crème solaire contre le soleil d'altitude, des chaussures confortables et des vêtements qui ne craignent pas la craie."
+        }
+      ],
+      "le_saviez_vous": "Arcoíris en el Asfalto est né en novembre 1996 d'une conversation de café entre deux enseignants, Yury Rosero et Álvaro Reyes, autour d'une question : « Et pourquoi ne pas mettre un arc-en-ciel sur l'asphalte ? ». Le but était de remplacer le jeu de l'eau du 28 décembre, jugé trop gaspilleur."
+    }
+  }
 }

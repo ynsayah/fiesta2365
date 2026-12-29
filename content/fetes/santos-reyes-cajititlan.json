@@ -33,8 +33,8 @@
     "bn": "কাহিতিত্লানের পবিত্র রাজাদের উৎসব"
   },
   "description": {
-    "fr": "Depuis plus de 400 ans, les statues de Melchior, Gaspard et Balthazar, sculptées en bois de mezquite en 1587, quittent leur sanctuaire au bord de la lagune de Cajititlán. Dix jours de messes, danses et pèlerinages culminent le 7 janvier, quand les trois Rois embarquent sur des canots pour un tour de quatre heures de la lagune, bénissant pluie et pêche devant plus d'un million de fidèles.",
-    "en": "For over 400 years the statues of Melchior, Caspar and Balthazar, carved in mesquite wood in 1587, have left their sanctuary on the shore of Lake Cajititlán. Ten days of masses, dances and pilgrimages peak on 7 January, when the three Kings board canoes for a four-hour tour of the lake, blessing rain and fishing before more than a million faithful.",
+    "fr": "Au bord de la lagune de Cajititlán (Tlajomulco, Jalisco), on vénère depuis plus de quatre siècles les statues de Melchior, Gaspard et Balthazar, culte implanté par les franciscains au XVIe siècle. Du 31 décembre au 8 janvier, messes, pèlerinages, danses, mariachis et feux d'artifice attirent 1,5 à 2 millions de visiteurs ; le 7 janvier, les Rois sortent en procession puis embarquent vers midi sur des barques fleuries pour un tour de la lagune d'environ une heure, bénissant l'eau, les pluies et la pêche.",
+    "en": "On the shore of Lake Cajititlán (Tlajomulco, Jalisco), the statues of Melchior, Caspar and Balthazar have been venerated for more than four centuries, a cult planted by the Franciscans in the 16th century. From 31 December to 8 January, masses, pilgrimages, dances, mariachis and fireworks draw 1.5 to 2 million visitors; on 7 January the Kings go out in procession, then board flower-decked boats around noon for an hour-long tour of the lagoon, blessing the water, the rains and the fishing.",
     "es": "Las imágenes de los tres Reyes, talladas en mezquite en 1587, recorren el pueblo y el 7 de enero navegan en lancha por la laguna de Cajititlán ante más de un millón de fieles.",
     "pt": "As imagens dos três Reis, esculpidas em algaroba em 1587, percorrem a vila e, a 7 de janeiro, navegam de barco pela lagoa de Cajititlán diante de mais de um milhão de fiéis.",
     "de": "Die 1587 aus Mesquiteholz geschnitzten Figuren der Drei Könige ziehen durch das Dorf und fahren am 7. Januar vor über einer Million Gläubigen im Boot über die Lagune von Cajititlán.",
@@ -61,7 +61,15 @@
   ],
   "sources": [
     "https://www.adn40.mx/tiempo-libre/2026-12-25/el-pueblo-de-jalisco-donde-los-reyes-magos-salen-a-pasear-en-lancha-la-fiesta-de-cajititlan-que-cumple-mas-de-400-anos/",
-    "https://www.milenio.com/politica/comunidad/origen-fiesta-reyes-magos-cajititlan-jalisco"
+    "https://www.milenio.com/politica/comunidad/origen-fiesta-reyes-magos-cajititlan-jalisco",
+    "https://www.aztecajalisco.com/local/recorrido-reyes-magos-cajititlan-2025-fechas-horarios/?outputType=amp",
+    "https://www.aztecajalisco.com/arte-y-cultura/por-que-pasean-reyes-magos-lancha-cajititlan-historia-significado-fecha-recorrido-2026/",
+    "https://www.aztecajalisco.com/local/reyes-magos-cajititlan-recorrido-laguna-bendicion-tradicion-7-enero/",
+    "https://www.cronica.com.mx/jalisco/guadalajara/2026/01/04/miles-de-feligreses-acuden-a-su-cita-anual-con-santos-reyes-de-cajititlan-jalisco/",
+    "https://www.mexicodesconocido.com.mx/cajititlan-pueblo-los-reyes-magos-jalisco.html",
+    "https://www.laprensa.hn/mundo/cajititlan-reyes_magos-melchor_gaspar_baltasar-MDLP1247478",
+    "https://www.youtube.com/watch?v=XIybZqZ1QlE",
+    "https://www.youtube.com/watch?v=JPiOo2APmgI"
   ],
   "featured": true,
   "translations_machine": [
@@ -76,5 +84,83 @@
   ],
   "added": "2026-12-29",
   "updated": "2026-12-29",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "santos-reyes-cajititlan.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "Le 7 janvier à midi, les trois Rois mages naviguent sur la lagune dans des barques fleuries, entourés d'une flottille de fidèles, devant l'église des Santos Reyes."
+    },
+    "palette": [
+      "#2E6E8E",
+      "#E8B04A",
+      "#C8362E",
+      "#F4EBDD",
+      "#7A8F5A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Une fois par an, au bord d'une lagune de Jalisco, Melchior, Gaspard et Balthazar quittent leur église et montent en barque pour bénir l'eau, la pêche et les pluies.",
+      "type": "Fête patronale religieuse et populaire (pèlerinage, procession nautique)",
+      "lieu": {
+        "ville": "Cajititlán (environ 8 000 habitants), municipalité de Tlajomulco de Zúñiga",
+        "region": "Jalisco, à environ 25 minutes du périphérique de Guadalajara par la route de Chapala",
+        "pays": "Mexique",
+        "contexte": "Un village au bord de la lagune de Cajititlán, entourée de collines (la sierra) et de villages riverains. L'église des Santos Reyes, du XVIIIe siècle, se dresse au bord de l'eau. Janvier tombe en pleine saison sèche : matinées fraîches, journées ensoleillées, lumière dorée sur l'eau."
+      },
+      "dates": {
+        "texte": "Du jeudi 31 décembre 2026 au vendredi 8 janvier 2027. Temps fort le jeudi 7 janvier 2027 : procession dans les rues le matin, puis promenade des Rois sur la lagune vers midi.",
+        "regle": "Dates fixes : neuvaine festive du 31 décembre au 8 janvier, journée centrale chaque 7 janvier, le lendemain de l'Épiphanie. Le jour du paseo a déjà été décalé : en 2018, il a été reporté au lundi 8 janvier parce que le 7 tombait un dimanche."
+      },
+      "resume": "Depuis plus de quatre siècles, Cajititlán vénère ses trois Rois mages, Melchior, Gaspard et Balthazar. D'après Azteca Jalisco, les franciscains ont greffé ce culte en 1587 sur d'anciens rites de remerciement pour les récoltes. Pendant neuf jours, la fête mêle mañanitas, messes, pèlerinages, danses sur le parvis, mariachis, feux d'artifice, stands de nourriture et artisanat. Selon les années et les sources, elle attire entre 1,5 et 2 millions de visiteurs venus de Guadalajara, de tout le Mexique et des États-Unis. Le 7 janvier, les statues sortent de l'église, traversent le village en procession puis embarquent sur la lagune pour bénir l'eau dont vivent les pêcheurs.",
+      "moment": "Le 7 janvier vers midi, les trois Rois montent chacun sur une barque décorée de fleurs, de ballons et de lumières. Une flottille de fidèles les suit en canot sur la lagune, devant les collines et l'église.",
+      "moments": [
+        {
+          "quand": "31 décembre – 6 janvier",
+          "titre": "Neuvaine et pèlerinages",
+          "texte": "Chaque jour, mañanitas, messes et pèlerinages se succèdent. Des groupes de danseurs se produisent sur le parvis, comme une danse régionale de Zacatecas portée par trois générations d'une même famille. Certains médias parlent de danses préhispaniques."
+        },
+        {
+          "quand": "7 janvier, dès 8 h (horaires 2025)",
+          "titre": "Sortie des Rois et procession",
+          "texte": "Annoncées par les fusées et les tambours, les statues quittent l'église et traversent les rues. On distribue de la cannelle au coin des rues Hidalgo et Constitución. Certains fidèles marchent pieds nus sur l'asphalte, d'autres touchent les statues, prient et applaudissent."
+        },
+        {
+          "quand": "7 janvier, vers 9 h 30",
+          "titre": "Changement des capes",
+          "texte": "Pendant le parcours, on change les capes des trois Rois. C'est un rituel très attendu des fidèles."
+        },
+        {
+          "quand": "7 janvier, vers 12 h",
+          "titre": "La promenade sur la lagune",
+          "texte": "Les statues embarquent sur trois barques décorées, une par Roi, pour un tour de la lagune d'environ une heure. Des fidèles les accompagnent dans leurs propres canots. On vient demander une bonne saison des pluies et une bonne pêche."
+        },
+        {
+          "quand": "7–8 janvier",
+          "titre": "Verbena populaire",
+          "texte": "Après la procession, la fête continue dans les rues jusqu'au 8 janvier : musique, tianguis, antojitos, et enfants déguisés en Rois mages."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Comptez environ 25 minutes depuis le périphérique de Guadalajara par la route de Chapala. Les rues du village sont étroites et fermées aux voitures pendant la fête. La municipalité ouvre une quarantaine de parkings publics, d'où l'on finit à pied."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez tôt le matin du 7 janvier pour la sortie des Rois, qui a lieu entre 8 h et 10 h selon les années. Prenez place sur la rive avant midi pour l'embarquement. Pour éviter la foule, préférez les jours de neuvaine en semaine, du 31 décembre au 5 janvier."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une fête de foi, et beaucoup de pèlerins sont malades ou en fauteuil roulant. Laissez passer les fidèles qui avancent pieds nus ou à genoux, ne gênez pas les porteurs et demandez avant de photographier quelqu'un en prière. Pendant les messes, restez discret dans l'église."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Chaussures fermées et confortables pour la foule, couche chaude pour la fraîcheur du matin, chapeau et crème solaire pour midi au bord de l'eau. Une tenue correcte est de mise dans l'église."
+        }
+      ],
+      "le_saviez_vous": "Selon le père José Carlos Muñoz, cité par La Prensa, les statues ont un temps disparu avant d'être retrouvées cachées dans l'église. Le jour de la procession, des fidèles se placent sous les barques des Rois pour recevoir leur bénédiction et leur protection."
+    }
+  }
 }

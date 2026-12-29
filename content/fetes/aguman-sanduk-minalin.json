@@ -13,8 +13,8 @@
     "bn": "মিনালিনের আগুমান সান্দুক উৎসব"
   },
   "description": {
-    "fr": "Le 1er janvier, les hommes mariés de Minalin (Pampanga) défilent travestis, maquillés et vêtus des robes les plus extravagantes, louche (sanduk) à la main, et l'on couronne celui qui porte « la robe la plus laide ». Née en 1932 d'une parade de deux hommes en habits de femmes pendant une sécheresse, cette « confrérie de la louche » est devenue une fête d'action de grâce pour la récolte et l'année nouvelle.",
-    "en": "On 1 January, the married men of Minalin (Pampanga) parade in drag, made up and wearing the most outlandish dresses, ladle (sanduk) in hand, and whoever wears 'the ugliest dress' is crowned. Born in 1932 from two men parading in women's clothes during a drought, this 'fellowship of the ladle' has become a thanksgiving for the harvest and the new year.",
+    "fr": "Chaque 1er janvier à Minalin (Pampanga), les hommes du bourg défilent en robes, perruques et maquillage prêtés par les femmes de leur famille, une louche (sanduk) à la main, derrière les chars de leurs barangays, et l'on couronne en soirée la « Reyna ning Sanduk », choisie pour son allure la plus comique. La fête est née le 1er janvier 1932, quand une douzaine de notables habillés en femmes défilèrent puis servirent de la bouillie de riz aux plus pauvres après une sécheresse.",
+    "en": "Every 1 January in Minalin (Pampanga), the town's men parade in dresses, wigs and make-up lent by the women of their families, ladle (sanduk) in hand, behind their barangays' floats, and in the evening the 'Reyna ning Sanduk' is crowned for the most comical look. The festival was born on 1 January 1932, when a dozen notables dressed as women paraded and then served rice porridge to the poorest after a drought.",
     "es": "El 1 de enero, los hombres casados de Minalin desfilan travestidos con cucharones y se corona al de «el vestido más feo», en una fiesta de acción de gracias nacida en 1932.",
     "pt": "No dia 1º de janeiro, os homens casados de Minalin desfilam travestidos com conchas de cozinha e coroa-se quem usa «o vestido mais feio», numa festa de ação de graças nascida em 1932.",
     "de": "Am 1. Januar ziehen die verheirateten Männer von Minalin in schrillen Frauenkleidern mit Schöpfkellen durch den Ort; gekrönt wird, wer das hässlichste Kleid trägt – ein Dankfest seit 1932.",
@@ -70,11 +70,18 @@
   ],
   "sources": [
     "https://medium.com/experience-philippines/15-fun-philippine-festivals-in-january-f85850fd517",
-    "https://www.youtube.com/watch?v=FIP6efoFK8A"
+    "https://www.youtube.com/watch?v=FIP6efoFK8A",
+    "https://newsinfo.inquirer.net/1883633/in-pampanga-all-men-parade-sparks-joy-on-new-years-day/amp",
+    "https://newsinfo.inquirer.net/858123/in-egg-basket-of-luzon-men-poke-fun-at-manhood-on-new-years-day/amp",
+    "https://newsinfo.inquirer.net/120911/in-pampanga-town-cross-dressers-are-new-year-stars",
+    "https://www.sunstar.com.ph/pampanga/aguman-sanduk-testament-to-minalins-resiliency-mayor",
+    "https://gmanetwork.com/news/lifestyle/content/342162/aguman-sanduk-pampanga-town-welcomes-the-new-year-in-a-fabulous-way/story",
+    "https://www.vice.com/en/article/macho-men-celebrate-new-year-cross-dressing-philippines-aguman-sanduk/",
+    "https://www.youtube.com/watch?v=dRFW84koIVQ"
   ],
   "featured": false,
   "added": "2026-12-28",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "by": "agent",
   "translations_machine": [
     "es",
@@ -85,5 +92,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "aguman-sanduk-minalin.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "En fin d'après-midi, les hommes de Minalin en robes éclatantes et perruques dansent louche levée devant l'église Sainte-Monique, près du char fleuri de leur reine."
+    },
+    "palette": [
+      "#E8C547",
+      "#D9467A",
+      "#2E7D5B",
+      "#C96A3A",
+      "#6FA8DC"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Minalin, chaque 1er janvier, les hommes empruntent les robes, perruques et rouges à lèvres des femmes de leur famille et défilent louche à la main : une procession joyeuse qui rappelle comment un village frappé par la sécheresse a choisi de rire et de partager.",
+      "type": "Fête populaire et carnavalesque du Nouvel An, défilé de village à village et concours",
+      "lieu": {
+        "ville": "Minalin",
+        "region": "Province de Pampanga, Luzon central",
+        "pays": "Philippines",
+        "contexte": "Bourg de plaine basse de Pampanga, au cœur des rizières et des étangs à poissons du delta, surnommé « panier à œufs de Luçon » pour ses grands élevages de volailles. Janvier tombe en pleine saison sèche : ciel souvent dégagé, chaleur douce le jour (environ 30 °C), soirées un peu plus fraîches, rizières moissonnées ou en repousse."
+      },
+      "dates": {
+        "texte": "Vendredi 1er janvier 2027 ; samedi 1er janvier 2028",
+        "regle": "Chaque année le 1er janvier, jour du Nouvel An. Le défilé a lieu l'après-midi (14 h selon l'Inquirer en 2017) et la reine est couronnée en soirée sur la place."
+      },
+      "resume": "L'Aguman Sanduk, « confrérie de la louche » en kapampangan, est né le 1er janvier 1932 : après une sécheresse qui avait ruiné les récoltes, un groupe d'une douzaine de notables de Minalin, vêtus en femmes et louche en main, ont défilé dans le bourg puis servi du lelut (bouillie de riz au poulet) aux habitants les plus pauvres. Le jeu est resté : chaque Nouvel An, les hommes des 15 barangays (quartiers) défilent en robes, maquillés et perruqués, avec leurs chars et leurs danses. La journée se termine par le couronnement de la « Reyna ning Sanduk », la reine de la louche, choisie pour son allure la plus comique plutôt que pour sa beauté. Pour la mairie, cette fête qui a fêté ses 93 ans en 2026 montre la résilience du village : rire ensemble pour traverser les temps difficiles.",
+      "moment": "La remontée du cortège vers la place de l'église Sainte-Monique en fin d'après-midi : des hommes en robes de couleurs vives, perruques et bijoux brandissent leurs louches, dansent sur des chansons kapampangan derrière le char de leur barangay, devant la façade de l'église qui domine la place.",
+      "moments": [
+        {
+          "quand": "Matin du 1er janvier",
+          "titre": "L'habillage en famille",
+          "texte": "Après la nuit du Réveillon, les participants se préparent à la maison. La tradition veut que mères, épouses, sœurs ou filles leur prêtent robes, bijoux et perruques et les aident à se maquiller. Elles accompagnent souvent ensuite le cortège."
+        },
+        {
+          "quand": "Début d'après-midi",
+          "titre": "Le départ sous l'arche de Santo Domingo",
+          "texte": "Les délégations des barangays (jusqu'à une trentaine de participants chacune) se rassemblent près de l'arche d'entrée de la ville, dans le barangay Santo Domingo, puis le défilé traverse le bourg pendant environ trois heures."
+        },
+        {
+          "quand": "Après-midi",
+          "titre": "Chars et danses de rue",
+          "texte": "Chaque barangay présente un char décoré, avec sa « reine », puis ses danseurs. Le jury récompense le meilleur char, la meilleure performance de rue et la meilleure muse. En 2024, le thème était les spécialités culinaires de Minalin."
+        },
+        {
+          "quand": "Fin d'après-midi",
+          "titre": "Arrivée sur la place Sainte-Monique",
+          "texte": "Le cortège arrive sur la place du centre (barangay San Nicolas), face à l'église Sainte-Monique, l'église paroissiale historique de Minalin. Le public s'y masse pour les dernières danses."
+        },
+        {
+          "quand": "Soirée",
+          "titre": "Le couronnement de la Reyna ning Sanduk",
+          "texte": "La reine de la louche reçoit une louche en coque de noix de coco et bambou, ainsi qu'un lakal, l'anneau de bambou qui sert à poser la marmite. La louche et le pot en terre sont les deux symboles de la fête et rappellent le repas partagé de 1932."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Minalin se trouve à environ 80 km au nord-ouest de Manille. Comptez 1 h 30 à 2 h de route par l'autoroute NLEX en direction de San Fernando (Pampanga), plus si la circulation du Nouvel An est dense. Depuis l'aéroport de Clark, le trajet est plus court. Sur place, les jeepneys et les tricycles assurent les déplacements locaux."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez au plus tard en début d'après-midi le 1er janvier pour trouver une place le long du parcours ou sur la place de l'église. Restez jusqu'en soirée pour le couronnement de la reine."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête d'action de grâce et de rire partagé, très attachée à l'histoire du village : on rit avec les participants, pas d'eux. Demandez avant de photographier quelqu'un de près. Les chars et les danseurs ont besoin de place, ne bloquez pas le cortège. La place est aussi le parvis d'une église en activité."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers en coton, chapeau, crème solaire et eau : on attend longtemps au soleil de la saison sèche. Prévoyez des chaussures fermées pour la foule et une petite couche pour la soirée. Les visiteurs ne se déguisent pas : le défilé est réservé aux délégations des barangays."
+        }
+      ],
+      "le_saviez_vous": "La veille de la toute première édition, le 30 décembre 1931, les fondateurs avaient lancé une « confrérie des mauvais perdants » (Aguman Alang Tutud). Les fonds qu'ils ont réunis ensuite ont aussi aidé à construire l'ancienne mairie, devenue aujourd'hui le musée de la ville."
+    }
+  }
 }

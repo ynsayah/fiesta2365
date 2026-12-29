@@ -13,8 +13,8 @@
     "bn": "মোকেনি উপত্যকার তারার আচার"
   },
   "description": {
-    "fr": "À Palù del Fersina, village de langue mòchena (germanique) du Trentin, les jeunes « Stelàri » portent de ferme en ferme une grande étoile lumineuse à six branches, ornée de guirlandes, en chantant le chant traditionnel « Dei Tre ». Les familles les accueillent avec vin chaud et douceurs ; la tournée se fait les soirs du 31 décembre, du 1er et du 6 janvier, où elle s'achève au hameau des sept fermes par une longue veillée.",
-    "en": "In Palù del Fersina, a Mòcheno-speaking (Germanic) village in Trentino, young 'Stelàri' carry a large six-pointed illuminated star decked with garlands from farm to farm, singing the traditional song 'Dei Tre'. Families welcome them with mulled wine and sweets; the rounds take place on the evenings of 31 December, 1 and 6 January, ending at the hamlet of seven farms with a long community evening.",
+    "fr": "À Palù del Fersina, village de langue mòchena (germanique) du Trentin, les coscritti, les jeunes de 18 ans guidés par les anciens chanteurs, les Stelàri, portent de maison en maison une grande étoile à six branches éclairée de l'intérieur, qui tourne sans cesse au bout d'une perche, en chantant sept chants transmis de mémoire, dont « Tre re ». Les familles les accueillent avec vin chaud et biscuits ; les sorties ont lieu les soirs du 31 décembre, du 1er et du 6 janvier.",
+    "en": "In Palù del Fersina, a Mòcheno-speaking (Germanic) village in Trentino, the coscritti, the year's 18-year-olds guided by the older singers, the Stelàri, carry from house to house a large six-pointed star lit from within that spins constantly on a pole, singing seven songs handed down by memory, including 'Tre re'. Families welcome them with mulled wine and biscuits; the rounds take place on the evenings of 31 December, 1 and 6 January.",
     "es": "Jóvenes cantores llevan de granja en granja una gran estrella luminosa de seis puntas en este pueblo de lengua mòchena del Trentino, las noches del 31 de diciembre, 1 y 6 de enero.",
     "pt": "Jovens cantores levam de quinta em quinta uma grande estrela luminosa de seis pontas nesta aldeia de língua mòchena do Trentino, nas noites de 31 de dezembro, 1 e 6 de janeiro.",
     "de": "Junge „Stelàri“ tragen im fersentalerischen Dorf Palai einen leuchtenden sechszackigen Stern von Hof zu Hof und singen das Lied „Dei Tre“ – an Silvester, Neujahr und Dreikönig.",
@@ -64,11 +64,18 @@
   ],
   "sources": [
     "https://www.voloscontato.it/sagre-ed-eventi/qui-la-stella-cometa-non-resta-nel-presepe-a-capodanno-attraversa-davvero-il-borgo.php",
-    "https://www.voloscontato.it/sagre-ed-eventi/capodanno-in-trentino-torna-lantico-rito-della-stella.php"
+    "https://www.voloscontato.it/sagre-ed-eventi/capodanno-in-trentino-torna-lantico-rito-della-stella.php",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14955101",
+    "https://www.visittrentino.info/en/articles/mocheni/canta-stella-epiphany-tradition",
+    "https://www.visittrentino.info/en/articles/mocheni/canta-della-stela",
+    "https://2026.visittrentino.info/en/articles/mocheni/canta-della-stela",
+    "https://www.eventiesagre.it/Natale_Befana/3032_Rito+della+Stella.html",
+    "https://www.youtube.com/watch?v=lL6eE3t46dg",
+    "https://www.youtube.com/watch?v=uvCmrpUnngo"
   ],
   "featured": false,
   "added": "2026-12-28",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "by": "agent",
   "translations_machine": [
     "es",
@@ -79,5 +86,83 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "rito-della-stella-palu-del-fersina.svg",
+    "added": "2026-12-29",
+    "alt": {
+      "fr": "Le soir de la Saint-Sylvestre, les jeunes chanteurs font tourner la grande étoile lumineuse à six branches devant une ferme enneigée où la famille les attend sur le seuil."
+    },
+    "palette": [
+      "#0E1B33",
+      "#F2F4F7",
+      "#C8302E",
+      "#2E8B57",
+      "#2F5DA8"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au Nouvel An, dans le dernier village de la vallée, une étoile à six branches éclairée de l'intérieur tourne sans s'arrêter devant chaque maison pendant que les Stelàri chantent les rois mages.",
+      "type": "Rite de quête chantée du temps de Noël et de l'Épiphanie (tradition paraliturgique alpine)",
+      "lieu": {
+        "ville": "Palù del Fersina (Palai en Bersntol)",
+        "region": "Val des Mòcheni (Bersntol), province autonome de Trente, Trentin-Haut-Adige",
+        "pays": "Italie",
+        "contexte": "Dernier village au fond du val des Mòcheni, une vallée de langue mòchène (un parler germanique), à l'est de Trente au-dessus de Pergine Valsugana, sous les sommets du Lagorai. Fermes de montagne (masi) dispersées sur les versants, maisons de bois et de pierre, forêts de conifères. En hiver : nuits très froides, souvent de la neige. La quête se fait à la nuit tombée, à la lanterne, sur des chemins enneigés."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026 au soir, vendredi 1er janvier 2027 et mercredi 6 janvier 2027 (Épiphanie)",
+        "regle": "Dates fixes : le soir de la Saint-Sylvestre (31 déc.), le 1er janvier et le 6 janvier. Pour les deux premières sorties, le village est divisé en deux et chaque maison reçoit deux visites. La dernière sortie a lieu le 6 janvier. À Fierozzo, le village voisin, les sorties ont lieu les 1er et 6 janvier. Horaires indicatifs (programme 2015, à confirmer auprès de l'Istituto Mòcheno) : messe à 15 h le 31 décembre à l'église de Palù, puis début de la tournée."
+      },
+      "resume": "À Palù del Fersina, le rite de l'Étoile (Canta della Stella) s'est maintenu sans interruption, alors qu'il était autrefois répandu dans tout l'arc alpin. Chaque année, les coscritti, les filles et garçons du village qui viennent d'avoir 18 ans, apprennent les chants auprès des anciens chanteurs, les Stelàri. Ils sont présentés à la messe de Noël. Le 31 décembre, le 1er et le 6 janvier, ils portent de maison en maison et de ferme en ferme une grande étoile lumineuse à six branches plantée au bout d'une perche. Les familles les accueillent avec du vin chaud, des biscuits et une offrande, qui sert aujourd'hui surtout à des messes ou à des œuvres missionnaires.",
+      "moment": "Le soir de la Saint-Sylvestre, sous la neige, devant une maison du village : l'étoile à six branches (deux rouges, deux vertes, deux bleues), ornée de guirlandes et éclairée de l'intérieur, tourne sans cesse au bout de sa perche. Les jeunes chanteurs entonnent « Tre re » à la lueur des lanternes, et la famille attend sur le seuil.",
+      "moments": [
+        {
+          "quand": "Décembre",
+          "titre": "L'apprentissage",
+          "texte": "Dès le début décembre, les coscritti de l'année apprennent les chants auprès des Stelàri, les gardiens de la tradition. Il n'y a pas de partition : le répertoire de Palù compte sept chants, six en italien et un en latin, transmis de mémoire."
+        },
+        {
+          "quand": "25 décembre",
+          "titre": "La présentation à la messe de Noël",
+          "texte": "Les coscritti sont présentés pour la première fois à la communauté pendant la messe de Noël."
+        },
+        {
+          "quand": "31 décembre, à la nuit",
+          "titre": "La première sortie de l'étoile",
+          "texte": "Après la messe, le cortège part de maison en maison. En tête, deux garçons : l'un tient la perche en bois, l'autre porte la batterie qui alimente les ampoules de l'étoile. Le porteur la fait tourner pendant tout le rite. Devant l'église, les chapelles et les croix, on chante le « Puer natus »."
+        },
+        {
+          "quand": "1er janvier",
+          "titre": "Seconde tournée",
+          "texte": "Les groupes visitent l'autre moitié du village. Autrefois, la quête allait jusqu'aux fermes isolées, parfois à plusieurs kilomètres, par les crêtes et les bois. Une lampe à la fenêtre ou un petit feu dehors signalait que la famille attendait les chanteurs."
+        },
+        {
+          "quand": "6 janvier",
+          "titre": "La dernière sortie, à l'Épiphanie",
+          "texte": "Les tournées s'achèvent le jour de l'Épiphanie, à Palù comme à Fierozzo. Il était d'usage d'écrire à la craie sur les portes les initiales K+M+B et l'année, en signe de bénédiction."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Palù del Fersina est au fond du val des Mòcheni. On y monte depuis Pergine Valsugana (gare ferroviaire sur la ligne Trente–Bassano) par la route de la vallée du Fersina. En hiver, des équipements neige sont indispensables. Pour les horaires de l'année, contactez l'Istituto culturale mòcheno (Bersntoler Kulturinstitut), tél. +39 0461 550073, bersntol.it."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le soir du 31 décembre : la messe de l'après-midi (15 h en 2015, à vérifier) marque le départ de la première tournée. Le 6 janvier, c'est la dernière sortie de l'étoile."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un rite intime de la communauté, qui n'est pas organisé pour les touristes. Restez à distance, sans entrer dans les cours ni suivre le groupe chez les gens, et demandez avant de photographier, sans flash. La quête va aux messes et aux œuvres de la paroisse : une offrande discrète se fait seulement si on vous y invite."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue de haute montagne en hiver : doudoune, bonnet, gants, chaussures imperméables à semelles crantées, voire crampons légers. Prenez une lampe frontale pour marcher sur les chemins de nuit."
+        }
+      ],
+      "le_saviez_vous": "Les coscritti portent le kronz, un chapeau orné de perles, de petites fleurs séchées, de papier doré et de plumes de la queue du coq de bruyère. Autrefois, porter l'étoile revenait aux garçons appelés au service militaire dans l'année : c'était leur passage à l'âge adulte. Le service a été supprimé, mais la tradition continue, et les filles de 18 ans y participent aussi."
+    }
+  }
 }
