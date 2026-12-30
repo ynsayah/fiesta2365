@@ -1,0 +1,99 @@
+{
+  "slug": "llamadas-san-baltasar-montevideo",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": -34.9106,
+    "lng": -56.188
+  },
+  "place": "Rue Isla de Flores, Barrio Sur et Palermo, Montevideo",
+  "country": {
+    "fr": "Uruguay",
+    "en": "Uruguay"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Chaque 6 janvier, en fin d'après-midi ; ordre de passage des comparsas tiré au sort début janvier.",
+  "name": {
+    "fr": "Les Llamadas de San Baltasar",
+    "en": "Llamadas of San Baltasar",
+    "es": "Las Llamadas de San Baltasar",
+    "pt": "As Llamadas de San Baltasar",
+    "de": "Die Llamadas de San Baltasar",
+    "ru": "Льямадас Сан-Бальтасара",
+    "zh": "圣巴尔塔萨召唤游行",
+    "hi": "सान बाल्तासार की यामादास",
+    "ar": "نداءات سان بالتاسار",
+    "bn": "সান বালতাসারের ইয়ামাদাস"
+  },
+  "description": {
+    "fr": "Chaque 6 janvier, une trentaine de comparsas de candombe descendent la rue Isla de Flores, dans les vieux quartiers afro-uruguayens de Montevideo, en hommage à San Baltasar, le roi mage noir. Ce n'est pas le défilé officiel du carnaval mais une fête de quartier gratuite, où les cuerdas de tambours chico, repique et piano chauffent leurs peaux au feu de bois avant de marcher jusqu'à la nuit.",
+    "en": "Every 6 January, some thirty candombe comparsas parade down Isla de Flores street, in Montevideo's old Afro-Uruguayan neighbourhoods, in honour of San Baltasar, the Black Magus. It is not the official carnival parade but a free neighbourhood celebration, where the cuerdas of chico, repique and piano drums warm their skins over wood fires before marching into the night.",
+    "es": "Cada 6 de enero, decenas de comparsas de candombe desfilan por la calle Isla de Flores de Montevideo en honor al rey mago negro.",
+    "pt": "Todo 6 de janeiro, dezenas de comparsas de candombe desfilam pela rua Isla de Flores, em Montevidéu, em honra do rei mago negro.",
+    "de": "Jeden 6. Januar ziehen Dutzende Candombe-Gruppen durch die Calle Isla de Flores in Montevideo, zu Ehren des schwarzen Königs Balthasar.",
+    "ru": "Каждое 6 января десятки групп кандомбе проходят по улице Исла-де-Флорес в Монтевидео в честь чернокожего волхва.",
+    "zh": "每年1月6日，数十支坎东贝鼓乐队沿蒙得维的亚的弗洛雷斯岛街游行，纪念黑人贤士巴尔塔萨。",
+    "hi": "हर 6 जनवरी को मोंटेवीडियो की इस्ला दे फ़्लोरेस गली में दर्जनों कांदोम्बे ढोल मंडलियाँ अश्वेत राजा बाल्तासार के सम्मान में निकलती हैं।",
+    "ar": "في السادس من يناير من كل عام تجوب عشرات فرق الكاندومبي شارع إيسلا دي فلوريس في مونتيفيديو تكريماً للمجوسي الأسود.",
+    "bn": "প্রতি ৬ জানুয়ারি মন্টেভিডিওর ইসলা দে ফ্লোরেস সড়কে কৃষ্ণাঙ্গ রাজা বালতাসারের সম্মানে ডজনখানেক ক্যান্ডোম্বে দল শোভাযাত্রা করে।"
+  },
+  "photos": [
+    {
+      "file": "Calentando_lonjas_-_Desfile_de_Llamadas_2020_-_Barrio_Sur_-_Montevideo_-_Uruguay_200214-1020092-jikatu_(49538776192).jpg",
+      "caption": {
+        "fr": "Tambours chauffés au feu avant des Llamadas, Barrio Sur"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Cuerda_de_tambores_Desfile_de_Llamadas_2023_Comparsa_ECMA.jpg",
+      "caption": {
+        "fr": "Une cuerda de tambours de candombe (Llamadas de carnaval)"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "yQ5avGJsms0"
+    },
+    {
+      "id": "ULD0frGICcs"
+    },
+    {
+      "id": "pwERXFEMooA"
+    },
+    {
+      "id": "kUxop02yLlw"
+    }
+  ],
+  "sources": [
+    "https://www.elobservador.com.uy/cultura-y-espectaculos/llamadas-san-baltasar-horarios-y-orden-las-comparsas-que-desfilan-este-6-enero-isla-flores-n6030165",
+    "https://en.wikipedia.org/wiki/San_Baltasar",
+    "https://www.youtube.com/watch?v=yQ5avGJsms0",
+    "https://www.youtube.com/watch?v=ULD0frGICcs"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

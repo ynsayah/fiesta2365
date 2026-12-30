@@ -1,0 +1,57 @@
+{
+  "slug": "ragoutsaria-kastoria",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 40.5193,
+    "lng": 21.2687
+  },
+  "place": "Kastoria (Macédoine-Occidentale)",
+  "country": {
+    "fr": "Grèce",
+    "en": "Greece"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-08"
+    }
+  ],
+  "rule": "Du 6 au 8 janvier : Épiphanie, Saint-Jean, puis grand défilé le 8 (Pateritsa) ; programme 2027 à confirmer.",
+  "name": {
+    "fr": "Les Ragoutsaria de Kastoria",
+    "en": "Ragoutsaria of Kastoria"
+  },
+  "description": {
+    "fr": "Trois jours et trois nuits durant, après l'Épiphanie, Kastoria se transforme en carnaval d'hiver : des bandes déguisées, les bouloukia, envahissent les rues derrière leur propre fanfare de cuivres, au milieu de milliers de costumes. On dit que ce vacarme sert à chasser les mauvais esprits et à oublier les soucis de l'année ; certains y voient l'écho de très anciens rites dionysiaques. Le grand défilé du 8 janvier traverse la ville jusqu'au quartier de Doltso.",
+    "en": "For three days and three nights after Epiphany, Kastoria turns into a winter carnival: costumed bands, the bouloukia, fill the streets behind their own brass bands, amid thousands of costumes. The din is said to drive away evil spirits and help forget the year's troubles; some see in it an echo of very old Dionysian rites. The great parade on 8 January crosses town to the Doltso quarter."
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "sLb-76P4EXA"
+    },
+    {
+      "id": "xlitbZI0bVg"
+    },
+    {
+      "id": "2nTyqZdsonk"
+    },
+    {
+      "id": "v9xV_iJEEXM"
+    }
+  ],
+  "sources": [
+    "https://www.visitgreece.gr/events/festival/kastorian-ragoutsaria-2026",
+    "https://visitwestmacedonia.gr/en/places-box/ragoutsaria-of-kastoria/",
+    "https://greekreporter.com/2015/01/06/the-carnival-like-custom-of-ragoutsaria/",
+    "https://www.youtube.com/watch?v=sLb-76P4EXA",
+    "https://www.youtube.com/watch?v=xlitbZI0bVg"
+  ],
+  "featured": false,
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "surb-tsnund-etchmiadzin",
+  "continent": "moyen-orient",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 40.1617,
+    "lng": 44.2911
+  },
+  "place": "Cathédrale mère d'Etchmiadzin (Vagharchapat, Armavir)",
+  "country": {
+    "fr": "Arménie",
+    "en": "Armenia"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Chaque 6 janvier : l'Église apostolique arménienne fête ensemble Nativité et Théophanie (veille le 5 au soir).",
+  "name": {
+    "fr": "Noël et Théophanie arméniens à Etchmiadzin",
+    "en": "Armenian Christmas and Theophany at Etchmiadzin",
+    "es": "Navidad y Teofanía armenias en Etchmiadzin",
+    "pt": "Natal e Teofania arménios em Etchmiadzin",
+    "de": "Armenische Weihnacht und Theophanie in Etschmiadsin",
+    "ru": "Армянское Рождество и Богоявление в Эчмиадзине",
+    "zh": "埃奇米亚津的亚美尼亚圣诞与主显节",
+    "hi": "एचमियाद्ज़िन में आर्मेनियाई क्रिसमस और थियोफ़नी",
+    "ar": "الميلاد والغطاس الأرمنيان في إتشميادزين",
+    "bn": "এচমিয়াদজিনে আর্মেনীয় বড়দিন ও থিওফ্যানি"
+  },
+  "description": {
+    "fr": "L'Église arménienne a gardé l'usage ancien de fêter le même jour la naissance et le baptême du Christ, le 6 janvier. À Etchmiadzin, le Catholicos de tous les Arméniens se rend en procession, cloches sonnantes, à la cathédrale pour la divine liturgie, puis bénit l'eau avec la croix et le saint chrême ; les fidèles emportent ensuite cette eau chez eux. La veille, on allume des cierges et l'on partage le poisson et le riz aux fruits secs.",
+    "en": "The Armenian Church has kept the ancient custom of celebrating Christ's birth and baptism on the same day, 6 January. At Etchmiadzin, the Catholicos of All Armenians processes to the cathedral as the bells ring for the Divine Liturgy, then blesses the water with the cross and the holy chrism; the faithful take this water home. On the eve, candles are lit and families share fish and rice with dried fruit.",
+    "es": "La Iglesia armenia celebra el 6 de enero el nacimiento y el bautismo de Cristo; en Etchmiadzin el Católicos bendice el agua.",
+    "pt": "A Igreja arménia celebra a 6 de janeiro o nascimento e o batismo de Cristo; em Etchmiadzin o Católico abençoa a água.",
+    "de": "Die armenische Kirche feiert am 6. Januar Geburt und Taufe Christi; in Etschmiadsin segnet der Katholikos das Wasser.",
+    "ru": "Армянская церковь 6 января празднует Рождество и Крещение; в Эчмиадзине Католикос освящает воду.",
+    "zh": "亚美尼亚教会在1月6日同时庆祝基督诞生与受洗，大公教长在埃奇米亚津祝圣圣水。",
+    "hi": "आर्मेनियाई चर्च 6 जनवरी को ईसा के जन्म और बपतिस्मा दोनों मनाता है; एचमियाद्ज़िन में कैथोलिकोस जल को आशीष देते हैं।",
+    "ar": "تحتفل الكنيسة الأرمنية في 6 يناير بميلاد المسيح ومعموديته معاً، ويبارك الكاثوليكوس الماء في إتشميادزين.",
+    "bn": "আর্মেনীয় চার্চ ৬ জানুয়ারি খ্রিস্টের জন্ম ও বাপ্তিস্ম একসঙ্গে উদযাপন করে; এচমিয়াদজিনে ক্যাথলিকোস জল আশীর্বাদ করেন।"
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "nEokxKJE0Cs"
+    }
+  ],
+  "sources": [
+    "https://www.armenianchurch.org/en/news/patriarchal-divine-liturgy-on-the-occasion-of-the-feast-of-the-holy-nativity-and-theophany/12110",
+    "https://www.armenianchurch.org/en/news/06-01-2024/11743",
+    "https://armenianchurch.us/?p=2610",
+    "https://www.youtube.com/watch?v=nEokxKJE0Cs"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

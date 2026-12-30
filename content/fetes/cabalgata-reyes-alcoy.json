@@ -1,0 +1,92 @@
+{
+  "slug": "cabalgata-reyes-alcoy",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 38.6983,
+    "lng": -0.4736
+  },
+  "place": "Alcoy (Alcoi), province d'Alicante",
+  "country": {
+    "fr": "Espagne",
+    "en": "Spain"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-05",
+      "end": "2027-01-05"
+    }
+  ],
+  "rule": "Chaque 5 janvier au soir ; le 4 janvier, l'Ambassadeur royal recueille déjà les lettres des enfants.",
+  "name": {
+    "fr": "La cavalcade des Rois mages d'Alcoy",
+    "en": "Three Kings Cavalcade of Alcoy",
+    "es": "La Cabalgata de Reyes de Alcoy",
+    "pt": "A Cavalgada de Reis de Alcoy",
+    "de": "Der Dreikönigsumzug von Alcoy",
+    "ru": "Шествие волхвов в Алькое",
+    "zh": "阿尔科伊三王巡游",
+    "hi": "अल्कोय की तीन राजाओं की सवारी",
+    "ar": "موكب الملوك المجوس في ألكوي",
+    "bn": "আলকয়ের তিন রাজার শোভাযাত্রা"
+  },
+  "description": {
+    "fr": "Réputée la plus ancienne d'Espagne, la cavalcade d'Alcoy réunit le 5 janvier environ un millier de figurants : pages royaux, porteurs de torches, serviteurs et escortes de Melchor, Gaspar et Baltasar, au son des fanfares et des dulzainas. Son geste le plus étonnant : les pages dressent de longues échelles contre les façades pour monter les cadeaux jusqu'aux balcons des enfants, avant l'adoration de l'Enfant Jésus place d'Espagne.",
+    "en": "Said to be the oldest in Spain, the Alcoy cavalcade gathers about a thousand participants on 5 January: royal pages, torch-bearers, servants and escorts of Melchior, Caspar and Balthazar, to the sound of bands and dulzainas. Its most striking gesture: the pages raise long ladders against the façades to carry gifts up to children's balconies, before the adoration of the Christ Child on Plaza de España.",
+    "es": "La cabalgata más antigua de España: un millar de figurantes y pajes que suben los regalos a los balcones con largas escaleras.",
+    "pt": "A cavalgada mais antiga de Espanha: mil figurantes e pajens que sobem os presentes às varandas com longas escadas.",
+    "de": "Spaniens ältester Dreikönigsumzug: tausend Mitwirkende und Pagen, die Geschenke mit langen Leitern auf die Balkone tragen.",
+    "ru": "Старейшее шествие волхвов в Испании: тысяча участников и пажи, поднимающие подарки на балконы по длинным лестницам.",
+    "zh": "西班牙最古老的三王巡游：上千名参与者，侍从们用长梯把礼物送上孩子们的阳台。",
+    "hi": "स्पेन की सबसे पुरानी सवारी: हज़ार कलाकार और सेवक जो लंबी सीढ़ियों से बच्चों की बालकनी तक उपहार पहुँचाते हैं।",
+    "ar": "أقدم موكب من نوعه في إسبانيا: ألف مشارك وخدم يرفعون الهدايا إلى الشرفات بسلالم طويلة.",
+    "bn": "স্পেনের প্রাচীনতম শোভাযাত্রা: হাজার অংশগ্রহণকারী আর পরিচারকেরা লম্বা মই বেয়ে বারান্দায় উপহার পৌঁছে দেন।"
+  },
+  "photos": [
+    {
+      "file": "Cabalgata_de_los_Reyes_Magos.jpg",
+      "caption": {
+        "fr": "Une cavalcade des Rois mages en Espagne"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "BJCvYdDDiik"
+    },
+    {
+      "id": "9w5G60LwLYQ"
+    },
+    {
+      "id": "fM9MJfIR63g"
+    },
+    {
+      "id": "6yZnAZqH3YM"
+    }
+  ],
+  "sources": [
+    "https://www.comunitatvalenciana.com/es/alacant-alicante/alcoi-alcoy/fiestas/cabalgata-de-los-reyes-magos",
+    "https://www.spain.info/es/agenda/cabalgata-reyes-magos",
+    "https://alicanteplaza.es/alcoy-y-su-cabalgata-casi-una-decada-de-magia-declarada-bien-de-interes-cultural-inmaterial",
+    "https://www.youtube.com/watch?v=BJCvYdDDiik",
+    "https://www.youtube.com/watch?v=9w5G60LwLYQ"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "horo-epiphanie-kalofer",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 42.6117,
+    "lng": 24.9764
+  },
+  "place": "Rivière Toundja, Kalofer (province de Plovdiv)",
+  "country": {
+    "fr": "Bulgarie",
+    "en": "Bulgaria"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Chaque 6 janvier (Yordanovden, Épiphanie orthodoxe bulgare, calendrier grégorien).",
+  "name": {
+    "fr": "Le horo des hommes dans la Toundja glacée à Kalofer",
+    "en": "Men's icy horo in the Tundzha at Kalofer",
+    "es": "El horo de los hombres en el helado Tundzha de Kalofer",
+    "pt": "O horo dos homens no gelado Tundzha de Kalofer",
+    "de": "Der Männer-Horo in der eisigen Tundscha von Kalofer",
+    "ru": "Мужское хоро в ледяной Тундже в Калофере",
+    "zh": "卡洛费尔冰冷通贾河中的男子霍罗舞",
+    "hi": "कालोफ़ेर की बर्फ़ीली तुंजा नदी में पुरुषों का होरो",
+    "ar": "رقصة الهورو الرجالية في نهر تونجا المتجمد في كالوفر",
+    "bn": "কালোফারের বরফশীতল তুঞ্জা নদীতে পুরুষদের হোরো"
+  },
+  "description": {
+    "fr": "Le jour de l'Épiphanie, après la liturgie et la bénédiction de la rivière, quelque deux cents hommes de Kalofer entrent dans les eaux glacées de la Toundja et y dansent un horo en chaîne, bras dessus bras dessous, en chantant et en buvant du vin. Puis le prêtre lance la croix dans le courant et les plus hardis plongent pour la repêcher, gage de santé pour l'année. Un rite masculin unique, ravivé en 1990 à l'endroit utilisé depuis l'époque ottomane.",
+    "en": "On Epiphany, after the liturgy and the blessing of the river, some two hundred men of Kalofer wade into the icy Tundzha and dance a chain horo arm in arm, singing and drinking wine. Then the priest throws the cross into the current and the boldest dive to retrieve it, a pledge of health for the year. A unique men-only rite, revived in 1990 at the spot used since Ottoman times.",
+    "es": "En Epifanía, cientos de hombres de Kalofer bailan un horo en cadena dentro del río helado y luego se lanzan a recuperar la cruz.",
+    "pt": "Na Epifania, centenas de homens de Kalofer dançam um horo em cadeia no rio gelado e depois mergulham para recuperar a cruz.",
+    "de": "Am Dreikönigstag tanzen Hunderte Männer aus Kalofer einen Kettenreigen im eiskalten Fluss und tauchen dann nach dem Kreuz.",
+    "ru": "На Богоявление сотни мужчин Калофера танцуют хоро в ледяной реке, а затем ныряют за брошенным крестом.",
+    "zh": "主显节当天，数百名卡洛费尔男子在冰冷的河水中跳链圈舞，随后跳入水中打捞十字架。",
+    "hi": "एपिफ़नी पर कालोफ़ेर के सैकड़ों पुरुष बर्फ़ीली नदी में श्रृंखला नृत्य करते हैं और फिर क्रूस निकालने के लिए गोता लगाते हैं।",
+    "ar": "في عيد الغطاس يرقص مئات الرجال في كالوفر رقصة الهورو داخل النهر المتجمد ثم يغوصون لاستعادة الصليب.",
+    "bn": "এপিফ্যানিতে কালোফারের শত শত পুরুষ বরফশীতল নদীতে শিকল-নৃত্য করেন, তারপর ক্রুশ তুলতে ডুব দেন।"
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "A3CDyhZ0J08"
+    },
+    {
+      "id": "37YS5ZnkQHk"
+    },
+    {
+      "id": "-M89ExWfpco"
+    },
+    {
+      "id": "H8QFA8M7gGg"
+    }
+  ],
+  "sources": [
+    "https://www.bta.bg/en/news/bulgaria/1038086-hundreds-join-traditional-epiphany-chain-dance-in-kalofer-s-river",
+    "https://www.bta.bg/en/news/809741-over-100-brave-icy-tundzha-river-in-kalofer-for-traditional-horo-dance-on-epipha",
+    "https://bnr.bg/en/post/101064684/on-epiphany-kalofer-citizens-dance-their-male-only-horo-in-icy-tundzha-river",
+    "https://www.youtube.com/watch?v=A3CDyhZ0J08",
+    "https://www.youtube.com/watch?v=37YS5ZnkQHk"
+  ],
+  "featured": true,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

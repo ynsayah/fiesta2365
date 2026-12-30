@@ -1,0 +1,101 @@
+{
+  "slug": "pignarul-grant-tarcento",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 46.2156,
+    "lng": 13.2167
+  },
+  "place": "Colline de Coia, Tarcento (Frioul-Vénétie Julienne)",
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Chaque 6 janvier au soir (Épiphanie) ; horaires 2027 à confirmer auprès de la Pro Loco.",
+  "name": {
+    "fr": "Le Pignarûl Grant de Tarcento",
+    "en": "Pignarûl Grant of Tarcento",
+    "es": "El Pignarûl Grant de Tarcento",
+    "pt": "O Pignarûl Grant de Tarcento",
+    "de": "Der Pignarûl Grant von Tarcento",
+    "ru": "Большой костёр Пиньярул в Тарченто",
+    "zh": "塔尔琴托的大篝火节",
+    "hi": "तारचेंतो का पिन्यारूल ग्रांट",
+    "ar": "نار البينيارول الكبرى في تارتشينتو",
+    "bn": "তারচেন্তোর পিনিয়ারুল গ্রান্ট"
+  },
+  "description": {
+    "fr": "Le soir de l'Épiphanie, un cortège aux flambeaux monte vers les ruines du château de Coia, au-dessus de Tarcento, où le « Vecchio Venerando », l'ancien du village, allume le grand bûcher. Toute la vallée regarde alors la direction de la fumée et des étincelles : selon le vieux présage frioulan, elles annoncent une bonne ou une mauvaise année. Les autres feux, les pignarûi, s'allument ensuite sur les collines alentour.",
+    "en": "On the evening of Epiphany, a torchlight procession climbs to the ruins of Coia castle above Tarcento, where the 'Vecchio Venerando', the village elder, lights the great bonfire. The whole valley then watches the direction of the smoke and sparks: according to the old Friulian omen, they foretell a good or bad year. The other fires, the pignarûi, are then lit on the surrounding hills.",
+    "es": "La noche de Epifanía, el anciano del pueblo enciende la gran hoguera sobre Tarcento y el humo predice cómo será el año.",
+    "pt": "Na noite da Epifania, o ancião da aldeia acende a grande fogueira sobre Tarcento e o fumo prevê como será o ano.",
+    "de": "Am Dreikönigsabend entzündet der Dorfälteste das große Feuer über Tarcento; der Rauch sagt das kommende Jahr voraus.",
+    "ru": "Вечером Богоявления старейшина зажигает большой костёр над Тарченто, и по дыму гадают о грядущем годе.",
+    "zh": "主显节之夜，村中长者在塔尔琴托山上点燃大篝火，人们根据烟的方向预测新一年的吉凶。",
+    "hi": "एपिफ़नी की रात गाँव के बुज़ुर्ग तारचेंतो के ऊपर बड़ा अलाव जलाते हैं और धुएँ की दिशा से साल का भविष्य बताया जाता है।",
+    "ar": "في ليلة الغطاس يشعل شيخ القرية النار الكبرى فوق تارتشينتو ويُستدل باتجاه الدخان على حال العام.",
+    "bn": "এপিফ্যানির রাতে গ্রামের প্রবীণ তারচেন্তোর ওপরে বিশাল অগ্নিকুণ্ড জ্বালান, আর ধোঁয়ার দিক দেখে বছরের ভবিষ্যৎ বলা হয়।"
+  },
+  "photos": [
+    {
+      "file": "Tarcento_Hauptplatz_01.jpg",
+      "caption": {
+        "fr": "La place principale de Tarcento"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "TarcentoChiesadiSanPietro.jpg",
+      "caption": {
+        "fr": "L'église San Pietro de Tarcento"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "wNcV6NHgod0"
+    },
+    {
+      "id": "ER_7Fy5iZ8w"
+    },
+    {
+      "id": "dYI5hHUu3qc"
+    },
+    {
+      "id": "x9Tb48vahNY"
+    }
+  ],
+  "sources": [
+    "https://www.italia.it/en/friuli-venezia-giulia/udine/things-to-do/event-epiphany-in-tarcento",
+    "https://www.ilturista.info/blog/festa-epifania-tarcento/",
+    "https://www.ladige.it/attualita/epifania-la-tradizione-friulana-messe-per-spadone-tallero-e-pignarul-grant-de7dl79a",
+    "https://www.youtube.com/watch?v=wNcV6NHgod0",
+    "https://www.youtube.com/watch?v=wNcV6NHgod0",
+    "https://www.youtube.com/watch?v=ER_7Fy5iZ8w"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

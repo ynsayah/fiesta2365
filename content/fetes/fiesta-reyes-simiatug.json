@@ -1,0 +1,46 @@
+{
+  "slug": "fiesta-reyes-simiatug",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -1.3333,
+    "lng": -78.9333
+  },
+  "place": "Simiatug, canton de Guaranda (province de Bolívar)",
+  "country": {
+    "fr": "Équateur",
+    "en": "Ecuador"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-02",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Début janvier, sur trois jours autour d'un week-end (du 3 au 5 janvier en 2026) ; dates 2027 à confirmer.",
+  "name": {
+    "fr": "La fête des Rois de Simiatug",
+    "en": "Kings' Festival of Simiatug"
+  },
+  "description": {
+    "fr": "Dans ce village kichwa perché à plus de 3 000 mètres, la fête des Rois est une affaire de communauté : on bénit les costumes au petit matin, le « Rey Central » de l'année défile avec ses priostes vers les lieux sacrés comme Ingaloma, accompagné du loup symbolique de Simiatug, puis le roi Hérode affronte les trois Rois mages en joute publique. La charge passe ensuite au nouveau roi, et la fête se clôt par un mariage traditionnel.",
+    "en": "In this Kichwa village perched above 3,000 metres, the Kings' festival is a community affair: costumes are blessed at dawn, the year's 'Rey Central' parades with his priostes to sacred places such as Ingaloma, accompanied by Simiatug's symbolic wolf, then King Herod faces the three Magi in a public contest. The office then passes to the new king, and the festival ends with a traditional wedding."
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "eHsuVq75rK0"
+    }
+  ],
+  "sources": [
+    "https://www.extra.ec/noticia/ecuador/simiatug-convive-luto-festividad-reyes-144266.html",
+    "https://www.eluniverso.com/vida-estilo/2015/01/06/nota/4401811/sierra-costa-celebran-ritos-dia-reyes",
+    "https://www.youtube.com/watch?v=eHsuVq75rK0"
+  ],
+  "featured": true,
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

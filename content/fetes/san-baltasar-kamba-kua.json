@@ -1,0 +1,93 @@
+{
+  "slug": "san-baltasar-kamba-kua",
+  "continent": "ameriques",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -25.3105,
+    "lng": -57.537
+  },
+  "place": "Communauté afro-paraguayenne de Kamba Kuá, Fernando de la Mora (Central)",
+  "country": {
+    "fr": "Paraguay",
+    "en": "Paraguay"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Fête patronale de San Baltasar autour du 6 janvier (veillée et festival le soir) ; date exacte 2027 à confirmer.",
+  "name": {
+    "fr": "San Baltasar à Kamba Kuá",
+    "en": "Saint Balthazar at Kamba Kuá",
+    "es": "San Baltasar en Kamba Kuá",
+    "pt": "São Baltasar em Kamba Kuá",
+    "de": "Sankt Balthasar in Kamba Kuá",
+    "ru": "Святой Бальтасар в Камба-Куа",
+    "zh": "坎巴夸的圣巴尔塔萨节",
+    "hi": "कांबा कुआ में संत बाल्तासार",
+    "ar": "القديس بالتاسار في كامبا كوا",
+    "bn": "কাম্বা কুয়ায় সন্ত বালতাসার"
+  },
+  "description": {
+    "fr": "Descendants des lanciers noirs venus d'Uruguay avec Artigas en 1820, les habitants de Kamba Kuá fêtent leur saint patron, le roi mage Baltasar, le jour des Rois. Autour de la chapelle, les tambours résonnent, le Ballet Kamba Cuá danse la zemba et la danse des bouteilles, et la fête se prolonge tard dans la nuit. C'est l'un des rares moments où la culture afro-paraguayenne, longtemps invisible, s'affiche au grand jour.",
+    "en": "Descendants of the Black lancers who came from Uruguay with Artigas in 1820, the people of Kamba Kuá celebrate their patron saint, the Magus Balthazar, on Epiphany. Around the chapel the drums ring out, the Ballet Kamba Cuá dances the zemba and the bottle dance, and the party lasts late into the night. It is one of the rare moments when Afro-Paraguayan culture, long invisible, takes centre stage.",
+    "es": "La comunidad afroparaguaya de Kamba Kuá celebra a su patrono, el rey mago Baltasar, con tambores y danzas el Día de Reyes.",
+    "pt": "A comunidade afro-paraguaia de Kamba Kuá celebra o seu padroeiro, o rei mago Baltasar, com tambores e danças no Dia de Reis.",
+    "de": "Die afroparaguayische Gemeinde Kamba Kuá feiert am Dreikönigstag ihren Schutzpatron Balthasar mit Trommeln und Tänzen.",
+    "ru": "Афропарагвайская община Камба-Куа отмечает день своего покровителя, волхва Бальтасара, барабанами и танцами.",
+    "zh": "巴拉圭非裔社区坎巴夸在三王节以鼓乐和舞蹈纪念守护圣人、东方贤士巴尔塔萨。",
+    "hi": "कांबा कुआ का अफ़्रो-पराग्वे समुदाय तीन राजाओं के दिन ढोल और नृत्य के साथ अपने संरक्षक संत बाल्तासार का उत्सव मनाता है।",
+    "ar": "يحتفل مجتمع كامبا كوا الأفرو-باراغواياني بشفيعه المجوسي بالتاسار بالطبول والرقص في عيد الملوك.",
+    "bn": "কাম্বা কুয়ার আফ্রো-প্যারাগুয়ে সম্প্রদায় তিন রাজার দিনে ঢোল ও নাচে তাদের রক্ষাকর্তা বালতাসারকে উদযাপন করে।"
+  },
+  "photos": [
+    {
+      "file": "Plaza_Central_de_Fernando_de_la_Mora,_Paraguay.jpg",
+      "caption": {
+        "fr": "La place centrale de Fernando de la Mora"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "MLKG2Xm1kRo"
+    },
+    {
+      "id": "SSVFA-olAqM"
+    },
+    {
+      "id": "qEcTHDLAIhE"
+    },
+    {
+      "id": "c34_JO3NZWU"
+    }
+  ],
+  "sources": [
+    "https://www.lanacion.com.py/la-nacion-del-finde/2023/12/30/la-cultura-afroparaguaya-celebra-su-fiesta-kamba/",
+    "https://www.abc.com.py/nacionales/2024/01/06/video-con-bailes-y-al-son-de-los-tambores-recibieron-el-dia-de-san-baltasar/",
+    "https://www.lanacion.com.py/espectaculo/2024/01/06/doble-tributo-a-san-baltasar/",
+    "https://www.cultura.gov.py/wp-content/uploads/2011/08/Sitios_de_memoria_Kambakua_Telesca.pdf",
+    "https://www.youtube.com/watch?v=MLKG2Xm1kRo",
+    "https://www.youtube.com/watch?v=SSVFA-olAqM"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

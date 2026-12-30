@@ -1,0 +1,92 @@
+{
+  "slug": "fiesta-reyes-juana-diaz",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 18.0525,
+    "lng": -66.5066
+  },
+  "place": "Plaza Román Baldorioty de Castro, Juana Díaz",
+  "country": {
+    "fr": "Porto Rico",
+    "en": "Puerto Rico"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-05",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Veille et jour des Rois (5-6 janvier) ; 143e édition en 2027, précédée de la Caravane nationale des Rois du 2 au 5 janvier.",
+  "name": {
+    "fr": "La fête des Rois de Juana Díaz",
+    "en": "Three Kings Festival of Juana Díaz",
+    "es": "La Fiesta de Reyes de Juana Díaz",
+    "pt": "A Festa de Reis de Juana Díaz",
+    "de": "Das Dreikönigsfest von Juana Díaz",
+    "ru": "Праздник волхвов в Хуана-Диас",
+    "zh": "胡安娜迪亚斯三王节",
+    "hi": "हुआना दियास का तीन राजाओं का उत्सव",
+    "ar": "عيد الملوك في خوانا دياث",
+    "bn": "হুয়ানা দিয়াসের তিন রাজার উৎসব"
+  },
+  "description": {
+    "fr": "Depuis plus de 140 ans, Juana Díaz, sur la côte sud de Porto Rico, se proclame « capitale des Rois mages ». Le 6 janvier, Gaspar, Melchor et Baltasar partent de la Casa Museo de los Santos Reyes à la tête d'un défilé de bergers et de villageois, puis déclament sur la place la « Proclamation des prophéties » et le dialogue des Rois et des bergers. La veille, les enfants préparent des boîtes d'herbe pour les chameaux.",
+    "en": "For more than 140 years, Juana Díaz, on Puerto Rico's south coast, has called itself the 'capital of the Three Kings'. On 6 January, Gaspar, Melchor and Balthazar set out from the Casa Museo de los Santos Reyes at the head of a parade of shepherds and villagers, then recite on the plaza the 'Proclamation of the Prophecies' and the dialogue of the Kings and the shepherds. On the eve, children fill boxes with grass for the camels.",
+    "es": "Desde hace más de 140 años, los Reyes Magos de Juana Díaz desfilan el 6 de enero y proclaman las profecías en la plaza.",
+    "pt": "Há mais de 140 anos, os Reis Magos de Juana Díaz desfilam a 6 de janeiro e proclamam as profecias na praça.",
+    "de": "Seit über 140 Jahren ziehen die Heiligen Drei Könige von Juana Díaz am 6. Januar durch den Ort und verkünden auf dem Platz die Prophezeiungen.",
+    "ru": "Уже более 140 лет волхвы Хуана-Диас 6 января шествуют по городу и провозглашают пророчества на площади.",
+    "zh": "140多年来，胡安娜迪亚斯的三位贤士每年1月6日游行，并在广场上宣读预言。",
+    "hi": "140 से अधिक वर्षों से हुआना दियास के तीन राजा 6 जनवरी को जुलूस निकालते हैं और चौक पर भविष्यवाणियाँ सुनाते हैं।",
+    "ar": "منذ أكثر من 140 عاماً يسير الملوك المجوس في خوانا دياث يوم 6 يناير ويعلنون النبوءات في الساحة.",
+    "bn": "১৪০ বছরেরও বেশি সময় ধরে হুয়ানা দিয়াসের তিন রাজা ৬ জানুয়ারি শোভাযাত্রা করে চত্বরে ভবিষ্যদ্বাণী ঘোষণা করেন।"
+  },
+  "photos": [
+    {
+      "file": "Collores,_Juana_Díaz,_Puerto_Rico_panorama.jpg",
+      "caption": {
+        "fr": "Les collines de Collores, à Juana Díaz"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "kI-g14VWGB0"
+    },
+    {
+      "id": "vT9EDbHdHHs"
+    },
+    {
+      "id": "xjG3ms9dPSI"
+    },
+    {
+      "id": "F3d9y5DGxL8"
+    }
+  ],
+  "sources": [
+    "https://www.noticel.com/en/noticias/20261208/los-reyes-magos-de-juana-diaz-recorreran-nueve-pueblos-como-parte-de-su-caravana-nacional/",
+    "https://www.plateapr.com/en/events/143-fiesta-de-reyes-en-juana-diaz",
+    "https://www.metro.pr/entretenimiento/2026/01/07/cientos-disfrutan-de-la-fiesta-de-reyes-142-en-juana-diaz-con-desfile-actos-religiosos-y-musica/",
+    "https://www.youtube.com/watch?v=kI-g14VWGB0",
+    "https://www.youtube.com/watch?v=vT9EDbHdHHs"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

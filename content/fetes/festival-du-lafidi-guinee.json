@@ -1,0 +1,46 @@
+{
+  "slug": "festival-du-lafidi-guinee",
+  "continent": "afrique",
+  "category": "foire",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 9.6412,
+    "lng": -13.5784
+  },
+  "place": "Guinée (lieu à confirmer, probablement Conakry)",
+  "country": {
+    "fr": "Guinée",
+    "en": "Guinea"
+  },
+  "dates": [
+    {
+      "year": 2026,
+      "start": "2026-12-31",
+      "end": "2027-01-03"
+    }
+  ],
+  "rule": "3e édition annoncée du 31 décembre 2026 au 3 janvier 2027 (Africa24) ; lieu et programme à confirmer.",
+  "name": {
+    "fr": "Le Festival du lafidi",
+    "en": "Lafidi Festival"
+  },
+  "description": {
+    "fr": "Le lafidi, riz cuit avec gombo, aubergine et huile, qu'on appelle fouti chez les Peuls et malé khoulangni chez les Soussous, est le plat du matin de toute la Guinée, au point que le pays souhaite le voir inscrit au patrimoine immatériel de l'Unesco. Lancé pour rassembler toutes ses variantes régionales, ce jeune festival en est à sa troisième édition au passage de l'an : une fête de cuisinières et de saveurs plus que de cérémonies.",
+    "en": "Lafidi, rice cooked with okra, aubergine and oil, called fouti by the Fula and malé khoulangni by the Susu, is the morning dish of all Guinea, so much so that the country hopes to see it inscribed as UNESCO intangible heritage. Launched to bring together all its regional variants, this young festival reaches its third edition over the New Year: a celebration of cooks and flavours rather than ceremonies."
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "eQ69ocnstrg"
+    }
+  ],
+  "sources": [
+    "https://africa24tv.com/guinee-3eme-festival-du-lafidi-du-31-decembre-2026-au-3-janvier-2027/",
+    "https://afrique.le360.ma/culture/guinee-le-lafidi-ce-plat-qui-unit-les-ethnies-et-veut-seduire-lunesco_QS2FN6RNWRDTZAEAJEKUBFC2U4/",
+    "https://www.youtube.com/watch?v=eQ69ocnstrg"
+  ],
+  "featured": false,
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

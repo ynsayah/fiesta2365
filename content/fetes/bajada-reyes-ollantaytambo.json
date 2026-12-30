@@ -1,0 +1,100 @@
+{
+  "slug": "bajada-reyes-ollantaytambo",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": -13.2583,
+    "lng": -72.2633
+  },
+  "place": "Ollantaytambo, Vallée sacrée des Incas (Cusco)",
+  "country": {
+    "fr": "Pérou",
+    "en": "Peru"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-05",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Procession le 5 janvier, jour principal le 6 janvier (Épiphanie).",
+  "name": {
+    "fr": "La Bajada de Reyes d'Ollantaytambo",
+    "en": "Bajada de Reyes in Ollantaytambo",
+    "es": "La Bajada de Reyes de Ollantaytambo",
+    "pt": "A Bajada de Reyes de Ollantaytambo",
+    "de": "Die Bajada de Reyes in Ollantaytambo",
+    "ru": "Схождение волхвов в Ольянтайтамбо",
+    "zh": "奥扬泰坦博的三王降临节",
+    "hi": "ओयान्ताइताम्बो का बाहादा दे रेयेस",
+    "ar": "نزول الملوك في أويانتايتامبو",
+    "bn": "ওইয়ান্তাইতাম্বোর বাহাদা দে রেইয়েস"
+  },
+  "description": {
+    "fr": "Le 5 janvier, les communautés quechuas des hauteurs descendent la vallée de Patakancha en portant l'Enfant Jésus de Marcacocha jusqu'au village inca d'Ollantaytambo. Le lendemain, des troupes de danseurs masqués envahissent les ruelles et la place, l'image est bénie à l'église, on festoie toute la journée et une corrida se tient au pied des ruines. La fête mêle le jour des Rois espagnol aux anciens rites des pluies de janvier.",
+    "en": "On 5 January, Quechua highland communities come down the Patakancha valley carrying the Christ Child of Marcacocha to the Inca village of Ollantaytambo. The next day, troupes of masked dancers fill the lanes and the plaza, the image is blessed at the church, there is feasting all day and a bullfight is held below the ruins. The festival blends Spanish Epiphany with old January rain rites.",
+    "es": "Las comunidades quechuas bajan al Niño de Marcacocha hasta Ollantaytambo, donde danzas, misa y fiesta llenan el 6 de enero.",
+    "pt": "As comunidades quíchuas descem o Menino de Marcacocha até Ollantaytambo, onde danças, missa e festa enchem o 6 de janeiro.",
+    "de": "Quechua-Gemeinden tragen das Jesuskind von Marcacocha hinab nach Ollantaytambo, wo am 6. Januar getanzt, gebetet und gefeiert wird.",
+    "ru": "Общины кечуа приносят Младенца из Маркакочи в Ольянтайтамбо, где 6 января проходят танцы, месса и праздник.",
+    "zh": "克丘亚社区将马卡科查的圣婴像抬到奥扬泰坦博，1月6日全镇舞蹈、弥撒、欢宴。",
+    "hi": "केचुआ समुदाय मार्काकोचा के बाल यीशु को ओयान्ताइताम्बो लाते हैं, जहाँ 6 जनवरी को नृत्य, प्रार्थना और भोज होता है।",
+    "ar": "تحمل مجتمعات الكيتشوا تمثال الطفل يسوع من ماركاكوتشا إلى أويانتايتامبو حيث تمتلئ الساحة بالرقص والقداس يوم 6 يناير.",
+    "bn": "কেচুয়া সম্প্রদায় মার্কাকোচার শিশু যিশুকে ওইয়ান্তাইতাম্বোতে নিয়ে আসে, যেখানে ৬ জানুয়ারি নাচ, প্রার্থনা ও ভোজ হয়।"
+  },
+  "photos": [
+    {
+      "file": "Ollantaytambo_main_plaza.jpg",
+      "caption": {
+        "fr": "La place principale d'Ollantaytambo"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Ollantaytambo_terraces.jpg",
+      "caption": {
+        "fr": "Les terrasses incas d'Ollantaytambo"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "Bt8S8OqJB38"
+    },
+    {
+      "id": "zdMG-PS6epA"
+    },
+    {
+      "id": "lwNmq1EH0_4"
+    },
+    {
+      "id": "GYxegWZSASU"
+    }
+  ],
+  "sources": [
+    "https://aracari.com/blog/aracari-team-insights/bajada-de-los-reyes-ollantaytambo",
+    "https://www.awamaki.org/blogs/journal/how-is-christmas-celebrated-in-ollantaytambo",
+    "https://www.magicalandes.com/-/galleries/peruvian-festivals/la-bajada-de-reyes-ollantaytambo",
+    "https://www.youtube.com/watch?v=Bt8S8OqJB38",
+    "https://www.youtube.com/watch?v=zdMG-PS6epA"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "tatlong-hari-gasan",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 13.3236,
+    "lng": 121.8467
+  },
+  "place": "Gasan, île de Marinduque (Mimaropa)",
+  "country": {
+    "fr": "Philippines",
+    "en": "Philippines"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Fête des Trois Rois, le 6 janvier selon la tradition philippine ; programme 2027 à Gasan à confirmer.",
+  "name": {
+    "fr": "Les Tatlong Hari de Gasan",
+    "en": "Tatlong Hari of Gasan",
+    "es": "Los Tatlong Hari de Gasan",
+    "pt": "Os Tatlong Hari de Gasan",
+    "de": "Die Tatlong Hari von Gasan",
+    "ru": "Три короля в Гасане",
+    "zh": "加桑的三王节",
+    "hi": "गासान के तातलोंग हारी",
+    "ar": "الملوك الثلاثة في غاسان",
+    "bn": "গাসানের তাতলং হারি"
+  },
+  "description": {
+    "fr": "À Gasan, petite ville de Marinduque face aux îlots jadis baptisés « Islas de los Tres Reyes », la fête des Rois se joue comme une pièce de rue : les trois mages parcourent la ville à cheval, puis leur rencontre avec Hérode, « Herodes » pour les habitants, est mise en scène en tableau vivant. Une tradition théâtrale cousine des Moriones de la même île.",
+    "en": "In Gasan, a small town on Marinduque facing the islets once named 'Islas de los Tres Reyes', Epiphany is played out as street theatre: the three Magi ride around town on horseback, then their meeting with Herod, 'Herodes' to locals, is staged as a living tableau. A theatrical tradition related to the island's Moriones.",
+    "es": "En Gasan (Marinduque), los Reyes Magos recorren el pueblo a caballo y su encuentro con Herodes se representa en la calle.",
+    "pt": "Em Gasan (Marinduque), os Reis Magos percorrem a cidade a cavalo e o encontro com Herodes é encenado na rua.",
+    "de": "In Gasan auf Marinduque reiten die Heiligen Drei Könige durch den Ort, und ihre Begegnung mit Herodes wird als Straßentheater gespielt.",
+    "ru": "В Гасане на острове Мариндуке волхвы объезжают город верхом, а их встречу с Иродом разыгрывают на улице.",
+    "zh": "在马林杜克岛的加桑，三位贤士骑马巡游全镇，他们与希律王的会面以街头活人画的形式上演。",
+    "hi": "मारिंदुके के गासान में तीन राजा घोड़ों पर शहर घूमते हैं और हेरोद से उनकी भेंट का सड़क पर मंचन होता है।",
+    "ar": "في غاسان بجزيرة ماريندوكي يجوب المجوس البلدة على ظهور الخيل وتُمثَّل لقاؤهم بهيرودس في الشارع.",
+    "bn": "মারিন্দুকের গাসানে তিন রাজা ঘোড়ায় চড়ে শহর ঘোরেন এবং হেরোদের সঙ্গে তাঁদের সাক্ষাৎ রাস্তায় মঞ্চস্থ হয়।"
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "EbNeAxB4tWg"
+    }
+  ],
+  "sources": [
+    "https://bialboiola.blogspot.com/2011/01/hari-in-gasan.html",
+    "https://www.wikipedia.org/wiki/Gasan,_Marinduque",
+    "https://www.catholicsandcultures.org/node/776",
+    "https://www.youtube.com/watch?v=EbNeAxB4tWg"
+  ],
+  "featured": false,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}

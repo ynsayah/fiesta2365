@@ -1,0 +1,83 @@
+{
+  "slug": "dezomeshiki-tokyo",
+  "continent": "asie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": 35.634,
+    "lng": 139.79
+  },
+  "place": "Parc de prévention des catastrophes de Tokyo Rinkai, Ariake (Kōtō)",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Chaque 6 janvier ; en 2027 de 10 h à 13 h à Ariake (places de la cérémonie attribuées par tirage au sort).",
+  "name": {
+    "fr": "Le Dezome-shiki, revue de Nouvel An des pompiers de Tokyo",
+    "en": "Dezome-shiki, Tokyo firefighters' New Year review",
+    "es": "El Dezome-shiki de los bomberos de Tokio",
+    "pt": "O Dezome-shiki dos bombeiros de Tóquio",
+    "de": "Dezome-shiki, die Neujahrsparade der Feuerwehr Tokio",
+    "ru": "Дэдзомэсики — новогодний смотр пожарных Токио",
+    "zh": "东京消防出初式",
+    "hi": "देज़ोमे-शिकी, टोक्यो दमकलकर्मियों की नववर्ष परेड",
+    "ar": "ديزومي-شيكي، استعراض رجال إطفاء طوكيو",
+    "bn": "দেজোমে-শিকি, টোকিওর দমকলকর্মীদের নববর্ষ কুচকাওয়াজ"
+  },
+  "description": {
+    "fr": "Né en 1659 après le grand incendie de Meireki, le Dezome-shiki ouvre l'année des pompiers de Tokyo. Après le défilé des camions et les démonstrations de sauvetage, les membres de l'Association de préservation des pompiers d'Edo, en costume traditionnel, grimpent au sommet de hautes échelles de bambou tenues à bout de gaffes et y exécutent des acrobaties, le hashigo-nori, avant le grand arrosage final aux couleurs de l'arc-en-ciel.",
+    "en": "Born in 1659 after the great Meireki fire, Dezome-shiki opens the Tokyo firefighters' year. After the parade of fire engines and rescue demonstrations, members of the Edo firemanship preservation association, in traditional dress, climb to the top of tall bamboo ladders held up by hooked poles and perform acrobatics, the hashigo-nori, before the great final water display in rainbow colours.",
+    "es": "Desde 1659, los bomberos de Tokio abren el año con desfiles y acrobacias tradicionales en lo alto de escaleras de bambú.",
+    "pt": "Desde 1659, os bombeiros de Tóquio abrem o ano com desfiles e acrobacias tradicionais no topo de escadas de bambu.",
+    "de": "Seit 1659 eröffnet Tokios Feuerwehr das Jahr mit Paraden und traditioneller Akrobatik auf hohen Bambusleitern.",
+    "ru": "С 1659 года пожарные Токио открывают год парадом и традиционной акробатикой на высоких бамбуковых лестницах.",
+    "zh": "自1659年起，东京消防员以游行和在高竹梯顶端表演的传统杂技开启新年。",
+    "hi": "1659 से टोक्यो के दमकलकर्मी परेड और ऊँची बाँस की सीढ़ियों पर पारंपरिक करतबों से साल की शुरुआत करते हैं।",
+    "ar": "منذ عام 1659 يفتتح رجال إطفاء طوكيو العام باستعراض وألعاب بهلوانية تقليدية فوق سلالم الخيزران العالية.",
+    "bn": "১৬৫৯ সাল থেকে টোকিওর দমকলকর্মীরা কুচকাওয়াজ আর উঁচু বাঁশের মইয়ের মাথায় ঐতিহ্যবাহী কসরত দিয়ে বছর শুরু করেন।"
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "zdV_i30MBBw"
+    },
+    {
+      "id": "in_EZNwxguE"
+    },
+    {
+      "id": "FCNyeWk0pA0"
+    },
+    {
+      "id": "YFGjOUlHGus"
+    }
+  ],
+  "sources": [
+    "https://metropolisjapan.com/events/tokyo-dezome-shiki/",
+    "https://jasumo.com/tokyo-events-in-january-2027-sumo-auto-salon-fire-brigade-parade-and-winter-festivals/",
+    "https://web-japan.org/kidsweb/explore/calendar/january/dezomeshiki.html",
+    "https://www.youtube.com/watch?v=zdV_i30MBBw",
+    "https://www.youtube.com/watch?v=in_EZNwxguE"
+  ],
+  "featured": true,
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "added": "2026-12-30",
+  "updated": "2026-12-30",
+  "by": "agent"
+}
