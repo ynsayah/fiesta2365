@@ -88,10 +88,101 @@
   ],
   "sources": [
     "https://www.primicias.ec/sociedad/concurso-anios-viejos-cuenca-barrios-31diciembre-recorrido-112668/",
-    "https://www.prensa-latina.cu/2025/12/31/tradicion-del-ano-viejo-convierte-a-ecuador-en-galeria-de-monigotes/"
+    "https://www.prensa-latina.cu/2025/12/31/tradicion-del-ano-viejo-convierte-a-ecuador-en-galeria-de-monigotes/",
+    "https://elmercurio.com.ec/cuenca/2026/12/26/anos-viejos-despiertan-creatividad-barrios/",
+    "https://elmercurio.com.ec/cuenca/2026/01/01/elvergel-gana-concurso-anos-viejos-2025-cuenca/",
+    "https://elmercurio.com.ec/cuenca/2025/12/29/ruta-anos-viejos-cuenca/",
+    "https://elmercurio.com.ec/cuenca/2025/12/29/anos-viejos-2025-concurso-barrios-temas-cuenca/",
+    "https://elmercurio.com.ec/?p=1171686",
+    "https://www.primicias.ec/noticias/sociedad/ruta-concurso-viejos-cuenca-monigotes",
+    "https://www.primicias.ec/guayaquil/primera-referencia-quema-monigote-ano-nuevo-ecuador-cortejo-funebre-enmascarados-112850/",
+    "https://primicias.ec/entretenimiento/viudas-ano-viejo-festejo-significado-ecuador-tradiciones-86392",
+    "https://primicias.ec/sociedad/testamentos-tradicion-ecuador-monigotes-ano-viejo-86472",
+    "https://primicias.ec/sociedad/pirotecnia-cuenca-regulacion-horas-ordenanza-ruido-86338",
+    "https://elmercurio.com.ec/cuenca/2026/12/07/cuenca-reforma-ordenanza-pirotecnia-explosiva-horarios/",
+    "https://www.youtube.com/watch?v=xqqHBjHzVPY",
+    "https://www.youtube.com/watch?v=GwI8xI6PUBE"
   ],
   "featured": false,
   "added": "2026-12-24",
-  "updated": "2026-12-24",
-  "by": "agent"
+  "updated": "2026-12-30",
+  "by": "agent",
+  "illustration": {
+    "file": "anos-viejos-cuenca.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "À minuit, dans une rue coloniale de Cuenca, la scène géante d'un quartier, faite de figures de carton peint, s'embrase devant les voisins emmitouflés et une « viuda » en robe noire."
+    },
+    "palette": [
+      "#0d1526",
+      "#ff7a1a",
+      "#ffd166",
+      "#f2ede4",
+      "#1f5aa6"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir du 31 décembre, les quartiers de Cuenca dressent dans la rue des scènes géantes de carton et de roseau qui raillent l'année écoulée, avant de les livrer aux flammes à minuit pour repartir à zéro.",
+      "type": "rite populaire de fin d'année : satire et crémation d'effigies, avec concours de quartiers",
+      "lieu": {
+        "ville": "Cuenca",
+        "region": "Province de l'Azuay, Andes du sud",
+        "pays": "Équateur",
+        "contexte": "Ville coloniale inscrite au patrimoine mondial de l'UNESCO, à environ 2 500 m d'altitude, au bord du río Tomebamba, avec ses maisons blanches à balcons, ses toits de tuiles et les coupoles bleues de la Nouvelle Cathédrale. Fin décembre, saison des pluies qui s'installe : journées douces, averses possibles, nuits fraîches (autour de 10 °C, à confirmer selon l'année)."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026 : tournée du jury à partir de 18 h, crémations vers minuit dans la nuit du 31 décembre au 1er janvier 2027 ; prochaine édition le vendredi 31 décembre 2027.",
+        "regle": "Date fixe, chaque 31 décembre. Le concours des quartiers, organisé par l'Amistad Club avec l'Unión de Periodistas del Azuay et l'appui de la municipalité, se juge le soir même ; les résultats sont proclamés le 1er janvier."
+      },
+      "resume": "Partout en Équateur, on brûle le 31 décembre un « año viejo », effigie de carton, de sciure et de vieux vêtements à l'image d'un politicien, d'une star ou d'un fait de l'année, souvent accompagnée d'un « testament » satirique en vers. À Cuenca, la tradition a pris la forme d'un concours de quartiers : en 2025, 28 barrios et familles ont présenté des scènes géantes de carton, de roseau (carrizo), de papier et de mousse peinte, préparées pendant deux mois ou plus. Les thèmes 2025 allaient de la défense de l'eau du páramo de Quimsacocha contre la mine, thème vainqueur d'El Vergel, à la politique nationale, à la migration et au football. La mairie fournit la musique à chaque quartier, et la nuit se termine par la crémation des effigies pour brûler les malheurs de l'année.",
+      "moment": "Minuit : la scène géante d'un quartier s'embrase au milieu de la rue, sous les cris des voisins réunis pour dire adieu à l'année.",
+      "moments": [
+        {
+          "quand": "Du matin à l'après-midi du 31 décembre",
+          "titre": "Le montage des scènes",
+          "texte": "Les voisins installent dans la rue les figures et structures préparées depuis des semaines dans des maisons communales, des écoles ou chez l'un d'eux ; des « viudas », hommes déguisés en veuves éplorées, quêtent auprès des automobilistes pour « l'enterrement » de l'année."
+        },
+        {
+          "quand": "À partir de 18 h",
+          "titre": "La tournée du jury",
+          "texte": "Le jury de l'Amistad Club part de son siège, à l'angle des rues Presidente Córdova et Padre Aguirre, et visite les quartiers inscrits ; il note le thème, la réalisation et le message de chaque scène."
+        },
+        {
+          "quand": "Soirée",
+          "titre": "La fête de quartier",
+          "texte": "Musique, DJ ou orchestres sur des scènes de quartier, lecture du testament satirique qui « lègue » aux autorités les problèmes en suspens de l'année."
+        },
+        {
+          "quand": "Vers minuit",
+          "titre": "La crémation",
+          "texte": "Les « años viejos » sont brûlés au milieu des pétards et des feux d'artifice ; selon la coutume, on saute parfois par-dessus les braises pour laisser derrière soi la malchance (usage répandu en Équateur, à confirmer pour chaque quartier)."
+        },
+        {
+          "quand": "1er janvier",
+          "titre": "Le palmarès",
+          "texte": "Le jury délibère au siège de l'Amistad Club : en 2025, El Vergel l'a emporté avec « Quimsacocha no se toca ni se derrocha », prix de 3 000 dollars."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Cuenca est desservie par l'aéroport Mariscal Lamar (vols depuis Quito) et par la route depuis Guayaquil, à environ 3 à 4 heures via le parc national El Cajas. Les scènes sont dispersées dans plusieurs quartiers : El Vado, El Vergel, Ciudadela Tomebamba, Mutualista Azuay, Gran Cove… Le parcours exact change chaque année et est publié par la presse locale (El Mercurio) quelques jours avant."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le début de soirée pour voir les scènes intactes et suivre le passage du jury ; puis choisir un quartier pour minuit et la crémation. Les quartiers anciens proches du centre, comme El Vado au bord du Tomebamba, se rejoignent à pied."
+        },
+        {
+          "titre": "Respect des usages et sécurité",
+          "texte": "C'est une fête de quartier ouverte : les scènes se regardent depuis la rue, mais on demande avant de photographier les gens de près et l'on donne une pièce aux « viudas » plutôt que de les esquiver. Gardez vos distances avec les feux et les pétards. À Cuenca, une ordonnance sur le bruit limite la pyrotechnie entre 6 h et minuit, et une réforme plus stricte était en discussion fin 2026 (à vérifier). Si vous brûlez votre propre monigote, faites-le sur la chaussée, jamais près des câbles, des voitures ou des conteneurs."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Altitude et saison des pluies : veste chaude et imperméable léger pour la nuit, chaussures fermées qui ne craignent ni les braises ni les pavés mouillés ; évitez les vêtements synthétiques amples près des feux."
+        }
+      ],
+      "le_saviez_vous": "La plus ancienne description connue de la crémation de l'année vieille en Équateur vient d'un naturaliste italien, Enrico Festa, qui vit à Guayaquil, dans la nuit du 31 décembre 1897, des masqués porter en cortège funèbre parodique un « fantoche » de copeaux, de sciure, de paille et de vieux habits, brûlé à minuit, un an à peine après le grand incendie qui avait ravagé la ville."
+    }
+  }
 }

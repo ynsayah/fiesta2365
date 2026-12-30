@@ -37,10 +37,93 @@
   "sources": [
     "https://www.extra.ec/noticia/ecuador/simiatug-convive-luto-festividad-reyes-144266.html",
     "https://www.eluniverso.com/vida-estilo/2015/01/06/nota/4401811/sierra-costa-celebran-ritos-dia-reyes",
-    "https://www.youtube.com/watch?v=eHsuVq75rK0"
+    "https://www.youtube.com/watch?v=eHsuVq75rK0",
+    "https://www.extra.ec/noticia/ecuador/simiatug-convive-luto-festividad-reyes-144266_amp.html",
+    "https://www.extra.ec/noticia/buena-vida/fiesta-reyes-magos-simiatug-revive-camino-sagrado-fe-tradicion-ancestral-144439.html",
+    "https://dspace.ueb.edu.ec/bitstreams/ca568285-5931-490a-a3fc-222bce625b37/download",
+    "https://dspace.ueb.edu.ec/bitstream/123456789/1315/1/TESIS%20DE%20VALORES%20CULTURALES%20SIMIATUG.pdf",
+    "https://www.guaranda.gob.ec/newsiteCMT/simiatug"
   ],
   "featured": true,
   "added": "2026-12-30",
   "updated": "2026-12-30",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "fiesta-reyes-simiatug.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "Le roi de la fête de Simiatug, couronné, descend à cheval un chemin de montagne andin, précédé de vassaux en uniforme qui balaient la route avec des branches d'eucalyptus, devant des villageois kichwa en poncho rouge et chapeau de feutre."
+    },
+    "palette": [
+      "#b3261e",
+      "#4f6b3a",
+      "#c9c3b4",
+      "#2b2f3a",
+      "#d9a441"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À plus de 3 100 mètres, dans les Andes de Bolívar, les Rois mages de Simiatug montent à cheval pour refaire le « chemin sacré » des ancêtres, escortés de vassaux qui balaient la route avec des branches d'eucalyptus.",
+      "type": "fête communautaire kichwa de l'Épiphanie, mêlant messe catholique, cavalcade vers des lieux sacrés andins et théâtre populaire (loas)",
+      "lieu": {
+        "ville": "Simiatug",
+        "region": "Canton de Guaranda, province de Bolívar",
+        "pays": "Équateur",
+        "contexte": "Paroisse rurale à majorité indigène kichwa, au pied de la cordillère occidentale des Andes, entre 3 100 et 3 238 m d'altitude, à une cinquantaine de kilomètres de Guaranda par des routes en partie non asphaltées. Collines cultivées, bosquets d'eucalyptus et páramo ; en janvier, saison des pluies : temps frais (environ 10 °C en moyenne), ciel souvent nuageux et brumes d'altitude."
+      },
+      "dates": {
+        "texte": "En 2026, la fête a eu lieu du samedi 3 au lundi 5 janvier. Pour 2027, elle devrait se tenir sur le premier week-end de janvier, probablement du samedi 2 au lundi 4 janvier 2027 : à confirmer auprès de la paroisse.",
+        "regle": "Traditionnellement du 3 au 5 janvier, autour de l'Épiphanie ; selon un conseiller du canton de Guaranda, elle est souvent avancée au premier week-end de janvier, sur trois jours (samedi à lundi)."
+      },
+      "resume": "À Simiatug, la fête des Rois est la plus répandue de la paroisse : selon une enquête universitaire locale, plus de huit habitants sur dix la citent parmi leurs fêtes principales. Organisée par des priostes qui la financent avec l'aide des familles, elle commence par la bénédiction des costumes et une foire des produits et savoirs locaux. Le deuxième jour, après la messe, le « Rey Central » de l'année part à cheval avec ses vassaux, les priostes et les fanfares vers des lieux tenus pour sacrés (Pucará, le mont Puñalí, San Vicente, Ingaloma) avant de redescendre au centre, où le roi Hérode est vaincu par les Rois mages dans la joute des loas, puis la couronne passe au roi suivant. Des chercheurs de l'université d'État de Bolívar voient dans Simiatug le berceau de cette tradition, ensuite diffusée à Salinas et dans d'autres communautés.",
+      "moment": "La descente de la cavalcade depuis Ingaloma : le Rey Central et les Rois mages à cheval, couronnés, précédés de vassaux en uniforme militaire qui « nettoient » le chemin avec des branches d'eucalyptus, au son des fanfares de village.",
+      "moments": [
+        {
+          "quand": "Jour 1, dès 7 h",
+          "titre": "Bénédiction des costumes",
+          "texte": "Accueil des autorités et bénédiction des « trajes » des rois et de leur suite, puis ouverture d'une foire des produits agricoles, de l'artisanat et de la cuisine de Simiatug ; la fête se prolonge tard dans la nuit (jusqu'à 2 h en 2026)."
+        },
+        {
+          "quand": "Jour 2, à partir de 10 h",
+          "titre": "Le chemin sacré",
+          "texte": "Après la messe à l'église, les rois montent à cheval et, avec leurs vassaux, les priostes et les fanfares, gagnent Pucará, le mont Puñalí, San Vicente puis Ingaloma, d'où l'on aperçoit la route du Cotopaxi."
+        },
+        {
+          "quand": "Jour 2, vers 15 h",
+          "titre": "La joute des loas",
+          "texte": "Sur la place centrale, les Rois mages affrontent le roi Hérode en vers déclamés, en kichwa et en espagnol ; Hérode est vaincu puis, selon la presse, symboliquement « enterré »."
+        },
+        {
+          "quand": "Jour 2",
+          "titre": "La transmission de la couronne",
+          "texte": "Le Rey Central remet la couronne au roi de l'année suivante, qui prendra en charge la fête (en 2026, le maire de Guaranda)."
+        },
+        {
+          "quand": "Jour 3",
+          "titre": "Le mariage traditionnel",
+          "texte": "La fête se clôt par une « boda tradicional », mariage célébré selon les usages locaux (déroulé précis à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Simiatug est à environ 40 minutes à 1 heure de Guaranda et à deux heures d'Ambato selon la presse, par des routes de montagne en partie non asphaltées ; les bus sont pris d'assaut pendant la fête et contrôlés contre la surcharge. Hébergement très limité sur place : prévoyez de dormir à Guaranda ou à Salinas."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le deuxième jour : la cavalcade du matin, puis la joute des loas sur la place centrale vers 15 h. Arrivez tôt pour trouver une place autour de la place."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête communautaire et religieuse, non un spectacle : restez en retrait du cortège et des chevaux, demandez avant de photographier les personnes, n'entrez pas dans les maisons des priostes sans y être invité. La messe et les rites aux lieux sacrés gardent leur caractère de dévotion. En 2026, la fête s'est tenue en période de deuil après l'accident de bus de novembre 2025 (22 morts dans la région) : discrétion de mise."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements chauds en couches, imperméable et chaussures de marche : à plus de 3 000 m, en saison des pluies, les journées sont fraîches et les nuits froides. Prévoyez aussi crème solaire et de quoi vous acclimater à l'altitude."
+        }
+      ],
+      "le_saviez_vous": "Selon une étude de l'université d'État de Bolívar, la fête des Rois de la ville voisine de Salinas, aujourd'hui plus connue, est née à Simiatug : des familles venues de Simiatug l'ont importée dans la communauté de Pachancho en 1985, et ses chercheurs la relient à un ancien culte andin de l'eau, le Yaku Raymi, célébré près des sources et des lagunes."
+    }
+  }
 }

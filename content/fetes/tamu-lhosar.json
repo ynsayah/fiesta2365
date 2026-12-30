@@ -33,8 +33,8 @@
     "bn": "তামু লোসার, গুরুং নববর্ষ"
   },
   "description": {
-    "fr": "Les Gurung des contreforts de l'Annapurna fêtent l'entrée dans une nouvelle année de leur cycle de douze animaux : costumes de velours, colliers d'ambre et de corail, danses ghatu et sorathi, défilés de tableaux vivants à Pokhara et sur le grand pré de Tundikhel à Kathmandu.",
-    "en": "The Gurung people of the Annapurna foothills welcome a new year of their twelve-animal cycle: velvet costumes, amber and coral necklaces, ghatu and sorathi dances, and parades of tableaux in Pokhara and on Kathmandu's Tundikhel parade ground.",
+    "fr": "Les Gurung des contreforts de l'Annapurna fêtent l'entrée dans une nouvelle année de leur cycle de douze animaux : châles de velours bordeaux, bhangra blanc et kachhad, bijoux d'or, défilés en costumes et danses en cercle à Pokhara, dans les villages et sur le grand pré de Tundikhel à Kathmandu.",
+    "en": "The Gurung people of the Annapurna foothills welcome a new year of their twelve-animal cycle: maroon velvet shawls, white bhangra and kachhad, gold jewellery, costumed processions and circle dances in Pokhara, in the villages and on Kathmandu's Tundikhel parade ground.",
     "es": "Los gurung de las estribaciones del Annapurna celebran un nuevo año de su ciclo de doce animales: trajes de terciopelo, collares de ámbar y coral, danzas ghatu y sorathi y desfiles de cuadros vivos en Pokhara y en la explanada de Tundikhel, en Katmandú.",
     "pt": "Os gurung do sopé do Annapurna celebram um novo ano do seu ciclo de doze animais: trajes de veludo, colares de âmbar e coral, danças ghatu e sorathi e desfiles de quadros vivos em Pokhara e no campo de Tundikhel, em Katmandu.",
     "de": "Die Gurung am Fuß des Annapurna begrüßen ein neues Jahr ihres Zwölf-Tiere-Zyklus: Samtgewänder, Ketten aus Bernstein und Koralle, Ghatu- und Sorathi-Tänze und Umzüge mit lebenden Bildern in Pokhara und auf dem Tundikhel in Kathmandu.",
@@ -80,10 +80,100 @@
   ],
   "sources": [
     "https://www.officeholidays.com/amp/holidays/nepal/tamu-lhosar",
-    "https://ntb.gov.np/en/tamu-lhosar-a-vibrant-journey-into-nepals-indigenous-heart"
+    "https://ntb.gov.np/en/tamu-lhosar-a-vibrant-journey-into-nepals-indigenous-heart",
+    "https://kathmandupost.com/visual-stories/2025/12/30/tamu-lhosar-celebrations-in-pictures-1767094594",
+    "https://diplomatnepal.com/news/gurung-community-celebrates-tamu-lhosar-marks-new-year-with-cultural-festivities/",
+    "https://risingnepaldaily.com/news/73302",
+    "https://en.setopati.com/social/165683",
+    "https://www.newsonair.gov.in/tamu-lhosar-the-new-year-of-gurung-community-observed-in-nepal/",
+    "https://www.windhorsetours.com/festival/tamu-lhosar/",
+    "https://nepalitimes.com/my-city-tamu-lhosar",
+    "https://kathmandupost.com/national/2015/12/31/event-observed-with-gusto",
+    "https://ekantipur.com/opinion/2024/12/30/en/lhosar-missed-in-tundikhel-51-20.html",
+    "https://www.youtube.com/watch?v=COo-iAmGG_E",
+    "https://www.youtube.com/watch?v=BpFFiqAkR_U",
+    "https://www.youtube.com/watch?v=_aWAFjkZh10"
   ],
   "featured": false,
   "added": "2026-12-23",
-  "updated": "2026-12-23",
-  "by": "agent"
+  "updated": "2026-12-30",
+  "by": "agent",
+  "illustration": {
+    "file": "tamu-lhosar.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "Le défilé de Tamu Lhosar entre sur le pré de Tundikhel à Kathmandu : femmes gurung en châles de velours bordeaux et hommes en bhangra blanc forment un cercle de danse au son des tambours, dans la lumière d'un matin d'hiver."
+    },
+    "palette": [
+      "#7a1f2b",
+      "#f3efe6",
+      "#d4a533",
+      "#b9a77a",
+      "#8fa9c4"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au cœur de l'hiver népalais, au lendemain de la nuit la plus longue, des milliers de Gurung en châles de velours bordeaux et en bhangra blanc envahissent le grand pré de Tundikhel pour danser l'entrée dans une nouvelle année de leur cycle de douze animaux.",
+      "type": "nouvel an communautaire d'un peuple autochtone (Gurung ou Tamu), fête familiale et culturelle, jour férié national",
+      "lieu": {
+        "ville": "Kathmandu (pré de Tundikhel) et Pokhara",
+        "region": "Vallée de Kathmandu (Bagmati) et province de Gandaki : districts de Kaski, Lamjung, Gorkha, Tanahun, Syangja, Manang et Parbat",
+        "pays": "Népal",
+        "contexte": "Les Gurung vivent surtout dans les collines au pied des Annapurna ; à Kathmandu, la fête se tient sur Tundikhel, vaste esplanade herbeuse au centre de la ville. Fin décembre, c'est la saison sèche : matins froids et souvent brumeux, journées ensoleillées et douces, ciel clair dans les collines."
+      },
+      "dates": {
+        "texte": "Mercredi 30 décembre 2026 (entrée dans l'année du Mouton, après l'année du Cheval) ; vers le 30 décembre 2027 (année du Singe), date à confirmer selon le calendrier officiel népalais.",
+        "regle": "Le 15 du mois de Poush du calendrier Vikram Sambat, soit autour du 30 décembre ; la date est liée au solstice d'hiver : après la nuit la plus longue, les jours rallongent, symbole de la lumière qui l'emporte sur l'obscurité. Le gouvernement népalais en fait un jour férié."
+      },
+      "resume": "Tamu Lhosar est le Nouvel An des Gurung, qui se nomment eux-mêmes Tamu : en gurung, « lho » signifie l'année et « sar » le changement. Chaque Lhosar fait passer d'un animal à l'autre dans un cycle de douze ans : en décembre 2025, la communauté a quitté l'année du Serpent pour celle du Cheval ; le 30 décembre 2026 s'ouvre l'année du Mouton. Dans les villages, on hisse des drapeaux de prière sur les toits, on reçoit la bénédiction des lamas et des aînés, on se retrouve en famille autour d'un grand repas. À Kathmandu, une semaine de concours de chants et de danses culmine le jour J par un défilé culturel en costumes à travers la vieille ville jusqu'à Tundikhel, où l'on danse en cercles jusqu'à la nuit.",
+      "moment": "L'arrivée du défilé culturel sur le pré de Tundikhel, quand les rangs de femmes en châles de velours bordeaux et d'hommes en bhangra blanc et kachhad se referment en grands cercles de danse au son des tambours.",
+      "moments": [
+        {
+          "quand": "Les jours précédents",
+          "titre": "La semaine de Lhosar",
+          "texte": "À Kathmandu, la fête dure environ une semaine : tournois sportifs, concours de chants populaires (lok dohori) et compétitions de danses culturelles (programme 2025, à confirmer pour 2026)."
+        },
+        {
+          "quand": "Matin du 15 Poush",
+          "titre": "Bénédictions et drapeaux de prière",
+          "texte": "Dans les maisons gurung, on hisse un drapeau de prière sur le toit, les lamas célèbrent les rites et l'on demande la bénédiction des aînés pour l'année nouvelle ; vœux, cadeaux et visites aux proches."
+        },
+        {
+          "quand": "Fin de matinée",
+          "titre": "Le défilé culturel",
+          "texte": "Un cortège en costumes traditionnels traverse le centre de Kathmandu (Basantapur en 2025, ou New Road, Ratnapark et Bhadrakali selon les éditions) avant d'entrer sur Tundikhel, en musique et en dansant."
+        },
+        {
+          "quand": "Après-midi",
+          "titre": "Danses en cercle et stands",
+          "texte": "Sur le pré, familles et amis forment des cercles de danse (chudka, syarge) au son des tambours et des cymbales, entre les stands de cuisine gurung (porc, canard, poulet) ; des personnalités politiques y adressent leurs vœux."
+        },
+        {
+          "quand": "Soir",
+          "titre": "La fête continue",
+          "texte": "Au coucher du soleil, les plus jeunes se regroupent autour de musiques plus modernes et la fête se prolonge tard autour des feux."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Tundikhel est en plein centre de Kathmandu, à pied depuis Thamel ou Durbar Square ; l'accès au pré est libre. À Pokhara et dans les villages du Kaski ou du Lamjung, les programmes sont annoncés localement (lieux à confirmer sur place)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Fin de matinée pour voir passer le défilé, puis l'après-midi à Tundikhel quand les cercles de danse s'ouvrent ; jour férié, la ville est très animée et la circulation perturbée autour du pré."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les rites domestiques et les bénédictions des lamas se déroulent dans les familles : on n'y entre que sur invitation. Demandez avant de photographier de près, en particulier les aînés ; si l'on vous invite dans un cercle de danse, suivez simplement le pas."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Prévoyez des couches : il fait proche de zéro au petit matin et doux en plein soleil l'après-midi ; chaussures confortables pour le pré, souvent poussiéreux."
+        }
+      ],
+      "le_saviez_vous": "Le cycle gurung des douze « lho » ressemble à celui des Chinois et des Tibétains, mais avec ses propres animaux : on y trouve le garuda (oiseau mythique, ou aigle), le chat et le cerf, et l'ordre se lit : garuda, serpent, cheval, mouton, singe, oiseau, chien, cerf, souris, vache, tigre, chat."
+    }
+  }
 }

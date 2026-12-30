@@ -25,8 +25,8 @@
     "en": "Cantar dos Reis of Madeira"
   },
   "description": {
-    "fr": "La veille des Rois, les groupes de Madère vont de maison en maison chanter les « Reis » au son du brinquinho, de la braguinha et de la guitare, et reçoivent en échange liqueurs et gâteaux. Depuis 1994, sept Casas do Povo de l'île montent aussi sur la scène du Jardin municipal de Funchal pour « Vamos Cantar os Reis », avec Bolo-Rei et ginja du Curral das Freiras offerts au public.",
-    "en": "On the eve of Epiphany, Madeira's groups go from house to house singing the 'Reis' to the sound of the brinquinho, braguinha and guitar, receiving liqueurs and cakes in return. Since 1994, seven of the island's Casas do Povo have also taken the stage of Funchal's Municipal Garden for 'Vamos Cantar os Reis', with Bolo-Rei and Curral das Freiras ginja offered to the audience."
+    "fr": "La nuit du 5 au 6 janvier, les groupes de Madère vont de maison en maison chanter les « Reis » ; on les invite à voir la crèche et on leur offre liqueur, broas et gâteaux. Depuis 1994, des Casas do Povo de l'île (sept en 2027) montent aussi sur la scène du Jardin municipal de Funchal pour « Vamos Cantar os Reis », avec Bolo-Rei et ginja du Curral das Freiras offerts au public.",
+    "en": "On the night of 5 to 6 January, Madeira's groups go from house to house singing the 'Reis'; they are invited in to see the nativity scene and offered liqueur, broas and cakes. Since 1994, Casas do Povo from across the island (seven in 2027) have also taken the stage of Funchal's Municipal Garden for 'Vamos Cantar os Reis', with Bolo-Rei and Curral das Freiras ginja offered to the audience."
   },
   "photos": [
     {
@@ -56,10 +56,100 @@
     "https://www.dnoticias.pt/2026/12/28/517611-cantar-dos-reis-leva-tradicoes-de-sete-casas-do-povo-ao-jardim-municipal/",
     "https://www.dnoticias.pt/2023/1/3/342843-curral-das-freitas-mantem-tradicao-do-cantar-dos-reis-de-5-para-6-de-janeiro/",
     "https://www.youtube.com/watch?v=o8GfTqxv8m0",
-    "https://www.youtube.com/watch?v=qkk14pPSOsE"
+    "https://www.youtube.com/watch?v=qkk14pPSOsE",
+    "https://www.dnoticias.pt/2026/1/3/475932-os-reis-a-caminho-do-jardim-municipal-do-funchal/",
+    "https://www.dnoticias.pt/2023/12/29/388257-casas-do-povo-da-madeira-voltam-a-cantar-os-reis-no-jardim-municipal-do-funchal/",
+    "https://www.dnoticias.pt/2022/1/4/291396-casa-do-povo-de-sao-roque-do-faial-volta-a-cantar-os-reis/",
+    "https://www.dnoticias.pt/2025/1/3/432982-hoje-e-dia-de-cantar-dos-reis/",
+    "https://www.dnoticias.pt/2025/1/5/433100-cantar-dos-reis-por-toda-a-madeira/",
+    "https://visitmadeira.com/media/yjtosroj/iniciativas-municipios-2026-27_pt.pdf",
+    "https://visitmadeira.com/en/what-to-do/culture-passionates/gardens/funchal-municipal-garden/",
+    "https://visitmadeira.com/fr/que-faire/passionnes-de-culture/artisanat/instruments-de-musique/",
+    "https://en.wikipedia.org/wiki/Brinquinho",
+    "https://www.funchal.pt/?p=5390",
+    "https://www.youtube.com/watch?v=eYh0irBMaDc",
+    "https://www.youtube.com/watch?v=CE7i70OyGU8"
   ],
   "featured": false,
   "added": "2026-12-30",
   "updated": "2026-12-30",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "cantar-dos-reis-funchal.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "Un groupe folklorique madérien en costume chante les Rois sur la scène en plein air du Jardin municipal de Funchal, près d'une crèche, tandis qu'on offre au public du Bolo-Rei et de la ginja."
+    },
+    "palette": [
+      "#1b2a3a",
+      "#f2b04a",
+      "#b3262e",
+      "#2f5d3a",
+      "#5a1a2a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir du 5 janvier, sous les arbres du Jardin municipal de Funchal, les Casas do Povo de Madère chantent les Rois comme on les chantait de porte en porte dans les villages, et l'on vous tend une part de Bolo-Rei et un petit verre de ginja.",
+      "type": "tradition chantée de l'Épiphanie (chants de quête des Rois) et spectacle folklorique",
+      "lieu": {
+        "ville": "Funchal",
+        "region": "Région autonome de Madère",
+        "pays": "Portugal",
+        "contexte": "Auditorium en plein air (inauguré en 1992) du Jardin municipal, ou Jardin Dona Amélia, en plein centre, sur l'avenue Arriaga, face au Théâtre municipal ; un jardin de 1880 aux plantes de Madère et du monde entier, avec un plan d'eau à canards et cygnes. Début janvier, l'hiver madérien est doux (souvent autour de 17-19 °C le jour, plus frais le soir) avec des averses possibles, et la ville garde ses illuminations de Noël jusqu'aux Rois."
+      },
+      "dates": {
+        "texte": "Mardi 5 janvier 2027, en soirée (de 19 h à 21 h 20 selon l'annonce relayée par la fiche) au Jardin municipal de Funchal ; dans les villages, le chant des Rois se poursuit dans la nuit du 5 au 6 janvier. Prochaine édition ensuite : mercredi 5 janvier 2028 (à confirmer).",
+        "regle": "Date fixe : veille de l'Épiphanie (6 janvier). Le spectacle « Vamos Cantar os Reis » a lieu le 5 janvier au soir ; certains groupes de village avancent leur tournée au samedi qui précède les Rois."
+      },
+      "resume": "« Cantar os Reis » est une tradition de toute l'île : dans la nuit du 5 au 6 janvier, des groupes appelés les « Reis » vont de maison en maison chanter la naissance de l'Enfant Jésus et la visite des Rois mages, et souhaiter la bonne année. Les familles les font entrer pour voir la lapinha, la crèche madérienne, leur servent un licor et leur offrent broas et gâteaux de saison. Depuis 1994, à l'initiative de Carlos Pereira (« Nené ») et d'Arsénia Silva, alors présidente de la Casa do Povo de Curral das Freiras, l'ACAPORAMA (l'association des Casas do Povo de Madère) en donne une version scénique à Funchal, « Vamos Cantar os Reis ». Chaque année, des groupes venus de différentes paroisses (sept annoncés pour 2027) y présentent leurs chants et leurs jeux d'instruments, en costume, autour d'une crèche, avec distribution de Bolo-Rei et de ginja de Curral das Freiras.",
+      "moment": "L'ouverture de la soirée, quand les groupes de Reis chantent sur la scène du Jardin municipal, éclairés comme une crèche, pendant que le Bolo-Rei et la ginja circulent dans le public.",
+      "moments": [
+        {
+          "quand": "Fin d'après-midi du 5 janvier",
+          "titre": "Les Reis sortent dans les villages",
+          "texte": "Dans plusieurs paroisses, les groupes commencent leur tournée vers 18 h 30 (comme à São Roque do Faial) et chantent devant les maisons qui les reçoivent chaque année."
+        },
+        {
+          "quand": "Vers 19 h",
+          "titre": "Ouverture de « Vamos Cantar os Reis »",
+          "texte": "Au Jardin municipal de Funchal, la soirée s'ouvre avec la distribution de Bolo-Rei et de ginja de Curral das Freiras ; les présentateurs annoncent les groupes des Casas do Povo."
+        },
+        {
+          "quand": "19 h-21 h 20 environ",
+          "titre": "Les chants des paroisses",
+          "texte": "Chaque groupe chante ses Reis, souvent recueillis auprès des anciens de sa paroisse, avec les instruments et costumes de son village ; certaines années, une grande lapinha ou une crèche vivante complète le décor."
+        },
+        {
+          "quand": "Nuit du 5 au 6 janvier",
+          "titre": "De porte en porte",
+          "texte": "Les groupes reprennent leur tournée : on les invite à voir la crèche, on leur sert liqueur, broas et gâteaux. Dans certaines paroisses, un des « rois » portait autrefois l'Enfant Jésus pour qu'on l'embrasse."
+        },
+        {
+          "quand": "6 janvier",
+          "titre": "Le jour des Rois",
+          "texte": "Les dernières visites et chants ont lieu dans des mairies ou sur des places (Santana, Ribeira Brava…), puis les crèches sont démontées : c'est la fin du cycle de Noël."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Le Jardin municipal est en plein centre de Funchal, avenue Arriaga, à quelques minutes à pied de la cathédrale et du front de mer ; l'aéroport de Madère est à une vingtaine de minutes en voiture ou en bus. Accès libre selon les éditions passées (gratuité à confirmer)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez avant 19 h pour avoir une place sur les gradins et ne pas manquer la distribution de Bolo-Rei et de ginja. Le même soir, d'autres Cantar dos Reis ont lieu dans l'île (Ponta do Sol à partir de 21 h 30, Machico à 22 h, Curral das Freiras), retransmis en partie par RTP-Madeira."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une tradition de dévotion populaire liée à la Nativité : écoutez les chants sans interrompre les groupes. La tournée de maison en maison n'est pas un spectacle ouvert au public : les groupes entrent chez des familles qui les attendent, souvent sur invitation ; ne les suivez pas à l'intérieur sans y être convié."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Soirée de plein air : prévoyez une veste et un vêtement de pluie léger, les soirées de janvier sont fraîches et humides à Funchal."
+        }
+      ],
+      "le_saviez_vous": "La braguinha, petite guitare à quatre cordes des musiques populaires de Madère, a été emportée à Hawaï au XIXe siècle par des émigrants madériens : elle est à l'origine de l'ukulélé."
+    }
+  }
 }

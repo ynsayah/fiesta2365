@@ -4,10 +4,10 @@
   "category": "foire",
   "fame": "confidentiel",
   "geo": {
-    "lat": 9.6412,
-    "lng": -13.5784
+    "lat": 9.48,
+    "lng": -13.8
   },
-  "place": "Guinée (lieu à confirmer, probablement Conakry)",
+  "place": "Île de Soro, îles de Loos (commune de Kassa), au large de Conakry (emplacement exact à confirmer)",
   "country": {
     "fr": "Guinée",
     "en": "Guinea"
@@ -37,10 +37,96 @@
   "sources": [
     "https://africa24tv.com/guinee-3eme-festival-du-lafidi-du-31-decembre-2026-au-3-janvier-2027/",
     "https://afrique.le360.ma/culture/guinee-le-lafidi-ce-plat-qui-unit-les-ethnies-et-veut-seduire-lunesco_QS2FN6RNWRDTZAEAJEKUBFC2U4/",
-    "https://www.youtube.com/watch?v=eQ69ocnstrg"
+    "https://www.youtube.com/watch?v=eQ69ocnstrg",
+    "https://www.lerenifleur224.com/2026/12/21/acte-3-du-festival-lafidi-les-organisateurs-annoncent-les-couleurs-de-levenement/",
+    "https://africa24tv.com/guinee-3eme-festival-du-lafidi-du-31-decembre-2026-au-3-janvier-2027-3/",
+    "https://ledjely.com/2025/02/10/gastronomie-lancement-officiel-de-la-deuxieme-edition-du-festival-du-lafidi/",
+    "https://africavision7.com/guinee-les-organisateurs-du-festival-de-lafidi-annoncent-les-couleurs-de-la-deuxieme-edition/",
+    "https://planete7.info/deguerpissement-du-belvedere-le-festival-du-lafidi-contraint-a-une-fin-prematuree/",
+    "https://fr.vikidia.org/wiki/Fouti_(lafidi)",
+    "https://www.wikiwand.com/en/articles/%C3%8Eles_de_Los",
+    "https://www.youtube.com/watch?v=0AzaNKmruVM"
   ],
   "featured": false,
   "added": "2026-12-30",
   "updated": "2026-12-30",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "festival-du-lafidi-guinee.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "Sur une plage des îles de Loos, une cuisinière guinéenne nappe un dôme de riz de sauce au gombo et à l'huile de palme, devant les marmites fumantes et les pirogues du Festival du lafidi."
+    },
+    "palette": [
+      "#4f6b2a",
+      "#c9471b",
+      "#e8d3a2",
+      "#2f6f8f",
+      "#f2b134"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pour passer à 2027, la Guinée traverse la mer jusqu'à une île au large de Conakry pour fêter, pendant quatre jours, un seul plat : le lafidi, ce riz nappé de sauce au gombo et à l'aubergine que tout le pays partage, quelle que soit sa région.",
+      "type": "festival gastronomique populaire (jeune festival consacré à un plat national)",
+      "lieu": {
+        "ville": "Île de Soro, commune de Kassa (îles de Loos), au large de Conakry",
+        "region": "Conakry",
+        "pays": "Guinée",
+        "contexte": "Archipel volcanique à quelques kilomètres de la côte de Conakry, aux îles boisées, criques rocheuses et plages de sable doré où les Conakrykas viennent se baigner le week-end ; l'emplacement exact de « Soro » dans l'archipel est à confirmer. Fin décembre-début janvier, pleine saison sèche : ciel souvent voilé par l'harmattan, chaleur sans pluie, mer calme."
+      },
+      "dates": {
+        "texte": "3e édition annoncée du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 ; édition suivante non encore annoncée (à confirmer).",
+        "regle": "Pas de date fixe : les organisateurs choisissent chaque édition (la 2e s'est tenue du 13 au 16 février 2025 au Belvédère de Dixinn, à Conakry ; la 3e est placée au passage de l'an)."
+      },
+      "resume": "Le lafidi (fouti chez les Peuls, appelé aussi marakhoulangni ou malé khoulangni chez les Soussous) est un riz, parfois du fonio, servi avec une sauce de gombo et d'aubergine africaine écrasés, relevée de piment, d'oignon et de soumbara, avec selon les familles huile de palme, poisson fumé ou viande. Né en hommage à M'mah Lafidi, de son nom Hadja Adama Bereté, vendeuse légendaire qui en préparait jusqu'à 450 kg de riz par jour selon ses biographes, le festival est porté par le commissaire général Mohamed Foté Kallé, qui le présente comme « la seule recette qui transcende toutes les régions de la Guinée ». Sur les stands, on ne vend que du lafidi (accompagné de poisson, poulet ou viande), des boissons locales et de l'artisanat, et chaque édition rend hommage à des figures féminines. Les organisateurs veulent faire reconnaître le plat comme patrimoine national, puis demander son inscription à l'Unesco.",
+      "moment": "Les cuisinières des stands servant le lafidi fumant, sauce verte de gombo et filet d'huile de palme, face à la mer et aux pirogues venues de Conakry.",
+      "moments": [
+        {
+          "quand": "31 décembre, à partir du matin (horaires à confirmer)",
+          "titre": "La traversée",
+          "texte": "Pirogues et bateaux acheminent depuis Conakry visiteurs, marmites et logistique vers l'île ; les organisateurs reconnaissent eux-mêmes que la traversée de fin d'année est un défi."
+        },
+        {
+          "quand": "Chaque jour",
+          "titre": "Les stands de lafidi",
+          "texte": "Cuisinières venues des communes servent leurs variantes du plat, avec poisson, poulet ou viande, à côté de stands de boissons locales et d'exposants."
+        },
+        {
+          "quand": "Pendant le festival (date à confirmer)",
+          "titre": "Les hommages",
+          "texte": "La 3e édition honore Sayon Camara, dite « la Taramakhé », et la regrettée Fatoumata Binta Diallo, « Binta Pilote », présentée comme la première femme pilote d'hélicoptère d'Afrique ; un livre de 81 pages consacré à M'mah Lafidi y est présenté."
+        },
+        {
+          "quand": "Nuit du 31 décembre au 1er janvier",
+          "titre": "Le passage à 2027",
+          "texte": "Le festival enjambe le Nouvel An : programme de la soirée non publié à ce jour (à confirmer)."
+        },
+        {
+          "quand": "3 janvier",
+          "titre": "Clôture",
+          "texte": "Dernière journée prévue ; en 2025, la clôture n'avait pas pu avoir lieu, le site du Belvédère ayant été évacué par les autorités au matin du dernier jour."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Embarquement au port de Conakry pour les îles de Loos (20 à 60 minutes de traversée selon le bateau) ; vérifiez le point de départ et les horaires auprès des organisateurs ou de la mairie de Kassa, la logistique de fin d'année étant tendue. Hébergement simple et rare sur les îles : prévoyez de dormir à Conakry."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le midi, quand les marmites sortent et que les stands sont pleins ; partez tôt le matin pour la traversée, avant l'affluence et la chaleur."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Fête populaire ouverte à tous ; en 2025, l'entrée était gratuite avec une consommation obligatoire (règle 2027 à confirmer). La Guinée est majoritairement musulmane : demandez avant de photographier les cuisinières et mangez de la main droite si l'on vous sert à la main, à plusieurs autour du plat."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers mais couvrant épaules et genoux, chapeau, crème solaire et eau : la saison sèche est chaude et l'harmattan desséchant ; chaussures pouvant être mouillées pour l'embarquement."
+        }
+      ],
+      "le_saviez_vous": "Le nom de l'île de Kassa viendrait du portugais « casa », « maison » : au XVIIIe siècle, les Anglais l'appelaient « Factory Island », du nom du comptoir de traite qu'une compagnie de Liverpool y avait installé en 1755."
+    }
+  }
 }

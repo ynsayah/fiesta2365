@@ -33,8 +33,8 @@
     "bn": "ওইয়ান্তাইতাম্বোর বাহাদা দে রেইয়েস"
   },
   "description": {
-    "fr": "Le 5 janvier, les communautés quechuas des hauteurs descendent la vallée de Patakancha en portant l'Enfant Jésus de Marcacocha jusqu'au village inca d'Ollantaytambo. Le lendemain, des troupes de danseurs masqués envahissent les ruelles et la place, l'image est bénie à l'église, on festoie toute la journée et une corrida se tient au pied des ruines. La fête mêle le jour des Rois espagnol aux anciens rites des pluies de janvier.",
-    "en": "On 5 January, Quechua highland communities come down the Patakancha valley carrying the Christ Child of Marcacocha to the Inca village of Ollantaytambo. The next day, troupes of masked dancers fill the lanes and the plaza, the image is blessed at the church, there is feasting all day and a bullfight is held below the ruins. The festival blends Spanish Epiphany with old January rain rites.",
+    "fr": "Le 5 janvier, les communautés quechuas de la vallée du Patacancha descendent le Niño Melchor, Enfant Jésus de Marcaccocha vêtu d'un poncho rouge, jusqu'à Ollantaytambo, où il retrouve sur la place les Niños Baltazar et Gaspar. Le 6, messes, procession et danses comme les Wallatas et la Huayllascha remplissent les ruelles, suivies d'un jeu taurin. La fête, Patrimoine culturel de la Nation, dure jusqu'au retour de l'Enfant le 9 janvier.",
+    "en": "On 5 January, Quechua communities of the Patacancha valley carry the Niño Melchor, the Christ Child of Marcaccocha dressed in a red poncho, down to Ollantaytambo, where he meets the Niños Baltazar and Gaspar in the plaza. On the 6th, masses, a procession and dances such as the Wallatas and Huayllascha fill the lanes, followed by a bull game. The festival, national cultural heritage of Peru, lasts until the Child returns home on 9 January.",
     "es": "Las comunidades quechuas bajan al Niño de Marcacocha hasta Ollantaytambo, donde danzas, misa y fiesta llenan el 6 de enero.",
     "pt": "As comunidades quíchuas descem o Menino de Marcacocha até Ollantaytambo, onde danças, missa e festa enchem o 6 de janeiro.",
     "de": "Quechua-Gemeinden tragen das Jesuskind von Marcacocha hinab nach Ollantaytambo, wo am 6. Januar getanzt, gebetet und gefeiert wird.",
@@ -81,7 +81,14 @@
     "https://www.awamaki.org/blogs/journal/how-is-christmas-celebrated-in-ollantaytambo",
     "https://www.magicalandes.com/-/galleries/peruvian-festivals/la-bajada-de-reyes-ollantaytambo",
     "https://www.youtube.com/watch?v=Bt8S8OqJB38",
-    "https://www.youtube.com/watch?v=zdMG-PS6epA"
+    "https://www.youtube.com/watch?v=zdMG-PS6epA",
+    "https://busquedas.elperuano.pe/dispositivo/NL/2017316-1",
+    "https://www.guiaturista.com.pe/cusco/bajada-reyes-ollantaytambo-tradiciones-puedes-conocer-durante-primeros-dias-enero-n8058",
+    "https://www.ytuqueplanes.com/noticias/bajada-de-reyes-3-lugares-del-peru-para-vivirla-el-6-de-enero",
+    "https://pirwatravel.com/es/blog/bajada-de-reyes-en-ollantaytambo/",
+    "https://www.aracari.com/blog/aracari-team-insights/bajada-de-los-reyes-ollantaytambo/",
+    "https://www.youtube.com/watch?v=foixhH6DydY",
+    "https://www.youtube.com/watch?v=GtjoNH9E_YU"
   ],
   "featured": false,
   "translations_machine": [
@@ -96,5 +103,83 @@
   ],
   "added": "2026-12-30",
   "updated": "2026-12-30",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "bajada-reyes-ollantaytambo.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "Sur la place d'Ollantaytambo, sous un ciel de pluie percé de soleil, un homme en poncho porte sur son dos l'Enfant Jésus de Marcaccocha vêtu de rouge, entouré de joueurs de conque et de danseuses quechuas."
+    },
+    "palette": [
+      "#b3202a",
+      "#2f6b3a",
+      "#8a7d6b",
+      "#e8b34a",
+      "#1f1d24"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Chaque 5 janvier, un Enfant Jésus vêtu d'un poncho rouge quechua descend des hauteurs de Marcaccocha sur le dos de son mayordomo, au son des conques, pour retrouver ses deux « frères » sur la place inca d'Ollantaytambo.",
+      "type": "fête religieuse andine de l'Épiphanie (Bajada de Reyes), procession communautaire quechua et danses de comparsas",
+      "lieu": {
+        "ville": "Ollantaytambo",
+        "region": "Province d'Urubamba, région de Cusco (Vallée sacrée des Incas)",
+        "pays": "Pérou",
+        "contexte": "Village au tracé inca, vers 2 800 m d'altitude, au confluent de l'Urubamba et du Patacancha, dominé par les terrasses de la forteresse et les greniers de Pinkuylluna ; la chapelle de Marcaccocha se trouve en amont, dans la vallée du Patacancha. Début janvier, c'est le cœur de la saison des pluies : montagnes très vertes, nuages bas, averses fréquentes l'après-midi et nuits fraîches."
+      },
+      "dates": {
+        "texte": "Du mardi 5 au samedi 9 janvier 2027, avec la descente du Niño Melchor le 5 janvier et le jour central le mercredi 6 janvier ; programme officiel 2027 (horaires exacts) à confirmer auprès de la municipalité d'Ollantaytambo.",
+        "regle": "Dates fixes liées à l'Épiphanie : descente de l'Enfant le 5 janvier, jour central le 6 janvier (fête des Rois), puis messes et processions les 7 et 8, et retour à Marcaccocha (k'achapari) le 9 janvier."
+      },
+      "resume": "La « Festividad de la Bajada de Reyes del Niño Jesús de Marcaccocha », déclarée Patrimoine culturel de la Nation par le ministère péruvien de la Culture en 2021, réunit les communautés quechuas de la vallée du Patacancha (Huilloc, Patacancha, Pallata, Marcaccocha…) et le bourg d'Ollantaytambo. Le 5 janvier, le Niño Melchor, statue de l'Enfant Jésus vêtue comme un homme de ces communautés, quitte sa chapelle de Marcaccocha porté sur le dos du mayordomo général, escorté par les varayoq qui sonnent des pututos et par les jeunes femmes de la danse Huayllascha ; l'après-midi, il retrouve sur la place le Niño Baltazar de l'église Santiago Apóstol et le Niño Gaspar de la chapelle de Samachina. Le 6 janvier, messes, procession et comparsas (Wallatas, Huayllascha, Qhapaq Negrillas, K'achampa…) occupent toute la journée, avec reddition des comptes du mayordomo et désignation des responsables de l'année suivante. Pour plusieurs guides, la fête prolonge aussi les célébrations préhispaniques de l'eau au plus fort des pluies de janvier, une interprétation à prendre comme telle.",
+      "moment": "En fin d'après-midi du 5 janvier, l'arrivée du Niño Melchor sur la place d'Ollantaytambo, porté à dos par le mayordomo au son des pututos, à la rencontre des Niños Baltazar et Gaspar.",
+      "moments": [
+        {
+          "quand": "5 janvier, matin et début d'après-midi",
+          "titre": "La descente depuis Marcaccocha",
+          "texte": "Après une cérémonie d'adieu à sa chapelle, le Niño Melchor descend la vallée du Patacancha sur le dos du mayordomo général, avec le llavero, les varayoq et leurs pututos et la danse Huayllascha ; halte et messe à la chapelle de Samachina."
+        },
+        {
+          "quand": "5 janvier, vers 16 h",
+          "titre": "La rencontre des trois Niños",
+          "texte": "Sur la place d'Ollantaytambo, Melchor retrouve Baltazar (le Niño « original » de l'église Santiago Apóstol, dans son urne plaquée d'argent) et Gaspar, le Niño Pasteur de Samachina, avant la messe de vigile."
+        },
+        {
+          "quand": "6 janvier, dès 6 h",
+          "titre": "Alba, messe et procession",
+          "texte": "Musiciens, autorités et comparsas saluent les trois Niños ; messe à l'église Santiago Apóstol vers 10 h, puis procession dans les ruelles et discours du mayordomo sur la Plaza de Armas."
+        },
+        {
+          "quand": "6 janvier, après-midi",
+          "titre": "Danses et jeu taurin",
+          "texte": "Les comparsas dansent toute la journée ; vers 15 h, un pujllay taurin, présenté par le dossier officiel comme un jeu sans sacrifice d'animal (un guide parle de « corrida » près des ruines)."
+        },
+        {
+          "quand": "9 janvier",
+          "titre": "Le k'achapari, les adieux",
+          "texte": "Après une messe d'adieu, le Niño Melchor repart vers Marcaccocha dans son urne ornée de branches de capulí, de pain et de bonbons, avec des haltes obligatoires sur les ponts du chemin."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Ollantaytambo est à environ 1 h 30 de Cusco en taxi (environ 2 h en minibus), et c'est aussi la gare de départ des trains pour Machu Picchu. Réservez l'hébergement tôt : la période des fêtes de fin d'année est très demandée."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez dès le 5 janvier pour voir la descente et la rencontre des trois Niños l'après-midi ; le 6, venez tôt pour l'alba et la procession. Le parc archéologique reste ouvert de 7 h à 17 h."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une fête de dévotion des communautés : restez sur le côté du cortège, ne gênez pas les porteurs et demandez la permission avant de photographier quelqu'un. Les rites internes des cargos (maisons du cargo, offrandes de pain de la jurk'a) relèvent des familles et ne sont pas un spectacle ouvert."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Saison des pluies et altitude : vêtement de pluie, couches chaudes pour le soir, chaussures qui tiennent sur les pavés incas mouillés, crème solaire et chapeau entre deux averses."
+        }
+      ],
+      "le_saviez_vous": "Selon la tradition orale citée par le ministère de la Culture, l'image du Niño, transportée un jour à l'église d'Ollantaytambo, serait revenue seule à Marcaccocha, les pieds couverts de boue ; on lui aurait alors mis une chaîne d'or à la cheville."
+    }
+  }
 }

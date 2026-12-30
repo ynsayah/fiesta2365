@@ -73,7 +73,19 @@
     "https://www.plateapr.com/en/events/143-fiesta-de-reyes-en-juana-diaz",
     "https://www.metro.pr/entretenimiento/2026/01/07/cientos-disfrutan-de-la-fiesta-de-reyes-142-en-juana-diaz-con-desfile-actos-religiosos-y-musica/",
     "https://www.youtube.com/watch?v=kI-g14VWGB0",
-    "https://www.youtube.com/watch?v=vT9EDbHdHHs"
+    "https://www.youtube.com/watch?v=vT9EDbHdHHs",
+    "https://www.plateapr.com/eventos/143-fiesta-de-reyes-en-juana-diaz-2027-01-05",
+    "https://plateapr.com/en/things-to-do/reyes-magos-de-juana-diaz",
+    "https://www.plateapr.com/que-saber/fiestas-de-reyes-caravana-nacional-2026-en-juana-diaz",
+    "https://www.primerahora.com/noticias/puerto-rico/notas/miles-celebran-fiesta-de-reyes-en-juana-diaz/",
+    "https://www.primerahora.com/noticias/puerto-rico/nota/reyesmagosdejuanadiazmantienenvivalallamadelailusion-1313211/",
+    "https://www.primerahora.com/noticias/puerto-rico/notas/conoce-la-historia-de-los-reyes-de-juana-diaz/",
+    "https://www.primerahora.com/entretenimiento/cultura-teatro/notas/tradicion-centenaria/",
+    "https://welcome.topuertorico.org/culture/three-kings.shtml",
+    "https://en.wikipedia.org/wiki/Juana_D%C3%ADaz,_Puerto_Rico",
+    "https://en.wikipedia.org/wiki/Iglesia_San_Ram%C3%B3n_Nonato",
+    "https://www.youtube.com/watch?v=xjG3ms9dPSI",
+    "https://www.youtube.com/watch?v=ZyQauZkqyBA"
   ],
   "featured": false,
   "translations_machine": [
@@ -88,5 +100,83 @@
   ],
   "added": "2026-12-30",
   "updated": "2026-12-30",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "fiesta-reyes-juana-diaz.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "Les trois Rois mages de Juana Díaz, à cheval et couronnés, saluent la foule au départ du défilé du 6 janvier, entourés de bergers dans une rue colorée du centre ancien."
+    },
+    "palette": [
+      "#2f6fb5",
+      "#d4a937",
+      "#8a1f3d",
+      "#f2e6c9",
+      "#7a8f3a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Depuis 1884, chaque 6 janvier, les Rois mages de Juana Díaz, à cheval, quittent leur propre musée pour traverser le « Belén de Puerto Rico » au milieu des bergers, des tambourins et de milliers de familles.",
+      "type": "fête religieuse et populaire de l'Épiphanie (défilé des Rois mages et théâtre sacré)",
+      "lieu": {
+        "ville": "Juana Díaz",
+        "region": "Côte sud, près de Ponce",
+        "pays": "Porto Rico (territoire des États-Unis)",
+        "contexte": "Petite ville de la côte caraïbe du sud de l'île, adossée aux collines qui montent vers la Cordillère centrale ; centre ancien autour de la place Román Baldorioty de Castro et de l'église baroque San Ramón Nonato. Début janvier, c'est la saison sèche du sud : journées chaudes et ensoleillées, collines souvent jaunies."
+      },
+      "dates": {
+        "texte": "143e édition les mardi 5 et mercredi 6 janvier 2027 (défilé le 6 janvier à 10 h), précédée de la 43e Caravane nationale des Rois du samedi 2 au mardi 5 janvier 2027 ; 144e édition les 5 et 6 janvier 2028 (programme à confirmer).",
+        "regle": "Date fixe : veille et jour de l'Épiphanie (5 et 6 janvier), quel que soit le jour de la semaine ; la caravane à travers l'île occupe les jours qui précèdent."
+      },
+      "resume": "La fête des Rois de Juana Díaz est née le 6 janvier 1884, quand le père Valentín Echevarría, prêtre espagnol de la paroisse San Ramón Nonato, organisa le premier défilé de Rois et de bergers ; elle se dit la plus ancienne fête religieuse et culturelle de Porto Rico, sans interruption depuis. Les Rois ne sont pas des acteurs : ce sont des paroissiens choisis pour leur foi et leur engagement, et selon l'usage portoricain Melchor y est le roi à la peau noire. Le 6 janvier, ils partent de la Casa Museo de los Santos Reyes, présentée comme le seul musée au monde consacré aux Rois mages, à la tête d'un cortège de quelque 400 bergers, anges et villageois, puis jouent sur la place la proclamation des prophéties et le dialogue des Rois et des bergers avant la grand-messe. Depuis le milieu des années 1980, ils sillonnent aussi l'île et au-delà avec leur Caravane nationale, jusqu'au Vatican où Jean-Paul II les a reçus en 2004.",
+      "moment": "Le départ du défilé, vers 10 h le 6 janvier : les trois Rois à cheval saluent la foule devant la Casa Museo de los Santos Reyes, entourés de bergers.",
+      "moments": [
+        {
+          "quand": "5 janvier, après-midi",
+          "titre": "Les petites boîtes d'herbe",
+          "texte": "Clowns, ballet folklorique et distribution aux enfants de boîtes d'herbe pour les chameaux des Rois, que l'on glisse sous le lit la nuit de la veille ; messe à 18 h puis concerts jusque tard."
+        },
+        {
+          "quand": "6 janvier, 8 h 30",
+          "titre": "Musique à la Casa Museo",
+          "texte": "Les familles se massent rue Comercio et le long de la route 14 devant le musée des Rois, au son du cuatro et des bongos."
+        },
+        {
+          "quand": "6 janvier, 10 h",
+          "titre": "Défilé des Rois, des bergers et du peuple",
+          "texte": "Fanfare scolaire, porte-drapeaux, bergers en costume, tambourins (panderos), güiros, ânes et chèvres accompagnent Gaspar, Melchor et Baltasar jusqu'à la place."
+        },
+        {
+          "quand": "6 janvier, fin de matinée",
+          "titre": "Prophéties et dialogue",
+          "texte": "Sur la place, les prophètes annoncent la naissance du Messie, puis Rois et bergers échangent le dialogue traditionnel ; un nouveau-né du pays tient parfois le rôle de l'Enfant Jésus."
+        },
+        {
+          "quand": "6 janvier, midi puis soirée",
+          "titre": "Grand-messe et fête jusqu'à la nuit",
+          "texte": "Messe solennelle présidée en 2027 par le nouvel évêque de Ponce, Mgr Geraldo Ramírez Torres, puis trovadores, bomba, plena et salsa jusqu'à la nuit, avec une foire d'environ 150 artisans."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Juana Díaz est à une vingtaine de minutes à l'est de Ponce par l'autoroute PR-52, à environ 1 h 30 de San Juan. La municipalité aménage des parkings et des navettes ; venez tôt, les rues du centre sont fermées. Entrée gratuite."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 6 janvier dès 8 h 30 rue Comercio, devant la Casa Museo, pour voir partir les Rois ; prenez ensuite place près de la tribune pour les prophéties. Les horaires annoncés peuvent glisser."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête de foi avant d'être un spectacle : silence pendant les prophéties et la messe, pas de flash sur l'Enfant Jésus. On peut se faire photographier gratuitement avec les Rois. Le cortège est ouvert aux inscrits ; se costumer en berger est bienvenu dans le public."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue légère mais correcte pour la messe, chapeau, crème solaire et eau : le soleil du sud de l'île tape fort, même en janvier."
+        }
+      ],
+      "le_saviez_vous": "À Porto Rico, c'est Melchor, et non Baltasar comme en Europe, qui est représenté comme le roi à la peau noire, et les Rois y voyagent volontiers à cheval plutôt qu'à dos de chameau."
+    }
+  }
 }

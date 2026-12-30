@@ -33,8 +33,8 @@
     "bn": "কাম্বা কুয়ায় সন্ত বালতাসার"
   },
   "description": {
-    "fr": "Descendants des lanciers noirs venus d'Uruguay avec Artigas en 1820, les habitants de Kamba Kuá fêtent leur saint patron, le roi mage Baltasar, le jour des Rois. Autour de la chapelle, les tambours résonnent, le Ballet Kamba Cuá danse la zemba et la danse des bouteilles, et la fête se prolonge tard dans la nuit. C'est l'un des rares moments où la culture afro-paraguayenne, longtemps invisible, s'affiche au grand jour.",
-    "en": "Descendants of the Black lancers who came from Uruguay with Artigas in 1820, the people of Kamba Kuá celebrate their patron saint, the Magus Balthazar, on Epiphany. Around the chapel the drums ring out, the Ballet Kamba Cuá dances the zemba and the bottle dance, and the party lasts late into the night. It is one of the rare moments when Afro-Paraguayan culture, long invisible, takes centre stage.",
+    "fr": "Descendants des quelque 250 lanciers noirs venus d'Uruguay avec Artigas en 1820, les habitants de Kamba Kuá fêtent leur saint patron, le roi mage Baltazar, autour du jour des Rois. À minuit, l'image du saint sort en procession aux flambeaux devant la chapelle María Auxiliadora, au son des tambours, et le Ballet Kamba Cuá danse jusqu'au petit matin. C'est l'un des rares moments où la culture afro-paraguayenne, longtemps invisible, s'affiche au grand jour.",
+    "en": "Descendants of some 250 Black lancers who came from Uruguay with Artigas in 1820, the people of Kamba Kuá celebrate their patron saint, the Magus Balthazar, around Epiphany. At midnight the saint's image is carried in a torchlit procession in front of the María Auxiliadora chapel to the beat of drums, and the Ballet Kamba Cuá dances until dawn. It is one of the rare moments when Afro-Paraguayan culture, long invisible, takes centre stage.",
     "es": "La comunidad afroparaguaya de Kamba Kuá celebra a su patrono, el rey mago Baltasar, con tambores y danzas el Día de Reyes.",
     "pt": "A comunidade afro-paraguaia de Kamba Kuá celebra o seu padroeiro, o rei mago Baltasar, com tambores e danças no Dia de Reis.",
     "de": "Die afroparaguayische Gemeinde Kamba Kuá feiert am Dreikönigstag ihren Schutzpatron Balthasar mit Trommeln und Tänzen.",
@@ -74,7 +74,24 @@
     "https://www.lanacion.com.py/espectaculo/2024/01/06/doble-tributo-a-san-baltasar/",
     "https://www.cultura.gov.py/wp-content/uploads/2011/08/Sitios_de_memoria_Kambakua_Telesca.pdf",
     "https://www.youtube.com/watch?v=MLKG2Xm1kRo",
-    "https://www.youtube.com/watch?v=SSVFA-olAqM"
+    "https://www.youtube.com/watch?v=SSVFA-olAqM",
+    "https://prensamercosur.org/2026/01/03/fiesta-kamba-inicia-homenajes-a-san-baltazar-en-fernando-de-la-mora/",
+    "https://www.lanacion.com.py/espectaculo/2025/12/29/llega-la-fiesta-kamba-lazaro-vive-en-su-edicion-35/",
+    "https://www.ultimahora.com/kamba-cua-fiesta-en-honor-a-san-baltazar",
+    "https://www.abc.com.py/espectaculos/ritmo-color-y-magia-en-reyes-san-baltasar-524818.html",
+    "https://www.ultimahora.com/en-kamba-cua-ya-alistan-tambores-la-gran-fiesta-del-7-enero-n1052348",
+    "https://www.ultimahora.com/afroparaguayos-evocaran-2-siglos-llegada-ancestros-uruguay-n2862246",
+    "https://www.ultimahora.com/fiesta-kamba-recordara-200-anos-la-llegada-esclavos-afro-paraguay-n2861014.html",
+    "https://www.ultimahora.com/con-musica-y-baile-la-fiesta-kamba-celebra-hoy-la-cultura-afroparaguaya-n3043299",
+    "https://www.abc.com.py/edicion-impresa/suplementos/comercial/81-aniversario-fernando-de-la-mora/2020/02/28/los-200-anos-de-la-comunidad-de-kamba-kua/",
+    "https://www.abc.com.py/edicion-impresa/artes-espectaculos/kamba-kua-ofrecio-un-variado-y-concurrido-desfile-artistico-1443310.html",
+    "https://asunciontimes.com/?p=6509",
+    "https://en.wikipedia.org/wiki/Afro-Paraguayans",
+    "https://new.blackpast.org/?p=65826",
+    "https://africanews.com/2024/01/08/celebrating-st-balthazars-day-with-afro-descendant-vibes-and-cultural-pride//",
+    "https://www.youtube.com/watch?v=4TLMqJaX1Nc",
+    "https://www.youtube.com/watch?v=tPW073hSVJw",
+    "https://www.youtube.com/watch?v=N0bzax_DQ_8"
   ],
   "featured": false,
   "translations_machine": [
@@ -89,5 +106,83 @@
   ],
   "added": "2026-12-30",
   "updated": "2026-12-30",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "san-baltasar-kamba-kua.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "À minuit, à la lueur des torches, l'image fleurie de San Baltazar est portée en procession devant la chapelle de Kamba Kuá, entourée de tambours et de danseurs en blanc, rouge et jaune."
+    },
+    "palette": [
+      "#0e0f1a",
+      "#f2a23a",
+      "#c8202a",
+      "#f3d34a",
+      "#f4efe6"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À minuit, sur la Loma Campamento, les lumières s'éteignent : portée à la lueur des torches et au son des tambours, l'image de San Baltazar sort devant la chapelle, et les descendants des lanciers d'Artigas dansent pour leur saint jusqu'à l'aube.",
+      "type": "fête patronale afro-paraguayenne (saint populaire, roi mage Baltasar) et festival de musique et de danse",
+      "lieu": {
+        "ville": "Fernando de la Mora (quartier Loma Campamento, zone nord)",
+        "region": "Département Central, agglomération du Grand Asunción",
+        "pays": "Paraguay",
+        "contexte": "Communauté afro-paraguayenne de Kamba Kuá, petite colline urbaine de la banlieue d'Asunción, autour de la chapelle María Auxiliadora (angle Capitán Rivas et rue 6 de Enero) et du Club 6 de Enero. Début janvier, plein été austral : nuits chaudes et humides (souvent plus de 25 °C), orages possibles."
+      },
+      "dates": {
+        "texte": "Fête du saint le mercredi 6 janvier 2027 (accueil du saint à minuit dans la nuit du 5 au 6, messe le 6) ; la grande Fiesta Kamba « Lázaro Vive » et le festival du Grupo Tradicional San Baltazar ont lieu un samedi soir proche, probablement le 2 ou le 9 janvier 2027, à confirmer (en 2026 : samedi 3 janvier et samedi 10 janvier).",
+        "regle": "Fête liturgique de l'Épiphanie (6 janvier), saint Balthazar étant le patron de la communauté ; les festivals publics, payants, se tiennent le samedi soir le plus proche, avant ou après le 6 janvier, selon les années (14 janvier en 2023, 6 janvier en 2024, 4 janvier en 2025, 3 et 10 janvier en 2026)."
+      },
+      "resume": "Kamba Kuá (« le refuge des Noirs » en guarani) est l'une des trois communautés afrodescendantes reconnues au Paraguay : elle descend d'un régiment d'environ 250 lanciers, hommes et femmes, qui accompagnèrent en 1820 le général uruguayen José Gervasio Artigas dans son exil, et que le dictateur Francia installa sur ces terres. Chaque janvier, la communauté honore son patron, le roi mage Baltazar, saint « très miraculeux » pour les familles : à minuit le 6 janvier, le Grupo Tradicional San Baltazar accueille le jour du saint en dansant et en jouant du tambour. La grande Fiesta Kamba, fondée par Lázaro Medina et organisée depuis plus de trente ans devant la chapelle María Auxiliadora, rassemble plus de cent danseurs et tamborileros du Ballet Kamba Cuá, des enfants aux adultes, et des artistes invités, de 21 h jusqu'au petit matin. Les danses (Santo sapatu, Kuarahy, Tuja'i, Guarimba Galopa, San Baltazar, Pitiki pitiki) font revivre une culture afro-paraguayenne longtemps rendue invisible.",
+      "moment": "La procession de minuit : lumières éteintes, l'image fleurie de San Baltazar est portée devant la chapelle María Auxiliadora entre torches, drapeaux et tambours.",
+      "moments": [
+        {
+          "quand": "Nuit du 5 au 6 janvier, minuit",
+          "titre": "L'accueil du saint",
+          "texte": "Le Grupo Tradicional San Baltazar de Kamba Kuá reçoit le jour de son patron par des danses et des tambours ; les jours précédents, la « mamá guasu » de la communauté fleurit et pare la statue du saint, par promesse."
+        },
+        {
+          "quand": "6 janvier",
+          "titre": "La messe de San Baltazar",
+          "texte": "Une messe ouvre officiellement les célébrations du saint patron (horaire à confirmer localement)."
+        },
+        {
+          "quand": "Samedi proche, à partir de 21 h",
+          "titre": "La Fiesta Kamba « Lázaro Vive »",
+          "texte": "Devant la chapelle María Auxiliadora, le Ballet Kamba Cuá (enfants, jeunes, adultes) ouvre la soirée au rythme des « llamadas » de tambours, puis se succèdent groupes afro-paraguayens (Pardos Libres d'Emboscada) et artistes de polka, chamamé ou cumbia."
+        },
+        {
+          "quand": "Minuit",
+          "titre": "La procession aux flambeaux",
+          "texte": "Acte central de la fête : les lumières s'éteignent et l'image de San Baltazar est portée en procession, avec torches, drapeaux et percussions."
+        },
+        {
+          "quand": "Jusqu'à l'aube",
+          "titre": "La nuit de danse",
+          "texte": "La fête se prolonge souvent jusqu'à 4 h ou 5 h du matin ; un second festival, celui du Grupo Tradicional San Baltazar, a lieu au Club 6 de Enero, le même soir ou le samedi suivant."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Fernando de la Mora jouxte Asunción : comptez 20 à 30 minutes en taxi ou VTC depuis le centre, jusqu'à la chapelle María Auxiliadora (Capitán Rivas et 6 de Enero), zone nord. Entrée payante pour les festivals (50 000 guaranis en 2026, prévente locale) ; le programme n'est annoncé que quelques jours avant dans la presse (ABC Color, Última Hora, La Nación)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez vers 22 h pour voir le Ballet Kamba Cuá et placez-vous près de la chapelle avant minuit pour la procession de l'image du saint, le moment le plus fort."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une fête religieuse et identitaire : restez discret pendant la procession, demandez avant de photographier de près les fidèles et les musiciens. Les préparatifs de la statue et certains rites familiaux restent intimes et ne sont pas des spectacles. Évitez déguisements et maquillages « afro » : la communauté lutte contre le racisme et l'invisibilisation."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements légers et frais pour une nuit d'été chaude et humide, chaussures fermées pour rester debout longtemps, anti-moustiques, petite pluie possible en cas d'orage."
+        }
+      ],
+      "le_saviez_vous": "Les ancêtres de Kamba Kuá n'étaient pas des esclaves fugitifs mais des soldats : un régiment d'environ 250 lanciers noirs, hommes et femmes, qui suivirent Artigas en exil en 1820 ; la communauté, qui possédait autrefois une centaine d'hectares, n'en a conservé qu'environ trois après avoir été dépossédée de ses terres au XXe siècle."
+    }
+  }
 }

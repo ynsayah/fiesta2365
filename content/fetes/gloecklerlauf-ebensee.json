@@ -33,8 +33,8 @@
     "bn": "এবেনজের গ্লকলারলাউফ"
   },
   "description": {
-    "fr": "Le soir du 5 janvier, dernière des « nuits rauques », des groupes d'hommes en blanc courent dans les rues d'Ebensee, coiffés de chapeaux géants en papier de soie découpé, éclairés de l'intérieur comme des vitraux, jusqu'à 2 m de haut et 20 kg. Les cloches à leur ceinture chassent les mauvais esprits et appellent la bénédiction sur les maisons ; le rite est inscrit au patrimoine immatériel autrichien.",
-    "en": "On the evening of 5 January, the last of the 'rough nights', groups of men in white run through the streets of Ebensee wearing giant caps of cut tissue paper, lit from inside like stained glass, up to 2 m tall and 20 kg. The bells on their belts drive away evil spirits and call down blessings on the houses; the rite is on Austria's intangible heritage list.",
+    "fr": "Le soir du 5 janvier, dernière des « nuits rauques », une vingtaine de groupes de Glöckler en blanc courent dans les rues d'Ebensee, coiffés de chapeaux géants de papier découpé, éclairés de l'intérieur à la bougie comme des vitraux, jusqu'à 2 m de haut et 20 kg. Les cloches à leur ceinture chassent les mauvais esprits et appellent la bénédiction sur les maisons ; le rite est inscrit au patrimoine immatériel autrichien.",
+    "en": "On the evening of 5 January, the last of the 'rough nights', some twenty groups of Glöckler in white run through the streets of Ebensee wearing giant caps of cut paper, lit from inside by candles like stained glass, up to 2 m tall and 20 kg. The bells on their belts drive away evil spirits and call down blessings on the houses; the rite is on Austria's intangible heritage list.",
     "es": "La noche del 5 de enero, hombres de blanco corren con enormes gorros de papel iluminados desde dentro y cencerros para ahuyentar a los malos espíritus.",
     "pt": "Na noite de 5 de janeiro, homens de branco correm com enormes chapéus de papel iluminados por dentro e chocalhos para afastar os maus espíritos.",
     "de": "Am Abend des 5. Januar laufen weiß gekleidete Glöckler mit riesigen, von innen beleuchteten Papierkappen und Glocken durch Ebensee, um böse Geister zu vertreiben.",
@@ -60,7 +60,16 @@
     }
   ],
   "sources": [
-    "https://www.salzkammergut.at/en/oesterreich-veranstaltung/detail/430166061/ebenseer-gloecklerlauf-traditional-parade.html?type=2026"
+    "https://www.salzkammergut.at/en/oesterreich-veranstaltung/detail/430166061/ebenseer-gloecklerlauf-traditional-parade.html?type=2026",
+    "https://www.salzkammergut.at/oesterreich-veranstaltung/detail/430166061/ebenseer-gloecklerlauf.html",
+    "https://www.unesco.at/en/culture/intangible-cultural-heritage/national-inventory/news-1/article/the-gloecklerlauf-in-ebensee",
+    "https://traunsee-almtal.salzkammergut.at/en/customs-events/traditions/artikel/detail/987/gloecklerlaeufeamtraunsee.html",
+    "https://www.tips.at/nachrichten/gmunden/land-leute/589900-wenn-die-gloeckler-geister-vertreiben",
+    "https://www.salzkammergut.at/erleben/winter/advent-und-brauchtum/gloeckler.html",
+    "https://austria-forum.org/af/AustriaWiki/Gl%C3%B6ckler",
+    "https://www.youtube.com/watch?v=gIaXNeUCU3E",
+    "https://www.youtube.com/watch?v=dTxgIzilq-A",
+    "https://www.youtube.com/watch?v=HQq_SFh24Q4"
   ],
   "featured": false,
   "translations_machine": [
@@ -74,6 +83,84 @@
     "bn"
   ],
   "added": "2026-12-29",
-  "updated": "2026-12-29",
-  "by": "agent"
+  "updated": "2026-12-30",
+  "by": "agent",
+  "illustration": {
+    "file": "gloecklerlauf-ebensee.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "De nuit, à Ebensee, une file de Glöckler vêtus de blanc, cloche à la ceinture, tourne dans la rue enneigée sous d'immenses chapeaux de papier éclairés de l'intérieur comme des vitraux, devant une foule emmitouflée."
+    },
+    "palette": [
+      "#0b1530",
+      "#f5f3ec",
+      "#f2a93b",
+      "#c8283c",
+      "#2f6fb5"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le 5 janvier à 18 h, un coup de canon claque au pied des montagnes du Traunsee et des centaines de chapeaux de papier géants, éclairés de l'intérieur comme des vitraux, se mettent à danser au son des cloches dans la nuit d'Ebensee.",
+      "type": "coutume populaire de la dernière des Rauhnächte (« nuits rauques »), course de porteurs de cloches et de lumière",
+      "lieu": {
+        "ville": "Ebensee am Traunsee",
+        "region": "Salzkammergut, Haute-Autriche",
+        "pays": "Autriche",
+        "contexte": "Bourg de tradition ouvrière (saline, bûcherons) à la pointe sud du lac Traunsee, enserré par des montagnes calcaires (Feuerkogel, Erlakogel) ; début janvier, nuit tombée vers 16 h 30, froid de l'ordre de zéro degré, neige possible mais pas garantie, et parfois pluie et vent comme en 2023."
+      },
+      "dates": {
+        "texte": "Mardi 5 janvier 2027, départ à 18 h précises (cœur du spectacle entre 18 h et 19 h) ; puis mercredi 5 janvier 2028.",
+        "regle": "Chaque 5 janvier, veille de l'Épiphanie et dernière des douze Rauhnächte ; départ donné par un coup de canon (Böllerschuss) à 18 h, par tous les temps."
+      },
+      "resume": "Né à Ebensee au XIXe siècle (première mention écrite vers 1850, chronique de 1873), le Glöcklerlauf a essaimé dans tout le Salzkammergut et jusqu'en Styrie ; il est inscrit depuis 2010 au registre national autrichien du patrimoine culturel immatériel de l'UNESCO. Une vingtaine de « Passen », groupes venus des différents quartiers, réunissent près de 400 Glöckler vêtus de blanc, une cloche de vache sanglée à la ceinture et coiffés d'immenses chapeaux : un bâti de bois tendu de papier noir, découpé de motifs que des papiers de couleur translucides font briller à la lueur des bougies intérieures, jusqu'à 2 m de haut et 15 à 20 kg, plusieurs centaines d'heures de travail chacun. Au pas, en file, ils tracent cercles, spirales et huit dans le centre du bourg : figures de « bons esprits de lumière » qui chassent l'hiver et les esprits mauvais et appellent la bénédiction sur l'année nouvelle. Autrefois réservée aux jeunes célibataires, la course accueille aujourd'hui aussi des femmes, des filles et des Passen d'enfants.",
+      "moment": "Le coup de canon de 18 h, puis les Passen qui convergent dans la Hauptstraße devant la mairie et y déroulent leurs cercles et leurs huit, chapeaux lumineux oscillant au rythme des cloches.",
+      "moments": [
+        {
+          "quand": "5 janvier, 10 h-16 h 30",
+          "titre": "L'exposition des chapeaux",
+          "texte": "Dans la grande salle de la mairie, une partie des chapeaux est exposée et l'on peut voir comment ils sont fabriqués ; une exposition des jeunes Glöckler se tient au Pfarrsaal ; le Museum.Ebensee présente aussi une collection permanente."
+        },
+        {
+          "quand": "16 h 30-17 h 30",
+          "titre": "Messe des Sternsinger",
+          "texte": "Messe des chanteurs à l'étoile (enfants déguisés en Rois mages) à l'église paroissiale, à la veille de l'Épiphanie."
+        },
+        {
+          "quand": "À partir de 17 h",
+          "titre": "Cuivres au balcon",
+          "texte": "Un ensemble de cuivres joue des chants de Noël depuis le balcon de la mairie pendant que la foule s'installe le long de la rue."
+        },
+        {
+          "quand": "18 h précises",
+          "titre": "Le coup de canon",
+          "texte": "Le Böllerschuss donne le départ : les Passen arrivent des quartiers ; celle de Hoch Berggasse est réputée pour descendre l'escalier du Kalvarienberg vers le centre, chapeaux allumés."
+        },
+        {
+          "quand": "18 h-19 h, puis la soirée",
+          "titre": "Les figures et la quête",
+          "texte": "Devant la mairie et près de la Bahnhofstraße, chaque Passe exécute ses figures au son des cloches ; des quêteurs (Absammler) passent parmi les spectateurs, puis les groupes repartent de maison en maison dans les quartiers."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Ebensee est sur la ligne ferroviaire du Salzkammergut (Attnang-Puchheim-Bad Ischl), à environ 1 h 15 de route de Salzbourg ou de Linz. Rendez-vous Hauptstraße 34, devant la mairie ; parkings payants jusqu'à 18 h derrière la mairie et place Trauneck. Mairie : +43 6133 7051."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver vers 17 h pour se placer sur la Hauptstraße face à la mairie ; venir dans la journée pour voir de près les chapeaux exposés. Le même soir, d'autres courses ont lieu plus tôt à Traunkirchen ou plus tard à Bad Goisern (horaires à confirmer chaque année)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Laisser le passage aux groupes et ne pas toucher les chapeaux, fragiles et éclairés à la bougie ; les « Spionen » veillent sur eux. Prévoir des pièces pour la quête, volontaire, qui fait partie de la coutume. Les ateliers où l'on fabrique les chapeaux, à l'automne, relèvent de la vie des associations et ne sont pas ouverts au public sauf invitation."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements d'hiver chauds et imperméables, chaussures antidérapantes : la course a lieu par tous les temps et l'on reste une heure debout dans le froid."
+        }
+      ],
+      "le_saviez_vous": "Selon une explication avancée par des folkloristes, la coutume serait née du chômage : quand la saline d'Ebensee passa du bois au lignite au XIXe siècle, quelque 900 bûcherons perdirent leur travail et auraient couru les rues pour quêter ; et le nom Glöckler viendrait moins des cloches que du moyen haut-allemand « klocken », frapper (aux portes)."
+    }
+  }
 }

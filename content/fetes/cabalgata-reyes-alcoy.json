@@ -73,7 +73,17 @@
     "https://www.spain.info/es/agenda/cabalgata-reyes-magos",
     "https://alicanteplaza.es/alcoy-y-su-cabalgata-casi-una-decada-de-magia-declarada-bien-de-interes-cultural-inmaterial",
     "https://www.youtube.com/watch?v=BJCvYdDDiik",
-    "https://www.youtube.com/watch?v=9w5G60LwLYQ"
+    "https://www.youtube.com/watch?v=9w5G60LwLYQ",
+    "https://alicanteplaza.es/alicanteplaza/alcoy-el-comtat/los-reyes-magos-llegaron-a-alcoy-hasta-en-pandemia-su-visita-solo-se-ha-suspendido-en-6-de-141-ediciones",
+    "https://alicanteplaza.es/alicanteplaza/cabalgata-de-reyes-de-alcoy-cuando-la-magia-llega-en-dromedarios-y-a-traves-de-los-balcones",
+    "https://alicanteplaza.es/alicanteplaza/alcoy-se-olvida-de-polemicas-y-se-vuelca-con-los-reyes-magos-en-su-133-cabalgata",
+    "https://www.elespanol.com/alacant/alcoi/20260104/pueblo-alicante-cabalgata-reyes-antigua-espana-fiesta-nacional-celebra-trt/1003744072306_0.html",
+    "https://www.eldebate.com/espana/comunidad-valenciana/alicante/20240103/conoce-cabalgata-reyes-alcoy-antigua-espana_164267.html",
+    "https://www.elindependiente.com/tendencias/historia/2020/01/05/oro-incienso-y-mirra-asi-es-la-cabalgata-de-alcoy-la-mas-antigua/amp/",
+    "https://guias-viajar.com/turismo-espana/visitar-comunidad-valenciana/alicante-alcoy-cabalgata-reyes-magos/",
+    "https://www.elsaltodiario.com/racismo/por-que-la-cabalgata-de-reyes-de-alcoy-es-racista",
+    "https://www.youtube.com/watch?v=SsbLh0c5_sY",
+    "https://www.youtube.com/watch?v=6yZnAZqH3YM"
   ],
   "featured": false,
   "translations_machine": [
@@ -88,5 +98,83 @@
   ],
   "added": "2026-12-30",
   "updated": "2026-12-30",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "cabalgata-reyes-alcoy.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "De nuit, à la lueur des torches, un page de la cavalcade d'Alcoy monte une échelle rouge pour tendre un cadeau en papier kraft à un enfant penché à son balcon, tandis qu'un Roi mage passe à dos de dromadaire."
+    },
+    "palette": [
+      "#0f1a2e",
+      "#b3261e",
+      "#f2a03d",
+      "#a67b4f",
+      "#e8dcc4"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le soir du 5 janvier, dans les rues pentues d'Alcoy, des centaines de pages dressent de longues échelles rouges contre les façades pour monter les cadeaux jusqu'aux balcons, à la lueur des torches, pendant que Melchor, Gaspar et Baltasar passent à dos de dromadaire.",
+      "type": "cavalcade de l'Épiphanie (fête populaire et religieuse de Noël), Fête d'intérêt touristique national",
+      "lieu": {
+        "ville": "Alcoy (Alcoi en valencien)",
+        "region": "Province d'Alicante, Communauté valencienne",
+        "pays": "Espagne",
+        "contexte": "Ville industrielle de l'intérieur montagneux d'Alicante, perchée entre des ravins que franchissent de grands ponts (Sant Jordi, Cervantes), au pied des sierras de Mariola et de la Font Roja ; début janvier, nuits froides et sèches de montagne, la neige a déjà fait annuler la cavalcade en 1914 et 1926."
+      },
+      "dates": {
+        "texte": "Prochaine édition : mardi 5 janvier 2027, départ vers 18 h (horaire habituel, à confirmer par la mairie) ; Bando Real de l'Ambassadeur le lundi 4 janvier 2027 au soir ; défilé d'enfants des Pastoretes un des jours précédents (date à confirmer).",
+        "regle": "Date fixe : la cavalcade a lieu chaque 5 janvier au soir, veille de l'Épiphanie ; la veille, 4 janvier, l'Ambassadeur royal lit le Bando en vers valenciens et les ânesses portant les boîtes aux lettres recueillent les lettres."
+      },
+      "resume": "Attestée dès 1866 et organisée presque chaque année depuis 1885, la cavalcade d'Alcoy est présentée comme la plus ancienne d'Espagne ; 2026 a marqué sa 141e édition. Plus d'un millier d'habitants y défilent : pages, porteurs de torches, serviteurs, escortes, trois ou quatre fanfares selon les années, groupes de dolçaina i tabal et de danses, derrière les Rois mages montés à dos de dromadaire et non sur des chars. Environ 400 à 450 pages bénévoles, appelés « els negres », montent sur de longues échelles de bois peintes en rouge pour livrer aux fenêtres et balcons les paquets en papier kraft déposés le matin par les familles. À mi-parcours, place d'Espagne, les Rois descendent de leurs montures pour adorer l'Enfant Jésus d'une crèche vivante, au son du Messie de Haendel, avant feux d'artifice et cierges magiques.",
+      "moment": "Les pages qui dressent leurs échelles rouges contre les façades de la rue Sant Nicolau et montent les cadeaux jusqu'aux balcons, à la lueur des torches, au passage des Rois.",
+      "moments": [
+        {
+          "quand": "4 janvier, vers 18 h",
+          "titre": "Pregó du Tio Piam et Bando Real",
+          "texte": "Le crieur annonce l'arrivée de l'Ambassadeur royal devant le Teatre Principal, puis l'Ambassadeur lit le Bando en vers valenciens ; des ânesses (les « burretes ») portent les boîtes aux lettres où enfants et adultes glissent leurs lettres. Le soir, feux et lueurs sur les hauteurs font croire aux enfants que le campement des Rois est arrivé."
+        },
+        {
+          "quand": "5 janvier, matin",
+          "titre": "Dépôt des cadeaux et campement royal",
+          "texte": "Les familles du parcours déposent leurs paquets (12 kg maximum, papier kraft conseillé, contre un don reversé à des associations) au lycée IES Pare Vitòria ; le campement royal du Preventori, avec ses tentes, peut se visiter certaines années (annulé en 2026 pour risque de pluie)."
+        },
+        {
+          "quand": "5 janvier, dès 18 h",
+          "titre": "Le départ de la cavalcade",
+          "texte": "Le cortège part de la zone haute, avenue d'Elx près du parc de Cantagallet, et descend par El Camí et la rue Sant Nicolau ; Baltasar défile en deuxième position, et les Rois se penchent depuis leurs dromadaires pour embrasser les enfants."
+        },
+        {
+          "quand": "Pendant tout le parcours",
+          "titre": "Les échelles des pages",
+          "texte": "Au passage du premier Roi, les pages commencent la distribution : ils dressent leurs échelles rouges contre les façades et montent les paquets aux balcons et fenêtres ; les envois trop lourds passent par l'escalier intérieur des immeubles."
+        },
+        {
+          "quand": "Vers 20 h 45",
+          "titre": "L'Adoration, place d'Espagne",
+          "texte": "Sur la place surnommée « la Bandeja », les Rois mettent pied à terre, avancent sur un long tapis bleu jusqu'à la crèche vivante et offrent l'or, l'encens et la myrrhe pendant quelques minutes, au son du Messie de Haendel, des cloches et des feux d'artifice ; le cortège repart ensuite par Sant Llorenç jusqu'à l'avenue du País Valencià, vers 22 h."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Alcoy se trouve à environ une heure de route d'Alicante et à un peu plus de Valence (temps indicatifs) ; une ligne ferroviaire régionale la relie à Xàtiva. Le soir du 5 janvier, le centre est fermé à la circulation : venez tôt, à pied ou en transport public. Informations officielles sur alcoi.org (rubrique Cabalgata)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La rue Sant Nicolau, étroite et bordée de façades anciennes, est idéale pour voir les échelles ; la place d'Espagne pour l'Adoration, vers 20 h 45, mais il faut y prendre place plusieurs heures à l’avance. La cavalcade est retransmise en direct par la télévision régionale À Punt (en 2026)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une fête des enfants et des familles d'Alcoy : ne gênez pas les pages et ne vous approchez pas des échelles ni des dromadaires. La distribution de cadeaux est réservée aux logements du parcours officiel. Les pages, maquillés en noir selon la tradition locale, font l'objet depuis 2018 de critiques de collectifs afrodescendants qui y voient un « blackface » ; la ville et une grande partie des habitants défendent la tradition."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue chaude d'hiver de montagne (bonnet, gants, couches superposées) : on attend longtemps debout dans la nuit froide, et de bonnes chaussures pour les rues en pente."
+        }
+      ],
+      "le_saviez_vous": "En plus de 140 ans, les Rois mages n'ont manqué Alcoy que six fois : en 1913 après l'assassinat du chef du gouvernement José Canalejas, en 1914 et 1926 à cause de la neige, et de 1937 à 1939 pendant la guerre civile ; même en 2021, en pleine pandémie, l'Adoration a eu lieu à huis clos vers minuit, diffusée en direct."
+    }
+  }
 }

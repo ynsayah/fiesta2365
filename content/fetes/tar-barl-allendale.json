@@ -25,8 +25,8 @@
     "en": "Allendale Tar Bar'l"
   },
   "description": {
-    "fr": "Dans ce bourg des collines du Northumberland, une quarantaine d'hommes costumés, le visage noirci de suie, portent sur la tête des demi-tonneaux de whisky remplis de goudron en flammes, en procession autour de la place au son de la fanfare. À minuit, ils jettent leurs barils dans un grand bûcher central, puis la foule entonne « Auld Lang Syne » et va « first-footer » chez les voisins.",
-    "en": "In this hill town of Northumberland, some forty costumed men with soot-blackened faces carry half whisky barrels full of blazing tar on their heads in a procession around the square behind the band. At midnight they hurl the barrels onto a great central bonfire, then the crowd sings 'Auld Lang Syne' and goes 'first-footing' round the neighbours."
+    "fr": "Dans ce bourg des collines du Northumberland, quelque 45 hommes nés dans la vallée, costumés et le visage noirci, portent sur la tête des demi-tonneaux de whisky garnis de copeaux et de paraffine en flammes, en procession autour du bourg derrière la fanfare. À minuit, ils jettent leurs barils dans un grand bûcher central, puis la foule entonne « Auld Lang Syne » et va « first-footer » chez les voisins.",
+    "en": "In this Northumberland hill town, some 45 valley-born men in fancy dress with blackened faces carry half whisky barrels packed with blazing shavings and paraffin on their heads, processing round the town behind the band. At midnight they hurl the barrels onto a great central bonfire, then the crowd sings 'Auld Lang Syne' and goes 'first-footing' round the neighbours."
   },
   "photos": [],
   "videos": [
@@ -44,10 +44,97 @@
     }
   ],
   "sources": [
-    "https://visitnorthumberland.com/inspire-me/traditions/tar-barl"
+    "https://visitnorthumberland.com/inspire-me/traditions/tar-barl",
+    "https://itv.com/news/tyne-tees/2024-01-04/flaming-barrels-of-whisky-light-the-streets-in-this-new-year-tradition",
+    "https://www.hexham-courant.co.uk/news/23996255.keeping-tar-barl-flame-alive-allendale/",
+    "https://secretgb.co.uk/2026/10/20/unusual-british-new-year-traditions/",
+    "https://calendarcustoms.com/?p=201",
+    "https://uk.style.yahoo.com/fiery-eve-tradition-won-t-121004377.html",
+    "https://www.thenorthumbrian.co.uk/history/blog-post-title-four-zm2f2-ds972",
+    "https://www.youtube.com/watch?v=PakPAk6PBl4",
+    "https://www.youtube.com/watch?v=ja9-tnTjyL4",
+    "https://www.youtube.com/watch?v=Q97JNkjCT6E"
   ],
   "featured": false,
   "added": "2026-12-24",
-  "updated": "2026-12-24",
-  "by": "agent"
+  "updated": "2026-12-30",
+  "by": "agent",
+  "illustration": {
+    "file": "tar-barl-allendale.svg",
+    "added": "2026-12-30",
+    "alt": {
+      "fr": "À minuit sur la place d'Allendale, des guisers costumés, baril en flammes sur la tête, jettent leurs barils dans le grand bûcher devant la foule emmitouflée."
+    },
+    "palette": [
+      "#0b0d14",
+      "#ff7a1a",
+      "#ffc94a",
+      "#6b6258",
+      "#8a1f11"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Allendale, le soir du 31 décembre, quarante-cinq hommes costumés défilent avec un baril en feu sur la tête, puis le jettent à minuit dans le grand bûcher de la place pour brûler la vieille année.",
+      "type": "coutume du Nouvel An, procession de feu (fire festival) des guisers",
+      "lieu": {
+        "ville": "Allendale Town",
+        "region": "Northumberland, vallées de l'Allen (North Pennines)",
+        "pays": "Royaume-Uni (Angleterre)",
+        "contexte": "Petit bourg de pierre grise des hautes collines du Northumberland, au fond de la vallée de l'East Allen, entouré de landes et de pâtures à moutons ; nuit d'hiver froide, souvent venteuse et humide, parfois sous le givre ou la neige."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026, rassemblement dès 23 h, allumage vers 23 h 30, bûcher à minuit ; prochaine édition le vendredi 31 décembre 2027 (mêmes horaires, à confirmer).",
+        "regle": "Date fixe : chaque soir de la Saint-Sylvestre (31 décembre), quel que soit le jour de la semaine ; l'embrasement du bûcher se fait au douzième coup de minuit. L'édition peut être annulée exceptionnellement (ce fut le cas pendant la pandémie de Covid)."
+      },
+      "resume": "Depuis au moins 160 ans selon la tradition locale, et peut-être bien plus, Allendale « brûle la vieille année » sur sa Market Place. Environ 45 guisers, tous des hommes nés dans les vallées de l'Allen, souvent fils et petits-fils de porteurs, se griment le visage et revêtent des déguisements. Chacun porte sur la tête un demi-tonneau de whisky garni de copeaux, de bois et de sciure imbibés de paraffine, en flammes, et suit la fanfare pendant une vingtaine de minutes autour du bourg. À minuit, ils lancent leurs barils dans le bûcher préparé au centre de la place, la foule chante « Auld Lang Syne » et l'on part « first-footer » chez les voisins.",
+      "moment": "Minuit sur la Market Place : les guisers jettent un à un leurs barils enflammés dans le grand bûcher, qui s'embrase sous les cris de la foule.",
+      "moments": [
+        {
+          "quand": "À partir de 23 h",
+          "titre": "La foule se rassemble",
+          "texte": "Habitants et visiteurs, parfois plusieurs milliers, se massent autour de la Market Place et derrière les barrières qui entourent le bûcher encore éteint."
+        },
+        {
+          "quand": "Vers 23 h 30",
+          "titre": "L'allumage des barils",
+          "texte": "Les torches sont allumées, les barils s'enflamment ; chaque guiser hisse le sien sur sa tête et se place derrière la fanfare."
+        },
+        {
+          "quand": "23 h 30-minuit",
+          "titre": "La procession de feu",
+          "texte": "Pendant une vingtaine de minutes, le cortège des guisers costumés fait le tour du bourg au son des cuivres, dans l'odeur de fumée et une pluie d'étincelles."
+        },
+        {
+          "quand": "Minuit",
+          "titre": "Le Bar'l fire",
+          "texte": "Les barils sont lancés dans le bûcher central, qui s'embrase ; la foule crie « Be damned to he who throws last ! » (« Maudit soit le dernier à lancer ! »)."
+        },
+        {
+          "quand": "Après minuit",
+          "titre": "Auld Lang Syne et first-footing",
+          "texte": "On se prend la main pour chanter « Auld Lang Syne » avec la fanfare, puis guisers, musiciens et habitants vont rendre la première visite de l'année aux voisins."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Allendale est sur la B6303, à une quinzaine de kilomètres au sud-ouest de Hexham (gare la plus proche). Pas de billet ni de réservation pour le spectacle, mais les rares chambres du bourg partent vite : dormir à Hexham ou Corbridge est une bonne option. Garez-vous loin de la place, là où l'indiquent les habitants : les voitures s'alignent jusqu'à Catton."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez avant 23 h pour avoir une place près du bûcher. Restez bien en retrait des barils : la chaleur porte jusqu'à l'autre côté de la rue et les étincelles volent. Les pubs sont bondés et tous ne servent pas à manger."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le rôle de guiser est réservé aux hommes nés dans les vallées de l'Allen et se transmet souvent en famille : les visiteurs ne portent pas de baril et ne s'approchent pas du cortège. Suivez les consignes des marshals qui encadrent le feu."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements très chauds, imperméables et sans valeur : les étincelles peuvent trouer un manteau. Bonnet, gants et chaussures solides pour une nuit d'hiver dans les collines."
+        }
+      ],
+      "le_saviez_vous": "Une seule femme a jamais porté un baril : dans les années 1950, Miss Vesta Peart y a été autorisée pour la remercier d'avoir cousu de nombreux costumes des guisers, dont certains sont encore portés aujourd'hui."
+    }
+  }
 }
