@@ -1,0 +1,61 @@
+{
+  "slug": "threttandinn-reykjavik",
+  "continent": "europe",
+  "category": "lumieres",
+  "fame": "regional",
+  "geo": {
+    "lat": 64.143,
+    "lng": -21.954
+  },
+  "place": "Vesturbær, Reykjavík (feu à Ægissíða) et autres quartiers",
+  "country": {
+    "fr": "Islande",
+    "en": "Iceland"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Chaque 6 janvier, treizième et dernier jour de Noël ; horaires 2027 à confirmer.",
+  "name": {
+    "fr": "Þrettándinn, le feu des elfes de Reykjavík",
+    "en": "Þrettándinn, Reykjavík's elf bonfire"
+  },
+  "description": {
+    "fr": "Le dernier soir de Noël, on dit que les elfes et le peuple caché déménagent et que les derniers « Pères Noël » islandais rentrent dans la montagne. Enfants déguisés en elfes et en trolls défilent aux flambeaux jusqu'à un grand feu, l'álfabrenna, avant un feu d'artifice.",
+    "en": "On the last night of Christmas, elves and hidden people are said to move house and the last Icelandic Yule Lads return to the mountains. Children dressed as elves and trolls walk by torchlight to a great bonfire, the álfabrenna, before fireworks."
+  },
+  "photos": [
+    {
+      "file": "New_Years_Eve_bonfire.jpg",
+      "caption": {
+        "fr": "Un feu de joie de fin d'année en Islande"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "MPzyRI5AYIM"
+    },
+    {
+      "id": "VVTPphiGqQk"
+    },
+    {
+      "id": "QEG3iDGRIK0"
+    }
+  ],
+  "sources": [
+    "https://visitreykjavik.is/elf-bonfire-vesturbaer-reykjavik",
+    "https://www.funiceland.is/january-6th",
+    "https://reykjavik.is/thjonusta/aramotabrennur"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}

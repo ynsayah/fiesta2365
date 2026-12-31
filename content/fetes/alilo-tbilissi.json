@@ -1,0 +1,90 @@
+{
+  "slug": "alilo-tbilissi",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 41.6975,
+    "lng": 44.8167
+  },
+  "place": "Tbilissi, de la place de la Première-République à la cathédrale de la Sainte-Trinité",
+  "country": {
+    "fr": "Géorgie",
+    "en": "Georgia"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-07",
+      "end": "2027-01-07"
+    }
+  ],
+  "rule": "Noël orthodoxe, 7 janvier, vers 14 h ; horaire 2027 à confirmer.",
+  "name": {
+    "fr": "Alilo, la procession de Noël de Tbilissi",
+    "en": "Alilo, the Christmas procession of Tbilisi",
+    "es": "Alilo, la procesión navideña de Tiflis",
+    "pt": "Alilo, a procissão de Natal de Tbilisi",
+    "de": "Alilo, die Weihnachtsprozession von Tiflis",
+    "ru": "Алило — рождественское шествие в Тбилиси",
+    "zh": "第比利斯圣诞游行“阿利洛”",
+    "hi": "अलिलो, त्बिलिसी का क्रिसमस जुलूस",
+    "ar": "أليلو، موكب الميلاد في تبليسي",
+    "bn": "আলিলো, তিবিলিসির বড়দিনের শোভাযাত্রা"
+  },
+  "description": {
+    "fr": "Le jour du Noël orthodoxe, des milliers de Géorgiens, enfants déguisés en anges et chanteurs en tenues traditionnelles, défilent en chantant l'« Alilo », un vieux chant polyphonique de Noël. Le cortège recueille des dons pour les familles pauvres, comme le faisaient autrefois les chanteurs de village.",
+    "en": "On Orthodox Christmas Day, thousands of Georgians — children dressed as angels and singers in traditional costume — parade singing 'Alilo', an old polyphonic carol. The procession collects gifts for poor families, as village carollers once did.",
+    "es": "El día de la Navidad ortodoxa, miles de georgianos —niños disfrazados de ángeles y cantores con trajes tradicionales— desfilan cantando el «Alilo», un antiguo villancico polifónico. La procesión recoge donativos para familias pobres, como hacían antaño los cantores de aldea.",
+    "pt": "No dia do Natal ortodoxo, milhares de georgianos — crianças vestidas de anjos e cantores em trajes tradicionais — desfilam cantando o «Alilo», um antigo cântico polifónico de Natal. A procissão recolhe donativos para famílias pobres, como faziam outrora os cantores das aldeias.",
+    "de": "Am orthodoxen Weihnachtstag ziehen Tausende Georgier – als Engel verkleidete Kinder und Sänger in Tracht – singend durch die Stadt und stimmen das „Alilo“ an, ein altes mehrstimmiges Weihnachtslied. Die Prozession sammelt Gaben für arme Familien, wie es einst die Dorfsänger taten.",
+    "ru": "В день православного Рождества тысячи грузин — дети в костюмах ангелов и певцы в национальных нарядах — идут по улицам, распевая «Алило», старинную многоголосую колядку. Шествие собирает пожертвования для бедных семей, как когда-то делали деревенские колядовщики.",
+    "zh": "东正教圣诞节当天，数千名格鲁吉亚人——装扮成天使的孩子和身着传统服装的歌手——一路高唱古老的复调圣诞颂歌《阿利洛》游行。游行队伍为贫困家庭募集捐赠，正如昔日乡村报佳音的歌者那样。",
+    "hi": "रूढ़िवादी क्रिसमस के दिन हज़ारों जॉर्जियाई — फ़रिश्तों के वेश में बच्चे और पारंपरिक पोशाक में गायक — „अलिलो“ गाते हुए निकलते हैं, जो एक पुराना बहुस्वरीय क्रिसमस गीत है। जुलूस ग़रीब परिवारों के लिए दान इकट्ठा करता है, जैसे कभी गाँव के गायक किया करते थे।",
+    "ar": "في يوم الميلاد الأرثوذكسي، يسير آلاف الجورجيين — أطفال بأزياء الملائكة ومنشدون بالأزياء التقليدية — وهم ينشدون «أليلو»، وهي ترنيمة ميلادية قديمة متعددة الأصوات. ويجمع الموكب التبرعات للأسر الفقيرة، كما كان يفعل منشدو القرى قديمًا.",
+    "bn": "অর্থোডক্স বড়দিনে হাজারো জর্জীয় — দেবদূতের সাজে শিশু আর ঐতিহ্যবাহী পোশাকে গায়ক — „আলিলো“ গাইতে গাইতে শোভাযাত্রা করেন, যা একটি পুরোনো বহুস্বরী বড়দিনের গান। শোভাযাত্রা দরিদ্র পরিবারের জন্য দান সংগ্রহ করে, যেমন একসময় গ্রামের গায়কেরা করতেন।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Alilo_2008.jpg",
+      "caption": {
+        "fr": "Procession Alilo en 2008"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "750WKXYKiuE"
+    },
+    {
+      "id": "Sq5r635ctsA"
+    },
+    {
+      "id": "N7v_mya1hK4"
+    },
+    {
+      "id": "sM6PHtWrZ5g"
+    }
+  ],
+  "sources": [
+    "https://1tv.ge/lang/en/news/christmas-alilo-to-be-held-on-january-7/",
+    "https://georgiatoday.ge/alilo-the-living-tradition-of-christmas-in-georgia/",
+    "https://www.rferl.org/a/gerogia-cristmas-celebrations-alilo-chichilaki-satsivi/31009368.html"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}

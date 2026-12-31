@@ -1,0 +1,98 @@
+{
+  "slug": "accompong-maroon-festival",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 18.2333,
+    "lng": -77.7333
+  },
+  "place": "Accompong Town, paroisse de St. Elizabeth",
+  "country": {
+    "fr": "Jamaïque",
+    "en": "Jamaica"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Chaque 6 janvier, anniversaire du traité de paix de 1739 et du chef Cudjoe.",
+  "name": {
+    "fr": "Fête des Marrons d'Accompong",
+    "en": "Accompong Maroon Festival",
+    "es": "Fiesta de los Cimarrones de Accompong",
+    "pt": "Festa dos Quilombolas de Accompong",
+    "de": "Maroon-Fest von Accompong",
+    "ru": "Праздник маронов Аккомпонга",
+    "zh": "阿孔蓬马龙人节",
+    "hi": "अकॉम्पोंग मरून उत्सव",
+    "ar": "مهرجان المارون في أكومبونغ",
+    "bn": "অ্যাকম্পং মারুন উৎসব"
+  },
+  "description": {
+    "fr": "Dans les collines du Cockpit Country, les descendants des esclaves marrons fêtent le traité arraché aux Britanniques en 1739 et l'anniversaire de leur chef Cudjoe. Le cortège, au son des tambours et de l'abeng (corne), marche jusqu'à l'arbre sacré de Kindah pour des rites réservés, avant une journée de musique et de cuisine.",
+    "en": "In the hills of Cockpit Country, descendants of the Maroons celebrate the treaty won from the British in 1739 and the birthday of their leader Cudjoe. The procession, with drums and the abeng horn, walks to the sacred Kindah tree for private rites, followed by a day of music and food.",
+    "es": "En las colinas del Cockpit Country, los descendientes de los cimarrones celebran el tratado arrancado a los británicos en 1739 y el cumpleaños de su jefe Cudjoe. La procesión, con tambores y el abeng (cuerno), camina hasta el árbol sagrado de Kindah para ritos reservados, seguida de un día de música y comida.",
+    "pt": "Nas colinas do Cockpit Country, os descendentes dos maroons celebram o tratado arrancado aos britânicos em 1739 e o aniversário do seu chefe Cudjoe. A procissão, com tambores e o abeng (corno), caminha até à árvore sagrada de Kindah para ritos reservados, seguida de um dia de música e comida.",
+    "de": "In den Hügeln des Cockpit Country feiern die Nachfahren der Maroons den 1739 den Briten abgerungenen Vertrag und den Geburtstag ihres Anführers Cudjoe. Die Prozession zieht mit Trommeln und dem Abeng-Horn zum heiligen Kindah-Baum zu nicht öffentlichen Riten, gefolgt von einem Tag mit Musik und Essen.",
+    "ru": "В холмах Кокпит-Кантри потомки маронов отмечают договор, вырванный у британцев в 1739 году, и день рождения своего вождя Каджо. Процессия с барабанами и рогом абенг идёт к священному дереву Кинда для закрытых обрядов, а затем следует день музыки и угощений.",
+    "zh": "在科克皮特山区的群山中，马龙人的后裔庆祝1739年从英国人手中争得的和约以及首领卡乔的生日。游行队伍伴着鼓声和阿本号角走到神圣的金达树下举行不公开的仪式，随后是一整天的音乐和美食。",
+    "hi": "कॉकपिट कंट्री की पहाड़ियों में मरूनों के वंशज 1739 में अंग्रेज़ों से हासिल की गई संधि और अपने नेता कुड्जो का जन्मदिन मनाते हैं। ढोल और अबेंग सींग के साथ जुलूस पवित्र किंडा वृक्ष तक निजी अनुष्ठानों के लिए जाता है, जिसके बाद संगीत और भोजन का दिन होता है।",
+    "ar": "في تلال «كوكبيت كانتري»، يحتفل أحفاد المارون بالمعاهدة التي انتزعوها من البريطانيين عام 1739 وبعيد ميلاد زعيمهم كودجو. ويسير الموكب على وقع الطبول وبوق «الأبينغ» إلى شجرة كيندا المقدسة لطقوس خاصة، يتبعها يوم من الموسيقى والطعام.",
+    "bn": "ককপিট কান্ট্রির পাহাড়ে মারুনদের বংশধরেরা ১৭৩৯ সালে ব্রিটিশদের কাছ থেকে আদায় করা চুক্তি ও তাদের নেতা কুডজোর জন্মদিন উদযাপন করেন। ঢোল ও আবেং শিঙা নিয়ে শোভাযাত্রা পবিত্র কিন্দা গাছের কাছে গোপন আচারের জন্য যায়, তারপর গান আর খাবারের দিন।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Accompong_Maroon_Festival_-_Jerk_Pork.jpg",
+      "caption": {
+        "fr": "Porc jerk à la fête d'Accompong"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Accompong,_Jamaica,_early_20th_century_(imp-cswc-GB-237-CSWC47-LS12-015).jpg",
+      "caption": {
+        "fr": "Accompong au début du XXe siècle"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "mdi7sTGSHUk"
+    },
+    {
+      "id": "wEtlveKaNCE"
+    },
+    {
+      "id": "41-rLTtCbUM"
+    },
+    {
+      "id": "OdWm_hT-QLQ"
+    }
+  ],
+  "sources": [
+    "https://jis.gov.jm/maroon-festival-held-in-accompong-town/",
+    "https://www.jamaicaobserver.com/2023/01/12/visitors-hail-accompong-maroon-celebrations/",
+    "https://my-island-jamaica.com/accompong_maroon_festival.html"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}

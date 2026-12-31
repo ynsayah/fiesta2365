@@ -1,0 +1,45 @@
+{
+  "slug": "iordanitul-isalnita",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 44.3906,
+    "lng": 23.7344
+  },
+  "place": "Ișalnița, près de Craiova (județ de Dolj, Olténie)",
+  "country": {
+    "fr": "Roumanie",
+    "en": "Romania"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-07",
+      "end": "2027-01-07"
+    }
+  ],
+  "rule": "Le 7 janvier, jour de la Saint-Jean (Sfântul Ion).",
+  "name": {
+    "fr": "L'Iordănit de la Saint-Jean à Ișalnița",
+    "en": "Iordănitul on Saint John's Day in Ișalnița"
+  },
+  "description": {
+    "fr": "En Olténie, le lendemain de l'Épiphanie, des chanteurs passent de maison en maison chez tous les Ion et Ioana du village pour leur souhaiter « La mulți ani ! ». On soulève trois fois chaque fêté et on l'asperge d'eau bénite avec un bouquet de basilic, pour lui porter chance toute l'année.",
+    "en": "In Oltenia, the day after Epiphany, singers go from house to house to every Ion and Ioana in the village to wish them 'La mulți ani!'. Each name-day celebrant is lifted three times and sprinkled with holy water from a sprig of basil, for luck all year."
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "4_-ZQNL36hs"
+    }
+  ],
+  "sources": [
+    "https://www.euronews.ro/articole/iordanitul-de-sfantul-ioan-traditia-care-trezeste-satele-oltenesti",
+    "https://www.digi24.ro/regional/digi24-craiova/traditia-iordanitului-inca-pastrata-in-oltenia-180384"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}

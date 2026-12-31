@@ -1,0 +1,86 @@
+{
+  "slug": "festa-de-reis-lapinha-salvador",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -12.9555,
+    "lng": -38.4985
+  },
+  "place": "Largo da Lapinha, Salvador (Bahia)",
+  "country": {
+    "fr": "Brésil",
+    "en": "Brazil"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-03",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Triduum du 3 au 5 janvier et fête le 6 janvier (dates 2026) ; programme 2027 à confirmer.",
+  "name": {
+    "fr": "Festa de Reis da Lapinha",
+    "en": "Festa de Reis da Lapinha",
+    "es": "Fiesta de Reyes de la Lapinha",
+    "pt": "Festa de Reis da Lapinha",
+    "de": "Dreikönigsfest der Lapinha",
+    "ru": "Праздник волхвов в Лапинье",
+    "zh": "拉皮尼亚三王节",
+    "hi": "लापिन्या का राजाओं का पर्व",
+    "ar": "عيد الملوك في لابينيا",
+    "bn": "লাপিনিয়ার রাজাদের উৎসব"
+  },
+  "description": {
+    "fr": "Sur la place de la Lapinha, l'église qui abrite une crèche célèbre clôt le cycle de Noël bahianais. Les soirs des 5 et 6 janvier, les « ternos » et « ranchos » de Reis, groupes costumés avec lanternes et instruments, défilent en chantant la naissance du Christ, autour d'un caruru partagé.",
+    "en": "On Lapinha square, the church famed for its nativity scene closes Bahia's Christmas cycle. On the nights of 5 and 6 January, costumed 'ternos' and 'ranchos' de Reis with lanterns and instruments parade singing of Christ's birth, around a shared caruru.",
+    "es": "En la plaza de la Lapinha, la iglesia famosa por su belén cierra el ciclo navideño bahiano. Las noches del 5 y 6 de enero, los «ternos» y «ranchos» de Reyes, grupos disfrazados con faroles e instrumentos, desfilan cantando el nacimiento de Cristo, alrededor de un caruru compartido.",
+    "pt": "No Largo da Lapinha, a igreja famosa pelo seu presépio encerra o ciclo natalino baiano. Nas noites de 5 e 6 de janeiro, os ternos e ranchos de Reis, grupos fantasiados com lanternas e instrumentos, desfilam cantando o nascimento de Cristo, em torno de um caruru partilhado.",
+    "de": "Auf dem Lapinha-Platz schließt die für ihre Krippe berühmte Kirche den bahianischen Weihnachtszyklus ab. In den Nächten des 5. und 6. Januar ziehen kostümierte „Ternos“ und „Ranchos“ de Reis mit Laternen und Instrumenten singend von Christi Geburt umher, rund um ein gemeinsames Caruru.",
+    "ru": "На площади Лапинья церковь, знаменитая своим вертепом, завершает рождественский цикл Баии. Вечерами 5 и 6 января костюмированные группы «терну» и «раншу» с фонарями и инструментами шествуют, воспевая Рождество Христово, вокруг общего блюда карулу.",
+    "zh": "在拉皮尼亚广场，这座以耶稣诞生场景闻名的教堂为巴伊亚的圣诞季画上句号。1月5日和6日夜晚，身着戏服、手提灯笼和乐器的“三王乐队”边游行边歌唱基督诞生，人们围坐分享秋葵炖菜。",
+    "hi": "लापिन्या चौक पर, अपनी जन्म-झाँकी के लिए प्रसिद्ध गिरजाघर बाहिया के क्रिसमस चक्र का समापन करता है। 5 और 6 जनवरी की रातों में लालटेनें और वाद्य लिए वेशभूषा वाली „तेर्नो“ और „रांचो“ टोलियाँ ईसा के जन्म के गीत गाती हुई निकलती हैं, साझा कारुरू के इर्द-गिर्द।",
+    "ar": "في ساحة لابينيا، تختتم الكنيسة الشهيرة بمغارة الميلاد موسم الميلاد في باهيا. وفي ليلتي 5 و6 يناير، تجوب فرق «تيرنو» و«رانشو» المتنكرة بالفوانيس والآلات الشوارع منشدةً ميلاد المسيح، حول طبق «كارورو» مشترك.",
+    "bn": "লাপিনিয়া চত্বরে, জন্ম-দৃশ্যের জন্য বিখ্যাত গির্জাটি বাইয়ার বড়দিন-চক্রের সমাপ্তি টানে। ৫ ও ৬ জানুয়ারির রাতে লণ্ঠন ও বাদ্যযন্ত্র হাতে সাজসজ্জা করা „তের্নো“ ও „রাঞ্চো“ দল খ্রিস্টের জন্মের গান গেয়ে শোভাযাত্রা করে, ভাগাভাগি করা কারুরুর চারপাশে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Paróquia_da_Lapinha_ou_Igreja_da_Lapinha,_Salvador_,_Bahia,_Brasil..JPG",
+      "caption": {
+        "fr": "L'église de la Lapinha"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "gBOtgNQtiEw"
+    },
+    {
+      "id": "fgOOD9Namqc"
+    },
+    {
+      "id": "sPoVsUDEw8k"
+    }
+  ],
+  "sources": [
+    "https://muitainformacao.com.br/cidades/festa-de-reis-da-lapinha-mantem-tradicao-viva-e-abre-2026-com-fe-cultura-e-identidade-em-salvador/",
+    "https://www.brasildefato.com.br/2026/01/06/dia-de-reis-marca-tradicao-centenaria-da-cultura-popular-brasileira/"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}

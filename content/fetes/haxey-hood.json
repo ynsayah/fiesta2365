@@ -1,0 +1,81 @@
+{
+  "slug": "haxey-hood",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 53.4906,
+    "lng": -0.8433
+  },
+  "place": "Haxey et Westwoodside, Lincolnshire",
+  "country": {
+    "fr": "Royaume-Uni",
+    "en": "United Kingdom"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Chaque 6 janvier (Douzième Nuit), sauf le dimanche ; horaires 2027 indicatifs.",
+  "name": {
+    "fr": "Le Haxey Hood",
+    "en": "Haxey Hood",
+    "es": "El Haxey Hood",
+    "pt": "O Haxey Hood",
+    "de": "Das Haxey Hood",
+    "ru": "Хэкси-Худ",
+    "zh": "哈克西“胡德”争夺赛",
+    "hi": "हैक्सी हुड",
+    "ar": "هاكسي هود",
+    "bn": "হ্যাক্সি হুড"
+  },
+  "description": {
+    "fr": "Depuis le Moyen Âge, deux villages se disputent un « hood » de cuir dans une immense mêlée, le « Sway », qui peut durer des heures à travers champs jusqu'à l'un des quatre pubs. Avant le jeu, le Fou harangue la foule debout sur une pierre pendant qu'on « l'enfume » avec de la paille humide.",
+    "en": "Since the Middle Ages, two villages have fought over a leather 'hood' in a huge scrum, the 'Sway', which can last hours across the fields until it reaches one of four pubs. Before the game, the Fool addresses the crowd from a stone while being 'smoked' with damp straw.",
+    "es": "Desde la Edad Media, dos pueblos se disputan un «hood» de cuero en una inmensa melé, el «Sway», que puede durar horas a través de los campos hasta uno de los cuatro pubs. Antes del juego, el Bufón arenga a la multitud subido a una piedra mientras lo «ahúman» con paja húmeda.",
+    "pt": "Desde a Idade Média, duas aldeias disputam um «hood» de couro numa enorme confusão, o «Sway», que pode durar horas pelos campos até um dos quatro pubs. Antes do jogo, o Bobo discursa à multidão em cima de uma pedra enquanto o «defumam» com palha húmida.",
+    "de": "Seit dem Mittelalter kämpfen zwei Dörfer in einem riesigen Gedränge, dem „Sway“, um eine lederne „Hood“ – oft stundenlang über die Felder bis zu einem von vier Pubs. Vor dem Spiel spricht der Narr von einem Stein zur Menge, während man ihn mit feuchtem Stroh „räuchert“.",
+    "ru": "Со Средних веков две деревни сражаются за кожаный «худ» в огромной свалке — «Свэе», которая может часами катиться по полям, пока не достигнет одного из четырёх пабов. Перед игрой Шут обращается к толпе, стоя на камне, пока его «окуривают» сырой соломой.",
+    "zh": "自中世纪起，两个村庄在一场名为“摇摆”的巨大混战中争夺一只皮革“胡德”，混战可在田野间持续数小时，直到它被推进四家酒馆之一。比赛开始前，“小丑”站在石头上向人群训话，人们则用湿稻草“熏”他。",
+    "hi": "मध्य युग से दो गाँव चमड़े के एक „हुड“ के लिए एक विशाल धक्का-मुक्की, „स्वे“, में भिड़ते हैं, जो खेतों के पार घंटों चल सकती है जब तक वह चार पबों में से एक तक न पहुँचे। खेल से पहले „मसख़रा“ एक पत्थर पर खड़ा होकर भीड़ को संबोधित करता है जबकि उसे गीले भूसे से „धुआँ“ दिया जाता है।",
+    "ar": "منذ العصور الوسطى، تتنازع قريتان على «هود» جلدي في عراك جماعي هائل يسمى «السواي»، قد يستمر ساعات عبر الحقول حتى يبلغ إحدى الحانات الأربع. وقبل اللعب، يخطب «المهرّج» في الجمهور واقفًا على حجر بينما «يُدخَّن» بالقش الرطب.",
+    "bn": "মধ্যযুগ থেকে দুটি গ্রাম চামড়ার একটি „হুড“ নিয়ে এক বিশাল ঠেলাঠেলি, „সোয়ে“-তে লড়ে, যা মাঠ পেরিয়ে ঘণ্টার পর ঘণ্টা চলতে পারে যতক্ষণ না সেটি চারটি পাবের একটিতে পৌঁছায়। খেলার আগে „ভাঁড়“ একটি পাথরের ওপর দাঁড়িয়ে জনতার উদ্দেশে বক্তৃতা দেন, আর তাঁকে ভেজা খড়ের „ধোঁয়া“ দেওয়া হয়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "96_lQjLXhsg"
+    },
+    {
+      "id": "P3kDirthDRg"
+    },
+    {
+      "id": "9QKXJ6RVwXU"
+    },
+    {
+      "id": "tztKaIfFqdo"
+    }
+  ],
+  "sources": [
+    "https://pixidia.com/en/haxey-hood-2027-medieval-game-6-january-spectator-guide/",
+    "https://calendarcustoms.com/articles/haxey-hood/",
+    "https://www.hellorayo.co.uk/hits-radio/lincolnshire/news/haxey-hood-returns-to-lincolnshire-for-2026"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}

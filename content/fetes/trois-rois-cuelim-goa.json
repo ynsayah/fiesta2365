@@ -1,0 +1,90 @@
+{
+  "slug": "trois-rois-cuelim-goa",
+  "continent": "asie",
+  "category": "patronale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 15.339,
+    "lng": 73.9
+  },
+  "place": "Chapelle Notre-Dame-des-Remèdes, colline de Cuelim (Cansaulim), Goa du Sud",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Chaque 6 janvier (Épiphanie).",
+  "name": {
+    "fr": "Fête des Trois Rois de Cuelim",
+    "en": "Three Kings Feast of Cuelim",
+    "es": "Fiesta de los Tres Reyes de Cuelim",
+    "pt": "Festa dos Três Reis de Cuelim",
+    "de": "Dreikönigsfest von Cuelim",
+    "ru": "Праздник Трёх царей в Куэлиме",
+    "zh": "奎林三王节",
+    "hi": "क्वेलिम का तीन राजाओं का पर्व",
+    "ar": "عيد الملوك الثلاثة في كويليم",
+    "bn": "কুয়েলিমের তিন রাজার উৎসব"
+  },
+  "description": {
+    "fr": "Trois jeunes gens des villages de Cansaulim, Arossim et Cuelim, vêtus en Rois mages et couronnés, arrivent à cheval par trois chemins différents et se rejoignent au pied de la colline. Ils montent ensemble à la petite chapelle pour la messe solennelle, devant des fidèles venus de tout Goa.",
+    "en": "Three young men from the villages of Cansaulim, Arossim and Cuelim, dressed and crowned as the Magi, ride on horseback along three different paths and meet at the foot of the hill. They climb together to the small chapel for the solemn mass, watched by worshippers from all over Goa.",
+    "es": "Tres jóvenes de los pueblos de Cansaulim, Arossim y Cuelim, vestidos y coronados como los Reyes Magos, llegan a caballo por tres caminos distintos y se reúnen al pie de la colina. Suben juntos a la pequeña capilla para la misa solemne, ante fieles llegados de todo Goa.",
+    "pt": "Três jovens das aldeias de Cansaulim, Arossim e Cuelim, vestidos e coroados como os Reis Magos, chegam a cavalo por três caminhos diferentes e encontram-se no sopé da colina. Sobem juntos à pequena capela para a missa solene, perante fiéis vindos de todo o Goa.",
+    "de": "Drei junge Männer aus den Dörfern Cansaulim, Arossim und Cuelim, als Heilige Drei Könige gekleidet und gekrönt, reiten auf drei verschiedenen Wegen heran und treffen sich am Fuß des Hügels. Gemeinsam steigen sie zur kleinen Kapelle zur Festmesse hinauf, vor Gläubigen aus ganz Goa.",
+    "ru": "Трое юношей из деревень Кансаулим, Аросим и Куэлим, одетые и коронованные как волхвы, едут верхом тремя разными дорогами и встречаются у подножия холма. Вместе они поднимаются к маленькой часовне на торжественную мессу перед верующими со всего Гоа.",
+    "zh": "来自坎萨乌林、阿罗辛和奎林三个村庄的三名青年，身着三王服饰、头戴王冠，骑马从三条不同的道路出发，在山脚会合。他们一同登上小教堂参加隆重弥撒，来自果阿各地的信众前来观礼。",
+    "hi": "कंसौलिम, अरोसिम और क्वेलिम गाँवों के तीन युवक, ज्ञानी राजाओं के वस्त्र और मुकुट पहनकर, तीन अलग-अलग रास्तों से घोड़े पर आते हैं और पहाड़ी की तलहटी में मिलते हैं। वे साथ मिलकर छोटे गिरजाघर तक विशेष मिस्सा के लिए चढ़ते हैं, पूरे गोवा से आए श्रद्धालुओं के सामने।",
+    "ar": "ثلاثة شبان من قرى كانسوليم وأروسيم وكويليم، يرتدون أزياء المجوس وتيجانهم، يصلون على ظهور الخيل عبر ثلاث طرق مختلفة ويلتقون عند سفح التل. ثم يصعدون معًا إلى الكنيسة الصغيرة لحضور القداس الاحتفالي، أمام مؤمنين قدموا من أنحاء غوا كلها.",
+    "bn": "কানসাউলিম, আরোসিম ও কুয়েলিম গ্রামের তিন যুবক, জ্ঞানী রাজাদের পোশাক ও মুকুট পরে, তিনটি আলাদা পথে ঘোড়ায় চড়ে এসে পাহাড়ের পাদদেশে মিলিত হন। তারপর একসঙ্গে ছোট চ্যাপেলে বিশেষ প্রার্থনায় ওঠেন, সারা গোয়া থেকে আসা ভক্তদের সামনে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Three_Kings_Chapel_4,_South_Goa.jpg",
+      "caption": {
+        "fr": "La chapelle des Trois Rois, Goa du Sud"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "teYeoFuSY8Y"
+    },
+    {
+      "id": "liQFwj4la1M"
+    },
+    {
+      "id": "giU5Cg8ffnA"
+    },
+    {
+      "id": "r8mnzKb-5-o"
+    }
+  ],
+  "sources": [
+    "https://www.thegoan.net/goa-news/feast-of-epiphany-at-cuelim-on-jan-6/8853.html",
+    "https://goatourism.gov.in/?p=17513",
+    "https://www.gomantaktimes.com/my-goa/art-culture/best-places-to-celebrate-the-feast-of-the-three-kings-while-in-goa"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}

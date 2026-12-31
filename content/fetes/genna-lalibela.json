@@ -1,0 +1,106 @@
+{
+  "slug": "genna-lalibela",
+  "continent": "afrique",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 12.0317,
+    "lng": 39.0411
+  },
+  "place": "Lalibela, région Amhara",
+  "country": {
+    "fr": "Éthiopie",
+    "en": "Ethiopia"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-07"
+    }
+  ],
+  "rule": "29 Tahsas du calendrier éthiopien (7 janvier), veillée dans la nuit du 6 au 7 ; programme 2027 non publié.",
+  "name": {
+    "fr": "Genna, le Noël éthiopien de Lalibela",
+    "en": "Genna, Ethiopian Christmas in Lalibela",
+    "es": "Genna, la Navidad etíope de Lalibela",
+    "pt": "Genna, o Natal etíope de Lalibela",
+    "de": "Genna, das äthiopische Weihnachten in Lalibela",
+    "ru": "Генна, эфиопское Рождество в Лалибеле",
+    "zh": "拉利贝拉的埃塞俄比亚圣诞节“根纳”",
+    "hi": "गेन्ना, लालिबेला का इथियोपियाई क्रिसमस",
+    "ar": "غينا، عيد الميلاد الإثيوبي في لاليبيلا",
+    "bn": "গেন্না, লালিবেলার ইথিওপীয় বড়দিন"
+  },
+  "description": {
+    "fr": "Des milliers de pèlerins drapés de blanc gagnent à pied les églises taillées dans le roc de Lalibela pour la veillée de Noël orthodoxe. Au petit matin, des cercles de prêtres chantent en guèze au rythme du tambour kebero, au-dessus et au fond des tranchées de pierre.",
+    "en": "Thousands of white-robed pilgrims walk to Lalibela's rock-hewn churches for the Orthodox Christmas vigil. At dawn, circles of priests chant in Ge'ez to the beat of the kebero drum, above and below the stone trenches.",
+    "es": "Miles de peregrinos vestidos de blanco caminan hasta las iglesias excavadas en la roca de Lalibela para la vigilia de la Navidad ortodoxa. Al amanecer, círculos de sacerdotes cantan en ge'ez al ritmo del tambor kebero, sobre y al fondo de las zanjas de piedra.",
+    "pt": "Milhares de peregrinos vestidos de branco caminham até às igrejas escavadas na rocha de Lalibela para a vigília do Natal ortodoxo. Ao amanhecer, círculos de sacerdotes cantam em ge'ez ao ritmo do tambor kebero, acima e no fundo das trincheiras de pedra.",
+    "de": "Tausende weiß gekleidete Pilger wandern zu den Felsenkirchen von Lalibela, um die orthodoxe Christnacht zu feiern. Im Morgengrauen singen Kreise von Priestern auf Ge'ez zum Schlag der Kebero-Trommel, oberhalb und am Grund der Steingräben.",
+    "ru": "Тысячи паломников в белых одеждах идут пешком к высеченным в скале церквям Лалибелы на православное рождественское бдение. На рассвете круги священников поют на языке геэз под ритм барабана кеберо — над каменными траншеями и на их дне.",
+    "zh": "数千名身着白衣的朝圣者步行前往拉利贝拉的岩凿教堂，参加东正教圣诞守夜。黎明时分，一圈圈神父伴着凯贝罗鼓的节奏用吉兹语吟唱，声音回荡在石沟上方和底部。",
+    "hi": "सफ़ेद वस्त्रों में हज़ारों तीर्थयात्री रूढ़िवादी क्रिसमस की रात्रि-प्रार्थना के लिए लालिबेला के चट्टान में तराशे गिरजाघरों तक पैदल जाते हैं। भोर में पुजारियों के घेरे केबेरो ढोल की ताल पर गीज़ भाषा में गाते हैं, पत्थर की खाइयों के ऊपर और तल में।",
+    "ar": "يسير آلاف الحجاج المتشحين بالبياض إلى كنائس لاليبيلا المنحوتة في الصخر لإحياء سهرة الميلاد الأرثوذكسي. وعند الفجر، تنشد حلقات من الكهنة بلغة الجعزية على إيقاع طبل الكبرو، فوق الخنادق الحجرية وفي قاعها.",
+    "bn": "সাদা পোশাকে হাজারো তীর্থযাত্রী অর্থোডক্স বড়দিনের রাত্রি-প্রার্থনার জন্য লালিবেলার পাথর কেটে তৈরি গির্জাগুলিতে হেঁটে যান। ভোরে পুরোহিতদের বৃত্ত কেবেরো ঢোলের তালে গীজ ভাষায় গান গায়, পাথরের পরিখার উপরে ও তলায়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Christmas_Vigil_Lalibela.jpg",
+      "caption": {
+        "fr": "Veillée de Noël à Lalibela"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "The_Processional_Crosses_of_Bet_Emmanuel,_Lalibela,_Ethiopia_(3326152921).jpg",
+      "caption": {
+        "fr": "Croix de procession de Bete Emmanuel"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Bete_Giyorgis-Lalibela-Prêtre_(1).jpg",
+      "caption": {
+        "fr": "Prêtre à Bete Giyorgis"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "QlFp2qEodFQ"
+    },
+    {
+      "id": "BlNWYAHuQBk"
+    },
+    {
+      "id": "LHZwto4MC2c"
+    },
+    {
+      "id": "Ui3dXqPdvoM"
+    }
+  ],
+  "sources": [
+    "https://www.riotimesonline.com/ethiopian-christmas-2027-genna-guide-2026/",
+    "https://www.smithsonianmag.com/travel/christmas-in-lalibela-180576904/",
+    "https://www.africanews.com/2025/01/08/christmas-arrives-in-ethiopia/"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}

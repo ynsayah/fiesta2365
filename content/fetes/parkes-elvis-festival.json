@@ -1,0 +1,72 @@
+{
+  "slug": "parkes-elvis-festival",
+  "continent": "oceanie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": -33.137,
+    "lng": 148.175
+  },
+  "place": "Parkes, Nouvelle-Galles du Sud",
+  "country": {
+    "fr": "Australie",
+    "en": "Australia"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-10"
+    }
+  ],
+  "rule": "Deuxième semaine de janvier, autour de l'anniversaire d'Elvis (8 janvier).",
+  "name": {
+    "fr": "Festival Elvis de Parkes",
+    "en": "Parkes Elvis Festival"
+  },
+  "description": {
+    "fr": "Une petite ville de l'outback se couvre de pattes d'eph, de banane gominée et de Priscilla : plus de 200 événements en cinq jours, sosies, concours et un train spécial « Blue Suede Express » venu de Sydney. Le grand défilé de rue voit des centaines d'Elvis de tous âges sous la chaleur de l'été austral.",
+    "en": "A small outback town fills with flares, slicked quiffs and Priscillas: over 200 events in five days, tribute artists, contests and a special 'Blue Suede Express' train from Sydney. The street parade brings out hundreds of Elvises of all ages in the southern summer heat."
+  },
+  "photos": [
+    {
+      "file": "Blue_Suede_Express_(39031254094).jpg",
+      "caption": {
+        "fr": "Le train Blue Suede Express"
+      },
+      "role": "fete",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Parkes_Elvis_Memorial.JPG",
+      "caption": {
+        "fr": "Le mémorial Elvis de Parkes"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "sz_TjYE4kJE"
+    },
+    {
+      "id": "wDn6mAlwkgA"
+    },
+    {
+      "id": "JPnPWCktzS0"
+    },
+    {
+      "id": "I8GLFX7oEJk"
+    }
+  ],
+  "sources": [
+    "https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/parkes-elvis-festival",
+    "https://www.parkeselvisfestival.com.au/about/",
+    "https://transportnsw.info/events/2027/01/parkes-elvis-festival-2027"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}

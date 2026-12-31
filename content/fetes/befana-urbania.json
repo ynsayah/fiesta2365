@@ -1,0 +1,72 @@
+{
+  "slug": "befana-urbania",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 43.6667,
+    "lng": 12.5167
+  },
+  "place": "Urbania, province de Pesaro et Urbino (Marches)",
+  "country": {
+    "fr": "Italie",
+    "en": "Italy"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-02",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Festa Nazionale della Befana les 5 et 6 janvier, précédée d'animations du 2 au 4 janvier (30e édition en 2027).",
+  "name": {
+    "fr": "Fête nationale de la Befana d'Urbania",
+    "en": "National Befana Festival of Urbania"
+  },
+  "description": {
+    "fr": "La « ville de la Befana » accueille la vieille sorcière de l'Épiphanie qui apporte bonbons et charbon aux enfants italiens. Elle reçoit les clés de la ville puis descend plusieurs fois par jour du clocher sur une corde en jetant des friandises à la foule.",
+    "en": "The 'town of the Befana' welcomes the old Epiphany witch who brings sweets and coal to Italian children. She receives the town keys, then descends from the bell tower on a rope several times a day, throwing sweets to the crowd."
+  },
+  "photos": [
+    {
+      "file": "Palazzo_Comunale_-_Urbania_14.jpg",
+      "caption": {
+        "fr": "Le palais communal d'Urbania"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "La_Befana,_Italien.jpg",
+      "caption": {
+        "fr": "Une Befana"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "dxR2UClqQJU"
+    },
+    {
+      "id": "CRPCz_EliRM"
+    },
+    {
+      "id": "U-LqttYAptw"
+    },
+    {
+      "id": "KMG5_v7anHk"
+    }
+  ],
+  "sources": [
+    "https://www.viaggiando-italia.it/30-festa-nazionale-della-befana-di-urbania-5-e-6-gennaio-2027/",
+    "https://www.italia.it/it/marche/cosa-fare/festa-della-befana-a-urbania",
+    "https://festadellabefana.com/wp-content/uploads/2024/12/programma_compressed.pdf"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}

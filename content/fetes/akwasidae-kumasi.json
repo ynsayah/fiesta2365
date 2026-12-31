@@ -17,6 +17,11 @@
       "year": 2026,
       "start": "2026-11-22",
       "end": "2026-11-22"
+    },
+    {
+      "year": 2027,
+      "start": "2027-01-03",
+      "end": "2027-01-03"
     }
   ],
   "rule": "Un dimanche tous les 42 jours (calendrier akan) ; date calculée depuis l'Akwasidae du 15 mars 2026, à confirmer",
@@ -91,6 +96,6 @@
   ],
   "featured": false,
   "added": "2026-11-16",
-  "updated": "2026-11-16",
+  "updated": "2026-12-31",
   "by": "agent"
 }

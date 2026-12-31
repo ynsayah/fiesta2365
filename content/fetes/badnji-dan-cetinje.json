@@ -1,0 +1,61 @@
+{
+  "slug": "badnji-dan-cetinje",
+  "continent": "europe",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 42.3906,
+    "lng": 18.9142
+  },
+  "place": "Cetinje, ancienne capitale royale",
+  "country": {
+    "fr": "Monténégro",
+    "en": "Montenegro"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Veille du Noël orthodoxe, 6 janvier ; allumage vers 15 h (horaire des années précédentes).",
+  "name": {
+    "fr": "Badnji dan, la bûche de Noël de Cetinje",
+    "en": "Badnji dan, the Yule log of Cetinje"
+  },
+  "description": {
+    "fr": "La veille du Noël orthodoxe, on coupe à l'aube de jeunes chênes, les « badnjaci », qu'on brûle le soir devant les églises et dans les foyers en signe de lumière et de prospérité. À Cetinje, deux bûchers s'allument à la même heure, l'un devant le monastère, l'autre devant le palais du roi Nikola.",
+    "en": "On Orthodox Christmas Eve, young oak branches, the 'badnjaci', are cut at dawn and burned at dusk outside churches and in homes as a sign of light and prosperity. In Cetinje, two bonfires are lit at the same hour, one outside the monastery, the other outside King Nikola's palace."
+  },
+  "photos": [
+    {
+      "file": "Badnjak.jpg",
+      "caption": {
+        "fr": "Un badnjak"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "jLo_GNEdwPA"
+    },
+    {
+      "id": "7G8u9nXhL64"
+    },
+    {
+      "id": "b-wLo0vIfIg"
+    }
+  ],
+  "sources": [
+    "https://www.danas.rs/drustvo/spc-i-cpc-na-cetinju-nalazu-badnjake-u-isto-vreme-i-udaljene-par-stotina-metara-jedna-od-druge/",
+    "https://en.wikipedia.org/wiki/Badnjak_(Serbian)",
+    "https://www.myguidemontenegro.com/travel-articles/christmas-traditions-in-montenegro"
+  ],
+  "featured": false,
+  "added": "2026-12-31",
+  "updated": "2026-12-31",
+  "by": "agent"
+}
