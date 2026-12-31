@@ -52,10 +52,90 @@
   "sources": [
     "https://www.danas.rs/drustvo/spc-i-cpc-na-cetinju-nalazu-badnjake-u-isto-vreme-i-udaljene-par-stotina-metara-jedna-od-druge/",
     "https://en.wikipedia.org/wiki/Badnjak_(Serbian)",
-    "https://www.myguidemontenegro.com/travel-articles/christmas-traditions-in-montenegro"
+    "https://www.myguidemontenegro.com/travel-articles/christmas-traditions-in-montenegro",
+    "https://n1info.rs/english/news/a558277-Orthodox-Christians-at-two-separate-yule-log-lighting-ceremonies-in-Montenegro/",
+    "https://www.slobodnaevropa.org/a/spc-cpc-cetinje-badnjak-nalaganje/32212576.html",
+    "https://www.slobodnaevropa.org/a/crna-gora-cetinje-incident-crkva-nalaganje-badnjaka/32763800.html",
+    "https://www.kurir.rs/region/crna-gora/3185071/mitripolit-amfilohije-osvestao-badnjak-ispred-cetinjskog-manastira-paljenju-prisustvovali-i-vernici-iz-rusije-paragvaja-i-argentine",
+    "https://www.tportal.hr/vijesti/clanak/badnjak-u-crnoj-gori-bez-incidenata-20200106",
+    "https://www.youtube.com/watch?v=7G8u9nXhL64",
+    "https://www.youtube.com/watch?v=jLo_GNEdwPA"
   ],
   "featured": false,
   "added": "2026-12-31",
   "updated": "2026-12-31",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "badnji-dan-cetinje.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "Le soir du 6 janvier, devant le monastère de Cetinje enneigé, le grand feu de badnjaci (branches de jeune chêne aux feuilles sèches) s'embrase au milieu du cercle des fidèles et des prêtres."
+    },
+    "palette": [
+      "#FFA43A",
+      "#7A3E1C",
+      "#1C2648",
+      "#DDE4F2",
+      "#120F18"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "La veille du Noël orthodoxe, au pied du Lovćen, on met le feu aux jeunes chênes coupés le matin : la lumière de Noël s'allume devant le monastère de Cetinje.",
+      "type": "veille de Noël orthodoxe, feu rituel du badnjak",
+      "lieu": {
+        "ville": "Cetinje",
+        "region": "Vieille capitale royale, au pied du mont Lovćen",
+        "pays": "Monténégro",
+        "contexte": "Petite ville d'un plateau karstique à environ 670 m d'altitude, entourée de montagnes calcaires ; début janvier, froid humide, pluie fréquente et neige possible, nuit tombée vers 16 h 30."
+      },
+      "dates": {
+        "texte": "Mardi 6 janvier 2026 ; mercredi 6 janvier 2027 (allumage annoncé vers 15 h les années précédentes, horaire 2027 à confirmer).",
+        "regle": "Chaque année le 24 décembre du calendrier julien, soit le 6 janvier du calendrier grégorien, veille du Noël orthodoxe (7 janvier)."
+      },
+      "resume": "Le Badnji dan est la veille du Noël orthodoxe chez les Serbes et les Monténégrins. Le matin, on coupe un jeune chêne, le badnjak, qu'on brûle le soir au foyer ou devant l'église en signe de lumière et de prospérité pour l'année. À Cetinje, deux Églises orthodoxes rivales allument chacune leur feu à la même heure, à quelques centaines de mètres l'une de l'autre : l'Église orthodoxe serbe (métropolie du Monténégro et du Littoral) devant le monastère, l'Église orthodoxe monténégrine, non reconnue canoniquement, devant l'ancien palais du roi Nikola. La police encadre les deux rassemblements, qui se déroulent le plus souvent sans incident.",
+      "moment": "Le soir du 6 janvier, devant le monastère de Cetinje enneigé, le grand feu de badnjaci (branches de jeune chêne aux feuilles sèches) s'embrase au milieu du cercle des fidèles et des prêtres.",
+      "moments": [
+        {
+          "quand": "Tôt le matin",
+          "titre": "La coupe du badnjak",
+          "texte": "Dans les familles, les hommes partent couper un jeune chêne (souvent un chêne chevelu) ; selon les coutumes, le départ est salué de coups de fusil ou de petits mortiers, on jette du grain à l'arbre et on le coupe côté est."
+        },
+        {
+          "quand": "Vers 15 h (horaire des années passées)",
+          "titre": "Le feu devant le monastère",
+          "texte": "Devant le monastère de Cetinje, le métropolite bénit les badnjaci puis on les allume en grand feu, au milieu des fidèles ; l'horaire exact de 2027 est à confirmer."
+        },
+        {
+          "quand": "Au même moment",
+          "titre": "Le second feu, place du Palais",
+          "texte": "À une centaine de mètres, les fidèles de l'Église orthodoxe monténégrine allument leur propre badnjak devant le palais du roi Nikola, souvent après l'hymne monténégrin."
+        },
+        {
+          "quand": "Le soir",
+          "titre": "Le badnjak à la maison",
+          "texte": "On rapporte des branches au foyer, on répand de la paille sur le sol et on partage un repas de veille, maigre, avant Noël le 7 janvier."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Cetinje est à une trentaine de kilomètres de Podgorica et de Budva par la route ; le monastère et le palais du roi Nikola sont dans le centre, à pied l'un de l'autre."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver en début d'après-midi pour se placer avant l'allumage (vers 15 h les années précédentes) et rester jusqu'à la tombée de la nuit, quand le feu domine la place."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une célébration religieuse, ouverte, mais sur fond de vive rivalité entre deux Églises : rester discret, ne pas prendre parti, ne pas photographier les prêtres de près pendant la bénédiction, suivre les consignes de la police. Les coups de feu de célébration relèvent surtout des usages familiaux et ne sont pas attestés lors des cérémonies publiques de Cetinje."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Montagne en plein hiver : manteau chaud et imperméable, bonnet, gants et chaussures qui tiennent sur la neige ou la pluie ; se tenir à bonne distance du feu, qui projette des étincelles."
+        }
+      ],
+      "le_saviez_vous": "Le 6 janvier n'est pas une date choisie au hasard : c'est le 24 décembre du calendrier julien, que suivent ces Églises ; l'écart de 13 jours entre les deux calendriers restera le même jusqu'en 2100. Sur la côte monténégrine, où le chêne ne pousse pas, on remplace le badnjak par de l'olivier, du laurier ou de l'arbousier."
+    }
+  }
 }

@@ -33,8 +33,8 @@
     "bn": "লাপিনিয়ার রাজাদের উৎসব"
   },
   "description": {
-    "fr": "Sur la place de la Lapinha, l'église qui abrite une crèche célèbre clôt le cycle de Noël bahianais. Les soirs des 5 et 6 janvier, les « ternos » et « ranchos » de Reis, groupes costumés avec lanternes et instruments, défilent en chantant la naissance du Christ, autour d'un caruru partagé.",
-    "en": "On Lapinha square, the church famed for its nativity scene closes Bahia's Christmas cycle. On the nights of 5 and 6 January, costumed 'ternos' and 'ranchos' de Reis with lanterns and instruments parade singing of Christ's birth, around a shared caruru.",
+    "fr": "Sur le Largo da Lapinha, l'église Nossa Senhora da Conceição da Lapinha, connue pour sa crèche et son intérieur de style mauresque, clôt le cycle de Noël bahianais. Après un triduum (caruru des Saints Rois, messes), les « ternos de Reis », groupes costumés avec étendards, lanternes et pandeiros, défilent le soir du 5 janvier en chantant la naissance du Christ ; le 6, jour de l'Épiphanie, la fête se termine par une messe sur la place.",
+    "en": "On Largo da Lapinha, the church of Nossa Senhora da Conceição da Lapinha, known for its nativity scene and Moorish-style interior, closes Bahia's Christmas cycle. After a triduum (the Holy Kings' caruru, masses), the 'ternos de Reis', costumed groups with banners, lanterns and tambourines, parade on the evening of 5 January singing of Christ's birth; on the 6th, Epiphany, the feast ends with a mass on the square.",
     "es": "En la plaza de la Lapinha, la iglesia famosa por su belén cierra el ciclo navideño bahiano. Las noches del 5 y 6 de enero, los «ternos» y «ranchos» de Reyes, grupos disfrazados con faroles e instrumentos, desfilan cantando el nacimiento de Cristo, alrededor de un caruru compartido.",
     "pt": "No Largo da Lapinha, a igreja famosa pelo seu presépio encerra o ciclo natalino baiano. Nas noites de 5 e 6 de janeiro, os ternos e ranchos de Reis, grupos fantasiados com lanternas e instrumentos, desfilam cantando o nascimento de Cristo, em torno de um caruru partilhado.",
     "de": "Auf dem Lapinha-Platz schließt die für ihre Krippe berühmte Kirche den bahianischen Weihnachtszyklus ab. In den Nächten des 5. und 6. Januar ziehen kostümierte „Ternos“ und „Ranchos“ de Reis mit Laternen und Instrumenten singend von Christi Geburt umher, rund um ein gemeinsames Caruru.",
@@ -77,10 +77,98 @@
   ],
   "sources": [
     "https://muitainformacao.com.br/cidades/festa-de-reis-da-lapinha-mantem-tradicao-viva-e-abre-2026-com-fe-cultura-e-identidade-em-salvador/",
-    "https://www.brasildefato.com.br/2026/01/06/dia-de-reis-marca-tradicao-centenaria-da-cultura-popular-brasileira/"
+    "https://www.brasildefato.com.br/2026/01/06/dia-de-reis-marca-tradicao-centenaria-da-cultura-popular-brasileira/",
+    "https://muitainformacao.com.br/cidades/dia-de-reis-na-lapinha-reune-fe-cultura-e-tradicao-em-salvador-nesta-terca-feira/",
+    "https://www.bahianoticias.com.br/noticia/299997-festa-de-reis-conta-com-triduo-e-apresentacao-do-terno-no-bairro-da-lapinha-em-salvador",
+    "https://www.salvadordabahia.com/?p=22558",
+    "https://www.salvadordabahia.com/?p=18467",
+    "https://salvadordabahia.com/?p=27109",
+    "https://www.correio24horas.com.br/noticia/nid/desfile-dos-ternos-de-reis-na-lapinha-marca-despedida-do-natal-veja-fotos/",
+    "https://www.correio24horas.com.br/noticia/nid/inspirada-por-legado-do-padre-pinto-festa-de-reis-resiste-ao-esvaziamento/",
+    "https://atarde.com.br/colunistas/atardememoria/ternos-de-reis-mantem-tradicao-apesar-da-concorrencia-dos-paredoes-1301771",
+    "https://www.youtube.com/watch?v=gBOtgNQtiEw",
+    "https://www.youtube.com/watch?v=fgOOD9Namqc"
   ],
   "featured": false,
   "added": "2026-12-31",
   "updated": "2026-12-31",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "festa-de-reis-lapinha-salvador.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "Le soir du 5 janvier, le terno de Reis défile sur le Largo da Lapinha devant l'église blanche illuminée : l'étendard de velours grenat à l'ange doré et aux trois étoiles, les lanternes, les pastoras pailletées et les Rois couronnés, au milieu de la foule."
+    },
+    "palette": [
+      "#F7B24C",
+      "#7A1422",
+      "#15204A",
+      "#E8DCC8",
+      "#E8C060"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le 5 janvier au soir, sur la petite place de la Lapinha, les ternos de Reis sortent étendards, lanternes et pandeiros pour chanter une dernière fois Noël devant l'église.",
+      "type": "fête religieuse et populaire de l'Épiphanie (cycle de Noël, fête de quartier)",
+      "lieu": {
+        "ville": "Salvador",
+        "region": "Bahia",
+        "pays": "Brésil",
+        "contexte": "Largo da Lapinha, place du quartier populaire de la Lapinha (près de la Liberdade), bordée de vieux sobrados ; c'est aussi le point de départ du défilé de l'Indépendance du 2 juillet. Début janvier, plein été austral : nuits chaudes et humides (25–28 °C), averses possibles."
+      },
+      "dates": {
+        "texte": "Triduum du dimanche 3 au mardi 5 janvier 2027, défilé des ternos le mardi 5 au soir, fête de l'Épiphanie le mercredi 6 janvier 2027 (programme 2027 non publié : à confirmer auprès de la paroisse). En 2026 : triduum du 3 au 5 janvier, fête le mardi 6.",
+        "regle": "Fête fixe : le 6 janvier (Dia de Reis), précédée d'un triduum du 3 au 5 janvier ; le défilé des ternos a lieu la veille au soir, après la messe."
+      },
+      "resume": "Organisée par la paroisse Nossa Senhora da Conceição da Lapinha, la Festa de Reis est l'une des fêtes populaires qui ouvrent l'été à Salvador et clôt le cycle de Noël. Le triduum réunit le « bando anunciador », un caruru des Saints Rois offert à midi et des messes ; le 5 au soir, après la bénédiction des maisons et des stands, les ternos de Reis (groupes de chanteurs et musiciens costumés, héritiers d'une tradition portugaise) défilent jusqu'à la Soledade et reviennent se produire devant l'église et sa crèche. Le terno Anunciação, fondé par l'ancien curé Padre Pinto, accueille les autres groupes derrière son étendard de velours grenat. Le 6, de l'alvorada de l'aube à la messe finale de 19 h sur la place, la journée est entièrement consacrée à l'Épiphanie.",
+      "moment": "Le soir du 5 janvier, le défilé des ternos de Reis sur le Largo da Lapinha, devant l'église illuminée : étendard grenat à l'ange doré, lanternes, pastoras pailletées et Rois couronnés.",
+      "moments": [
+        {
+          "quand": "3 janvier",
+          "titre": "Bando anunciador",
+          "texte": "Ouverture du triduum : un cortège annonce la fête dans le quartier, suivi d'une messe."
+        },
+        {
+          "quand": "4 janvier, midi",
+          "titre": "Caruru des Saints Rois",
+          "texte": "Repas partagé de caruru (ragoût de gombos à l'huile de palme) offert par la paroisse, puis célébration le soir (horaire 2026)."
+        },
+        {
+          "quand": "5 janvier, soirée",
+          "titre": "Le défilé des ternos",
+          "texte": "Après la messe de 19 h et la bénédiction des maisons et des barracas, les ternos défilent vers la Soledade puis reviennent se produire sur la place devant la crèche ; un samba de roda se forme souvent ensuite devant l'église."
+        },
+        {
+          "quand": "6 janvier, 6 h",
+          "titre": "Alvorada",
+          "texte": "Aubade festive à l'aube, chapelet puis messe d'action de grâce pour l'anniversaire du terno Anunciação."
+        },
+        {
+          "quand": "6 janvier, 18 h – 19 h",
+          "titre": "Concert et messe finale",
+          "texte": "Concert du chœur de la Police militaire de Bahia puis messe festive de clôture sur le Largo da Lapinha, avec les ternos (programme 2026)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "La Lapinha est au nord du centre historique (Pelourinho), via la Soledade ou la Liberdade : bus ou taxi/VTC. Les rues autour de la place sont fermées à la circulation les soirs de fête (à partir de 17 h en 2026)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 5 janvier au soir pour le défilé des ternos, en arrivant pour la messe de 19 h ; le 6 au matin pour l'alvorada et au soir pour la messe sur la place."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Fête paroissiale gratuite et ouverte à tous, mais d'abord religieuse : silence pendant les messes, on ne coupe pas le cortège, on demande avant de photographier de près les membres des ternos. Le caruru est un repas offert : on ne se sert pas plusieurs fois au détriment des habitants. Comme dans toute grande fête de rue, surveillez vos affaires."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Tenue légère et claire, chaussures fermées pour les pavés, eau et protection contre une averse tropicale ; épaules couvertes pour entrer dans l'église."
+        }
+      ],
+      "le_saviez_vous": "L'église da Lapinha, fondée en 1771, est présentée comme la seule église de style mauresque du Brésil : rénovée à partir de 1925 par les augustins récollets avec des mosaïques venues d'Espagne, elle porte en haut de ses murs des inscriptions en arabe qui la disent « maison de Dieu et porte du ciel »."
+    }
+  }
 }

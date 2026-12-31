@@ -63,10 +63,100 @@
   "sources": [
     "https://www.viaggiando-italia.it/30-festa-nazionale-della-befana-di-urbania-5-e-6-gennaio-2027/",
     "https://www.italia.it/it/marche/cosa-fare/festa-della-befana-a-urbania",
-    "https://festadellabefana.com/wp-content/uploads/2024/12/programma_compressed.pdf"
+    "https://festadellabefana.com/wp-content/uploads/2024/12/programma_compressed.pdf",
+    "https://www.italia.it/en/marche/things-to-do/befana-history-and-festival-in-urbania",
+    "https://www.italia.it/it/marche/cosa-fare/festa-della-befana-urbania-eventi-e-attrazioni",
+    "https://italyreview.com/italy-review-blog/urbania-befana-festival-2027/",
+    "https://siviaggia.it/borghi/urbania-la-citta-della-befana/266937/",
+    "https://www.ancient-history-sites.com/sites/town-hall-of-urbania/",
+    "https://www.youtube.com/watch?v=dxR2UClqQJU",
+    "https://www.youtube.com/watch?v=CRPCz_EliRM"
   ],
   "featured": false,
   "added": "2026-12-31",
   "updated": "2026-12-31",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "befana-urbania.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "À la tombée de la nuit, la Befana, châle, foulard et balai, descend sur une corde le long de la tour campanaire en brique d'Urbania et lance une pluie de bonbons à la foule qui lève les bras."
+    },
+    "palette": [
+      "#141B33",
+      "#B5603A",
+      "#FFC873",
+      "#3A2436",
+      "#E8404A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Urbania, la vieille Befana reçoit les clés de la ville, puis se laisse glisser au bout d'une corde le long de la tour campanaire en faisant pleuvoir les bonbons sur la place.",
+      "type": "fête populaire de l'Épiphanie (folklore et fête des enfants)",
+      "lieu": {
+        "ville": "Urbania",
+        "region": "Province de Pesaro et Urbino, Marches",
+        "pays": "Italie",
+        "contexte": "Bourg de brique au fond de la vallée du Metauro, entre les collines du Montefeltro, non loin d'Urbino ; début janvier, nuit tombée vers 17 h, froid humide, gel ou brouillard possibles."
+      },
+      "dates": {
+        "texte": "Du samedi 2 au mercredi 6 janvier 2027 (30e édition), avec les grandes journées les mardi 5 et mercredi 6 janvier ; l'édition précédente s'est tenue début janvier 2026.",
+        "regle": "Chaque année autour de l'Épiphanie : animations à partir du 2 ou du 3 janvier, temps forts la veille (5 janvier) et le jour de l'Épiphanie (6 janvier). Le détail du programme change d'une année à l'autre."
+      },
+      "resume": "La Befana est la vieille femme au balai qui, dans la nuit du 5 au 6 janvier, remplit de bonbons, ou de charbon, les chaussettes des enfants italiens. Urbania, qui se présente comme sa « résidence » officielle, lui consacre depuis 1997 une fête nationale : la Befana y reçoit les clés de la ville des mains du maire et devient pour quelques jours la « première citoyenne ». Elle a sa maison, aménagée dans le palais communal et visitable toute l'année, et son bureau de poste où les enfants déposent leurs lettres. Les temps forts sont ses descentes depuis la tour campanaire, le défilé d'une chaussette géante et la tournée des cadeaux le soir du 5 janvier.",
+      "moment": "La Befana descend en rappel sur une corde le long de la tour campanaire, à la nuit tombée, en jetant des bonbons à la foule massée sur la place.",
+      "moments": [
+        {
+          "quand": "2 janvier, après-midi",
+          "titre": "Ouverture de la maison et de la poste",
+          "texte": "La Casa della Befana (corso Vittorio Emanuele II) et son bureau de poste (piazza San Cristoforo) ouvrent ; ateliers de céramique pour les enfants."
+        },
+        {
+          "quand": "3 janvier, 15 h",
+          "titre": "Palio della Befana",
+          "texte": "Jeux et compétition sur la piazza Duomo, organisés par les jeunes de la ville."
+        },
+        {
+          "quand": "5 janvier, 10 h",
+          "titre": "La Befana reçoit les clés",
+          "texte": "Inauguration piazza San Cristoforo : le maire remet à la Befana la clé de la ville."
+        },
+        {
+          "quand": "5 janvier à 15 h et 18 h ; 6 janvier à 12 h, 15 h 30 et 18 h",
+          "titre": "Les descentes depuis la tour",
+          "texte": "La Befana descend sur une corde le long de la tour campanaire, avec l'aide du Gruppo Speleologico Marchigiano, et lance des bonbons à la foule ; la descente de 18 h est accompagnée d'un vidéo mapping."
+        },
+        {
+          "quand": "5 et 6 janvier, 18 h 30",
+          "titre": "La chaussette record",
+          "texte": "Défilé, au son de la Musica Arabita, d'une chaussette géante présentée comme la plus longue du monde (50 ou 70 m selon les sources, à confirmer)."
+        },
+        {
+          "quand": "5 janvier, 20 h",
+          "titre": "Cadeaux aux enfants",
+          "texte": "La Befana retrouve les enfants à la Pro Loco ; dans la nuit, elle et ses aides apportent des cadeaux dans les maisons et les hébergements."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Urbania n'a pas de gare : on vient en voiture ou en bus depuis Urbino, toute proche, ou depuis Pesaro et la côte adriatique. Le stationnement est difficile pendant la fête ; renseignez-vous sur d'éventuels parkings relais (à confirmer)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Les descentes de 18 h, de nuit, avec le vidéo mapping ; arrivez bien avant pour être au pied de la tour. Entrée 8 € par jour (gratuite jusqu'à 10 ans et pour les résidents), visite de la maison de la Befana comprise."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une fête familiale, pensée pour les enfants : laissez-leur les bonbons et les premiers rangs. L'Épiphanie reste aussi une fête religieuse, avec des messes dans les églises de la ville : on y entre discrètement."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Manteau chaud, bonnet, gants et chaussures confortables : on attend longtemps dehors dans le froid humide de janvier. Beaucoup d'enfants, et d'adultes, viennent déguisés en Befana."
+        }
+      ],
+      "le_saviez_vous": "Urbania s'est appelée Casteldurante jusqu'au milieu du XVIIe siècle : elle a pris son nom actuel en l'honneur du pape Urbain VIII, dont les armes sont devenues celles de la ville."
+    }
+  }
 }

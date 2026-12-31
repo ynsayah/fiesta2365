@@ -96,10 +96,95 @@
   ],
   "sources": [
     "https://observador.cr/el-baile-de-los-diablitos-una-de-las-ceremonias-indigenas-mas-antiguas-en-costa-rica-que-reune-a-los-boruca-cada-inicio-de-ano/",
-    "https://ticotimes.net/2015/01/12/annual-little-devil-games-play-out-in-boruca"
+    "https://ticotimes.net/2015/01/12/annual-little-devil-games-play-out-in-boruca",
+    "https://delfino.cr/2022/12/el-juego-de-los-diablitos-de-boruca-ceremonia-y-simbolismo-de-resistencia",
+    "https://ticotimes.net/2015/01/05/photos-the-boruca-little-devils-game",
+    "https://theworld.org/stories/2025/01/09/a-costa-rican-dance-against-colonialism-becomes-a-paradoxical-tourist-attraction",
+    "https://www.moontravelguides.com/travel/arts-culture/boruca-masks-little-devils-festival/",
+    "https://rove.me/to/costa-rica/festival-of-the-diablitos",
+    "https://www.youtube.com/watch?v=5B0WevGAw-k",
+    "https://www.youtube.com/watch?v=3L3iG3HX6oI"
   ],
   "featured": false,
   "added": "2026-12-23",
-  "updated": "2026-12-23",
-  "by": "agent"
+  "updated": "2026-12-31",
+  "by": "agent",
+  "illustration": {
+    "file": "juego-diablitos-boruca.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "Au soleil couchant, sur la place de terre battue du village perché de Boruca, le taureau de jute à tête de bois charge les diablitos masqués vêtus de feuilles de bananier, sous les yeux du village."
+    },
+    "palette": [
+      "#F2C489",
+      "#9C6A40",
+      "#6E8A36",
+      "#B5332A",
+      "#24161A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pendant trois jours de l'an, dans les collines du sud du Costa Rica, les diablitos brunca aux masques sculptés harcèlent un taureau de jute : celui des conquérants, qui finira dans les flammes.",
+      "type": "rite ancestral de résistance indigène (jeu masqué du Nouvel An)",
+      "lieu": {
+        "ville": "Boruca",
+        "region": "canton de Buenos Aires, province de Puntarenas (territoire indigène boruca)",
+        "pays": "Costa Rica",
+        "contexte": "Village brunca perché dans les collines vertes qui dominent la vallée du Térraba, au pied de la cordillère de Talamanca ; fin décembre, début de la saison sèche : journées chaudes et ensoleillées, place de terre battue poussiéreuse, soirées plus fraîches."
+      },
+      "dates": {
+        "texte": "Du 30 décembre 2026 au soir au 2 janvier 2027 (sortie des diablitos à minuit dans la nuit du 30 au 31, fin le 2 janvier dans l'après-midi) ; même calendrier attendu fin 2027 (30 déc. 2027 – 2 janv. 2028, à confirmer). Le village voisin de Rey Curré (Yímba) organise son propre jeu début février.",
+        "regle": "Dates fixes chaque année au passage de l'an : du 30 décembre au soir au 2 janvier ; le programme précis (heures) est fixé par la commission du village."
+      },
+      "resume": "Le Juego de los Diablitos est présenté comme l'une des plus anciennes cérémonies indigènes du Costa Rica : les Brunca y rejouent la résistance de leurs ancêtres face aux Espagnols, eux qui furent traités de « diables ». Les diablitos, des hommes masqués vêtus de toile de jute et de feuilles de bananier, vont de maison en maison, boivent la chicha de maïs et provoquent le taureau, une armature recouverte de jute à tête de bois qui incarne le conquérant. Au son de la flûte (pito), du tambour et parfois de l'accordéon, le taureau terrasse d'abord tous les diablitos, puis ceux-ci ressuscitent au son de la conque, le traquent et le brûlent. Le jeu a été déclaré patrimoine culturel immatériel du Costa Rica en 2017.",
+      "moment": "Au soleil couchant, sur la place de terre battue du village perché de Boruca, le taureau de jute à tête de bois charge les diablitos masqués vêtus de feuilles de bananier, sous les yeux du village.",
+      "moments": [
+        {
+          "quand": "30 décembre, soir",
+          "titre": "Accueil des diablitos",
+          "texte": "Les diablitos (Cagbrú rójc en langue brunca) sont reçus dans la maison centrale de la communauté ; on prépare la chicha."
+        },
+        {
+          "quand": "Nuit du 30 au 31, minuit",
+          "titre": "La « Nacencia »",
+          "texte": "Le diable majeur souffle dans sa conque : les masqués « naissent » et descendent danser dans le village jusqu'à l'aube, encore sans le taureau."
+        },
+        {
+          "quand": "31 décembre et 1er janvier",
+          "titre": "Le taureau entre en jeu",
+          "texte": "Dès le matin, le taureau charge et bouscule les diablitos qui le narguent et le fouettent de feuilles, de maison en maison ; au coucher du soleil, on l'« attache » comme une vraie bête."
+        },
+        {
+          "quand": "2 janvier, vers 15 h",
+          "titre": "La « Tumbazón »",
+          "texte": "Le taureau terrasse un à un tous les diablitos au centre du village puis s'enfuit vers les collines."
+        },
+        {
+          "quand": "2 janvier, fin d'après-midi",
+          "titre": "Résurrection et bûcher",
+          "texte": "Au son de la conque, les diablitos se relèvent, rattrapent le taureau et brûlent son costume : le peuple brunca a vaincu. La musique devient lente et mélancolique."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Boruca se trouve dans les collines au-dessus de l'Interaméricaine Sud, au sud de Buenos Aires (Puntarenas), par une route de montagne ; Rey Curré, au bord de la route, est à une vingtaine de kilomètres au sud de Buenos Aires. Pas de vrais hôtels : chambres simples chez l'habitant, à réserver tôt."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La nuit du 30 au 31 pour la naissance des diablitos, puis le 2 janvier après-midi pour la Tumbazón et le bûcher, le moment le plus fort. Environ un millier de personnes un jour donné."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une cérémonie de la communauté avant d'être un spectacle : seuls des hommes choisis par le village jouent les diablitos, les femmes organisent et préparent la chicha. Les combats sont réels et parfois rudes : restez hors du passage du taureau. Demandez avant de photographier ; une contribution a déjà été demandée aux photographes (10 $ selon un guide, à confirmer sur place). Achetez les masques directement aux artisans."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Saison sèche : chapeau, crème solaire, eau et chaussures fermées pour la poussière ; une couche légère pour la nuit du 30, plus fraîche en altitude."
+        }
+      ],
+      "le_saviez_vous": "Dans les années 1980, les autorités du village avaient fait construire une arène de corrida pour attirer les touristes ; un groupe de femmes de Boruca l'a démolie, la tauromachie étant l'héritage des colons et non une tradition brunca."
+    }
+  }
 }

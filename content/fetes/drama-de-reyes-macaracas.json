@@ -15,11 +15,11 @@
   "dates": [
     {
       "year": 2027,
-      "start": "2027-01-03",
+      "start": "2027-01-04",
       "end": "2027-01-06"
     }
   ],
-  "rule": "Encuentro Folklórico del Canajagua début janvier (du 3 au 7 janvier en 2024) ; Drame des Rois le 6 janvier ; dates 2027 à confirmer.",
+  "rule": "Fêtes des Rois de Macaracas autour de l'Épiphanie, dans le cadre de l'Encuentro Folklórico del Canajagua (du 2 au 6 janvier en 2026) ; le Drame des Rois est joué le soir du 6 janvier, date fixe. En 2027, programme réduit du 4 au 6 janvier après le séisme d'octobre 2026.",
   "name": {
     "fr": "Le Drame des Rois mages de Macaracas",
     "en": "Drama of the Three Kings of Macaracas",
@@ -63,10 +63,93 @@
   "sources": [
     "https://www.laestrella.com.pa/vida-y-cultura/cultura/drama-de-reyes-el-gran-legado-del-pueblo-de-macaracas-YN5681735",
     "https://www.tvn-2.com/nacionales/macaracas-celebra-dia-reyes-encuentro_1_2171716.html",
-    "https://www.prensa.com/contenido-patrocinado/el-encuentro-folklorico-de-canajagua-tradicion-macaraquena/"
+    "https://www.prensa.com/contenido-patrocinado/el-encuentro-folklorico-de-canajagua-tradicion-macaraquena/",
+    "https://www.telemetro.com/entretenimiento/encuentro-folclorico-del-canajagua-asi-se-vivio-el-drama-los-santos-reyes-magos-n5955710",
+    "https://www.metrolibre.com/cultura/macaracas-modifica-agenda-solo-tendra-el-drama-de-los-reyes-magos-en-la-plaza-BK28119585",
+    "https://panamaamerica.com.pa/provincias/macaracas-celebro-201-anos-del-drama-de-los-reyes-magos-1216650",
+    "https://www.prensa.com/provincias/Macaracas-celebra-drama-Reyes-Magos_0_4113338837.html",
+    "https://www.prensa.com/cultura/Fiestas-reyes-Macaracas_0_1649085127.html",
+    "https://www.laestrella.com.pa/vida-y-cultura/encuentro-folclorico-del-canajagua-celebra-52-anos-de-tradicion-y-cultura-en-macaracas-AB10116701",
+    "https://micultura.gob.pa/en/?p=301039",
+    "https://www.panamaamerica.com.pa/provincias/fuerte-sismo-devasta-casas-y-edificios-publicos-en-macaracas-1267572",
+    "https://www.youtube.com/watch?v=zjS7uE58x-0",
+    "https://www.youtube.com/watch?v=JMZ0a9ejR-U"
   ],
   "featured": true,
   "added": "2026-12-31",
   "updated": "2026-12-31",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "drama-de-reyes-macaracas.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "La nuit du 6 janvier, sur la scène de la place Gelo Córdoba transformée en palais d'Hérode, les trois Rois mages se présentent devant le roi assis sur son trône, sous les projecteurs, face à la foule en chapeaux de paille."
+    },
+    "palette": [
+      "#0B1024",
+      "#B02A2A",
+      "#F6C66A",
+      "#2A7A5A",
+      "#C8963A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Chaque 6 janvier depuis deux siècles, les habitants de Macaracas montent sur la place pour rejouer la visite des Rois mages au cruel Hérode, avec le texte du livret arrivé au village en 1820.",
+      "type": "théâtre populaire de l'Épiphanie (mystère des Rois mages) au cœur d'une fête folklorique",
+      "lieu": {
+        "ville": "Macaracas",
+        "region": "Province de Los Santos, péninsule d'Azuero",
+        "pays": "Panama",
+        "contexte": "Bourg rural de l'intérieur d'Azuero, au pied du cerro Canajagua, pays de charrettes à bœufs, d'accordéon et de chapeaux de paille ; début janvier, saison sèche, journées chaudes et ventées, soirées douces."
+      },
+      "dates": {
+        "texte": "Drame des Rois le mercredi 6 janvier 2027 au soir sur la place Rogelio « Gelo » Córdoba, dans un programme réduit annoncé du 4 au 6 janvier 2027 (messe de l'Épiphanie le 2 janvier après-midi sur la place) ; horaires 2027 à confirmer.",
+        "regle": "Date fixe : le 6 janvier, jour de l'Épiphanie, en clôture des fêtes des Rois et de l'Encuentro Folklórico del Canajagua (du 2 au 6 janvier en 2026)."
+      },
+      "resume": "Le « Drama Popular de los Santos Reyes Magos » est un mystère de l'Épiphanie d'auteur inconnu, dont le livret aurait été apporté à Macaracas en 1820 par le Colombien Teófilo Castro ; il est joué sans interruption depuis 1900. On le donnait autrefois sous les portales des maisons de la place, puis, la foule grandissant, il s'est installé en 1971 sur la place Gelo Córdoba, où la scène devient le palais d'Hérode. Une trentaine d'acteurs du village, des enfants aux anciens, incarnent Hérode, Melchior, Gaspard, Balthazar, la Vierge, les anges et une quinzaine de petits bergers qui écrivent chaque année des vers nouveaux. Le drame couronne l'Encuentro Folklórico del Canajagua, avec concours d'accordéon, nuit des violons, salomas, défilé de charrettes et junta de embarra.",
+      "moment": "Les trois Rois mages se présentent au palais d'Hérode, sur la scène de la place, le soir du 6 janvier : le roi tyrannique les interroge sur l'Enfant, puis les mages repartent rapidement, comme le veut la tradition, vers la crèche.",
+      "moments": [
+        {
+          "quand": "Jours précédents",
+          "titre": "Encuentro Folklórico del Canajagua",
+          "texte": "Concours d'accordéon Dorindo Cárdenas, nuit des violons, tambour, salomas, défilé de charrettes décorées et junta de embarra, la construction collective d'une maison de quincha pour une famille. En 2027, défilés et junta sont suspendus à cause des dégâts du séisme."
+        },
+        {
+          "quand": "6 janvier, vers 18 h (horaire 2024)",
+          "titre": "La cavalcade des Rois",
+          "texte": "Les Rois mages traversent les rues de Macaracas jusqu'à la scène de la place."
+        },
+        {
+          "quand": "6 janvier, en soirée",
+          "titre": "Au palais d'Hérode",
+          "texte": "Sur la tarima transformée en palais, les mages rendent visite à Hérode, rôle tenu pendant des décennies par de grandes figures du village, « sanguinaire, despote et cruel » selon l'un de ses interprètes."
+        },
+        {
+          "quand": "6 janvier, fin de soirée",
+          "titre": "L'adoration à la crèche",
+          "texte": "Les rois rejoignent la crèche où un vrai bébé tient le rôle de l'Enfant Jésus ; les petits bergers disent leurs vers. Avant le séisme, la crèche se trouvait à l'église San Juan Bautista ; en 2027, tout se joue sur la place (à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Macaracas se trouve dans l'intérieur de la province de Los Santos, à environ une heure de route de Chitré ou de Las Tablas, et à quelque 4 h 30 de Panama City par la Panaméricaine (distances approximatives). Bus depuis Chitré ou Las Tablas."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le soir du 6 janvier : arrivez avant la cavalcade pour trouver une place face à la scène. La représentation est gratuite et en plein air."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est d'abord une tradition religieuse et communautaire, jouée par des habitants bénévoles : silence pendant les tirades, pas de flash sur les acteurs, place laissée aux familles et aux enfants. En 2027, le village se relève du séisme d'octobre 2026 : soyez discret et, si possible, consommez local."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Saison sèche : chaleur la journée (environ 30 °C), soirées douces et ventées. Tenue légère, chapeau, eau ; on voit beaucoup de chapeaux de paille et de tenues folkloriques pendant l'Encuentro."
+        }
+      ],
+      "le_saviez_vous": "Le texte joué aujourd'hui est toujours celui du livret de 1820 : les acteurs doivent rester spontanés sans trahir ces vers, et ce livret, que l'on jouait jadis sous les portales des maisons, est désormais conservé en version numérique."
+    }
+  }
 }

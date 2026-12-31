@@ -33,8 +33,8 @@
     "bn": "শেম্বে চার্চের জানুয়ারি তীর্থযাত্রা"
   },
   "description": {
-    "fr": "Chaque début d'année, des dizaines de milliers de fidèles de l'Église baptiste de Nazareth, vêtus de blanc, marchent pieds nus 50 à 80 km jusqu'à la montagne sainte de Nhlangakazi, comme l'a prescrit le prophète Isaiah Shembe en 1910. Sur place, ils prient, chantent et dansent en tenues zouloues pendant des semaines.",
-    "en": "Each new year, tens of thousands of white-clad members of the Nazareth Baptist Church walk barefoot 50 to 80 km to the holy mountain of Nhlangakazi, as the prophet Isaiah Shembe ordained in 1910. There they pray, sing and dance in Zulu dress for weeks.",
+    "fr": "Chaque début d'année, des milliers de fidèles de l'Église baptiste de Nazareth (Église Shembe), vêtus de blanc, marchent pieds nus 50 à 80 km jusqu'à la montagne sainte où, selon la tradition, le prophète Isaiah Shembe reçut sa révélation. Nhlangakazi reste le but de plusieurs branches de l'Église, tandis que la plus grande, eBuhleni, se rend désormais à Khenana ; sur la montagne, les fidèles prient, chantent et dansent pendant des semaines.",
+    "en": "Each new year, thousands of white-clad members of the Nazareth Baptist Church (Shembe Church) walk barefoot 50 to 80 km to the holy mountain where, by tradition, the prophet Isaiah Shembe received his revelation. Nhlangakazi remains the goal of several branches of the church, while the largest, eBuhleni, now goes to Khenana; on the mountain the faithful pray, sing and dance for weeks.",
     "es": "Cada comienzo de año, decenas de miles de fieles de la Iglesia Bautista de Nazaret, vestidos de blanco, caminan descalzos de 50 a 80 km hasta la montaña sagrada de Nhlangakazi, como lo dispuso el profeta Isaiah Shembe en 1910. Allí rezan, cantan y bailan con atuendos zulúes durante semanas.",
     "pt": "A cada início de ano, dezenas de milhares de fiéis da Igreja Batista de Nazaré, vestidos de branco, caminham descalços 50 a 80 km até à montanha sagrada de Nhlangakazi, como determinou o profeta Isaiah Shembe em 1910. Lá rezam, cantam e dançam em trajes zulus durante semanas.",
     "de": "Zu jedem Jahresbeginn wandern Zehntausende weiß gekleidete Gläubige der Nazareth Baptist Church barfuß 50 bis 80 km zum heiligen Berg Nhlangakazi, wie es der Prophet Isaiah Shembe 1910 bestimmte. Dort beten, singen und tanzen sie wochenlang in Zulu-Tracht.",
@@ -72,10 +72,94 @@
   "sources": [
     "https://sundaytribune.co.za/news/2026-01-04-anc-and-ifp-extend-support-as-thousands-embark-on-shembe-churchs-sacred-pilgrimage",
     "https://themercury.co.za/news/2025-01-05-thousands-of-shembe-church-members-embark-on-pilgrimage-to-nhlangakazi-holy-mountain",
-    "https://sahistory.org.za/place/nhlangakazi-holy-mountain-shembe"
+    "https://sahistory.org.za/place/nhlangakazi-holy-mountain-shembe",
+    "https://www.citizen.co.za/news/shembe-church-members-make-annual-pilgrimage-to-holy-mountain",
+    "https://www.devdiscourse.com/article/headlines/313276-shembe-devotees-in-s-africa-welcomes-new-year-by-climbing-nhlangakazi-mountain",
+    "https://www.thenationalnews.com/world/africa/2023/01/31/zulu-believers-on-annual-pilgrimage-in-pictures",
+    "https://www.citizen.co.za/north-coast-courier/news-headlines/local-news/2025/01/15/thousands-flock-to-khenana-mountain-for-shembe-pilgrimage/",
+    "https://www.youtube.com/watch?v=cL9RVWK_6Kw",
+    "https://www.youtube.com/watch?v=76BUiBLCzOo"
   ],
   "featured": false,
   "added": "2026-12-31",
   "updated": "2026-12-31",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "pelerinage-shembe-nhlangakazi.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "Au soleil du matin, une longue colonne de pèlerins vêtus de blanc gravit pieds nus le sentier en lacets du mont Nhlangakazi, au-dessus du village de tentes dressé à son pied."
+    },
+    "palette": [
+      "#F7E6BE",
+      "#7E8E4A",
+      "#F7F1E3",
+      "#2E3A26",
+      "#5E7E98"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Pieds nus, en robe blanche, des milliers de fidèles de l'Église Shembe gravissent en file la montagne sainte pour ouvrir l'année par la prière, le chant et la danse.",
+      "type": "pèlerinage religieux annuel (Église baptiste de Nazareth, christianisme africain d'expression zouloue)",
+      "lieu": {
+        "ville": "Mont Nhlangakazi, près de Ndwedwe",
+        "region": "KwaZulu-Natal",
+        "pays": "Afrique du Sud",
+        "contexte": "Collines herbeuses de l'arrière-pays de Durban, au nord de la Vallée des Mille Collines ; en janvier, plein été austral : chaleur humide, orages fréquents l'après-midi, herbe très verte, peu d'abris sur la montagne."
+      },
+      "dates": {
+        "texte": "En 2026, départ des marcheurs les 2-3 janvier ; en 2027, départ attendu début janvier (vers le 2-3 janvier, à confirmer), séjour sur la montagne jusqu'à fin janvier environ.",
+        "regle": "Chaque année au Nouvel An : marche de trois jours depuis les sanctuaires de la région d'Inanda, puis séjour de deux semaines à un mois au pied de la montagne ; les dates diffèrent selon les branches de l'Église."
+      },
+      "resume": "Fondée au début du XXe siècle par le prophète Isaiah Shembe, l'Église baptiste de Nazareth (iBandla lamaNazaretha) mêle foi chrétienne, Ancien Testament (sabbat le samedi, interdits alimentaires) et culture zouloue. Selon la tradition, c'est au sommet du Nhlangakazi que Shembe reçut l'Esprit saint ; depuis plus d'un siècle, les fidèles y montent en janvier, pieds nus et vêtus de blanc, le bâton à la main. Ils campent au pied de la montagne dans un village de tentes et de huttes, montent prier au sommet, déposent fleurs et pierres enveloppées d'herbe en offrande, chantent les hymnes et dansent en tenue zouloue. L'Église s'est divisée : la branche eBuhleni, la plus nombreuse, va désormais à Khenana (Ozwathini), tandis que les branches eKuphakameni et d'autres continuent de gravir le Nhlangakazi.",
+      "moment": "Au soleil du matin, une longue colonne de pèlerins vêtus de blanc gravit pieds nus le sentier en lacets du mont Nhlangakazi, au-dessus du village de tentes dressé à son pied.",
+      "moments": [
+        {
+          "quand": "Début janvier (3 jours)",
+          "titre": "La longue marche",
+          "texte": "Partis surtout de la région d'Inanda, au nord de Durban, des milliers de fidèles marchent 50 à 80 km pieds nus à travers les collines, familles et enfants compris, sous escorte policière et avec postes de secours."
+        },
+        {
+          "quand": "À l'arrivée",
+          "titre": "Le village de la montagne",
+          "texte": "Au pied du Nhlangakazi naît un village temporaire de tentes et de huttes, où l'on prie, chante et jeûne pendant le séjour."
+        },
+        {
+          "quand": "Chaque jour",
+          "titre": "L'ascension du sommet",
+          "texte": "En longues files, les femmes devant, puis les hommes avec leurs bâtons et les enfants, les pèlerins montent au sommet en une heure environ pour prier et écouter les sermons sur la paix et l'unité."
+        },
+        {
+          "quand": "Pendant le séjour",
+          "titre": "Offrandes et fleurs",
+          "texte": "Pierres enveloppées d'herbe ou de fleurs déposées en offrande, fleurs sur les tombes et lieux sacrés, prières à genoux pour la purification de l'année à venir."
+        },
+        {
+          "quand": "Le sabbat (samedi)",
+          "titre": "Hymnes et danse sacrée",
+          "texte": "Les grands offices du sabbat réunissent la foule en robes blanches ; la danse sacrée se fait en tenue zouloue traditionnelle, au rythme des hymnes du prophète."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "La montagne se trouve dans la municipalité de Ndwedwe, à quelques dizaines de kilomètres au nord-ouest de Durban, par de petites routes rurales souvent fermées ou encombrées pendant le passage des marcheurs. Aucun transport touristique organisé : se renseigner localement."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le départ de la marche, début janvier, est le moment le plus visible depuis la route ; les ascensions au sommet ont lieu pendant le séjour, de préférence le matin, avant les orages."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un rite religieux et non un spectacle : le pèlerinage est réservé aux fidèles et le site n'est pas aménagé pour les touristes. Les règles d'accès des visiteurs ne sont pas publiées (à confirmer) : mieux vaut n'y aller qu'invité et accompagné par un membre de l'Église. On se déchausse sur le sol sacré, on ne photographie pas sans permission (surtout pendant la prière et la danse) et on reste discret : l'accès à la montagne a donné lieu à des conflits entre branches."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Été austral : chaleur, soleil fort et orages ; chapeau, eau et vêtement de pluie. Tenue sobre et couvrante ; les fidèles portent de longues robes blanches et marchent pieds nus."
+        }
+      ],
+      "le_saviez_vous": "Le nom de la montagne où se rend aujourd'hui la plus grande branche de l'Église, Khenana, est la forme zouloue de « Canaan », la Terre promise de la Bible."
+    }
+  }
 }

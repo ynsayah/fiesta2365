@@ -33,8 +33,8 @@
     "bn": "অ্যাকম্পং মারুন উৎসব"
   },
   "description": {
-    "fr": "Dans les collines du Cockpit Country, les descendants des esclaves marrons fêtent le traité arraché aux Britanniques en 1739 et l'anniversaire de leur chef Cudjoe. Le cortège, au son des tambours et de l'abeng (corne), marche jusqu'à l'arbre sacré de Kindah pour des rites réservés, avant une journée de musique et de cuisine.",
-    "en": "In the hills of Cockpit Country, descendants of the Maroons celebrate the treaty won from the British in 1739 and the birthday of their leader Cudjoe. The procession, with drums and the abeng horn, walks to the sacred Kindah tree for private rites, followed by a day of music and food.",
+    "fr": "Dans les collines du Cockpit Country, les descendants des Marrons fêtent le traité arraché aux Britanniques en 1739 et l'anniversaire de leur chef Cudjoe. Sous le manguier sacré de Kindah, on cuit la nourriture sans sel des ancêtres ; un cortège paré de feuillage, au son de l'abeng (corne) et des tambours, la porte jusqu'à Old Town pour un rite réservé aux Marrons, puis revient au Kindah avant une journée de discours, de musique et de cuisine.",
+    "en": "In the hills of Cockpit Country, descendants of the Maroons celebrate the treaty won from the British in 1739 and the birthday of their leader Cudjoe. Under the sacred Kindah mango tree, unsalted food for the ancestors is cooked; a procession adorned with leaves, led by the abeng horn and drums, carries it to Old Town for a rite reserved for Maroons, then returns to the Kindah for a day of speeches, music and food.",
     "es": "En las colinas del Cockpit Country, los descendientes de los cimarrones celebran el tratado arrancado a los británicos en 1739 y el cumpleaños de su jefe Cudjoe. La procesión, con tambores y el abeng (cuerno), camina hasta el árbol sagrado de Kindah para ritos reservados, seguida de un día de música y comida.",
     "pt": "Nas colinas do Cockpit Country, os descendentes dos maroons celebram o tratado arrancado aos britânicos em 1739 e o aniversário do seu chefe Cudjoe. A procissão, com tambores e o abeng (corno), caminha até à árvore sagrada de Kindah para ritos reservados, seguida de um dia de música e comida.",
     "de": "In den Hügeln des Cockpit Country feiern die Nachfahren der Maroons den 1739 den Briten abgerungenen Vertrag und den Geburtstag ihres Anführers Cudjoe. Die Prozession zieht mit Trommeln und dem Abeng-Horn zum heiligen Kindah-Baum zu nicht öffentlichen Riten, gefolgt von einem Tag mit Musik und Essen.",
@@ -89,10 +89,103 @@
   "sources": [
     "https://jis.gov.jm/maroon-festival-held-in-accompong-town/",
     "https://www.jamaicaobserver.com/2023/01/12/visitors-hail-accompong-maroon-celebrations/",
-    "https://my-island-jamaica.com/accompong_maroon_festival.html"
+    "https://my-island-jamaica.com/accompong_maroon_festival.html",
+    "https://insidejourneys.com/accompong-maroons-celebrate-275-years-of-independence-from-britain/",
+    "https://past.jamaica-gleaner.com/article/food/20240111/traditional-food-galore-accompong-celebrations",
+    "https://past.jamaica-gleaner.com/article/news/20240109/feasting-ancestors",
+    "https://jis.gov.jm/accompong-maroons-continue-traditional-celebrations/",
+    "https://jis.gov.jm/?p=23070",
+    "https://nljdigital.nlj.gov.jm/items/show/3209",
+    "https://www.nationalgeographic.com/travel/article/legendary-community-that-fought-for-its-freedom-in-jamaica",
+    "https://www.caribbeannationalweekly.com/this-day-in-history/day-history-jamaicas-maroons-sign-peace-treaty/",
+    "https://www.youtube.com/watch?v=mdi7sTGSHUk",
+    "https://www.youtube.com/watch?v=wEtlveKaNCE"
   ],
   "featured": false,
   "added": "2026-12-31",
   "updated": "2026-12-31",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "accompong-maroon-festival.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "Au retour de la procession, le souffleur d'abeng, paré de feuillage, mène les Marrons vers le grand manguier Kindah, au son des tambours, dans la lumière dorée du Cockpit Country."
+    },
+    "palette": [
+      "#F6C27A",
+      "#2E4A2A",
+      "#8E6A44",
+      "#F4E6C8",
+      "#1A120E"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Chaque 6 janvier, l'appel de l'abeng résonne entre les mornes du Cockpit Country : les Marrons d'Accompong fêtent la liberté conquise par Cudjoe.",
+      "type": "commémoration ancestrale et fête communautaire (anniversaire du traité et du chef Cudjoe)",
+      "lieu": {
+        "ville": "Accompong Town",
+        "region": "Paroisse de St. Elizabeth, Cockpit Country",
+        "pays": "Jamaïque",
+        "contexte": "Village marron perché dans le Cockpit Country, relief karstique de collines coniques couvertes de forêt, à environ deux heures de route de Montego Bay ; en janvier, saison sèche, journées chaudes et ensoleillées, soirées plus fraîches en altitude."
+      },
+      "dates": {
+        "texte": "Mardi 6 janvier 2026 ; mercredi 6 janvier 2027 (289e anniversaire selon le décompte local, à confirmer). Festivités de l'aube jusque tard dans la nuit.",
+        "regle": "Date fixe : chaque 6 janvier, jour traditionnel de l'anniversaire de Cudjoe, associé au traité de paix conclu avec les Britanniques (signé le 1er mars 1739, daté 1738 dans l'ancien calendrier, d'où le décompte local)."
+      },
+      "resume": "Accompong est l'une des communautés marronnes de Jamaïque, fondée par des Africains réfugiés dans les collines qui ont tenu tête aux Britanniques jusqu'au traité de 1739 signé par Cudjoe. Chaque 6 janvier, la communauté célèbre cet acte fondateur : la nourriture des ancêtres, cuite sans sel sous le manguier Kindah, est portée en procession jusqu'à Old Town, où les ancêtres sont nourris lors d'un rite que seuls les Marrons peuvent voir. Paré de feuillage, le cortège revient ensuite au Kindah au son de l'abeng et des tambours, avant les discours officiels, les danses, la musique et une grande fête de cuisine jamaïcaine. Des milliers de Jamaïcains et de visiteurs y montent chaque année.",
+      "moment": "Le retour de la procession : paré de feuillage, le cortège des Marrons, mené par le chef, les anciens et le souffleur d'abeng, revient vers le grand manguier Kindah au son des tambours.",
+      "moments": [
+        {
+          "quand": "Matin",
+          "titre": "La cuisine des ancêtres sous le Kindah",
+          "texte": "Igname, poulet et porc sont cuits sans sel dans de grandes marmites sous le manguier Kindah, pendant que résonnent l'abeng et les tambours."
+        },
+        {
+          "quand": "Fin de matinée (horaire à confirmer)",
+          "titre": "La procession vers Old Town",
+          "texte": "L'essentiel de la nourriture sans sel est porté en cortège jusqu'à Old Town. Le rite pour nourrir les ancêtres y est réservé aux Marrons : les visiteurs ne suivent pas."
+        },
+        {
+          "quand": "Retour du cortège",
+          "titre": "Les Marrons parés de feuillage",
+          "texte": "Mené par le chef (ou colonel), les anciens et le souffleur d'abeng, le cortège revient au Kindah, puis passe devant le musée, le Sealed Ground et le monument de Cudjoe jusqu'au terrain de parade. Un homme porte sur la tête la bassine vide."
+        },
+        {
+          "quand": "Sous le Kindah",
+          "titre": "Tambours, chants et partage",
+          "texte": "Chants marrons et tambours attirent la foule ; les restes de la nourriture sans sel sont partagés, servis sur des morceaux de feuille de bananier."
+        },
+        {
+          "quand": "Après-midi",
+          "titre": "Cérémonie officielle",
+          "texte": "Discours du chef marron, de représentants du gouvernement et d'autres communautés marronnes, puis danses et spectacles."
+        },
+        {
+          "quand": "Soir et nuit",
+          "titre": "La fête continue",
+          "texte": "Stands de porc jerk, poisson frit, festivals, soupes et boissons de racines ; musique jusque tard dans la nuit."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Environ deux heures de route depuis Montego Bay par des routes de montagne étroites ; des excursions sont proposées au départ des principales villes. Hébergement sur place très limité, vite complet. Un droit d'entrée modeste était demandé (montant actuel à vérifier)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver tôt le matin pour voir la cuisine sous le Kindah et attendre, sans le suivre, le retour du cortège paré de feuillage : c'est le temps fort de la journée."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une commémoration sacrée pour la communauté. Le rite d'Old Town est réservé aux Marrons : ne pas suivre le cortège ni photographier ce moment. Demander avant de photographier les personnes, ne pas couper la procession, et laisser la nourriture sans sel aux ancêtres et à ceux qui la servent."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Saison sèche : chaud et ensoleillé en journée, plus frais le soir dans les collines. Chapeau, eau, chaussures fermées pour les chemins de terre, une couche pour la nuit ; foule dense autour du Kindah."
+        }
+      ],
+      "le_saviez_vous": "Le Kindah est un vieux manguier : selon la tradition, Cudjoe y réunissait les Marrons d'origines akan, coromantee et congo, et son nom évoque « une seule famille ». Pendant les guerres, l'abeng, une corne de vache soufflée par un trou latéral, servait à transmettre des messages codés que les soldats britanniques ne pouvaient comprendre."
+    }
+  }
 }

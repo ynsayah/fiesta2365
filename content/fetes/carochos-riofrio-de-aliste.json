@@ -33,8 +33,8 @@
     "bn": "রিওফ্রিও দে আলিস্তের কারোচোস"
   },
   "description": {
-    "fr": "Le jour de l'An, une fusée lance dans ce village de pierre et d'ardoise près de la frontière portugaise l'une des plus anciennes mascarades d'hiver d'Espagne : le Diable Grand et le Diable Petit, masqués de cuir et de cornes, mènent onze personnages – les Galants, le Boiteux, l'Aveugle, le Gitan, la Filandorra sur sa charrette alistane… Ils courent les rues jusqu'à la nuit, frappent aux portes pour l'aguinaldo et improvisent farces et tenailles sur les spectateurs.",
-    "en": "On New Year's Day a rocket launches, in this stone-and-slate village near the Portuguese border, one of Spain's oldest winter masquerades: the Big Devil and the Little Devil, in leather and horned masks, lead eleven characters – the Guapos, the Lame Man, the Blind Man, the Gypsy, the Filandorra on her Aliste cart… They roam the streets until nightfall, knocking on doors for the aguinaldo and improvising pranks on onlookers.",
+    "fr": "Le jour de l'An, dans ce village de pierre et d'ardoise proche de la frontière portugaise, onze personnages masqués jouent l'une des plus anciennes mascarades d'hiver de Zamora : le Diablo Grande, masque de liège noir à cornes rouges et défenses de sanglier, et le Diablo Chiquito, sous sa crinière de crin, sèment le désordre avec leurs tenailles articulées, face aux Guapos (Galán, Madama…) et aux Filandorros (Molacillo, Ciego, Gitano, Filandorra, El del Lino). De midi à la nuit, ils courent les ruelles, quêtent l'aguinaldo de porte en porte, jettent la cendre et rejouent la mort et la résurrection de l'Aveugle.",
+    "en": "On New Year's Day, in this stone-and-slate village near the Portuguese border, eleven masked characters perform one of Zamora's oldest winter masquerades: the Diablo Grande, in a black cork mask with red horns and boar tusks, and the Diablo Chiquito, under his horsehair mane, spread chaos with their articulated tongs, facing the Guapos (Galán, Madama…) and the Filandorros (Molacillo, Blind Man, Gypsy, Filandorra, El del Lino). From noon to nightfall they run through the lanes, collect the aguinaldo door to door, throw ash and re-enact the Blind Man's death and resurrection.",
     "es": "El día de Año Nuevo un cohete abre en este pueblo de piedra y pizarra junto a la raya portuguesa una de las mascaradas de invierno más antiguas de España: el Diablo Grande y el Diablo Chiquito encabezan once personajes que recorren las calles hasta la noche pidiendo el aguinaldo e improvisando bromas.",
     "pt": "No dia de Ano Novo um foguete abre nesta aldeia de pedra e ardósia junto à fronteira portuguesa uma das mais antigas mascaradas de inverno de Espanha: o Diabo Grande e o Diabo Pequeno lideram onze personagens que percorrem as ruas até à noite pedindo o aguinaldo e improvisando partidas.",
     "de": "Am Neujahrstag eröffnet eine Rakete in diesem Dorf aus Stein und Schiefer nahe der portugiesischen Grenze eine der ältesten Wintermaskeraden Spaniens: Großer und Kleiner Teufel führen elf Figuren an, die bis in die Nacht durch die Gassen ziehen, um Gaben bitten und Streiche improvisieren.",
@@ -65,10 +65,101 @@
   ],
   "sources": [
     "https://theobjective.com/espana/castilla-y-leon/2025-12-31/riofrio-aliste-zamora-prepara-enero-mascarada-tradicional/",
-    "https://www.turismocastillayleon.com/es/patrimonio-cultura/mascaradas-provincia-zamora"
+    "https://www.turismocastillayleon.com/es/patrimonio-cultura/mascaradas-provincia-zamora",
+    "https://www.jcyl.es/jcyl/patrimoniocultural/mascaradas/fichas/zamora/26%20ZA%20riofrio%20de%20aliste.pdf",
+    "https://www.festivalesdeespana.com/festival/los-carochos-riofrio-de-aliste",
+    "https://www.turismocastillayleon.com/fr/patrimoine-culture/maison-carochos",
+    "https://www.turismocastillayleon.com/en/art-culture-heritage/festivals/festivity-carochos",
+    "https://vivirediciones.es/diablos-y-carochos-en-una-manana-gelida-el-peculiar-recibimiento-del-ano-en-zamora/",
+    "https://eldiario.es/viajes/demonios-mascaras-lluvia-nabos-siete-fiestas-conocer-tradiciones-singulares-enero_1_13755774.html",
+    "https://www.youtube.com/watch?v=bqyLgCasT0Y",
+    "https://www.youtube.com/watch?v=tSWmySo10nk"
   ],
   "featured": false,
   "added": "2026-12-25",
-  "updated": "2026-12-25",
-  "by": "agent"
+  "updated": "2026-12-31",
+  "by": "agent",
+  "illustration": {
+    "file": "carochos-riofrio-de-aliste.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "Dans une ruelle de pierre de Riofrío de Aliste, le Diablo Grande masqué, cornes rouges et noires, surgit en contre-jour dans la fumée et lance ses tenailles articulées vers les spectateurs, le Diablo Chiquito à sa suite."
+    },
+    "palette": [
+      "#F3E3C2",
+      "#B8A084",
+      "#3E4654",
+      "#C4302A",
+      "#141218"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le 1er janvier à midi, deux diables masqués de liège et de crin, cornes rouges et sonnailles au dos, jaillissent dans la fumée et pourchassent le village avec leurs tenailles articulées.",
+      "type": "mascarade d'hiver (cycle des Douze Jours), théâtre populaire de rue",
+      "lieu": {
+        "ville": "Riofrío de Aliste",
+        "region": "comarque d'Aliste, province de Zamora (Castille-et-León)",
+        "pays": "Espagne",
+        "contexte": "Petit village de maisons de pierre aux toits d'ardoise (le village exploite une carrière d'ardoise), sur les plateaux de chênes et de landes d'Aliste, près de la frontière portugaise ; le 1er janvier, matin glacial, gel fréquent, soleil d'hiver bas."
+      },
+      "dates": {
+        "texte": "Vendredi 1er janvier 2027, de midi environ jusqu'à la tombée de la nuit (en 2026 : jeudi 1er janvier). Le 1er janvier 2028 tombera un samedi.",
+        "regle": "Date fixe : chaque 1er janvier, jour de l'An. Rétablie dans les années 1970, la fête a un temps été célébrée en octobre avec la fête patronale avant de retrouver sa date traditionnelle."
+      },
+      "resume": "Los Carochos est la mascarade d'hiver de Riofrío de Aliste, déclarée Fête d'intérêt touristique régional de Castille-et-León en 2002. Onze personnages, joués par des hommes du village, se répartissent en trois groupes : les Diables (Diablo Grande et Diablo Chiquito, les « carochos » qui ne parlent pas et ne font que crier), les Guapos (Galán, Madama avec le poupon, El del Cerrón, El del Tamboril) et les Filandorros (Molacillo, Ciego, Gitano, Filandorra et El del Lino). Toute la journée, ils parcourent les rues, demandent l'autorisation au maire et au curé, baptisent le poupon, quêtent l'aguinaldo de maison en maison, se battent et rejouent la mort et la résurrection de l'Aveugle, jusqu'au bal et à la jota finale. On y lit tour à tour un théâtre médiéval, un combat du bien et du mal et un rite de passage d'une année à l'autre.",
+      "moment": "Midi, le 1er janvier : le Diablo Grande et le Diablo Chiquito jaillissent dans la fumée et se ruent dans les ruelles de pierre, tenailles articulées déployées pour attraper les spectateurs, au son des sonnailles.",
+      "moments": [
+        {
+          "quand": "Matin",
+          "titre": "L'habillage",
+          "texte": "Les personnages se costument dans le village (selon les sources, dans une maison de la calle Fonda ou au local de l'association culturelle Amanecer de Aliste) : masques de liège, peaux de mouton, sonnailles, morrión fleuri du Molacillo."
+        },
+        {
+          "quand": "Vers 11 h 30 – midi",
+          "titre": "La sortie des Diables",
+          "texte": "Les carochos surgissent dans la fumée, la mèche du masque du Diablo Grande fumant, et lancent la course dans les ruelles ; on demande ensuite l'autorisation au maire et au curé."
+        },
+        {
+          "quand": "Fin de matinée",
+          "titre": "Baptême et premières bagarres",
+          "texte": "Arrivée des Guapos et baptême du poupon (El del Cerrón jette dragées et pièces), puis arrivée des Filandorros et premières luttes simulées contre les Diables."
+        },
+        {
+          "quand": "Midi et après-midi",
+          "titre": "La mort de l'Aveugle et l'aguinaldo",
+          "texte": "Le Ciego tombe de sa charrette et « meurt », les Diables l'attaquent et sont chassés ; il ressuscite et la quête commence de porte en porte (argent, lard, chorizo), tandis que Filandorra et Filandorro jettent la cendre."
+        },
+        {
+          "quand": "Vers 15 h 30 – 16 h",
+          "titre": "Le bal sur la place",
+          "texte": "Bal llano ou charro sur la place face à l'église, puis nouvelle défaite des Diables."
+        },
+        {
+          "quand": "Tombée de la nuit",
+          "titre": "La jota finale",
+          "texte": "Jota aux eras (anciennes aires à battre) ; les dons de la quête financent ensuite des repas en commun."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Riofrío de Aliste est à une quarantaine de kilomètres à l'ouest de Zamora (environ 45 min en voiture, horaire à vérifier) ; pas de transport public régulier le 1er janvier, la voiture est indispensable. La Casa de los Carochos, petit musée des onze costumes, se visite sur rendez-vous auprès de la mairie."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver avant midi pour la sortie des Diables dans la fumée ; la mort et la résurrection du Ciego et le bal de l'après-midi sont les autres temps forts. Horaires indicatifs, qui varient d'une année à l'autre (à confirmer sur place)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Fête gratuite, en plein air et ouverte à tous, mais c'est d'abord une fête du village : on laisse passer les personnages, on ne gêne pas la quête aux portes et on accepte de bonne grâce d'être attrapé aux tenailles, noirci ou couvert de cendre. Les pitreries d'El del Lino envers les jeunes femmes relèvent du rôle traditionnel."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Matin glacial sur les plateaux d'Aliste, souvent sous zéro au lever : manteau chaud, bonnet, gants et chaussures qui ne craignent ni la boue ni la cendre ; évitez les vêtements clairs ou fragiles."
+        }
+      ],
+      "le_saviez_vous": "Le masque du Diablo Grande est taillé dans le liège d'une vieille ruche : peint en noir, il porte des dents et un nez en fer-blanc, des défenses de sanglier et des cornes de liège rouges et noires, et une mèche qui fume au moment de sa sortie."
+    }
+  }
 }

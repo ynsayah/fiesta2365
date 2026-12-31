@@ -33,8 +33,8 @@
     "bn": "ইয়াসা পেকসি বুরাক, যোগ্যকার্তা প্রাসাদের বুরাক পাখি"
   },
   "description": {
-    "fr": "Pour l'Isra Miraj, le voyage nocturne du Prophète, les serviteurs du palais façonnent un Bouraq, la monture céleste, avec des écorces d'oranges, posé sur un arbre de fruits. Le cortège le porte jusqu'à la Grande Mosquée de Kauman, où la foule se dispute ensuite fruits et produits de la « gunungan ».",
-    "en": "For Isra Miraj, the Prophet's night journey, palace retainers craft a Buraq, the heavenly steed, from orange peel and set it on a tree of fruit. A procession carries it to the Great Mosque of Kauman, where the crowd then scrambles for the fruit and produce of the 'gunungan'.",
+    "fr": "Pour l'Isra Miraj, le voyage nocturne du Prophète, les femmes du palais de Yogyakarta sculptent dans l'écorce de pomelo un couple d'oiseaux Bouraq, la monture céleste, perchés sur des nids de fruits, avec quatre arbres fleuris. Un cortège d'abdi dalem les porte à la Grande Mosquée de Kauman, où l'on lit le récit du voyage le soir avant de partager les fruits.",
+    "en": "For Isra Miraj, the Prophet's night journey, the women of Yogyakarta's palace carve a pair of Buraq birds, the heavenly steed, from pomelo peel and perch them on nests of fruit, with four flowering trees. A procession of palace retainers carries them to the Great Mosque of Kauman, where the story of the journey is read in the evening before the fruit is shared out.",
     "es": "Para el Isra Miraj, el viaje nocturno del Profeta, los servidores del palacio modelan un Buraq, la montura celestial, con cáscaras de naranja, sobre un árbol de frutas. Una procesión lo lleva hasta la Gran Mezquita de Kauman, donde la multitud se disputa después las frutas y productos de la «gunungan».",
     "pt": "Para o Isra Miraj, a viagem noturna do Profeta, os servidores do palácio modelam um Buraq, a montada celestial, com cascas de laranja, sobre uma árvore de frutos. Uma procissão leva-o até à Grande Mesquita de Kauman, onde a multidão disputa depois os frutos e produtos da «gunungan».",
     "de": "Zu Isra Miraj, der Nachtreise des Propheten, formen Palastdiener aus Orangenschalen einen Buraq, das himmlische Reittier, auf einem Fruchtbaum. Eine Prozession trägt ihn zur Großen Moschee von Kauman, wo die Menge sich danach um Früchte und Erzeugnisse der „Gunungan“ reißt.",
@@ -86,10 +86,96 @@
   "sources": [
     "https://www.detik.com/hikmah/khazanah/d-7182483/tradisi-isra-miraj-di-indonesia-tersebar-dari-bandung-hingga-yogya",
     "https://www.cnnindonesia.com/edukasi/20261223091044-561-1442108/tanggal-berapa-isra-miraj-2027-cek-jadwal-dan-amalan-sunnahnya",
-    "https://www.goodnewsfromindonesia.id/2025/01/26/intip-yasa-peksi-burak-tradisi-unik-peringati-isra-miraj-di-keraton-yogyakarta"
+    "https://www.goodnewsfromindonesia.id/2025/01/26/intip-yasa-peksi-burak-tradisi-unik-peringati-isra-miraj-di-keraton-yogyakarta",
+    "https://www.kratonjogja.id/peristiwa/1461-hajad-dalem-yasa-peksi-burak-tradisi-memperingati-isra-mikraj-tahun-dal-1959/",
+    "https://www.kratonjogja.id/peristiwa/1303-peksi-burak-sarana-peringatan-isra-mikraj-di-keraton-yogyakarta/",
+    "https://www.kratonjogja.id/en/peristiwa/1171-memperingati-peristiwa-isra-mikraj-keraton-yogyakarta-gelar-tradisi-yasa-peksi-burak/",
+    "https://kratonjogja.id/en/peristiwa/66-yasa-peksi-burak-be-1952-peringatan-isra-miraj-keraton-yogyakarta/",
+    "https://seasia.co/2024/02/19/exploring-5-islamic-traditions-commemorating-isra-and-miraj-in-indonesia",
+    "https://www.viva.co.id/gaya-hidup/inspirasi-unik/1793394-7-tradisi-unik-perayaan-isra-miraj-di-indonesia-dari-peksi-buraq-hingga-khatam-kitab",
+    "https://www.youtube.com/watch?v=tsfLhSsxcW8",
+    "https://www.youtube.com/watch?v=HsAOVHfGKkQ"
   ],
   "featured": true,
   "added": "2026-12-31",
   "updated": "2026-12-31",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "yasa-peksi-burak-yogyakarta.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "Le cortège de l'après-midi entre dans la cour de la Grande Mosquée de Kauman : les serviteurs du palais portent le couple d'oiseaux Bouraq en écorce de pomelo, perchés sur leurs nids de fruits et de jasmin, et les quatre arbres fleuris vers le serambi, sous le soleil bas de la saison des pluies."
+    },
+    "palette": [
+      "#F6D08A",
+      "#E8E08A",
+      "#25304A",
+      "#2E2430",
+      "#C8283A"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Une fois l'an, les princesses du palais sculptent dans l'écorce de pomelo deux oiseaux Bouraq, que le cortège du sultan porte jusqu'à la Grande Mosquée pour la nuit du voyage céleste.",
+      "type": "Hajad Dalem (cérémonie de cour) du sultanat de Yogyakarta pour l'Isra Miraj",
+      "lieu": {
+        "ville": "Yogyakarta",
+        "region": "Région spéciale de Yogyakarta, Java",
+        "pays": "Indonésie",
+        "contexte": "Du Kraton, le palais des sultans, à la Masjid Gedhe Kauman (bâtie en 1773, toit javanais à trois niveaux), à l'ouest de l'Alun-alun Utara. En janvier, pleine saison des pluies : chaleur humide (24–31 °C) et averses fréquentes l'après-midi."
+      },
+      "dates": {
+        "texte": "Autour du lundi 4 et du mardi 5 janvier 2027 (jour exact à confirmer par le Kraton). L'édition précédente a eu lieu le jeudi 15 janvier 2026 ; la suivante devrait tomber vers fin décembre 2027 (à confirmer).",
+        "regle": "Chaque année vers le 27 Rejeb du calendrier javanais du sultanat, date de l'Isra Miraj ; le calendrier javanais peut décaler la cérémonie d'un ou deux jours par rapport au calendrier officiel indonésien."
+      },
+      "resume": "Le Peksi Burak (« oiseau Bouraq ») figure la monture céleste qui porta le Prophète de La Mecque à Jérusalem puis au ciel lors de l'Isra Miraj. Ce n'est pas une gunungan de Garebeg : c'est un couple d'oiseaux, mâle et femelle, façonnés dans l'écorce de pomelo (jeruk bali) et perchés sur deux nids de bambou garnis de fruits, de canne à sucre et de jasmin, accompagnés de quatre arbres fleuris qui évoquent le jardin du paradis. Préparés toute la journée dans le Keputren par les filles et parentes du sultan et les servantes du palais, ils sont bénis puis portés en cortège jusqu'au serambi de la Grande Mosquée. Le soir, on y lit en javanais le récit du voyage nocturne, puis les fruits sont partagés comme bénédiction.",
+      "moment": "Le cortège de l'après-midi entre dans la cour de la Grande Mosquée de Kauman : les serviteurs du palais portent le couple d'oiseaux Bouraq en écorce de pomelo, perchés sur leurs nids de fruits et de jasmin, et les quatre arbres fleuris vers le serambi, sous le soleil bas de la saison des pluies.",
+      "moments": [
+        {
+          "quand": "Dès 9 h",
+          "titre": "Les princesses à l'ouvrage",
+          "texte": "Au Bangsal Sekar Kedhaton, dans le Keputren, les femmes du palais épluchent et sculptent les pomelos, enfilent le jasmin et garnissent les nids de bananes, ramboutans, mangoustans, salak et oranges. Moment réservé, non ouvert au public."
+        },
+        {
+          "quand": "Vers 15 h",
+          "titre": "Bénédiction et remise",
+          "texte": "La princesse GKR Mangkubumi remet les oiseaux et les arbres aux abdi dalem Kanca Kaji, qui récitent une prière."
+        },
+        {
+          "quand": "Vers 15 h 30",
+          "titre": "Le cortège",
+          "texte": "Portés par les Kanca Abrit et escortés de soldats Suranata, les deux nids et les quatre arbres sortent par Kamandungan Lor (Keben) et la rue Rotowijayan, fermée aux voitures, jusqu'au serambi de la Masjid Gedhe."
+        },
+        {
+          "quand": "Vers 19 h 30–20 h",
+          "titre": "Récit de l'Isra Miraj",
+          "texte": "Au serambi, un dignitaire de l'Urusan Pengulon lit en javanais le récit du voyage nocturne ; la séance, ouverte aux fidèles, est retransmise sur la chaîne YouTube du Kraton."
+        },
+        {
+          "quand": "Fin de soirée",
+          "titre": "Le partage des fruits",
+          "texte": "Après la prière finale, les fruits des nids sont distribués : en 2026, un oiseau est allé aux abdi dalem Pengulon, l'autre aux fidèles présents."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Aéroport international de Yogyakarta (YIA) puis train jusqu'à la gare de Yogyakarta (Tugu) ; la Masjid Gedhe est à une vingtaine de minutes à pied ou en becak du bas de Malioboro, à l'ouest de l'Alun-alun Utara."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Postez-vous dès 15 h rue Rotowijayan ou dans la cour de la mosquée pour voir passer le cortège, puis revenez le soir pour la lecture au serambi. Horaires à vérifier sur kratonjogja.id quelques jours avant."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est une cérémonie religieuse de la cour : la préparation au Keputren n'est pas ouverte au public. À la mosquée, on se déchausse, on garde une tenue couvrante (voile conseillé pour les femmes), on ne coupe pas le cortège et on photographie sans flash pendant la prière. Les fruits sont une bénédiction : pas de bousculade."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Vêtements longs et légers, sandales faciles à ôter, parapluie ou cape de pluie : les orages de janvier tombent souvent en fin d'après-midi."
+        }
+      ],
+      "le_saviez_vous": "Seules des femmes ont le droit de façonner les Peksi Burak : les filles et parentes du sultan, aidées des servantes du palais, sculptent l'écorce de pomelo en corps, cou, tête et ailes ; on reconnaît la femelle à son bec peint en rouge et le mâle à sa crête."
+    }
+  }
 }

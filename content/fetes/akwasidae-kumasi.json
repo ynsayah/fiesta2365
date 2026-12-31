@@ -92,10 +92,96 @@
     }
   ],
   "sources": [
-    "https://visitghana.com/event/akwasidae-festival/"
+    "https://visitghana.com/event/akwasidae-festival/",
+    "https://www.graphic.com.gh/news/general-news/asantemans-golden-stool-to-be-out-for-public-viewing-on-jan-3-2027-at-first-akwasidae-of-the-year.html",
+    "https://www.modernghana.com/news/1549660/golden-stool-to-make-rare-public-appearance-at.amp",
+    "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/artikel.php?ID=2067946&nav=next",
+    "https://yen.com.gh/people/317940-otumfuo-shifts-christmas-sitting-december-26-fofie-falls-christmas-day/",
+    "https://ghana-net.com/akwasidae-honoring-the-ancestors",
+    "https://www.myjoyonline.com/african-culture-on-display-as-asantehene-celebrates-akwasidae/",
+    "https://www.youtube.com/watch?v=_HiWSDv8ZHc",
+    "https://www.youtube.com/watch?v=mSBEsjl4C4o"
   ],
   "featured": false,
   "added": "2026-11-16",
   "updated": "2026-12-31",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "akwasidae-kumasi.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "L'Asantehene en kente et or siège sous le grand parasol royal dans la cour du palais de Manhyia, le tabouret d'or posé sur son propre siège à sa gauche, tandis que chefs sous leurs parasols, tambours parlants et cornes d'ivoire saluent dans la lumière dorée de l'harmattan."
+    },
+    "palette": [
+      "#E2A52B",
+      "#B3261E",
+      "#2F6A34",
+      "#EBCB92",
+      "#2A160C"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Tous les quarante-deux jours, Kumasi s'habille de kente et d'or : sous une forêt de parasols, le roi des Ashanti reçoit l'hommage de ses chefs au son des tambours parlants.",
+      "type": "cérémonie royale et culte des ancêtres (Adae du calendrier akan)",
+      "lieu": {
+        "ville": "Kumasi",
+        "region": "Région Ashanti",
+        "pays": "Ghana",
+        "contexte": "Le palais de Manhyia, résidence de l'Asantehene, au nord du centre de Kumasi, capitale du royaume ashanti, dans la zone forestière du Ghana ; en janvier, saison sèche et harmattan : ciel voilé de poussière, journées chaudes."
+      },
+      "dates": {
+        "texte": "Dimanche 3 janvier 2027, premier Akwasidae de l'année (annoncé par le Conseil d'Asanteman), avec sortie exceptionnelle du tabouret d'or ; le précédent a eu lieu le dimanche 22 novembre 2026 ; les suivants, par la règle des 42 jours, tomberaient les 14 février et 28 mars 2027 (à confirmer auprès du palais).",
+        "regle": "Un dimanche tous les 42 jours (cycle Adaduanan du calendrier akan) ; neuf jours après le Fofie. Le programme peut être réduit en cas de deuil royal : se renseigner quelques jours avant."
+      },
+      "resume": "L'Akwasidae est l'Adae du dimanche, la fête qui revient tous les quarante-deux jours pour honorer les ancêtres des rois ashanti. Le matin, l'Asantehene, Otumfuo Osei Tutu II, accomplit des rites privés dans la maison des tabourets noircis des rois défunts, avec offrandes de nourriture et de boisson. Puis il siège en majesté dans la cour du palais de Manhyia : chefs et reines mères arrivent sous leurs grands parasols, en kente et parures d'or, et viennent le saluer un à un, au son des fontomfrom, des tambours parlants et des cornes. Le 3 janvier 2027, le tabouret d'or, Sika Dwa Kofi, âme de la nation ashanti, doit faire une rare apparition publique à ses côtés.",
+      "moment": "L'Asantehene en kente et or siège sous le grand parasol royal dans la cour du palais de Manhyia, le tabouret d'or posé sur son propre siège à sa gauche, tandis que chefs sous leurs parasols, tambours parlants et cornes d'ivoire saluent dans la lumière dorée de l'harmattan.",
+      "moments": [
+        {
+          "quand": "Matin",
+          "titre": "Rites dans la maison des tabourets",
+          "texte": "L'Asantehene honore les rois défunts devant leurs tabourets noircis et leur offre nourriture et boisson. Ces rites sont privés, fermés au public."
+        },
+        {
+          "quand": "Fin de matinée",
+          "titre": "Arrivée des chefs",
+          "texte": "Chefs et dignitaires prennent place autour de la cour, chacun sous son parasol, avec porteurs d'épées, de chasse-mouches et de cannes de linguiste."
+        },
+        {
+          "quand": "Midi passé",
+          "titre": "Le roi siège en majesté",
+          "texte": "L'Asantehene arrive, parfois en palanquin, fait le tour pour saluer la foule puis s'assied sous le grand parasol royal ; le 3 janvier 2027, le tabouret d'or doit être placé sur son propre siège à sa gauche, sous garde d'honneur."
+        },
+        {
+          "quand": "Après-midi",
+          "titre": "Salutations et hommages",
+          "texte": "Les chefs, puis les délégations et visiteurs, viennent saluer le roi un à un et présenter boissons ou dons par l'intermédiaire des officiers du palais, tandis que tambours parlants récitent la généalogie royale et que les cornes lancent leurs louanges."
+        },
+        {
+          "quand": "Toute la journée",
+          "titre": "Tambours et danses",
+          "texte": "Fontomfrom, kete et chants de louange accompagnent la cour ; on peut voir le roi esquisser des pas d'adowa."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Kumasi est à environ 250 km d'Accra (vols intérieurs vers l'aéroport de Kumasi ou route). Le palais de Manhyia se trouve au nord du centre-ville ; un guide local aide à comprendre le protocole."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver en milieu de matinée pour trouver une bonne place : la cour se remplit tôt et le roi siège habituellement vers midi ou en début d'après-midi. Horaire du 3 janvier 2027 non publié, à confirmer."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les rites des tabourets sont privés. Demander avant de photographier le roi et les chefs et suivre les consignes du palais ; saluer de la main droite, ne pas croiser les jambes face à un chef. Le tabouret d'or est sacré : il ne touche jamais le sol et personne ne s'y assied ; on le regarde avec retenue."
+        },
+        {
+          "titre": "Tenue et climat",
+          "texte": "Tenue soignée ; le kente ou un pagne sont bienvenus. Éviter le rouge et le noir, couleurs du deuil. En janvier, harmattan : chaleur sèche, poussière et ciel voilé, prévoir eau, chapeau et protection pour les yeux."
+        }
+      ],
+      "le_saviez_vous": "Le tabouret d'or, Sika Dwa Kofi, n'est jamais un siège : même le roi ne s'y assied pas, et il ne doit jamais toucher le sol. Il repose sur son propre siège à côté de l'Asantehene. Sa dernière sortie publique remontait au 12 mai 2024, pour les 25 ans de règne d'Otumfuo Osei Tutu II."
+    }
+  }
 }

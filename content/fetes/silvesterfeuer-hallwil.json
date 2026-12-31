@@ -31,10 +31,93 @@
   "photos": [],
   "videos": [],
   "sources": [
-    "https://www.luzern.com/de/poi/historischer-brauch-das-silvester-dreschen-und-silvesterfeuer-in-hallwil"
+    "https://www.luzern.com/de/poi/historischer-brauch-das-silvester-dreschen-und-silvesterfeuer-in-hallwil",
+    "https://www.luzern.com/de/poi/historischer-brauch-das-silvester-dreschen-und-silvesterfeuer-in-hallwil?type=1773135491",
+    "https://schweiz-tourismus.mynewsdesk.com/pressreleases/das-alte-jahr-verdreschen-silvesterbraeuche-in-der-schweiz-3148337.pdf",
+    "https://www.newlyswissed.com/new-years-eve-traditions-from-switzerland/",
+    "https://en.wikipedia.org/wiki/Hallwil",
+    "https://www.youtube.com/watch?v=O3YmhZs5klg"
   ],
   "featured": false,
   "added": "2026-12-28",
-  "updated": "2026-12-28",
-  "by": "agent"
+  "updated": "2026-12-31",
+  "by": "agent",
+  "illustration": {
+    "file": "silvesterfeuer-hallwil.svg",
+    "added": "2026-12-31",
+    "alt": {
+      "fr": "Sur le Bruderhübel, dans la nuit du 31 décembre, huit batteurs frappent en cadence la planche avec leurs fléaux devant le grand bûcher en flammes, au milieu des villageois."
+    },
+    "palette": [
+      "#FFB24A",
+      "#E2621E",
+      "#121A33",
+      "#140C12",
+      "#FFF3C8"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le 31 décembre au soir, sur une colline au-dessus du lac de Hallwil, un bûcher de neuf mètres s'embrase et des hommes armés de fléaux à battre le grain « battent » la vieille année pour qu'elle ne revienne jamais.",
+      "type": "coutume villageoise de la Saint-Sylvestre (feu et battage rituel)",
+      "lieu": {
+        "ville": "Hallwil",
+        "region": "canton d'Argovie (district de Lenzburg), Seetal",
+        "pays": "Suisse",
+        "contexte": "Petit village-rue d'environ 950 habitants à 475 m d'altitude, sur la rive gauche du Seetal, à 1,5 km du château de Hallwyl et au nord du lac de Hallwil ; le Bruderhübel est une butte au sud-ouest du village. Fin décembre : nuit noire, froid humide, gel ou neige possibles."
+      },
+      "dates": {
+        "texte": "Jeudi 31 décembre 2026 au soir ; vendredi 31 décembre 2027 au soir. Le battage culmine vers 23 h 50 ; l'heure d'allumage du feu n'est pas publiée (à confirmer auprès de la commune).",
+        "regle": "Chaque année le soir de la Saint-Sylvestre (31 décembre), jusqu'au passage à la nouvelle année."
+      },
+      "resume": "À Hallwil, dans le Seetal argovien, les habitants montent le soir du 31 décembre sur le Bruderhübel, une butte aux portes du village. Dix hommes du village y ont préparé un grand feu, une pyramide de bois d'environ neuf mètres. Près du brasier, des batteurs frappent en rythme une longue planche avec des fléaux à battre le grain, sous une pluie d'étincelles, pour chasser la vieille année. On se réchauffe de soupe à la farine (Mehlsuppe) et de punch en se souhaitant « Es guets Nöis » ; l'origine supposée remonte aux feux du solstice d'hiver.",
+      "moment": "Peu avant minuit, devant le grand bûcher du Bruderhübel, les batteurs frappent en cadence la planche avec leurs fléaux pour chasser la vieille année.",
+      "moments": [
+        {
+          "quand": "Soir du 31 décembre",
+          "titre": "Montée au Bruderhübel",
+          "texte": "Les villageois et les visiteurs rejoignent la butte au sud-ouest du village, où le bûcher a été dressé à l'avance par dix hommes de Hallwil."
+        },
+        {
+          "quand": "Dans la soirée (heure à confirmer)",
+          "titre": "Le feu de la Saint-Sylvestre",
+          "texte": "La pyramide de bois d'environ neuf mètres s'embrase et éclaire la colline ; on se réchauffe autour avec la Mehlsuppe et le punch."
+        },
+        {
+          "quand": "Vers 23 h 50",
+          "titre": "Le battage (Silväschter-Trösche)",
+          "texte": "Les batteurs, jusqu'à huit, frappent la planche posée près du feu avec leurs fléaux, à deux, quatre, six ou huit, en gardant la cadence : un art qui demande adresse et sens du rythme."
+        },
+        {
+          "quand": "Minuit",
+          "titre": "Silence puis reprise",
+          "texte": "Le battage s'arrête juste avant minuit, puis reprend de plus belle une fois la nouvelle année commencée ; on se souhaite « Es guets Nöis »."
+        },
+        {
+          "quand": "2 janvier (Berchtoldstag)",
+          "titre": "Les Bärzeli",
+          "texte": "Deux jours plus tard, le village fête le Bärzelitag : des personnages costumés de houx, de sapin ou de copeaux de bois parcourent les rues."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Hallwil se trouve dans le Seetal argovien, entre Lenzburg et le lac de Hallwil ; la gare la plus proche serait celle de Boniswil sur la ligne du Seetal (à vérifier). Pour l'accès précis au Bruderhübel, l'office du tourisme renvoie à la commune (Gemeinde Hallwil, Haldenweg 332, 5705 Hallwil). Montée à pied, lampe frontale utile."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arriver dans la soirée pour voir le feu, et être sur place avant 23 h 50 pour le battage et le passage à minuit."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Coutume villageoise gratuite et ouverte au public, portée par les habitants : on reste derrière les batteurs (les fléaux tournent vite) et à distance du bûcher, sans gêner la cadence."
+        },
+        {
+          "titre": "Tenue / Climat",
+          "texte": "Nuit d'hiver en plein air sur une colline : vêtements très chauds, bonnet, gants, chaussures imperméables pour un pré souvent boueux ou gelé ; les étincelles peuvent abîmer les tissus synthétiques."
+        }
+      ],
+      "le_saviez_vous": "Les batteurs ne frappent pas n'importe comment : ils jouent à deux, quatre, six ou huit fléaux en cadence, se taisent juste avant minuit puis reprennent plus fort dès la nouvelle année, pour que l'ancienne ne revienne « en aucun cas »."
+    }
+  }
 }
