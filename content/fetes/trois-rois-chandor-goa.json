@@ -1,0 +1,90 @@
+{
+  "slug": "trois-rois-chandor-goa",
+  "continent": "asie",
+  "category": "patronale",
+  "fame": "regional",
+  "geo": {
+    "lat": 15.262,
+    "lng": 74.045
+  },
+  "place": "Chandor, Salcete (Goa-Sud)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Fixe : 6 janvier (Épiphanie).",
+  "name": {
+    "fr": "Fête des Trois Rois de Chandor",
+    "en": "Three Kings Feast of Chandor",
+    "es": "Fiesta de los Tres Reyes de Chandor",
+    "pt": "Festa dos Três Reis de Chandor",
+    "de": "Dreikönigsfest von Chandor",
+    "ru": "Праздник Трёх царей в Чандоре",
+    "zh": "昌多尔三王节",
+    "hi": "चांदोर का तीन राजाओं का पर्व",
+    "ar": "عيد الملوك الثلاثة في تشاندور",
+    "bn": "চান্দোরের তিন রাজার উৎসব"
+  },
+  "description": {
+    "fr": "Dans l'ancienne capitale de Chandor, trois garçons des quartiers du village, couronnés et vêtus en rois mages, descendent à cheval de la chapelle Notre-Dame-de-Piété jusqu'à l'église Notre-Dame-de-Bethléem (1645), escortés d'une fanfare. Une tradition luso-goanaise que seuls quelques villages de Goa perpétuent encore.",
+    "en": "In the old capital of Chandor, three boys from the village wards, crowned and dressed as the Magi, ride on horseback from the Our Lady of Piety chapel down to the church of Our Lady of Bethlehem (1645), escorted by a brass band. A Luso-Goan tradition now kept alive by only a handful of Goan villages.",
+    "es": "En la antigua capital de Chandor, tres muchachos de los barrios del pueblo, coronados y vestidos de Reyes Magos, bajan a caballo desde la capilla de Nuestra Señora de la Piedad hasta la iglesia de Nuestra Señora de Belén (1645), escoltados por una banda. Una tradición luso-goana que solo unos pocos pueblos de Goa conservan.",
+    "pt": "Na antiga capital de Chandor, três rapazes dos bairros da aldeia, coroados e vestidos de Reis Magos, descem a cavalo da capela de Nossa Senhora da Piedade até à igreja de Nossa Senhora de Belém (1645), escoltados por uma banda. Uma tradição luso-goesa que só algumas aldeias de Goa mantêm.",
+    "de": "In der alten Hauptstadt Chandor reiten drei gekrönte, als Heilige Drei Könige gekleidete Jungen aus den Dorfvierteln von der Kapelle Unserer Lieben Frau der Frömmigkeit zur Kirche Unserer Lieben Frau von Bethlehem (1645), begleitet von einer Blaskapelle. Eine luso-goanische Tradition, die nur noch wenige Dörfer Goas pflegen.",
+    "ru": "В старой столице Чандор трое мальчиков из кварталов деревни, в коронах и одеждах волхвов, спускаются верхом от часовни Богоматери Благочестия к церкви Богоматери Вифлеемской (1645) под звуки духового оркестра. Португальско-гоанская традиция, которую хранят лишь несколько деревень Гоа.",
+    "zh": "在古都昌多尔，三名来自村中各区的男孩头戴王冠、扮作东方三王，骑马从虔诚圣母小堂出发，在铜管乐队护送下前往伯利恒圣母堂（1645年建）。这项葡萄牙-果阿传统如今只在少数几个果阿村庄延续。",
+    "hi": "पुरानी राजधानी चांदोर में गाँव के मोहल्लों से चुने तीन लड़के मुकुट पहनकर ज्ञानी राजाओं के वेश में घोड़े पर सवार होकर अवर लेडी ऑफ़ पाइटी चैपल से अवर लेडी ऑफ़ बेथलहम चर्च (1645) तक बैंड के साथ उतरते हैं। यह लूसो-गोवा परंपरा अब गोवा के गिने-चुने गाँवों में ही बची है।",
+    "ar": "في العاصمة القديمة تشاندور، يمتطي ثلاثة فتيان من أحياء القرية، متوجين بزي المجوس، الخيول نازلين من كنيسة سيدة التقوى إلى كنيسة سيدة بيت لحم (1645) ترافقهم فرقة نحاسية. تقليد برتغالي-غواني لم تعد تحافظ عليه سوى قلة من قرى غوا.",
+    "bn": "পুরোনো রাজধানী চান্দোরে গ্রামের পাড়া থেকে বাছা তিন কিশোর মুকুট পরে জ্ঞানী রাজার সাজে ঘোড়ায় চড়ে আওয়ার লেডি অব পাইটি চ্যাপেল থেকে আওয়ার লেডি অব বেথলেহেম গির্জায় (১৬৪৫) ব্যান্ড-সহ নামে। এই লুসো-গোয়ান রীতি এখন গোয়ার হাতে-গোনা কয়েকটি গ্রামে টিকে আছে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "IN-Goa-Chandor-nossa-senora-de_belem.jpg",
+      "caption": {
+        "fr": "Église Notre-Dame-de-Bethléem de Chandor"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "R4KLGvrjwJY"
+    },
+    {
+      "id": "XeKyBOrU6kk"
+    },
+    {
+      "id": "qibyUNb0Vdc"
+    },
+    {
+      "id": "6vd2ObbCdeE"
+    }
+  ],
+  "sources": [
+    "https://www.gomantaktimes.com/my-goa/art-culture/best-places-to-celebrate-the-feast-of-the-three-kings-while-in-goa",
+    "https://www.heraldgoa.in/Cafe/How-Goa-celebrates-the-Feast-of-Epiphany-with-its-own-tradition/216156",
+    "https://www.heraldgoa.in/goa/chandor-celebrates-the-feasts-of-our-lady-of-bethlehem-and-the-three-kings/320733"
+  ],
+  "featured": false,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "si-donyi-daporijo",
+  "continent": "asie",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 27.985,
+    "lng": 94.222
+  },
+  "place": "Daporijo, district de Haute-Subansiri (Arunachal Pradesh)",
+  "country": {
+    "fr": "Inde",
+    "en": "India"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-04",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Fixe : du 4 au 6 janvier chaque année ; jour principal le 6 janvier.",
+  "name": {
+    "fr": "Si-Donyi, la fête de la Terre et du Soleil des Tagin",
+    "en": "Si-Donyi, the Tagin feast of Earth and Sun",
+    "es": "Si-Donyi, la fiesta tagin de la Tierra y el Sol",
+    "pt": "Si-Donyi, a festa tagin da Terra e do Sol",
+    "de": "Si-Donyi, das Fest der Tagin für Erde und Sonne",
+    "ru": "Си-Дони — праздник Земли и Солнца народа тагин",
+    "zh": "塔金人的“西-多尼”大地与太阳节",
+    "hi": "सि-दोन्यी, तागिन जनजाति का धरती और सूर्य का पर्व",
+    "ar": "سي-دونيي، عيد الأرض والشمس لدى شعب تاجين",
+    "bn": "সি-দোনিই, তাগিন জাতির পৃথিবী ও সূর্যের উৎসব"
+  },
+  "description": {
+    "fr": "Grande fête du peuple tagin des montagnes de l'Arunachal : le prêtre Nibu psalmodie pour Si (la Terre) et Donyi (le Soleil) sur une plateforme de bambou, avant le sacrifice d'un mithun qui clôt les rites. Danses de guerre et danses féminines, visages enduits de pâte de bière de riz et jeux traditionnels animent Daporijo.",
+    "en": "The great feast of the Tagin people of Arunachal's mountains: the Nibu priest chants to Si (Earth) and Donyi (Sun) on a bamboo platform before a mithun sacrifice closes the rites. War dances, women's dances, faces smeared with rice-beer paste and traditional games fill Daporijo.",
+    "es": "La gran fiesta del pueblo tagin de las montañas de Arunachal: el sacerdote Nibu canta a Si (la Tierra) y Donyi (el Sol) sobre una plataforma de bambú antes del sacrificio de un mithun que cierra los ritos. Danzas guerreras y femeninas, rostros untados con pasta de cerveza de arroz y juegos llenan Daporijo.",
+    "pt": "A grande festa do povo tagin das montanhas de Arunachal: o sacerdote Nibu canta para Si (a Terra) e Donyi (o Sol) numa plataforma de bambu antes do sacrifício de um mithun que encerra os ritos. Danças guerreiras e femininas, rostos untados com pasta de cerveja de arroz e jogos enchem Daporijo.",
+    "de": "Das große Fest der Tagin in den Bergen Arunachals: Der Nibu-Priester singt auf einer Bambusplattform für Si (Erde) und Donyi (Sonne), bevor ein Mithun-Opfer die Riten beschließt. Kriegstänze, Frauentänze, mit Reisbierpaste bestrichene Gesichter und traditionelle Spiele füllen Daporijo.",
+    "ru": "Главный праздник народа тагин в горах Аруначала: жрец Нибу поёт Си (Земле) и Дони (Солнцу) на бамбуковом помосте, а обряды завершаются жертвоприношением митхуна. Военные и женские танцы, лица, намазанные пастой рисового пива, и традиционные игры наполняют Дапориджо.",
+    "zh": "阿鲁纳恰尔山区塔金人的盛大节日：尼布祭司在竹台上向“西”（大地）和“多尼”（太阳）吟诵祷词，最后以献祭大额牛结束仪式。战舞、女子舞蹈、涂满米酒糊的脸庞和传统游戏让达波里乔热闹非凡。",
+    "hi": "अरुणाचल के पहाड़ों की तागिन जनजाति का महापर्व: निबू पुजारी बाँस के मंच पर सि (धरती) और दोन्यी (सूर्य) के लिए मंत्र गाते हैं और मिथुन की बलि से अनुष्ठान पूरे होते हैं। युद्ध-नृत्य, महिलाओं के नृत्य, चावल-बीयर के लेप से रंगे चेहरे और पारंपरिक खेल दापोरिजो को जीवंत करते हैं।",
+    "ar": "العيد الأكبر لشعب تاجين في جبال أروناتشال: يرتل الكاهن نيبو لـ«سي» (الأرض) و«دونيي» (الشمس) على منصة من الخيزران، قبل أن تُختتم الطقوس بذبح ثور الميثون. رقصات حربية ونسائية ووجوه مطلية بعجينة جعة الأرز وألعاب تقليدية تملأ دابوريجو.",
+    "bn": "অরুণাচলের পাহাড়ের তাগিন জাতির বড় উৎসব: নিবু পুরোহিত বাঁশের মাচায় সি (পৃথিবী) ও দোনিই (সূর্য)-র উদ্দেশে মন্ত্র গান, মিথুন বলি দিয়ে আচার শেষ হয়। যুদ্ধনৃত্য, নারীদের নাচ, চাল-বিয়ারের লেপ মাখা মুখ আর ঐতিহ্যবাহী খেলায় দাপোরিজো মেতে ওঠে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Tagin_Tribe_ARUNACHAL_PRADESH_INDIA_3.jpg",
+      "caption": {
+        "fr": "Membres du peuple tagin en tenue traditionnelle"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "TpZ45-CcvfQ"
+    },
+    {
+      "id": "Kps11geo1oQ"
+    },
+    {
+      "id": "VZYvAYYxlzU"
+    },
+    {
+      "id": "XxzSvRL2ceo"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Si-Donyi_Festival",
+    "https://arunachalgovernor.gov.in/pr/2026/260105_Governor_extends_Si-Donyi_Hilo_Festival_greetings.pdf",
+    "https://utsav.gov.in/view-event/si-donyi-hilo-2026-1",
+    "https://www.indiatodayne.in/arunachal-pradesh/video/si-donyi-hilo-2026-celebrated-with-grandeur-as-arunachal-home-minister-calls-for-preservation-of-cultural-roots-1327473-2026-01-06"
+  ],
+  "featured": false,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}

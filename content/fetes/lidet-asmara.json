@@ -1,0 +1,62 @@
+{
+  "slug": "lidet-asmara",
+  "continent": "afrique",
+  "category": "religieuse",
+  "fame": "regional",
+  "geo": {
+    "lat": 15.3365,
+    "lng": 38.9375
+  },
+  "place": "Asmara et villages des hauts plateaux",
+  "country": {
+    "fr": "Érythrée",
+    "en": "Eritrea"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-07"
+    }
+  ],
+  "rule": "Fixe : 7 janvier (29 tahsas du calendrier guèze), veillée la nuit du 6.",
+  "name": {
+    "fr": "Lidet, le Noël orthodoxe érythréen",
+    "en": "Lidet, Eritrean Orthodox Christmas"
+  },
+  "description": {
+    "fr": "Après quarante jours de jeûne végétalien, les Érythréens orthodoxes veillent toute la nuit du 6 janvier dans des églises comme Enda Mariam d'Asmara, vêtus de blanc, hommes et femmes de chaque côté, au son des chants liturgiques en guèze. Au retour, on jonche le sol d'herbe fraîche, on brûle l'encens et l'on partage le zigni et la bière maison.",
+    "en": "After forty days of vegan fasting, Orthodox Eritreans keep vigil all night on 6 January in churches such as Enda Mariam in Asmara, dressed in white, men and women on either side, to liturgical chant in Ge'ez. Back home, fresh grass is strewn on the floor, incense burned, and zigni stew and home-brewed beer shared."
+  },
+  "photos": [
+    {
+      "file": "Enda_Mariam_Orthodox_Cathedral_(8351473067).jpg",
+      "caption": {
+        "fr": "La cathédrale orthodoxe Enda Mariam d'Asmara"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Nda_Mariam_Asmara_1.JPG",
+      "caption": {
+        "fr": "Enda Mariam, Asmara"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "6F8wOnDEI3I"
+    }
+  ],
+  "sources": [
+    "https://whychristmas.com/cultures/eritrea",
+    "https://officeholidays.com/holidays/eritrea/orthodox-christmas"
+  ],
+  "featured": false,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}

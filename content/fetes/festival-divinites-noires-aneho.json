@@ -1,0 +1,68 @@
+{
+  "slug": "festival-divinites-noires-aneho",
+  "continent": "afrique",
+  "category": "ancestrale",
+  "fame": "regional",
+  "geo": {
+    "lat": 6.228,
+    "lng": 1.592
+  },
+  "place": "Aného et forêt sacrée de Glidji (préfecture des Lacs)",
+  "country": {
+    "fr": "Togo",
+    "en": "Togo"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-21",
+      "end": "2027-01-24"
+    }
+  ],
+  "rule": "11e édition annoncée du 21 au 24 janvier 2027 (invitée d'honneur : la Côte d'Ivoire).",
+  "name": {
+    "fr": "Festival des divinités noires d'Aného",
+    "en": "Festival of Black Divinities of Aného"
+  },
+  "description": {
+    "fr": "Créé en 2006 dans l'ancienne capitale du pays guin-mina, berceau du vodou togolais, le festival réunit prêtres, adeptes et artistes entre Aného et la forêt sacrée de Glidji : rituels de sociétés initiatiques, danses et chants traditionnels, concerts, expositions et débats sur les religions ancestrales d'Afrique et de sa diaspora.",
+    "en": "Founded in 2006 in the old capital of the Guin-Mina country, cradle of Togolese vodun, the festival brings priests, devotees and artists together between Aného and the sacred forest of Glidji: rituals of initiatory societies, traditional dances and songs, concerts, exhibitions and debates on the ancestral religions of Africa and its diaspora."
+  },
+  "photos": [
+    {
+      "file": "Vue_d'Aného_(Togo).jpg",
+      "caption": {
+        "fr": "Vue d'Aného, entre lagune et océan"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Embouchure_Adido_(Aneho,_TOGO_2018).jpg",
+      "caption": {
+        "fr": "L'embouchure de la lagune à Aného"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "O4rI77O1bZM"
+    },
+    {
+      "id": "6syzb86Usbc"
+    },
+    {
+      "id": "47haoVpgzrA"
+    }
+  ],
+  "sources": [
+    "https://www.republicoftogo.com/toutes-les-rubriques/culture/de-glidji-a-aneho-le-festival-des-divinites-noires-revient-en-janvier",
+    "https://www.afrik.com/festival-des-divinites-noires-mysteres-d-aneho-et-glidji"
+  ],
+  "featured": false,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}

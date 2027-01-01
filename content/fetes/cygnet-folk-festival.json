@@ -1,0 +1,87 @@
+{
+  "slug": "cygnet-folk-festival",
+  "continent": "oceanie",
+  "category": "foire",
+  "fame": "regional",
+  "geo": {
+    "lat": -43.157,
+    "lng": 147.072
+  },
+  "place": "Cygnet, vallée de la Huon (Tasmanie)",
+  "country": {
+    "fr": "Australie",
+    "en": "Australia"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-08",
+      "end": "2027-01-10"
+    }
+  ],
+  "rule": "Deuxième week-end de janvier ; en 2027 du vendredi 8 au dimanche 10 janvier (banquet d'ouverture le 7).",
+  "name": {
+    "fr": "Festival folk de Cygnet",
+    "en": "Cygnet Folk Festival",
+    "es": "Festival folk de Cygnet",
+    "pt": "Festival folk de Cygnet",
+    "de": "Cygnet Folk Festival",
+    "ru": "Фолк-фестиваль в Сигнете",
+    "zh": "锡格尼特民谣节",
+    "hi": "सिग्नेट लोक संगीत उत्सव",
+    "ar": "مهرجان سيغنيت للموسيقى الشعبية",
+    "bn": "সিগনেট লোকসংগীত উৎসব"
+  },
+  "description": {
+    "fr": "Chaque été austral, la petite ville fruitière de Cygnet, au sud de la Tasmanie, se transforme en scène à ciel ouvert : musiques folk du monde entier, bals, chorales, ateliers et sessions improvisées dans les pubs. Un festival à taille humaine, tenu par des bénévoles depuis plus de quarante ans.",
+    "en": "Every southern summer the small orchard town of Cygnet, in southern Tasmania, becomes an open-air stage: folk music from around the world, dances, choirs, workshops and impromptu pub sessions. A human-scale festival run by volunteers for over forty years.",
+    "es": "Cada verano austral, el pequeño pueblo frutícola de Cygnet, en el sur de Tasmania, se convierte en un escenario al aire libre: música folk de todo el mundo, bailes, coros, talleres y sesiones improvisadas en los pubs. Un festival a escala humana, organizado por voluntarios desde hace más de cuarenta años.",
+    "pt": "Todo verão austral, a pequena vila frutícola de Cygnet, no sul da Tasmânia, transforma-se num palco ao ar livre: música folk de todo o mundo, bailes, coros, oficinas e sessões improvisadas nos pubs. Um festival à escala humana, feito por voluntários há mais de quarenta anos.",
+    "de": "Jeden Südsommer wird das kleine Obststädtchen Cygnet im Süden Tasmaniens zur Freiluftbühne: Folk aus aller Welt, Tanzabende, Chöre, Workshops und spontane Sessions in den Pubs. Ein Festival im menschlichen Maßstab, seit über vierzig Jahren von Freiwilligen getragen.",
+    "ru": "Каждое южное лето маленький фруктовый городок Сигнет на юге Тасмании превращается в сцену под открытым небом: фолк со всего мира, танцы, хоры, мастер-классы и импровизированные сессии в пабах. Камерный фестиваль, который волонтёры проводят уже более сорока лет.",
+    "zh": "每逢南半球夏季，塔斯马尼亚南部的果园小镇锡格尼特化身露天舞台：来自世界各地的民谣、舞会、合唱、工作坊以及酒吧里的即兴演奏。这是一个由志愿者举办了四十多年的温馨小型音乐节。",
+    "hi": "हर दक्षिणी गर्मी में तस्मानिया के दक्षिण का छोटा फलबागानी क़स्बा सिग्नेट खुले मंच में बदल जाता है: दुनिया भर का लोकसंगीत, नृत्य, गायक-मंडलियाँ, कार्यशालाएँ और पबों में अचानक जमी महफ़िलें। चालीस साल से ज़्यादा से स्वयंसेवकों द्वारा चलाया जाने वाला आत्मीय उत्सव।",
+    "ar": "في كل صيف جنوبي تتحول بلدة البساتين الصغيرة سيغنيت في جنوب تسمانيا إلى مسرح مفتوح: موسيقى شعبية من أنحاء العالم ورقصات وجوقات وورش وجلسات عزف مرتجلة في الحانات. مهرجان على مقاس إنساني يديره متطوعون منذ أكثر من أربعين عامًا.",
+    "bn": "প্রতি দক্ষিণী গ্রীষ্মে দক্ষিণ তাসমানিয়ার ছোট ফলবাগানের শহর সিগনেট খোলা মঞ্চে পরিণত হয়: সারা বিশ্বের লোকসংগীত, নাচ, কয়্যার, কর্মশালা আর পাবে হঠাৎ জমে ওঠা আসর। চল্লিশ বছরের বেশি ধরে স্বেচ্ছাসেবকদের চালানো এক আন্তরিক উৎসব।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Commercial_Hotel,_Cygnet_20201114-018.jpg",
+      "caption": {
+        "fr": "Le Commercial Hotel, au cœur de Cygnet"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "CIymVB7EBds"
+    },
+    {
+      "id": "u7uNt3ST3sQ"
+    },
+    {
+      "id": "gubxoukY-pQ"
+    }
+  ],
+  "sources": [
+    "https://events.humanitix.com/festival-feast-cygnet-folk-festival-2027",
+    "https://cygnetfolkfestival.org",
+    "https://www.discovertasmania.com.au/things-to-do/festivals-and-events/cygnet-folk-festival2/"
+  ],
+  "featured": false,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}

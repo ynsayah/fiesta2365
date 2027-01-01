@@ -1,0 +1,92 @@
+{
+  "slug": "rajaban-keraton-cirebon",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": -6.7266,
+    "lng": 108.5706
+  },
+  "place": "Kratons Kasepuhan et Kanoman, Cirebon (Java-Ouest)",
+  "country": {
+    "fr": "Indonésie",
+    "en": "Indonesia"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-05",
+      "end": "2027-01-05"
+    }
+  ],
+  "rule": "27 rajab du calendrier hégirien (Isra Mi'raj) ; le 5 janvier 2027 selon le calendrier du ministère indonésien des Affaires religieuses, date exacte retenue par les kratons à confirmer.",
+  "name": {
+    "fr": "Rajaban, l'Isra Mi'raj des palais de Cirebon",
+    "en": "Rajaban, the Isra Mi'raj of Cirebon's palaces",
+    "es": "Rajaban, el Isra Mi'raj de los palacios de Cirebon",
+    "pt": "Rajaban, o Isra Mi'raj dos palácios de Cirebon",
+    "de": "Rajaban, das Isra Mi'raj der Paläste von Cirebon",
+    "ru": "Раджабан — Исра и Мирадж во дворцах Чиребона",
+    "zh": "井里汶王宫的“拉查班”登霄节",
+    "hi": "राजाबान, सिरेबोन के महलों का इसरा मेराज",
+    "ar": "رجبان، ذكرى الإسراء والمعراج في قصور شيريبون",
+    "bn": "রাজাবান, চিরেবোনের প্রাসাদে ইসরা ও মেরাজ"
+  },
+  "description": {
+    "fr": "Les deux palais des sultans de Cirebon commémorent le voyage nocturne du Prophète selon un cérémonial hérité du XVe siècle. À Kasepuhan, l'après-midi, fidèles vêtus de blanc se réunissent au petit oratoire Langgar Alit pour la lecture et le repas partagé ; à Kanoman, le soir, prières et sermon au Langgar Agung s'achèvent par la poignée de main du sultan.",
+    "en": "The two sultans' palaces of Cirebon commemorate the Prophet's night journey with a ceremonial inherited from the 15th century. At Kasepuhan, in the afternoon, white-clad faithful gather in the small Langgar Alit oratory for readings and a shared meal; at Kanoman, in the evening, prayers and a sermon at the Langgar Agung end with the sultan shaking hands.",
+    "es": "Los dos palacios de los sultanes de Cirebon conmemoran el viaje nocturno del Profeta con un ceremonial heredado del siglo XV. En Kasepuhan, por la tarde, fieles vestidos de blanco se reúnen en el oratorio Langgar Alit para lecturas y comida compartida; en Kanoman, por la noche, oraciones y sermón en el Langgar Agung terminan con el apretón de manos del sultán.",
+    "pt": "Os dois palácios dos sultões de Cirebon comemoram a viagem noturna do Profeta com um cerimonial herdado do século XV. Em Kasepuhan, à tarde, fiéis vestidos de branco reúnem-se no oratório Langgar Alit para leituras e refeição partilhada; em Kanoman, à noite, orações e sermão no Langgar Agung terminam com o aperto de mão do sultão.",
+    "de": "Die beiden Sultanspaläste von Cirebon begehen die Nachtreise des Propheten mit einem Zeremoniell aus dem 15. Jahrhundert. In Kasepuhan versammeln sich nachmittags weiß gekleidete Gläubige im kleinen Gebetshaus Langgar Alit zu Lesung und gemeinsamem Mahl; in Kanoman enden abends Gebete und Predigt im Langgar Agung mit dem Handschlag des Sultans.",
+    "ru": "Два султанских дворца Чиребона отмечают ночное путешествие Пророка по церемониалу, унаследованному с XV века. В Касепухане днём верующие в белом собираются в маленькой молельне Лангар-Алит для чтений и общей трапезы; в Каномане вечером молитвы и проповедь в Лангар-Агунг завершаются рукопожатием султана.",
+    "zh": "井里汶的两座苏丹王宫依照15世纪传下的礼仪纪念先知的夜行登霄。下午在卡塞普汉宫，身着白衣的信众聚集在小礼拜堂朗加尔阿利特诵经、共餐；晚上在卡诺曼宫，朗加尔阿贡的祈祷与讲道以苏丹逐一握手告终。",
+    "hi": "सिरेबोन के सुल्तानों के दोनों महल पंद्रहवीं सदी से चले आ रहे विधान से पैग़ंबर की रात्रि-यात्रा की याद मनाते हैं। कासेपुहान में दोपहर को सफ़ेद वस्त्रों में श्रद्धालु छोटे लंगार अलित में पाठ और सामूहिक भोजन के लिए जुटते हैं; कानोमान में शाम को लंगार अगुंग में प्रार्थना और प्रवचन सुल्तान से हाथ मिलाने पर ख़त्म होते हैं।",
+    "ar": "يحيي قصرا سلاطين شيريبون ذكرى الإسراء والمعراج بمراسم موروثة من القرن الخامس عشر. في كاسيبوهان، بعد الظهر، يجتمع المؤمنون بثياب بيضاء في مصلى لانغار أليت للقراءة والطعام المشترك؛ وفي كانومان، مساءً، تُختتم الصلوات والموعظة في لانغار أغونغ بمصافحة السلطان.",
+    "bn": "চিরেবোনের দুই সুলতানি প্রাসাদ পঞ্চদশ শতকের আচারে নবীর রাত্রিযাত্রা স্মরণ করে। কাসেপুহানে বিকেলে সাদা পোশাকে ভক্তরা ছোট লাঙ্গার আলিতে পাঠ ও একসঙ্গে খাওয়ার জন্য জড়ো হন; কানোমানে সন্ধ্যায় লাঙ্গার আগুঙে প্রার্থনা ও বয়ান শেষ হয় সুলতানের করমর্দনে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Langgar_Alit_Keraton_Kasepuhan_Jie73.jpg",
+      "caption": {
+        "fr": "Le Langgar Alit, oratoire du kraton Kasepuhan où se tient le Rajaban"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Gate_Keraton_Kasepuhan_Cirebon.jpg",
+      "caption": {
+        "fr": "Porte du kraton Kasepuhan de Cirebon"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "hGvWebBkHHg"
+    },
+    {
+      "id": "mmh2S0wph08"
+    }
+  ],
+  "sources": [
+    "https://www.detik.com/jabar/jabar-gaskeun/d-7738336/rajaban-tradisi-dua-keraton-di-cirebon-peringati-isra-miraj",
+    "https://www.cnnindonesia.com/edukasi/20261223091044-561-1442108/tanggal-berapa-isra-miraj-2027-cek-jadwal-dan-amalan-sunnahnya",
+    "https://www.goodnewsfromindonesia.id/indonesiana/sosial-budaya/rajaban-tradisi-kesultanan-kanoman-cirebon-untuk-memperingati-isra-miraj"
+  ],
+  "featured": false,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}

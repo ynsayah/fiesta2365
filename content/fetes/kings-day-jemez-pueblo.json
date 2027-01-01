@@ -1,0 +1,59 @@
+{
+  "slug": "kings-day-jemez-pueblo",
+  "continent": "ameriques",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 35.612,
+    "lng": -106.727
+  },
+  "place": "Jemez Pueblo et autres pueblos du Rio Grande (Nouveau-Mexique)",
+  "country": {
+    "fr": "États-Unis (Nouveau-Mexique)",
+    "en": "United States (New Mexico)"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-06",
+      "end": "2027-01-06"
+    }
+  ],
+  "rule": "Fixe : 6 janvier (jour des Rois), date d'investiture des nouveaux gouverneurs dans de nombreux pueblos ; ouverture au public à vérifier auprès de chaque pueblo.",
+  "name": {
+    "fr": "Fête des Rois et des cannes de gouverneur à Jemez Pueblo",
+    "en": "Kings Day and the governors' canes at Jemez Pueblo"
+  },
+  "description": {
+    "fr": "Le 6 janvier, de nombreux pueblos du Nouveau-Mexique installent leurs nouveaux gouverneurs : les cannes d'autorité espagnole, mexicaine et celle offerte par Lincoln en 1864 leur sont remises à la messe. Sur la place de Jemez, danses de l'aigle, du bison et du cerf se succèdent toute la journée. Photos et enregistrements y sont souvent interdits : renseignez-vous auprès du pueblo.",
+    "en": "On 6 January many New Mexico pueblos install their new governors: the Spanish, Mexican and 1864 Lincoln canes of office are handed over at Mass. On Jemez plaza, eagle, buffalo and deer dances follow one another all day. Photography and recording are often forbidden: check with the pueblo."
+  },
+  "photos": [
+    {
+      "file": "JemezPueblo1850.jpg",
+      "caption": {
+        "fr": "Jemez Pueblo vers 1850"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    },
+    {
+      "file": "Jemez_River,_down_stream_from_Jemez_Pueblo_New_Mexico.JPEG",
+      "caption": {
+        "fr": "La rivière Jemez en aval du pueblo"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [],
+  "sources": [
+    "https://www.nativenewsonline.net/sovereignty/three-kings-day-feast-honors-pueblo-self-governance-rooted-in-pre-colonial-traditions",
+    "https://www.newmexico.org/native-culture/feast-days/",
+    "https://indianpueblo.org/?p=93235"
+  ],
+  "featured": false,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}

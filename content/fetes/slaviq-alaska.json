@@ -1,0 +1,91 @@
+{
+  "slug": "slaviq-alaska",
+  "continent": "ameriques",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 60.707,
+    "lng": -161.767
+  },
+  "place": "Villages yup'ik du delta Yukon-Kuskokwim et de la baie de Bristol (Napaskiak, Aniak, Dillingham…)",
+  "country": {
+    "fr": "États-Unis (Alaska)",
+    "en": "United States (Alaska)"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    }
+  ],
+  "rule": "Commence le 7 janvier (Noël orthodoxe, calendrier julien) ; dure de trois jours à une semaine selon les villages, date de fin à confirmer localement.",
+  "name": {
+    "fr": "Slaviq, le Noël orthodoxe yup'ik à l'étoile tournante",
+    "en": "Slaviq, the Yup'ik Orthodox Christmas of the spinning star",
+    "es": "Slaviq, la Navidad ortodoxa yupik de la estrella giratoria",
+    "pt": "Slaviq, o Natal ortodoxo yupik da estrela giratória",
+    "de": "Slaviq, die orthodoxe Yupik-Weihnacht mit dem drehenden Stern",
+    "ru": "Славик — православное Рождество юпиков с вращающейся звездой",
+    "zh": "斯拉维克：尤皮克人转星过东正教圣诞",
+    "hi": "स्लाविक, घूमते तारे वाला युपिक ऑर्थोडॉक्स क्रिसमस",
+    "ar": "سلافيك، عيد الميلاد الأرثوذكسي لدى اليوبيك ونجمته الدوّارة",
+    "bn": "স্লাভিক, ঘূর্ণায়মান তারার ইউপিক অর্থোডক্স বড়দিন"
+  },
+  "description": {
+    "fr": "Héritage des missionnaires russes, le Noël orthodoxe se vit dans les villages autochtones d'Alaska par le « starring » : une grande étoile ornée d'une icône passe de maison en maison, tournoyant pendant que l'on chante des cantiques en yup'ik, slavon et anglais. Chaque foyer offre un repas ou des présents, et la tournée dure plusieurs jours au cœur de l'hiver arctique.",
+    "en": "A legacy of Russian missionaries, Orthodox Christmas in Alaska Native villages is lived through 'starring': a large star bearing an icon goes from house to house, spun while carols are sung in Yup'ik, Slavonic and English. Every household offers food or gifts, and the rounds last several days in the depth of the Arctic winter.",
+    "es": "Herencia de los misioneros rusos, la Navidad ortodoxa en los pueblos nativos de Alaska se vive con el «starring»: una gran estrella con un icono va de casa en casa, girando mientras se cantan villancicos en yupik, eslavo y inglés. Cada hogar ofrece comida o regalos y las visitas duran varios días en pleno invierno ártico.",
+    "pt": "Herança dos missionários russos, o Natal ortodoxo nas aldeias nativas do Alasca vive-se com o «starring»: uma grande estrela com um ícone passa de casa em casa, girando enquanto se cantam hinos em yupik, eslavo e inglês. Cada casa oferece comida ou presentes e as visitas duram vários dias em pleno inverno ártico.",
+    "de": "Als Erbe russischer Missionare wird die orthodoxe Weihnacht in den Dörfern der Alaska Natives mit dem „Starring“ gefeiert: Ein großer Stern mit einer Ikone wandert von Haus zu Haus und wird gedreht, während Lieder auf Yupik, Kirchenslawisch und Englisch erklingen. Jeder Haushalt bietet Essen oder Geschenke, und die Runden dauern mehrere Tage im tiefsten arktischen Winter.",
+    "ru": "Наследие русских миссионеров: православное Рождество в туземных сёлах Аляски отмечают «славлением со звездой» — большую звезду с иконой носят из дома в дом и вращают под колядки на юпикском, церковнославянском и английском. Каждая семья угощает или одаривает, а обход длится несколько дней посреди арктической зимы.",
+    "zh": "作为俄国传教士留下的传统，阿拉斯加原住民村庄以“转星”过东正教圣诞：一颗饰有圣像的大星挨家挨户传递，人们一边转动它，一边用尤皮克语、教会斯拉夫语和英语唱圣歌。每户人家奉上食物或礼物，巡游在北极严冬中持续数日。",
+    "hi": "रूसी मिशनरियों की विरासत, अलास्का के मूल निवासी गाँवों में ऑर्थोडॉक्स क्रिसमस ‘स्टारिंग’ से मनाया जाता है: एक प्रतिमा-जड़ा बड़ा तारा घर-घर जाता है और युपिक, स्लावोनिक और अंग्रेज़ी में भजन गाते हुए घुमाया जाता है। हर घर भोजन या उपहार देता है और यह फेरी आर्कटिक सर्दी में कई दिन चलती है।",
+    "ar": "إرثٌ من المبشرين الروس، يُحتفل بعيد الميلاد الأرثوذكسي في قرى السكان الأصليين بألاسكا عبر «التنجيم»: نجمة كبيرة تحمل أيقونة تنتقل من بيت إلى بيت وتُدار بينما تُرتل الترانيم باليوبيكية والسلافونية والإنجليزية. يقدم كل بيت طعامًا أو هدايا، وتستمر الجولات أيامًا في قلب الشتاء القطبي.",
+    "bn": "রুশ মিশনারিদের উত্তরাধিকার, আলাস্কার আদিবাসী গ্রামে অর্থোডক্স বড়দিন পালিত হয় ‘স্টারিং’-এ: আইকন-সাজানো এক বড় তারা ঘরে ঘরে যায়, ইউপিক, স্লাভোনিক ও ইংরেজিতে গানের সঙ্গে ঘোরানো হয়। প্রতি ঘর খাবার বা উপহার দেয়, আর্কটিক শীতে এই পরিক্রমা কয়েক দিন চলে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Russian_Orthodox_Church,_probably_Port_Heiden,_ca_1912_(THWAITES_118).jpeg",
+      "caption": {
+        "fr": "Église orthodoxe d'un village d'Alaska vers 1912"
+      },
+      "role": "contexte",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "XBFDEdJ57Qg"
+    },
+    {
+      "id": "uANxkoD09mI"
+    },
+    {
+      "id": "EEhwdBtxIIw"
+    },
+    {
+      "id": "HHdsfBym0tU"
+    }
+  ],
+  "sources": [
+    "https://www.kyuk.org/arts-culture/2017-01-10/napaskiak-celebrates-slaviq",
+    "https://www.kdlg.org/news/2017-01-13/bristol-bay-celebrates-slaviq",
+    "https://adn.com/alaska-news/rural-alaska/2017/01/11/in-aniak-slaviq-brings-a-week-of-starring-and-songs-for-orthodox-christmas",
+    "https://alaskapublic.org/news/alaska-desk/2026-01-12/russian-orthodox-christmas-brings-hymns-and-starring-to-alaska-native-clinic"
+  ],
+  "featured": true,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}

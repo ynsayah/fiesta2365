@@ -1,0 +1,81 @@
+{
+  "slug": "gynaikokratia-monokklisia",
+  "continent": "europe",
+  "category": "ancestrale",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 41.07,
+    "lng": 23.41
+  },
+  "place": "Monokklisia et Nea Petra, district de Serres (Macédoine-Centrale)",
+  "country": {
+    "fr": "Grèce",
+    "en": "Greece"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-08",
+      "end": "2027-01-08"
+    }
+  ],
+  "rule": "Fixe : 8 janvier (jour de la « Babo », la sage-femme).",
+  "name": {
+    "fr": "Gynaikokratia, le jour où les femmes gouvernent",
+    "en": "Gynaikokratia, the day women rule",
+    "es": "Gynaikokratia, el día en que mandan las mujeres",
+    "pt": "Gynaikokratia, o dia em que as mulheres mandam",
+    "de": "Gynaikokratia, der Tag der Frauenherrschaft",
+    "ru": "Гинекократия — день, когда правят женщины",
+    "zh": "“女权日”：女人当家的一天",
+    "hi": "गिनाइकोक्रातिया, जब महिलाएँ राज करती हैं",
+    "ar": "غينايكوكراتيا، يوم تحكم النساء",
+    "bn": "গিনাইকোক্রাতিয়া, যেদিন নারীরা শাসন করেন"
+  },
+  "description": {
+    "fr": "Chaque 8 janvier, dans quelques villages de Serres venus de Thrace orientale, les femmes reçoivent les clés du village et règnent sur les cafés et la place pendant que les hommes gardent la maison et font le ménage. Elles honorent la « Babo », la plus âgée ou la sage-femme, et tout homme qui s'aventure parmi elles risque d'être aspergé d'eau et de voir ses vêtements vendus aux enchères.",
+    "en": "Every 8 January, in a few Serres villages settled by refugees from Eastern Thrace, women receive the village keys and take over cafés and square while men stay home doing chores. They honour the 'Babo', the eldest woman or midwife, and any man who ventures among them may be doused with water and have his clothes auctioned.",
+    "es": "Cada 8 de enero, en algunos pueblos de Serres fundados por refugiados de Tracia oriental, las mujeres reciben las llaves del pueblo y toman cafés y plaza mientras los hombres se quedan en casa haciendo las tareas. Honran a la «Babo», la mujer más anciana o partera, y el hombre que se acerque puede ser empapado y ver su ropa subastada.",
+    "pt": "Todo 8 de janeiro, em algumas aldeias de Serres fundadas por refugiados da Trácia oriental, as mulheres recebem as chaves da aldeia e tomam cafés e praça enquanto os homens ficam em casa a fazer as tarefas. Honram a «Babo», a mais velha ou parteira, e o homem que se aproximar pode ser molhado e ver as roupas leiloadas.",
+    "de": "Jeden 8. Januar erhalten in einigen Dörfern bei Serres, die von Flüchtlingen aus Ostthrakien gegründet wurden, die Frauen die Dorfschlüssel und beherrschen Cafés und Platz, während die Männer zu Hause den Haushalt machen. Sie ehren die „Babo“, die Älteste oder Hebamme, und jeder Mann, der sich nähert, wird mit Wasser bespritzt und seine Kleider werden versteigert.",
+    "ru": "Каждое 8 января в нескольких сёлах Серре, основанных беженцами из Восточной Фракии, женщины получают ключи от села и занимают кафе и площадь, а мужчины сидят дома и занимаются хозяйством. Женщины чествуют «Бабо» — старейшую или повитуху, а мужчину, рискнувшего подойти, обливают водой и продают его одежду с аукциона.",
+    "zh": "每年1月8日，在塞雷斯几座由东色雷斯难民建立的村庄里，妇女接过村子的钥匙，占领咖啡馆和广场，男人则留在家里做家务。她们向最年长的妇女或接生婆“巴波”致敬；敢靠近的男人会被泼水，衣服还会被拍卖。",
+    "hi": "हर 8 जनवरी को सेरेस के कुछ गाँवों में, जिन्हें पूर्वी थ्रेस के शरणार्थियों ने बसाया, महिलाएँ गाँव की चाबियाँ पाती हैं और कैफ़े व चौक पर राज करती हैं जबकि पुरुष घर का काम करते हैं। वे सबसे बुज़ुर्ग स्त्री या दाई ‘बाबो’ का सम्मान करती हैं; पास आने वाले पुरुष पर पानी डाला जाता है और उसके कपड़े नीलाम होते हैं।",
+    "ar": "في الثامن من يناير من كل عام، وفي بضع قرى بسيريس أسسها لاجئون من تراقيا الشرقية، تتسلم النساء مفاتيح القرية ويحتللن المقاهي والساحة بينما يبقى الرجال في البيوت للأعمال المنزلية. ويكرّمن «بابو»، أكبرهن سنًا أو القابلة، وأي رجل يقترب قد يُرش بالماء وتُباع ملابسه بالمزاد.",
+    "bn": "প্রতি ৮ জানুয়ারি, পূর্ব থ্রেসের শরণার্থীদের গড়া সেরেসের কয়েকটি গ্রামে নারীরা গ্রামের চাবি পান এবং ক্যাফে ও চত্বর দখল করেন, আর পুরুষেরা ঘরে গৃহকাজ করেন। তাঁরা সবচেয়ে প্রবীণা বা ধাত্রী ‘বাবো’-কে সম্মান জানান; কাছে আসা পুরুষকে জলে ভেজানো হয় ও তার পোশাক নিলামে তোলা হয়।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [],
+  "videos": [
+    {
+      "id": "JuSmC2HcFQg"
+    },
+    {
+      "id": "qrZ6_ZmpKp8"
+    },
+    {
+      "id": "OHkKve9d8ug"
+    },
+    {
+      "id": "5XgfWjWPHbI"
+    }
+  ],
+  "sources": [
+    "https://greekreporter.com/?p=154082",
+    "https://en.wikipedia.org/wiki/Monokklisia",
+    "https://www.in.gr/2009/01/06/culture/imera-gynaikokratias-i-8i-ianoyarioy-stis-serres/"
+  ],
+  "featured": true,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}

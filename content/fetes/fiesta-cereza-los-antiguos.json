@@ -1,0 +1,89 @@
+{
+  "slug": "fiesta-cereza-los-antiguos",
+  "continent": "ameriques",
+  "category": "recolte",
+  "fame": "regional",
+  "geo": {
+    "lat": -46.548,
+    "lng": -71.628
+  },
+  "place": "Los Antiguos, lac Buenos Aires (Santa Cruz, Patagonie)",
+  "country": {
+    "fr": "Argentine",
+    "en": "Argentina"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-08",
+      "end": "2027-01-10"
+    }
+  ],
+  "rule": "Début janvier, à la récolte des cerises ; 36e édition en 2027 : concerts les 8 et 9 janvier, jineteada (rodéo gaucho) du 8 au 10.",
+  "name": {
+    "fr": "Fête nationale de la Cerise de Los Antiguos",
+    "en": "National Cherry Festival of Los Antiguos",
+    "es": "Fiesta Nacional de la Cereza de Los Antiguos",
+    "pt": "Festa Nacional da Cereja de Los Antiguos",
+    "de": "Nationales Kirschenfest von Los Antiguos",
+    "ru": "Национальный праздник черешни в Лос-Антигуос",
+    "zh": "洛斯安蒂古奥斯全国樱桃节",
+    "hi": "लॉस एंतीगुओस का राष्ट्रीय चेरी उत्सव",
+    "ar": "المهرجان الوطني للكرز في لوس أنتيغوس",
+    "bn": "লস আন্তিগুয়োসের জাতীয় চেরি উৎসব"
+  },
+  "description": {
+    "fr": "Au bout de la Patagonie, dans une oasis abritée du vent au bord du lac Buenos Aires, le village fête la récolte de ses cerises parmi les plus australes du monde. Vergers ouverts, chamamé et folklore sur scène, artisanat et rodéo gaucho (jineteada) rassemblent toute la steppe.",
+    "en": "At the far end of Patagonia, in a wind-sheltered oasis on Lake Buenos Aires, the village celebrates the harvest of some of the world's southernmost cherries. Open orchards, chamamé and folk music on stage, crafts and a gaucho rodeo (jineteada) draw people from across the steppe.",
+    "es": "En el confín de la Patagonia, en un oasis al reparo del viento junto al lago Buenos Aires, el pueblo celebra la cosecha de unas de las cerezas más australes del mundo. Chacras abiertas, chamamé y folclore, artesanías y jineteada reúnen a toda la estepa.",
+    "pt": "No extremo da Patagônia, num oásis abrigado do vento junto ao lago Buenos Aires, a vila celebra a colheita de algumas das cerejas mais austrais do mundo. Pomares abertos, chamamé e folclore no palco, artesanato e rodeio gaúcho (jineteada) reúnem toda a estepe.",
+    "de": "Am Ende Patagoniens, in einer windgeschützten Oase am Lago Buenos Aires, feiert das Dorf die Ernte einiger der südlichsten Kirschen der Welt. Offene Obstgärten, Chamamé und Folklore auf der Bühne, Kunsthandwerk und Gaucho-Rodeo (Jineteada) locken die ganze Steppe an.",
+    "ru": "На краю Патагонии, в защищённом от ветра оазисе у озера Буэнос-Айрес, посёлок празднует сбор одной из самых южных черешен мира. Открытые сады, чамаме и фольклор на сцене, ремёсла и гаучо-родео (хинетеада) собирают всю степь.",
+    "zh": "在巴塔哥尼亚尽头、布宜诺斯艾利斯湖畔一片避风的绿洲里，小镇庆祝世界最南端樱桃之一的丰收。开放的果园、舞台上的查马梅与民谣、手工艺和高乔驯马赛吸引着整个草原的人们。",
+    "hi": "पैटागोनिया के छोर पर, ब्यूनस आयर्स झील किनारे हवा से बचे एक नख़लिस्तान में यह क़स्बा दुनिया की सबसे दक्षिणी चेरी की फ़सल का जश्न मनाता है। खुले बाग़, मंच पर चामामे और लोकसंगीत, हस्तशिल्प और गाउचो रोडियो (हिनेतेआदा) पूरे स्टेपी को खींच लाते हैं।",
+    "ar": "في أقصى باتاغونيا، في واحة محمية من الرياح على ضفاف بحيرة بوينس آيرس، تحتفل البلدة بحصاد واحد من أبعد الكرز جنوبًا في العالم. بساتين مفتوحة وموسيقى التشاماميه والفولكلور على المسرح وحرف يدوية وروديو الغاوتشو تجمع أهل السهوب.",
+    "bn": "পাতাগোনিয়ার শেষ প্রান্তে, বুয়েনোস আইরেস হ্রদের ধারে হাওয়া-আড়াল এক মরূদ্যানে গ্রামটি বিশ্বের দক্ষিণতম চেরির ফসল উদযাপন করে। খোলা বাগান, মঞ্চে চামামে ও লোকগান, হস্তশিল্প আর গাউচো রোডিও (হিনেতেয়াদা) গোটা স্তেপকে টানে।"
+  },
+  "translations_machine": [
+    "es",
+    "pt",
+    "de",
+    "ru",
+    "zh",
+    "hi",
+    "ar",
+    "bn"
+  ],
+  "photos": [
+    {
+      "file": "Los_Antiguos.JPG",
+      "caption": {
+        "fr": "Los Antiguos, au bord du lac Buenos Aires"
+      },
+      "role": "lieu",
+      "license": "voir la page Commons"
+    }
+  ],
+  "videos": [
+    {
+      "id": "LueAeydSEBw"
+    },
+    {
+      "id": "90KG0ovwP9k"
+    },
+    {
+      "id": "-C5mvmSo_oE"
+    },
+    {
+      "id": "DYh89IbdALU"
+    }
+  ],
+  "sources": [
+    "https://www.interpatagonia.com/noticias/2026/11/06/154-la-fiesta-nacional-de-la-cereza-ya-tiene-grilla-musica-el-8-y-9-de-enero-y-jineteada-hasta-el-10",
+    "https://www.interpatagonia.com/losantiguos/fiesta-nacional-cereza.html"
+  ],
+  "featured": false,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "sominsai-koshio-hanamaki",
+  "continent": "asie",
+  "category": "religieuse",
+  "fame": "confidentiel",
+  "geo": {
+    "lat": 39.428,
+    "lng": 141.129
+  },
+  "place": "Sanctuaire Koshiō, Hanamaki (Iwate)",
+  "country": {
+    "fr": "Japon",
+    "en": "Japan"
+  },
+  "dates": [
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end": "2027-01-02"
+    }
+  ],
+  "rule": "1er et 2 janvier (Nouvel An) ; la lutte pour le sac sacré a lieu dans la nuit du 2 janvier.",
+  "name": {
+    "fr": "Sominsai du sanctuaire Koshiō à Hanamaki",
+    "en": "Koshio Shrine Sominsai in Hanamaki"
+  },
+  "description": {
+    "fr": "Alors que le célèbre Sominsai d'Ōshū a disparu en 2024, celui du sanctuaire Koshiō perpétue le rite : des hommes presque nus se purifient à l'eau glacée dans la nuit d'hiver, puis se disputent le « sac de Somin » rempli d'amulettes, gage de bonne récolte et de santé pour l'année.",
+    "en": "While Ōshū's famous Sominsai ended in 2024, the Koshio Shrine keeps the rite alive: nearly naked men purify themselves with icy water in the winter night, then scramble for the 'Somin bag' filled with charms, a pledge of good harvest and health for the year."
+  },
+  "photos": [],
+  "videos": [
+    {
+      "id": "giBWK7VZSXI"
+    },
+    {
+      "id": "gy2df5NhZiI"
+    },
+    {
+      "id": "uZAC-t44094"
+    }
+  ],
+  "sources": [
+    "https://www.japan-experience.com/all-about-japan/events-festivals/event-calendar-december-january-2026-2027"
+  ],
+  "featured": false,
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "by": "agent"
+}
