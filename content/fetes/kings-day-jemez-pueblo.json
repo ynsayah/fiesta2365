@@ -25,8 +25,8 @@
     "en": "Kings Day and the governors' canes at Jemez Pueblo"
   },
   "description": {
-    "fr": "Le 6 janvier, de nombreux pueblos du Nouveau-Mexique installent leurs nouveaux gouverneurs : les cannes d'autorité espagnole, mexicaine et celle offerte par Lincoln en 1864 leur sont remises à la messe. Sur la place de Jemez, danses de l'aigle, du bison et du cerf se succèdent toute la journée. Photos et enregistrements y sont souvent interdits : renseignez-vous auprès du pueblo.",
-    "en": "On 6 January many New Mexico pueblos install their new governors: the Spanish, Mexican and 1864 Lincoln canes of office are handed over at Mass. On Jemez plaza, eagle, buffalo and deer dances follow one another all day. Photography and recording are often forbidden: check with the pueblo."
+    "fr": "Le 6 janvier, de nombreux pueblos du Nouveau-Mexique honorent leurs nouveaux gouverneurs, qui reçoivent, le plus souvent à la messe, les cannes d'autorité d'origine espagnole, mexicaine et celle offerte par Lincoln en 1863-1864. À Jemez, des danses de l'aigle, du bison et du cerf marquent la journée, certaines dans les kivas, fermées aux visiteurs. Photos, croquis et enregistrements sont interdits : renseignez-vous auprès du pueblo.",
+    "en": "On 6 January many New Mexico pueblos honour their new governors, who receive, usually at Mass, the Spanish and Mexican canes of office and the one given by Lincoln in 1863-64. At Jemez, eagle, buffalo and deer dances mark the day, some inside kivas closed to visitors. Photography, sketching and recording are forbidden: check with the pueblo."
   },
   "photos": [
     {
@@ -50,10 +50,82 @@
   "sources": [
     "https://www.nativenewsonline.net/sovereignty/three-kings-day-feast-honors-pueblo-self-governance-rooted-in-pre-colonial-traditions",
     "https://www.newmexico.org/native-culture/feast-days/",
-    "https://indianpueblo.org/?p=93235"
+    "https://indianpueblo.org/?p=93235",
+    "https://nativenewsonline.net/sovereignty/three-kings-day-feast-honors-pueblo-self-governance-rooted-in-pre-colonial-traditions/",
+    "https://indianpueblo.org/happy-new-year/",
+    "https://www.jemezpueblo.org/visit/visitor-etiquette/",
+    "https://www.newmexico.org/native-culture/native-communities/jemez-pueblo/"
   ],
   "featured": false,
   "added": "2027-01-01",
   "updated": "2027-01-01",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "kings-day-jemez-pueblo.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Aube d'hiver sur la vallée de la Jemez : maisons d'adobe anonymes et fours en dôme au pied des mesas de grès rouge, fumées de piñon dans l'air froid, le jour des Rois"
+    },
+    "palette": [
+      "#a8452d",
+      "#d98c5f",
+      "#e9c9a8",
+      "#5b6b52",
+      "#7fa3c7"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Le 6 janvier, au pied des mesas rouges, un pueblo habituellement fermé aux visiteurs s'ouvre pour saluer ses nouveaux gouverneurs, porteurs de cannes vieilles de plusieurs générations.",
+      "type": "investiture des nouveaux dirigeants tribaux et fête des Rois (cérémonie autochtone et catholique)",
+      "lieu": {
+        "ville": "Jemez Pueblo (Walatowa)",
+        "region": "Nouveau-Mexique",
+        "pays": "États-Unis",
+        "contexte": "Village entouré de mesas de grès rouge, porte du cañon de San Diego ; en janvier, hiver de haut désert, froid, neige possible."
+      },
+      "dates": {
+        "texte": "Mercredi 6 janvier 2027 ; ouverture aux visiteurs à confirmer auprès du pueblo.",
+        "regle": "Date fixe : le 6 janvier, jour des Rois, quand de nombreux pueblos honorent leurs nouveaux responsables."
+      },
+      "resume": "Dans les pueblos du Nouveau-Mexique, la nouvelle année apporte de nouveaux gouverneurs, en général pour un an. Dans la plupart d'entre eux, une messe le matin du 6 janvier accompagne la remise des cannes d'autorité, symboles de justice, de responsabilité et de souveraineté. Des danses de l'aigle, du bison et du cerf honorent ensuite les élus. Ce sont des cérémonies religieuses, pas un spectacle : photos, croquis et enregistrements sont interdits à Jemez.",
+      "moment": "Au matin froid du 6 janvier, la fumée des cheminées monte entre les maisons d'adobe au pied des falaises rouges, tandis que le village s'éveille pour la fête.",
+      "moments": [
+        {
+          "quand": "Matin",
+          "titre": "La messe et les cannes",
+          "texte": "Dans la plupart des pueblos, les nouveaux responsables reçoivent les cannes bénies au cours d'une messe ; le déroulé exact à Jemez est à confirmer."
+        },
+        {
+          "quand": "Dans la journée",
+          "titre": "Les danses d'hommage",
+          "texte": "À Jemez, la presse autochtone décrit les danseurs de l'aigle achevant leur prière sur la place, puis des danses du bison et du cerf dans les kivas ; les kivas sont interdites aux visiteurs."
+        },
+        {
+          "quand": "Dans la journée",
+          "titre": "L'accueil des invités",
+          "texte": "Le pueblo reçoit des représentants officiels venus rencontrer la nouvelle équipe ; on n'entre chez un habitant que sur invitation."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Environ 1 h de route depuis Albuquerque. Passez d'abord par le Walatowa Welcome Center ou téléphonez (+1 575 834 7235) : les horaires peuvent changer et l'accès être fermé sans préavis."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le matin du 6 janvier, si le pueblo confirme qu'il accueille le public ce jour-là."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Photo, vidéo, son, croquis interdits, de même que drones et téléphones au village (appareils confisqués, amendes). N'applaudissez pas, ne parlez pas aux danseurs, n'approchez pas des kivas ni du cimetière, n'escaladez rien ; ni alcool, ni armes, ni animaux."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements très chauds et sobres, chaussures pour sol froid ou boueux."
+        }
+      ],
+      "le_saviez_vous": "En 1863, le président Lincoln fit offrir aux dix-neuf pueblos des cannes à pommeau d'argent gravées à son nom (remises vers 1864) ; elles accompagnent encore les cannes d'origine espagnole et mexicaine."
+    }
+  }
 }

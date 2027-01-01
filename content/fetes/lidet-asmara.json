@@ -53,10 +53,89 @@
   ],
   "sources": [
     "https://whychristmas.com/cultures/eritrea",
-    "https://officeholidays.com/holidays/eritrea/orthodox-christmas"
+    "https://officeholidays.com/holidays/eritrea/orthodox-christmas",
+    "https://www.whychristmas.com/cultures/eritrea",
+    "https://shabait.com/2017/12/23/good-tidings-of-great-joy/",
+    "https://files.eric.ed.gov/fulltext/ED356682.pdf",
+    "https://en.wikipedia.org/wiki/Enda_Mariam_Cathedral,_Asmara",
+    "https://thelongestchristmas.com/capitals/asmara/",
+    "https://www.youtube.com/watch?v=6F8wOnDEI3I"
   ],
   "featured": false,
   "added": "2027-01-01",
   "updated": "2027-01-01",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "lidet-asmara.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Aube de Lidet à Asmara : au sortir de la veillée de Noël, les fidèles drapés de blanc emplissent le parvis d'Enda Mariam, entre les deux tours de brique et de pierre"
+    },
+    "palette": [
+      "#f6f1e7",
+      "#a34a32",
+      "#b8a88f",
+      "#23395d",
+      "#e0a83a"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Après une nuit de chants en guèze, Asmara se couvre de blanc à l'aube, puis les maisons embaument l'herbe fraîche, l'encens et le café.",
+      "type": "fête religieuse : Noël orthodoxe tewahedo",
+      "lieu": {
+        "ville": "Asmara",
+        "region": "Maekel (hauts plateaux)",
+        "pays": "Érythrée",
+        "contexte": "Capitale d'altitude (environ 2 300 m), au centre classé à l'UNESCO pour son architecture des années 1930 ; en janvier, saison sèche, soleil le jour et nuits fraîches."
+      },
+      "dates": {
+        "texte": "Veillée le mercredi 6 janvier 2027, Noël le jeudi 7 janvier.",
+        "regle": "Date fixe : 29 tahsas du calendrier guèze, soit le 7 janvier grégorien."
+      },
+      "resume": "Lidet est, après Pâques, la plus grande fête des orthodoxes érythréens. Il clôt quarante jours de jeûne sans produits animaux. Les fidèles, en blanc, suivent à l'église la liturgie en guèze, hommes et femmes séparés. Puis vient le repas de famille : ragoût épicé (zigni ou tsebhi), injera et bière maison, la swa.",
+      "moment": "À l'aube, la foule drapée de châles blancs sort de la veillée devant les deux tours rayées de brique et de pierre de la cathédrale Enda Mariam.",
+      "moments": [
+        {
+          "quand": "6 janvier, journée",
+          "titre": "Les préparatifs",
+          "texte": "On achète l'animal au marché, on brasse la swa et l'on prépare le repas."
+        },
+        {
+          "quand": "Nuit du 6 au 7",
+          "titre": "La veillée",
+          "texte": "Lectures en guèze et chants au rythme des tambours et des cymbales ; certains viennent le soir, d'autres très tôt le matin."
+        },
+        {
+          "quand": "7 janvier, matin",
+          "titre": "La rupture du jeûne",
+          "texte": "Au retour, de l'herbe verte (setti) est répandue au sol, l'encens brûle, un aîné prie et l'on partage zigni et injera."
+        },
+        {
+          "quand": "7 janvier, après le repas",
+          "titre": "Café et visites",
+          "texte": "Café servi avec pop-corn ou pain himbasha ; parents et amis se rendent visite, les enfants portent des habits neufs."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Vol vers Asmara ; visa à obtenir à l'avance et autorisation souvent exigée pour sortir de la capitale : vérifiez auprès de l'ambassade et des conseils aux voyageurs."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La nuit du 6 et l'aube du 7, autour d'Enda Mariam."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Déchaussez-vous à l'entrée de l'église, respectez la séparation hommes et femmes, restez discret pendant l'office ; demandez avant de photographier et évitez bâtiments officiels et militaires."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue couvrante, châle clair (indispensable pour la tête des femmes), couche chaude pour la nuit, chaussures faciles à retirer."
+        }
+      ],
+      "le_saviez_vous": "Les murs d'Enda Mariam alternent brique et pierre, avec des bouts de poutres saillants surnommés « têtes de singe » : un hommage à l'architecture antique d'Aksoum."
+    }
+  }
 }

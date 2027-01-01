@@ -5,8 +5,8 @@
     "en": "Hala Muscat winter festival"
   },
   "description": {
-    "fr": "Successeur des « Nuits de Mascate », ce festival d'hiver ouvre le 1er janvier dans les grands parcs de la capitale omanaise (Amerat, Al Naseem) et sur les plages de Seeb : villages du patrimoine où artisans et familles vendent halwa, encens et tissages, danses traditionnelles, feux d'artifice et spectacles. L'édition 2027, plus longue, dure jusqu'à la mi-mars.",
-    "en": "Successor to 'Muscat Nights', this winter festival opens on 1 January in the big parks of the Omani capital (Amerat, Al Naseem) and on the beaches of Seeb: heritage villages where craftspeople and families sell halwa, frankincense and weaving, traditional dances, fireworks and shows. The longer 2027 edition runs until mid-March."
+    "fr": "Héritier des « Nuits de Mascate », ce festival d'hiver de la capitale omanaise se tient du 1er janvier au 13 mars 2027 sur plusieurs sites : Winterland et son village du patrimoine au parc d'Al Amerat (24 décembre-31 janvier), village chinois au parc Al Naseem, plage de Sur Al Hadid à Seeb, Wadi Al Khoudh et téléphérique de Mutrah, avec artisanat, spectacles, drones et feux d'artifice.",
+    "en": "Successor to 'Muscat Nights', the Omani capital's winter festival runs from 1 January to 13 March 2027 across several sites: Winterland with its heritage village in Al Amerat Park (24 December to 31 January), a Chinese Village in Al Naseem Park, Sur Al Hadid beach in Seeb, Wadi Al Khoudh and the Muttrah cable car, with crafts, shows, drones and fireworks."
   },
   "country": {
     "fr": "Oman",
@@ -59,10 +59,90 @@
   ],
   "sources": [
     "https://timesofoman.com/article/180047-hala-muscat-2027-to-kick-off-on-1-january-with-extended-winter-programme",
-    "https://www.omanobserver.om/article/1200822/oman/hala-muscat-to-promote-oman-as-winter-destination"
+    "https://www.omanobserver.om/article/1200822/oman/hala-muscat-to-promote-oman-as-winter-destination",
+    "https://www.omanobserver.om/article/1201821/oman/hala-muscat-begins-on-jan-1-as-winterland-draws-crowds",
+    "https://bestofmuscat.com/hala-muscat-2027/",
+    "https://www.omanobserver.om/article/1163903/oman/celebration-of-omani-heritage-at-muscat-nights-festival",
+    "https://timesofoman.com/article/167813-muscat-nights-2026-events-attract-nearly-2mn-visitors",
+    "https://www.fm.gov.om/en/visitors/travel-advice-for-visitors/",
+    "https://www.youtube.com/watch?v=vzxtQO_6T78",
+    "https://www.youtube.com/watch?v=uHXq35ZHLDs"
   ],
   "featured": false,
   "added": "2026-12-26",
-  "updated": "2026-12-26",
-  "by": "agent"
+  "updated": "2027-01-01",
+  "by": "agent",
+  "illustration": {
+    "file": "hala-muscat.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Hala Muscat au crépuscule, au village du patrimoine d'Al Amerat : une ligne d'hommes en dishdasha danse la razha, sabres levés, au son des tambours, tandis qu'un artisan remue le halwa dans un grand chaudron de cuivre"
+    },
+    "palette": [
+      "#1f2f5c",
+      "#e0893a",
+      "#f2ead8",
+      "#8c3b1f",
+      "#2f6f5e"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Quand l'hiver rend les soirées douces, Mascate sort au parc et à la plage pour 72 jours de fête, entre artisanat omanais, drones lumineux et feux d'artifice.",
+      "type": "festival d'hiver municipal (culture, patrimoine, familles, loisirs)",
+      "lieu": {
+        "ville": "Mascate",
+        "region": "Gouvernorat de Mascate",
+        "pays": "Oman",
+        "contexte": "Capitale serrée entre montagnes rocheuses et mer d'Oman ; de janvier à mars, c'est la saison douce et sèche en général, aux soirées fraîches et parfois venteuses."
+      },
+      "dates": {
+        "texte": "Du 1er janvier au 13 mars 2027 (72 jours). Le village Winterland d'Al Amerat a ouvert dès le 24 décembre 2026 et ferme le 31 janvier. Dates 2028 non annoncées.",
+        "regle": "Fixée chaque année par la municipalité de Mascate, avec un lancement le 1er janvier."
+      },
+      "resume": "Héritier des « Nuits de Mascate », Hala Muscat répartit en 2027 ses animations sur plusieurs sites. Al Amerat accueille Winterland, avec cirque, manèges, spectacles de drones et village du patrimoine ; Al Naseem un village chinois ; la plage de Sur Al Hadid, à Seeb, des sports et des soirées musicales ; Wadi Al Khoudh des jeux de lumière et du tout-terrain ; le téléphérique de Mutrah des feux d'artifice, des drones et de la musique. Le ramadan, attendu vers le 8 février 2027 (selon la lune), tombe pendant le festival : les horaires et le programme peuvent alors changer.",
+      "moment": "À la tombée du soir au village du patrimoine d'Al Amerat : les danseurs de la razha lèvent leurs sabres au rythme des tambours, à côté du halwa qui mijote dans un grand chaudron de cuivre.",
+      "moments": [
+        {
+          "quand": "24 décembre-31 janvier, dès 16 h",
+          "titre": "Winterland à Al Amerat",
+          "texte": "Palmiers illuminés, cirque, manèges, cinéma en plein air, drones et village du patrimoine."
+        },
+        {
+          "quand": "En soirée",
+          "titre": "Le patrimoine vivant",
+          "texte": "Lors des éditions précédentes, le village du patrimoine montrait tissage, orfèvrerie, poignards, eau de rose, encens et vannerie de palme, avec les danses razha et azi ; détail 2027 à confirmer."
+        },
+        {
+          "quand": "Dès le 1er janvier",
+          "titre": "La plage et le village chinois",
+          "texte": "Sports et musique à Sur Al Hadid (Seeb) ; spectacles mêlant cultures omanaise et chinoise et drones au parc Al Naseem."
+        },
+        {
+          "quand": "Dates à préciser",
+          "titre": "Feux d'artifice à Mutrah",
+          "texte": "Feux d'artifice et drones annoncés aux stations du téléphérique de Mutrah."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Aéroport international de Mascate, puis voiture ou taxi : les sites sont très éloignés les uns des autres. Choisissez un site par soirée et arrivez tôt, le stationnement se remplit vite."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "En janvier, vers 16 h à l'ouverture, pour profiter de la lumière du soir ; les soirs de semaine sont en principe plus calmes que le week-end (jeudi à samedi). Vérifiez horaires et tarifs sur les canaux de la municipalité."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Demandez la permission avant de photographier les personnes ; faire voler un drone sans licence est interdit. Pendant le ramadan, ne mangez, ne buvez et ne fumez pas en public de jour."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue décente et ample, épaules et genoux couverts, y compris hors des lieux religieux ; une petite laine pour la soirée et des chaussures confortables."
+        }
+      ],
+      "le_saviez_vous": "L'édition précédente, encore nommée « Muscat Nights » et ouverte le 1er janvier 2026, a attiré près de deux millions de visiteurs, avec 168 événements répartis sur 24 sites."
+    }
+  }
 }

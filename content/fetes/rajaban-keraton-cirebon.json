@@ -33,16 +33,8 @@
     "bn": "রাজাবান, চিরেবোনের প্রাসাদে ইসরা ও মেরাজ"
   },
   "description": {
-    "fr": "Les deux palais des sultans de Cirebon commémorent le voyage nocturne du Prophète selon un cérémonial hérité du XVe siècle. À Kasepuhan, l'après-midi, fidèles vêtus de blanc se réunissent au petit oratoire Langgar Alit pour la lecture et le repas partagé ; à Kanoman, le soir, prières et sermon au Langgar Agung s'achèvent par la poignée de main du sultan.",
-    "en": "The two sultans' palaces of Cirebon commemorate the Prophet's night journey with a ceremonial inherited from the 15th century. At Kasepuhan, in the afternoon, white-clad faithful gather in the small Langgar Alit oratory for readings and a shared meal; at Kanoman, in the evening, prayers and a sermon at the Langgar Agung end with the sultan shaking hands.",
-    "es": "Los dos palacios de los sultanes de Cirebon conmemoran el viaje nocturno del Profeta con un ceremonial heredado del siglo XV. En Kasepuhan, por la tarde, fieles vestidos de blanco se reúnen en el oratorio Langgar Alit para lecturas y comida compartida; en Kanoman, por la noche, oraciones y sermón en el Langgar Agung terminan con el apretón de manos del sultán.",
-    "pt": "Os dois palácios dos sultões de Cirebon comemoram a viagem noturna do Profeta com um cerimonial herdado do século XV. Em Kasepuhan, à tarde, fiéis vestidos de branco reúnem-se no oratório Langgar Alit para leituras e refeição partilhada; em Kanoman, à noite, orações e sermão no Langgar Agung terminam com o aperto de mão do sultão.",
-    "de": "Die beiden Sultanspaläste von Cirebon begehen die Nachtreise des Propheten mit einem Zeremoniell aus dem 15. Jahrhundert. In Kasepuhan versammeln sich nachmittags weiß gekleidete Gläubige im kleinen Gebetshaus Langgar Alit zu Lesung und gemeinsamem Mahl; in Kanoman enden abends Gebete und Predigt im Langgar Agung mit dem Handschlag des Sultans.",
-    "ru": "Два султанских дворца Чиребона отмечают ночное путешествие Пророка по церемониалу, унаследованному с XV века. В Касепухане днём верующие в белом собираются в маленькой молельне Лангар-Алит для чтений и общей трапезы; в Каномане вечером молитвы и проповедь в Лангар-Агунг завершаются рукопожатием султана.",
-    "zh": "井里汶的两座苏丹王宫依照15世纪传下的礼仪纪念先知的夜行登霄。下午在卡塞普汉宫，身着白衣的信众聚集在小礼拜堂朗加尔阿利特诵经、共餐；晚上在卡诺曼宫，朗加尔阿贡的祈祷与讲道以苏丹逐一握手告终。",
-    "hi": "सिरेबोन के सुल्तानों के दोनों महल पंद्रहवीं सदी से चले आ रहे विधान से पैग़ंबर की रात्रि-यात्रा की याद मनाते हैं। कासेपुहान में दोपहर को सफ़ेद वस्त्रों में श्रद्धालु छोटे लंगार अलित में पाठ और सामूहिक भोजन के लिए जुटते हैं; कानोमान में शाम को लंगार अगुंग में प्रार्थना और प्रवचन सुल्तान से हाथ मिलाने पर ख़त्म होते हैं।",
-    "ar": "يحيي قصرا سلاطين شيريبون ذكرى الإسراء والمعراج بمراسم موروثة من القرن الخامس عشر. في كاسيبوهان، بعد الظهر، يجتمع المؤمنون بثياب بيضاء في مصلى لانغار أليت للقراءة والطعام المشترك؛ وفي كانومان، مساءً، تُختتم الصلوات والموعظة في لانغار أغونغ بمصافحة السلطان.",
-    "bn": "চিরেবোনের দুই সুলতানি প্রাসাদ পঞ্চদশ শতকের আচারে নবীর রাত্রিযাত্রা স্মরণ করে। কাসেপুহানে বিকেলে সাদা পোশাকে ভক্তরা ছোট লাঙ্গার আলিতে পাঠ ও একসঙ্গে খাওয়ার জন্য জড়ো হন; কানোমানে সন্ধ্যায় লাঙ্গার আগুঙে প্রার্থনা ও বয়ান শেষ হয় সুলতানের করমর্দনে।"
+    "fr": "Les palais des sultans de Cirebon commémorent le voyage nocturne du Prophète. À Kasepuhan, l'après-midi, famille du kraton, anciens et invités se réunissent pour un enseignement et des prières avant de partager le nasi bogana ; longtemps tenue au petit oratoire Langgar Alit, la cérémonie s'est déplacée en 2026 au Bangsal Pringgadani. À Kanoman, la veillée du 27 rajab associe prières aux ancêtres, lecture d'un récit ancien de l'ascension et repas.",
+    "en": "The sultans' palaces of Cirebon commemorate the Prophet's night journey. At Kasepuhan, in the afternoon, palace family, elders and guests gather for teaching and prayers before sharing nasi bogana; long held in the small Langgar Alit oratory, the ceremony moved to the Bangsal Pringgadani in 2026. At Kanoman, the evening of 27 Rajab combines prayers for the ancestors, a reading of an old account of the ascension and a meal."
   },
   "translations_machine": [
     "es",
@@ -83,10 +75,95 @@
   "sources": [
     "https://www.detik.com/jabar/jabar-gaskeun/d-7738336/rajaban-tradisi-dua-keraton-di-cirebon-peringati-isra-miraj",
     "https://www.cnnindonesia.com/edukasi/20261223091044-561-1442108/tanggal-berapa-isra-miraj-2027-cek-jadwal-dan-amalan-sunnahnya",
-    "https://www.goodnewsfromindonesia.id/indonesiana/sosial-budaya/rajaban-tradisi-kesultanan-kanoman-cirebon-untuk-memperingati-isra-miraj"
+    "https://www.goodnewsfromindonesia.id/indonesiana/sosial-budaya/rajaban-tradisi-kesultanan-kanoman-cirebon-untuk-memperingati-isra-miraj",
+    "https://www.e-satu.com/2026/01/rajaban-cara-keraton-kasepuhan-cirebon.html",
+    "https://www.detik.com/jabar/cirebon-raya/d-8310841/melihat-peringatan-isra-miraj-di-keraton-kasepuhan-lewat-tradisi-rajaban",
+    "https://ciremaitoday.com/ragam/keraton-kasepuhan-gelar-rajaban-peringati-isra-miraj-di-bangsal-pringgadani/",
+    "https://travel.kompas.com/read/2023/02/19/200800127/tradisi-isra-miraj-di-keraton-kasepuhan-cirebon-momen-refleksi-doa-leluhur",
+    "https://repository.syekhnurjati.ac.id/8253/1/Nilai-nilai%20filosofif%20dalam%20tradisi%20Rajaban....pdf",
+    "https://www.goodnewsfromindonesia.id/2025/01/26/rajaban-tradisi-kesultanan-kanoman-cirebon-untuk-memperingati-isra-miraj",
+    "https://www.youtube.com/watch?v=taFommpRmyA"
   ],
   "featured": false,
   "added": "2027-01-01",
   "updated": "2027-01-01",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "rajaban-keraton-cirebon.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Veillée de Rajaban dans l'oratoire d'un palais de Cirebon : assis en tailleur, le lecteur récite le manuscrit de l'ascension à la lueur de quatre lampes à huile, devant l'assemblée assise sur des nattes"
+    },
+    "palette": [
+      "#1c2a3a",
+      "#e0a43a",
+      "#b5512f",
+      "#f1e9d8",
+      "#2f5d50"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "À Cirebon, le voyage nocturne du Prophète se raconte encore dans l'enceinte des palais des sultans, avant un riz jaune partagé entre tous.",
+      "type": "commémoration islamique de cour (Isra Mi'raj)",
+      "lieu": {
+        "ville": "Cirebon",
+        "region": "Java-Ouest",
+        "pays": "Indonésie",
+        "contexte": "Port de la côte nord de Java ; en janvier, saison des pluies, chaleur humide et averses fréquentes."
+      },
+      "dates": {
+        "texte": "Autour du mardi 5 janvier 2027 (27 rajab selon le calendrier officiel) ; une cérémonie de nuit pourrait se tenir la veille au soir, le 4. Fin décembre 2027 pour l'édition suivante. Dates et heures à confirmer auprès des palais.",
+        "regle": "27 rajab du calendrier hégirien, lunaire : la date recule d'environ onze jours chaque année."
+      },
+      "resume": "Rajaban, du nom du mois de rajab, commémore l'Isra Mi'raj, le voyage nocturne et l'ascension du Prophète. Au palais Kasepuhan, famille du kraton, anciens et invités se réunissent l'après-midi pour un enseignement et des prières, puis reçoivent le nasi bogana, riz accompagné de tofu, tempeh, pommes de terre et autres garnitures. Au palais Kanoman, la veillée du 27 rajab est marquée par des prières aux ancêtres et la lecture d'un récit ancien de l'ascension. En 2026, Kasepuhan a déplacé la cérémonie du petit Langgar Alit au pavillon Bangsal Pringgadani, plus vaste.",
+      "moment": "À la lueur de quatre lampes à huile, le dignitaire religieux du palais lit le manuscrit de l'ascension posé sur un coussin, devant l'assemblée assise sur des nattes.",
+      "moments": [
+        {
+          "quand": "24 au 26 rajab",
+          "titre": "Les cuisines du palais",
+          "texte": "À Kanoman, on prépare le repas rituel dans les jours qui précèdent."
+        },
+        {
+          "quand": "27 rajab, après l'asar",
+          "titre": "Rajaban à Kasepuhan",
+          "texte": "Enseignement, prières pour les ancêtres qui ont diffusé l'islam à Cirebon, puis distribution du nasi bogana."
+        },
+        {
+          "quand": "Nuit du 27 rajab, après l'isha",
+          "titre": "La veillée de Kanoman",
+          "texte": "Les serviteurs du palais annoncent que tout est prêt ; le penghulu, puis le sultan et sa famille prennent place pour le tawasul, prières d'intercession."
+        },
+        {
+          "quand": "Ensuite",
+          "titre": "La lecture du Babad Isra Mi'raj",
+          "texte": "Le penghulu lit un texte de 77 pages en vieux cirebonais, écrit en caractères arabes (pegon)."
+        },
+        {
+          "quand": "En clôture",
+          "titre": "Le repas partagé",
+          "texte": "Après la prière, le sultan se retire et le public reste pour manger."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Cirebon est reliée à Jakarta par le train (environ trois heures). Les deux palais sont en ville, proches l'un de l'autre."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "La fin d'après-midi à Kasepuhan, la soirée à Kanoman ; renseignez-vous sur place, les lieux et horaires peuvent changer."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Cérémonie de prière : l'accès des visiteurs n'est pas garanti, demandez l'autorisation au palais. Asseyez-vous où l'on vous l'indique, déchaussez-vous dans les lieux de prière, pas de flash ni de photos rapprochées pendant les prières."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements longs et sobres, foulard pour les femmes recommandé, sandales faciles à retirer, parapluie."
+        }
+      ],
+      "le_saviez_vous": "À Kanoman, le nasi bogana prend la forme d'un cône de riz qui cache un poulet à l'intérieur, invitation à ne pas courir sans fin après les biens de ce monde."
+    }
+  }
 }

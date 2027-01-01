@@ -15,18 +15,18 @@
   "dates": [
     {
       "year": 2027,
-      "start": "2027-01-01",
+      "start": "2027-01-02",
       "end": "2027-01-02"
     }
   ],
-  "rule": "1er et 2 janvier (Nouvel An) ; la lutte pour le sac sacré a lieu dans la nuit du 2 janvier.",
+  "rule": "2 janvier : seule la cérémonie shinto est maintenue ; la lutte pour le sac de Somin n'a plus lieu (office de tourisme de Hanamaki).",
   "name": {
     "fr": "Sominsai du sanctuaire Koshiō à Hanamaki",
     "en": "Koshio Shrine Sominsai in Hanamaki"
   },
   "description": {
-    "fr": "Alors que le célèbre Sominsai d'Ōshū a disparu en 2024, celui du sanctuaire Koshiō perpétue le rite : des hommes presque nus se purifient à l'eau glacée dans la nuit d'hiver, puis se disputent le « sac de Somin » rempli d'amulettes, gage de bonne récolte et de santé pour l'année.",
-    "en": "While Ōshū's famous Sominsai ended in 2024, the Koshio Shrine keeps the rite alive: nearly naked men purify themselves with icy water in the winter night, then scramble for the 'Somin bag' filled with charms, a pledge of good harvest and health for the year."
+    "fr": "Le Sominsai du sanctuaire Koshiō, né en 1865 après une épidémie, voyait des hommes en pagne se disputer dans le froid des sacs d'amulettes. La fête a pris fin (dissolution de son association de sauvegarde annoncée en juillet 2025) : la mêlée n'a plus lieu et seule la cérémonie shinto du 2 janvier est maintenue.",
+    "en": "The Koshio Shrine Sominsai, born in 1865 after an epidemic, saw loincloth-clad men scramble in the cold for bags of charms. The festival has ended (the dissolution of its preservation society was reported in July 2025): the scramble no longer takes place and only the Shinto ceremony on 2 January remains."
   },
   "photos": [],
   "videos": [
@@ -41,10 +41,91 @@
     }
   ],
   "sources": [
-    "https://www.japan-experience.com/all-about-japan/events-festivals/event-calendar-december-january-2026-2027"
+    "https://www.japan-experience.com/all-about-japan/events-festivals/event-calendar-december-january-2026-2027",
+    "https://www.kanko-hanamaki.ne.jp/spot/article.php?p=563",
+    "https://visit-hanamaki.travel/sightseeing/article.php?p=563",
+    "https://www.iwanichi.co.jp/2025/07/11/15328914/",
+    "https://www.walkerplus.com/event/ar0203e531376/",
+    "https://iko-yo.net/events/469332",
+    "https://www.city.hanamaki.iwate.jp/faq/winter/1006218/1006979.html",
+    "https://www.youtube.com/watch?v=gy2df5NhZiI",
+    "https://www.youtube.com/watch?v=giBWK7VZSXI"
   ],
   "featured": false,
   "added": "2027-01-01",
   "updated": "2027-01-01",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "sominsai-koshio-hanamaki.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Matin de neige au sanctuaire Koshiō : un prêtre shinto en blanc prie devant le petit sanctuaire de bois aux portes ouvertes sur une lumière ambrée, sous les cèdres enneigés"
+    },
+    "palette": [
+      "#f4f6f8",
+      "#8fa3b8",
+      "#3b2f2a",
+      "#d98c3a",
+      "#2f4a3f"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Au sommet enneigé d'une petite colline de Hanamaki, le sanctuaire Koshiō garde la mémoire d'un Sominsai dont la mêlée s'est tue : seul demeure le rite shinto.",
+      "type": "rite shinto de Nouvel An (ancien Sominsai, la lutte pour le sac sacré n'a plus lieu)",
+      "lieu": {
+        "ville": "Hanamaki (quartier de Yazawa)",
+        "region": "Préfecture d'Iwate, Tōhoku",
+        "pays": "Japon",
+        "contexte": "Sanctuaire au sommet du mont Koshiō (176 m), colline boisée ; début janvier, plein hiver du nord du Japon, froid vif et neige probable."
+      },
+      "dates": {
+        "texte": "2 janvier 2027, puis 2 janvier 2028 : cérémonie shinto seulement (horaire et accès du public à confirmer auprès du sanctuaire).",
+        "regle": "Date fixe : le 2 janvier."
+      },
+      "resume": "Le Sominsai du sanctuaire Koshiō priait pour la santé, de bonnes récoltes et la sécurité du village ; il remontait à 1865, après une épidémie de maladie inconnue. Des hommes en fundoshi (pagne) s'y disputaient des sacs d'amulettes. En juillet 2025, la presse locale a annoncé la fin de la fête et la dissolution de son association de sauvegarde, sur fond de vieillissement des responsables. L'office de tourisme de Hanamaki précise que la mêlée n'a plus lieu et que seule la cérémonie shinto est maintenue.",
+      "moment": "Dans la neige du 2 janvier, le petit sanctuaire au sommet de la colline, une lumière chaude derrière ses portes, pendant la prière du Nouvel An.",
+      "moments": [
+        {
+          "quand": "2 janvier, aujourd'hui",
+          "titre": "La prière du sanctuaire",
+          "texte": "Seul le rite shinto est maintenu ; son horaire n'est pas publié dans les sources consultées."
+        },
+        {
+          "quand": "Autrefois",
+          "titre": "La marche aux torches",
+          "texte": "Le programme annoncé pour 2025 (finalement annulé) prévoyait une procession nocturne à travers la neige jusqu'au sommet, à la lueur des torches, puis un feu de purification."
+        },
+        {
+          "quand": "Autrefois",
+          "titre": "Les mochi du Nouvel An",
+          "texte": "Le même programme comprenait le pilage du riz gluant et la distribution de gâteaux de riz porte-bonheur."
+        },
+        {
+          "quand": "Autrefois",
+          "titre": "La lutte pour le sac de Somin",
+          "texte": "Les hommes en pagne se disputaient les sacs remplis d'amulettes. Cette épreuve n'a plus lieu ; les vidéos en ligne en conservent le souvenir."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Le sanctuaire se trouve à Yazawa 3-160, Hanamaki, au sommet du mont Koshiō ; un parking est indiqué. Téléphone : 0198-31-2768. Ne faites pas le voyage pour voir la mêlée : elle n'existe plus."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 2 janvier pour la cérémonie, après confirmation auprès du sanctuaire qu'elle est ouverte aux visiteurs."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un lieu de culte : saluez au torii, restez discret pendant la prière et demandez l'autorisation avant de photographier l'intérieur ou les officiants."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements très chauds et chaussures antidérapantes pour la montée sur neige ou verglas."
+        }
+      ],
+      "le_saviez_vous": "Ce Sominsai est né en 1865 à la suite d'une épidémie de maladie inconnue : on y priait pour la santé du village."
+    }
+  }
 }

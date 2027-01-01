@@ -89,10 +89,90 @@
   "sources": [
     "https://www.adn40.mx/es-tendencia/2026-12-30/bailan-con-trajes-de-hasta-70-mil-pesos-y-unos-30-kilos-los-kurpites-toman-un-pueblo-de-michoacan-a-15-minutos-de-uruapan-del-6-al-9-de-enero/",
     "https://www.gob.mx/cms/uploads/attachment/file/548401/libro-danza-kurpites-inpi-final.pdf",
-    "https://elcongresista.mx/politica/michoacan/nuevo-san-juan-parangaricutiro-celebra-su-competencia-de-kurpites-2026-con-jovenes-locales"
+    "https://elcongresista.mx/politica/michoacan/nuevo-san-juan-parangaricutiro-celebra-su-competencia-de-kurpites-2026-con-jovenes-locales",
+    "https://www.lavozdemichoacan.com.mx/michoacan/competencia-kurpites-san-miguel-san-mateo-fecha-michoacan-2027/",
+    "https://www.lavozdemichoacan.com.mx/cultura/trajes-danza-de-los-kurpites-cuestan-70-mil-pesos/",
+    "https://es.wikipedia.org/wiki/Tradicional_Competencia_de_la_Danza_de_los_Kurpites_de_Nuevo_San_Juan_Parangaricutiro",
+    "https://www.mexicodesconocido.com.mx/danza-de-los-kurpites.html",
+    "https://www.contramuro.com/por-que-los-kurpites-se-visten-asi/",
+    "https://www.youtube.com/watch?v=SymnztpTDu8",
+    "https://www.youtube.com/watch?v=3V3-diIgs6s"
   ],
   "featured": true,
   "added": "2027-01-01",
   "updated": "2027-01-01",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "kurpites-nuevo-parangaricutiro.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Danse des Kúrpites à San Juan Nuevo : sur l'estrade de bois de la place, un Tarepiti masqué, coiffe de rubans et de miroirs, frappe le zapateado devant l'orchestre et la foule"
+    },
+    "palette": [
+      "#c1121f",
+      "#1d4e89",
+      "#f2b705",
+      "#2a7f46",
+      "#f4f0e6"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Masqués, couverts de miroirs, de rubans et de grelots, les danseurs de deux quartiers rivaux se défient au talon devant quelque 30 000 personnes.",
+      "type": "danse masquée rituelle et compétition entre quartiers (Épiphanie, culture purépecha)",
+      "lieu": {
+        "ville": "San Juan Nuevo (Nuevo San Juan Parangaricutiro)",
+        "region": "Michoacán",
+        "pays": "Mexique",
+        "contexte": "Bourg de montagne près d'Uruapan, relogé après l'éruption du Paricutín de 1943 ; en janvier, saison sèche, journées douces et nuits fraîches."
+      },
+      "dates": {
+        "texte": "Du 6 au 9 janvier 2027 ; grande compétition le vendredi 8 à 14 h.",
+        "regle": "Cycle fixe autour de l'Épiphanie ; la compétition a lieu chaque 8 janvier."
+      },
+      "resume": "Les Kúrpites, dont le nom purépecha évoque « ceux qui se rassemblent », dansent sur des origines agricoles préhispaniques réinterprétées par le christianisme. Le Tarepiti figure saint Joseph, la Maringuía, jouée par un homme, la Vierge Marie. Les quartiers San Miguel et San Mateo préparent musiques et costumes, dont certains coûtent jusqu'à 70 000 pesos et pèsent une trentaine de kilos. Leur affrontement sur la place principale est le sommet de la fête.",
+      "moment": "Sur l'estrade de la place, un Tarepiti à masque barbu frappe le plancher de ses bottes, miroirs, rubans et grelots en mouvement, face au quartier rival.",
+      "moments": [
+        {
+          "quand": "6 janvier",
+          "titre": "Les Kúrpites « bonitos »",
+          "texte": "Entrée des orchestres et des jeunes célibataires ; les fiancées offrent souvent des tabliers brodés."
+        },
+        {
+          "quand": "7 janvier",
+          "titre": "Les Kúrpites « feos »",
+          "texte": "Les hommes mariés dansent à leur tour, dans un esprit carnavalesque (masques parodiques, cumbias et salsas)."
+        },
+        {
+          "quand": "8 janvier, 13 h 30 puis 14 h",
+          "titre": "La grande compétition",
+          "texte": "Hommage au promoteur de la danse Jesús Antonio Espinoza Rochín, puis duel entre San Miguel et San Mateo sur la place principale."
+        },
+        {
+          "quand": "9 janvier",
+          "titre": "Les douceurs",
+          "texte": "Remise des douceurs aux fiancées, qui clôt le cycle."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Par la route depuis Uruapan (environ 15 minutes). Renseignez-vous sur la sécurité routière au Michoacán avant de partir et voyagez de jour."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 8 janvier ; arrivez bien avant 14 h, la place est très pleine. La compétition est annoncée en direct sur la page officielle de la commune."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ne touchez ni les costumes ni les masques, ne gênez pas les danseurs et les musiciens, demandez avant tout portrait rapproché ou visite chez une famille."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements en couches, chapeau, chaussures confortables pour rester longtemps debout."
+        }
+      ],
+      "le_saviez_vous": "La Maringuía, qui représente la Vierge Marie, est toujours dansée par un homme, avec masque féminin, jupe plissée, châle et chapeau."
+    }
+  }
 }

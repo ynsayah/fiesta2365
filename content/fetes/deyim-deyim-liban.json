@@ -33,16 +33,8 @@
     "bn": "‘দেয়িম দেয়িম’, লেবাননে এপিফ্যানির রাত"
   },
   "description": {
-    "fr": "La nuit de l'Épiphanie, on dit au Liban que le Christ passe de maison en maison à minuit en murmurant « Deyim Deyim » (« que cela dure ») : on laisse la porte ouverte, de la pâte et une bouteille d'eau dehors pour qu'il les bénisse, et tous les arbres s'inclinent sur son passage, sauf le mûrier orgueilleux. Au matin, on se salue d'un « Deyim Deyim » et l'on bénit l'eau à l'église.",
-    "en": "On Epiphany night, Lebanese say Christ passes from house to house at midnight whispering 'Deyim Deyim' ('may it last'): doors are left open, with dough and a bottle of water outside for him to bless, and every tree bows as he passes except the proud mulberry. In the morning people greet each other with 'Deyim Deyim' and water is blessed in church.",
-    "es": "En la noche de Epifanía, en el Líbano se dice que Cristo pasa de casa en casa a medianoche susurrando «Deyim Deyim» («que perdure»): se deja la puerta abierta y masa y una botella de agua fuera para que las bendiga, y todos los árboles se inclinan a su paso salvo la orgullosa morera. Por la mañana la gente se saluda con «Deyim Deyim» y se bendice el agua en la iglesia.",
-    "pt": "Na noite da Epifania, diz-se no Líbano que Cristo passa de casa em casa à meia-noite sussurrando «Deyim Deyim» («que perdure»): deixa-se a porta aberta e massa e uma garrafa de água lá fora para que as abençoe, e todas as árvores se inclinam à sua passagem, menos a orgulhosa amoreira. De manhã as pessoas saúdam-se com «Deyim Deyim» e benze-se a água na igreja.",
-    "de": "In der Nacht der Epiphanie zieht Christus, so sagt man im Libanon, um Mitternacht von Haus zu Haus und flüstert „Deyim Deyim“ („möge es währen“): Türen bleiben offen, Teig und eine Flasche Wasser stehen draußen zum Segnen bereit, und alle Bäume verneigen sich vor ihm – außer dem stolzen Maulbeerbaum. Am Morgen grüßt man sich mit „Deyim Deyim“ und in der Kirche wird Wasser geweiht.",
-    "ru": "В ночь Богоявления в Ливане говорят, что в полночь Христос обходит дома, шепча «Дейим дейим» («да пребудет»): двери оставляют открытыми, тесто и бутылку воды выносят наружу для благословения, и все деревья склоняются перед ним, кроме гордой шелковицы. Утром приветствуют друг друга словами «Дейим дейим», а в церкви освящают воду.",
-    "zh": "黎巴嫩人说，主显节之夜午夜时分，基督挨家挨户经过，低声说着“代伊姆代伊姆”（“愿其长存”）：人们敞开家门，把面团和一瓶水放在门外等他祝福，所有树木都向他鞠躬，唯有骄傲的桑树不肯。清晨大家以“代伊姆代伊姆”互相问候，教堂里举行圣水祝福。",
-    "hi": "एपिफ़नी की रात लेबनान में कहा जाता है कि आधी रात को ईसा घर-घर से ‘देयिम देयिम’ (‘यह बना रहे’) फुसफुसाते गुज़रते हैं: दरवाज़े खुले छोड़े जाते हैं, आशीर्वाद के लिए बाहर गुँधा आटा और पानी की बोतल रखी जाती है, और घमंडी शहतूत को छोड़ सब पेड़ झुक जाते हैं। सुबह लोग ‘देयिम देयिम’ कहकर अभिवादन करते हैं और चर्च में जल आशीषित होता है।",
-    "ar": "في ليلة الغطاس يُقال في لبنان إن المسيح يمر على البيوت عند منتصف الليل هامسًا «دايم دايم»: تُترك الأبواب مفتوحة ويوضع العجين وقنينة ماء في الخارج ليباركهما، وتنحني له الأشجار كلها إلا التوتة المتكبرة. وفي الصباح يتبادل الناس تحية «دايم دايم» ويُبارك الماء في الكنيسة.",
-    "bn": "এপিফ্যানির রাতে লেবাননে বলা হয়, মাঝরাতে খ্রিস্ট ‘দেয়িম দেয়িম’ (‘এমনই থাকুক’) ফিসফিস করে ঘরে ঘরে যান: দরজা খোলা রাখা হয়, আশীর্বাদের জন্য বাইরে মাখা ময়দা ও জলের বোতল রাখা হয়, আর অহংকারী তুঁত ছাড়া সব গাছ মাথা নোয়ায়। সকালে সবাই ‘দেয়িম দেয়িম’ বলে সম্ভাষণ জানায় এবং গির্জায় জল আশীর্বাদ করা হয়।"
+    "fr": "La nuit de l'Épiphanie, on dit au Liban que le Christ passe de maison en maison à minuit : on laisse lumières allumées et parfois porte ouverte, de la pâte et de l'eau dehors pour qu'il les bénisse. Tous les arbres s'inclinent sur son passage, sauf, selon les villages, le figuier, le mûrier et le caroubier, auxquels on suspend la pâte. On se salue d'un « Deyim Deyim » (« que cela dure ») et l'on bénit l'eau à l'église.",
+    "en": "On Epiphany night, Lebanese say Christ passes from house to house at midnight: lights are left on and sometimes doors open, with dough and water outside for him to bless. Every tree bows as he passes except, in village lore, the fig, the mulberry and the carob, where the dough is hung. People greet each other with 'Deyim Deyim' ('may it last') and water is blessed in church."
   },
   "translations_machine": [
     "es",
@@ -66,10 +58,95 @@
   "sources": [
     "https://www.mecc.org/mecc/2026/1/9/the-feast-of-the-epiphany-a-fundamental-essence-of-faith-amidst-popular-symbols-and-traditions",
     "https://blog.tarekchemaly.com/2017/01/deyem-deyem-epiphany-traditions.html",
-    "https://today.lorientlejour.com/article/1442387/deyim-deyim-some-traditions-to-celebrate-epiphany.html"
+    "https://today.lorientlejour.com/article/1442387/deyim-deyim-some-traditions-to-celebrate-epiphany.html",
+    "https://charbel.app/epiphany-in-lebanon",
+    "https://www.thebeiruter.com/article/jan-6-when-lebanon%E2%80%99s-christmas-tells-a-different-story/839",
+    "https://brigittekm1.wordpress.com/2025/01/05/deyim-deyim-epiphany-in-the-levant/",
+    "https://blogbaladi.com/deyim-deyim-and-traditions-of-epiphany-in-lebanon/",
+    "https://food-heritage.org/epiphany-or-deyem-deyem/",
+    "https://www.youtube.com/watch?v=TK_VlOMEKl4",
+    "https://www.youtube.com/watch?v=1ETUKhQy4pE"
   ],
   "featured": false,
   "added": "2027-01-01",
   "updated": "2027-01-01",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "deyim-deyim-liban.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Nuit de l'Épiphanie au Mont-Liban : devant une maison de pierre aux trois arcades, la porte entrouverte laisse couler une lumière chaude ; à une branche nue de mûrier pend le sac de pâte à bénir"
+    },
+    "palette": [
+      "#14233f",
+      "#e9a94b",
+      "#d8c3a0",
+      "#a4452f",
+      "#f2eee4"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Une nuit par an, dans la montagne libanaise, on laisse une lumière allumée et une boule de pâte dehors : le Christ doit passer à minuit.",
+      "type": "fête chrétienne de l'Épiphanie (Ghtas) et coutumes domestiques",
+      "lieu": {
+        "ville": "Villages et maisons du Mont-Liban",
+        "region": "Mont-Liban",
+        "pays": "Liban",
+        "contexte": "Villages de montagne aux maisons de pierre, jardins et arbres fruitiers dénudés ; début janvier, hiver frais, pluie et parfois neige en altitude."
+      },
+      "dates": {
+        "texte": "Nuit du mardi 5 au mercredi 6 janvier 2027 ; nuit du 5 au 6 janvier 2028.",
+        "regle": "Date fixe : l'Épiphanie, 6 janvier ; les Églises qui suivent le calendrier julien la fêtent le 19 janvier."
+      },
+      "resume": "L'Épiphanie, appelée Ghtas au Liban, commémore le baptême du Christ dans le Jourdain. La veille, la tradition populaire veut que le Christ passe à minuit bénir les maisons : on veille, on laisse des lumières allumées, parfois la porte ouverte, et l'on expose de la pâte à levain et de l'eau. On se salue d'un « Deyim Deyim », « que cela dure ». Le lendemain, à l'église, le prêtre bénit l'eau que les familles rapportent chez elles.",
+      "moment": "Au cœur de la nuit, un petit sac de pâte marquée d'une croix se balance à la branche d'un mûrier, devant la porte entrouverte et éclairée d'une maison de pierre.",
+      "moments": [
+        {
+          "quand": "5 janvier, le soir",
+          "titre": "Zalabieh et awamat",
+          "texte": "On frit les pâtisseries de la fête, trempées de sirop ou saupoudrées de sucre."
+        },
+        {
+          "quand": "5 janvier, le soir",
+          "titre": "Le nouveau levain",
+          "texte": "On prépare une pâte, souvent façonnée par le plus jeune enfant, marquée d'une croix, parfois garnie d'une pièce, puis suspendue à un arbre ou à la porte."
+        },
+        {
+          "quand": "Minuit",
+          "titre": "Le passage",
+          "texte": "Selon la croyance, le Christ traverse les maisons ; certains remuent les provisions d'hiver en répétant « Dayem, dayem »."
+        },
+        {
+          "quand": "6 janvier, matin",
+          "titre": "La pâte levée",
+          "texte": "Si elle a levé, la bénédiction est entrée : beaucoup la gardent comme levain du pain de l'année."
+        },
+        {
+          "quand": "6 janvier",
+          "titre": "L'eau bénite",
+          "texte": "Après la liturgie, on asperge la maison et l'on garde une bouteille près des icônes ; beaucoup de familles font aussi baptiser leurs enfants ce jour-là."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "C'est surtout une fête de famille : le plus beau est d'être invité. Les liturgies des paroisses sont le moment accessible aux visiteurs. Consultez les conseils aux voyageurs en vigueur avant tout départ."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le soir du 5 pour les douceurs et la veillée, le matin du 6 pour la bénédiction de l'eau (horaires selon la paroisse)."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "La pâte et l'eau exposées sont des objets de bénédiction : ne les touchez pas, ne photographiez ni maisons privées ni baptêmes sans accord. À l'église, restez discret pendant la liturgie."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Tenue correcte et couvrante à l'église, vêtements chauds en montagne."
+        }
+      ],
+      "le_saviez_vous": "Certains villages racontent qu'à minuit tous les arbres s'inclinent devant le Christ, sauf trois orgueilleux : le figuier, le mûrier et le caroubier ; c'est justement à leurs branches qu'on suspend la pâte."
+    }
+  }
 }

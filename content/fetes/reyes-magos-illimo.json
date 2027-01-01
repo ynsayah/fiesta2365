@@ -25,17 +25,94 @@
     "en": "Adoration of the Magi of Íllimo"
   },
   "description": {
-    "fr": "Depuis 1892, les habitants de ce vieux bourg mochica, capitale du miel et des couteaux, jouent sur la place l'adoration des Rois mages à l'Enfant Dieu, au cœur de la foire du Niño Dios de Reyes. Une trentaine d'acteurs du village et des milliers de fidèles venus de la région.",
-    "en": "Since 1892 the people of this old Mochica town, known for its honey and knives, have staged on the square the Magi's adoration of the Child God, at the heart of the Niño Dios de Reyes fair. Some thirty village actors and thousands of faithful from across the region."
+    "fr": "Depuis la fin du XIXe siècle (1878 ou 1892 selon les sources), les habitants de ce vieux bourg de Lambayeque jouent en plein air l'adoration des Rois mages à l'Enfant Dieu, au cœur de la foire du Niño Dios de Reyes : acteurs bénévoles du village, trois rois à cheval et des milliers de fidèles venus de toute la région.",
+    "en": "Since the late 19th century (1878 or 1892 depending on the source), the people of this old town in Lambayeque have staged, in the open air, the Magi's adoration of the Child God, at the heart of the Niño Dios de Reyes fair: volunteer village actors, three kings on horseback and thousands of faithful from across the region."
   },
   "photos": [],
   "videos": [],
   "sources": [
     "https://rpp.pe/peru/lambayeque/illimo-espera-unos-5-mil-feligreses-por-escenificacion-de-los-reyes-magos-noticia-927166",
-    "https://rpp.pe/peru/lambayeque/treinta-actores-populares-daran-vida-a-la-adoracion-de-los-reyes-magos-al-nino-dios-noticia-1018527"
+    "https://rpp.pe/peru/lambayeque/treinta-actores-populares-daran-vida-a-la-adoracion-de-los-reyes-magos-al-nino-dios-noticia-1018527",
+    "https://rpp.pe/peru/lambayeque/campesinos-y-comerciantes-se-convierten-en-actores-por-3-horas-en-illimo-noticia-927504",
+    "https://rpp.pe/peru/lambayeque/lambayeque-illimo-celebra-dia-central-de-festividad-de-nino-dios-de-reyes-noticia-1098277",
+    "https://andina.pe/agencia/noticia-lambayeque-distrito-illimo-celebra-fiesta-del-nino-dios-reyes-1058379.aspx",
+    "https://illimo.wordpress.com/2015/03/28/illimo-tierra-lambayecana/"
   ],
   "featured": false,
   "added": "2027-01-01",
   "updated": "2027-01-01",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "reyes-magos-illimo.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Adoration des Rois mages à Íllimo : les trois Rois à cheval, capes au vent, arrivent devant le palais de bois du roi Hérode dressé sur une estrade du parc, au milieu des habitants"
+    },
+    "palette": [
+      "#b3261e",
+      "#e8a317",
+      "#1f5f8b",
+      "#6b3f22",
+      "#f3e3c3"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Sur la côte nord du Pérou, des agriculteurs et des conducteurs de mototaxi deviennent rois le temps d'un après-midi et arrivent à cheval devant le palais de bois d'Hérode.",
+      "type": "fête patronale de l'Épiphanie avec théâtre populaire en plein air",
+      "lieu": {
+        "ville": "Íllimo",
+        "region": "Lambayeque",
+        "pays": "Pérou",
+        "contexte": "Petite ville d'une plaine côtière sèche, sur la rive gauche du río La Leche ; en janvier, c'est l'été austral, chaud."
+      },
+      "dates": {
+        "texte": "6 et 7 janvier 2027 (défilé d'ouverture attendu le 5) ; programme 2027 à confirmer.",
+        "regle": "Fête fixe de l'Épiphanie, autour du 6 janvier ; le défilé d'ouverture a eu lieu le 4 ou le 5 selon les années."
+      },
+      "resume": "Íllimo fête son Niño Dios de Reyes, un Enfant Jésus réputé miraculeux, avec une foire religieuse, commerciale et culturelle. Depuis 1892 selon la presse péruvienne (une autre source locale dit 1878), les habitants jouent en plein air l'adoration des Rois mages. Messe, procession, fanfares, bergères chantantes et feux d'artifice entourent la représentation. Les acteurs, bénévoles par dévotion, répètent pendant des semaines.",
+      "moment": "L'arrivée des trois Rois mages à cheval, en habits éclatants, au pied de l'estrade où se dresse le palais de bois du roi Hérode, devant la foule du parc.",
+      "moments": [
+        {
+          "quand": "5 janvier (à confirmer)",
+          "titre": "Le pasacalle",
+          "texte": "La confrérie du Niño Dios ouvre la fête en défilant, avec la danse de la Vaca Loca, les Negritos et les pastorcitas (petites et grandes bergères)."
+        },
+        {
+          "quand": "6 janvier, à l'aube et le matin",
+          "titre": "Réveil, messe et procession",
+          "texte": "Feux d'artifice et sérénades des fanfares, puis messe et procession de l'Enfant Dieu dans les rues."
+        },
+        {
+          "quand": "6 janvier, vers 15 h",
+          "titre": "L'adoration des Rois mages",
+          "texte": "Melchior, Gaspard et Balthazar rencontrent Hérode puis, guidés par l'étoile, vont adorer l'Enfant ; la pièce dure environ trois heures."
+        },
+        {
+          "quand": "7 janvier, vers 15 h",
+          "titre": "La reprise",
+          "texte": "La représentation est rejouée, comme les années précédentes."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Íllimo est dans la province de Lambayeque, au nord de la ville de Chiclayo, qui a un aéroport ; on termine par la route (horaires à vérifier sur place)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez en début d'après-midi le 6 janvier pour trouver une place dans le parc principal ; le 7, la reprise est une seconde chance."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "C'est un acte de foi autant qu'un spectacle : laissez passer la procession, restez en dehors de l'espace de jeu et des chevaux, demandez avant de photographier les personnes de près."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Chapeau, eau et protection solaire ; vêtements légers et corrects pour l'église."
+        }
+      ],
+      "le_saviez_vous": "En janvier 2018, la messe du jour central de la fête a été célébrée par l'évêque de Chiclayo, Robert Prevost, devenu en 2025 le pape Léon XIV."
+    }
+  }
 }

@@ -13,16 +13,8 @@
     "bn": "মিতোর হুয়াকোনাদা নৃত্য"
   },
   "description": {
-    "fr": "Du 1er au 3 janvier, dans le village andin de Mito (vallée du Mantaro), les huacones, hommes masqués au long nez crochu et armés d'un fouet, prennent le pouvoir : ils dansent en rangs au son du cornet et rappellent à l'ordre, d'un coup de fouet symbolique, ceux qui se sont mal conduits dans l'année. Cette danse rituelle, où le masque incarne l'autorité des anciens, est inscrite au patrimoine immatériel de l'UNESCO depuis 2010.",
-    "en": "From 1 to 3 January, in the Andean village of Mito (Mantaro valley), the huacones, masked men with long hooked noses carrying whips, take over: they dance in rows to the sound of horns and call to order, with a symbolic lash, those who misbehaved during the year. This ritual dance, in which the mask embodies the authority of the elders, has been on UNESCO's intangible heritage list since 2010.",
-    "es": "Del 1 al 3 de enero, en Mito (valle del Mantaro), los huacones, enmascarados de nariz ganchuda con látigo, toman el poder: danzan en filas y corrigen con un latigazo simbólico a quienes se portaron mal. Patrimonio inmaterial de la UNESCO desde 2010.",
-    "pt": "De 1 a 3 de janeiro, em Mito (vale do Mantaro), os huacones, mascarados de nariz adunco com chicote, assumem o poder: dançam em filas e corrigem com uma chicotada simbólica quem se comportou mal. Patrimônio imaterial da UNESCO desde 2010.",
-    "de": "Vom 1. bis 3. Januar übernehmen in Mito (Mantaro-Tal) die Huacones, Maskierte mit Hakennase und Peitsche, die Macht: Sie tanzen in Reihen und strafen Missetäter mit einem symbolischen Peitschenhieb. Seit 2010 immaterielles UNESCO-Kulturerbe.",
-    "ru": "С 1 по 3 января в андской деревне Мито уаконы — люди в масках с крючковатыми носами и с кнутами — берут власть: танцуют рядами и символическим ударом кнута наказывают провинившихся. Нематериальное наследие ЮНЕСКО с 2010 года.",
-    "zh": "1月1日至3日，在曼塔罗河谷的米托村，戴钩鼻面具、手持鞭子的“瓦孔”掌权：他们列队起舞，用象征性的鞭打惩戒一年中行为不端的人。2010年列入联合国教科文组织非遗名录。",
-    "hi": "1 से 3 जनवरी तक मंतारो घाटी के मितो गाँव में मुड़ी नाक वाले मुखौटे और चाबुक लिए हुआकोन सत्ता संभालते हैं: वे कतारों में नाचते हैं और साल भर गलत आचरण करने वालों को प्रतीकात्मक चाबुक लगाते हैं। 2010 से यूनेस्को अमूर्त धरोहर।",
-    "ar": "من 1 إلى 3 يناير، في قرية ميتو الأندية، يتولى الواكونيس — رجال بأقنعة ذات أنوف معقوفة ويحملون سياطاً — السلطة: يرقصون في صفوف ويؤدبون بضربة رمزية من أساء التصرف. مدرجة في التراث غير المادي لليونسكو منذ 2010.",
-    "bn": "১ থেকে ৩ জানুয়ারি মান্তারো উপত্যকার মিতো গ্রামে বাঁকা নাকের মুখোশ আর চাবুক হাতে হুয়াকোনরা ক্ষমতা নেয়: সারি বেঁধে নাচে এবং বছরের অন্যায়কারীদের প্রতীকী চাবুক মারে। ২০১০ থেকে ইউনেস্কোর অধরা ঐতিহ্য।"
+    "fr": "Du 1er au 3 janvier, dans le village andin de Mito (vallée du Mantaro), les huacones, hommes masqués au grand nez crochu et armés d'un fouet, prennent le pouvoir : ils dansent au rythme de la tinya, petit tambour andin, et rappellent à l'ordre, d'un coup de fouet, ceux qui se sont mal conduits dans l'année. Cette danse rituelle, où le masque incarne l'autorité des anciens, est inscrite au patrimoine immatériel de l'UNESCO depuis 2010.",
+    "en": "From 1 to 3 January, in the Andean village of Mito (Mantaro valley), the huacones, masked men with large hooked noses carrying whips, take over: they dance to the beat of the tinya, a small Andean drum, and call to order, with a lash, those who misbehaved during the year. This ritual dance, in which the mask embodies the authority of the elders, has been on UNESCO's intangible heritage list since 2010."
   },
   "country": {
     "fr": "Pérou",
@@ -79,11 +71,21 @@
   "sources": [
     "https://ich.unesco.org/en/RL/huaconada-ritual-dance-of-mito-00390",
     "https://diariocorreo.pe/edicion/huancayo/del-1-al-3-de-enero-tres-dias-en-los-que-rige-solo-la-ley-del-huacon-en-mito-noticia/",
-    "https://en.wikipedia.org/wiki/Huaconada"
+    "https://en.wikipedia.org/wiki/Huaconada",
+    "https://ich.unesco.org/es/RL/la-huaconada-danza-ritual-de-mito-00390",
+    "https://andina.pe/agencia/noticia-huaconada-mito-conoce-danza-castiga-a-las-malas-autoridades-737464.aspx",
+    "https://rpp.pe/peru/actualidad/junin-la-huaconada-el-poder-de-la-mascara-y-el-latigo-noticia-554904",
+    "https://diariocorreo.pe/edicion/huancayo/huachac-y-mito-se-preparan-para-sus-fiestas-ancestrales-con-danzas-del-auquish-y-huaconada-noticia/",
+    "https://municoncepcion.gob.pe/distrito-de-mito/",
+    "https://www.viajaraperu.com/festividad/huaconada/",
+    "https://www.elperuano.pe/noticia/289707-el-refugio-de-los-huacones",
+    "https://en.wikipedia.org/wiki/Mito_District",
+    "https://www.youtube.com/watch?v=5uWQPsCUYDE",
+    "https://www.youtube.com/watch?v=FoYw5xPYNak"
   ],
   "featured": false,
   "added": "2026-12-26",
-  "updated": "2026-12-27",
+  "updated": "2027-01-01",
   "by": "agent",
   "translations_machine": [
     "es",
@@ -94,5 +96,78 @@
     "hi",
     "ar",
     "bn"
-  ]
+  ],
+  "illustration": {
+    "file": "huaconada-mito.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Huaconada de Mito : sur la place, deux files de huacones au masque de bois à long nez avancent d'un pas ample, fouet levé, au rythme de la tinya, sous les nuages de pluie des Andes"
+    },
+    "palette": [
+      "#7a1f1f",
+      "#232020",
+      "#c9a36b",
+      "#4f6b3a",
+      "#8aa1b8"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Les trois premiers jours de l'année, à Mito, des hommes au nez de condor et au fouet claquant deviennent la plus haute autorité du village.",
+      "type": "danse rituelle masquée, à fonction morale et de justice symbolique (patrimoine immatériel de l'UNESCO)",
+      "lieu": {
+        "ville": "Mito",
+        "region": "Province de Concepción, région de Junín (vallée du Mantaro)",
+        "pays": "Pérou",
+        "contexte": "Village des Andes centrales à environ 3 300 m d'altitude ; janvier est en saison des pluies : soleil intense, averses et soirées froides."
+      },
+      "dates": {
+        "texte": "Du vendredi 1er au dimanche 3 janvier 2027 ; puis du 1er au 3 janvier 2028. Programme détaillé à confirmer (certaines années, prolongation le 4).",
+        "regle": "Dates fixes : les trois premiers jours de janvier."
+      },
+      "resume": "Les huacones, des hommes choisis pour leur bonne conduite, représentent l'ancien conseil des anciens et deviennent, le temps de la danse, l'autorité suprême de Mito. Les plus âgés portent des masques finement sculptés qui inspirent respect et crainte ; les plus jeunes, des masques exprimant la terreur, la tristesse ou la moquerie, tous au grand nez évoquant le bec du condor. Armés du « tronador », un fouet, ils dansent au rythme de la tinya, petit tambour andin, et peuvent sanctionner habitants et autorités pour leurs fautes. Rôle, costumes et masques se transmettent dans les familles ; l'UNESCO a inscrit la danse en 2010.",
+      "moment": "Sur la place de Mito, les huacones en rangs, grands masques de bois au nez crochu et lourdes capes, font claquer leurs fouets devant la foule.",
+      "moments": [
+        {
+          "quand": "31 décembre",
+          "titre": "L'offrande à la terre",
+          "texte": "Rituel de remerciement à la Pachamama pour demander harmonie et protection avant la fête."
+        },
+        {
+          "quand": "1er janvier",
+          "titre": "La prise de pouvoir",
+          "texte": "Danse en costume complet, avec l'escaramuza (joute rituelle) ; un mât de cocagne (palo encebado) est aussi mentionné."
+        },
+        {
+          "quand": "2 janvier (à confirmer)",
+          "titre": "Le « corta rabo »",
+          "texte": "Rite lié à l'entrée des nouveaux huacones dans leur société ; les mauvaises autorités sont symboliquement sanctionnées."
+        },
+        {
+          "quand": "3 janvier",
+          "titre": "Enfants et anciens",
+          "texte": "Petits et vieux huacones dansent, puis vient une danse collective sur la place (déroulé à confirmer)."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Depuis Lima, rejoignez Huancayo par la route, puis Mito, dans la province voisine de Concepción (moins d'une heure environ, à confirmer). Réservez à Huancayo et prévoyez le retour avant la nuit."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez le matin du 1er janvier sur la place principale, où se rassemble la foule ; les horaires précis se confirment sur place ou auprès de la municipalité."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Le huacón est salué comme un « alcalde » (maire) et incarne une autorité : ne le touchez pas, ne vous moquez pas, ne coupez pas ses rangs, restez hors de portée du fouet et demandez avant un portrait."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements chauds en couches, imperméable, chapeau et crème solaire, chaussures fermées ; montez en altitude progressivement."
+        }
+      ],
+      "le_saviez_vous": "Avant de danser, les huacones se saluent d'un vigoureux coup de fouet et d'une accolade, puis se souhaitent « bonne année, monsieur le maire » d'une voix rauque."
+    }
+  }
 }

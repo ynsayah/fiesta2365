@@ -33,16 +33,8 @@
     "bn": "পিইয়ারোর দিয়াবলাদা, আন্দিজের শয়তানদের ছয় দিন"
   },
   "description": {
-    "fr": "Du 1er au 6 janvier, des milliers de « diables » aux masques de papier mâché hérissés de vraies cornes de cerf ou de chèvre envahissent ce bourg des Andes, accompagnés de « guarichas », de capariches balayeurs et de fanfares villageoises. Née d'une révolte symbolique des paysans contre les fêtes imposées par les propriétaires, la diablada est patrimoine culturel immatériel de l'Équateur depuis 2009.",
-    "en": "From 1 to 6 January, thousands of 'devils' in papier-mâché masks bristling with real deer or goat horns take over this Andean town, along with 'guarichas', broom-wielding capariches and village brass bands. Born as a symbolic revolt of peasants against festivities imposed by landowners, the diablada has been Ecuador's intangible cultural heritage since 2009.",
-    "es": "Del 1 al 6 de enero, miles de diablos con caretas de papel maché coronadas de auténticos cuernos de venado o cabra toman este pueblo andino junto a guarichas, capariches y bandas de pueblo. Nacida como una rebelión simbólica de los campesinos contra las fiestas de los hacendados, es patrimonio inmaterial del Ecuador desde 2009.",
-    "pt": "De 1 a 6 de janeiro, milhares de diabos com máscaras de papel machê coroadas de chifres verdadeiros de veado ou cabra invadem esta vila andina, com guarichas, capariches e bandas populares. Nascida como uma revolta simbólica dos camponeses contra as festas dos fazendeiros, é património imaterial do Equador desde 2009.",
-    "de": "Vom 1. bis 6. Januar ziehen tausende »Teufel« mit Pappmaché-Masken und echten Hirsch- oder Ziegenhörnern durch dieses Andenstädtchen, begleitet von »Guarichas«, kehrenden Capariches und Dorfkapellen. Als symbolischer Aufstand der Bauern gegen die Feste der Großgrundbesitzer entstanden, ist die Diablada seit 2009 immaterielles Kulturerbe Ecuadors.",
-    "ru": "С 1 по 6 января тысячи «дьяволов» в масках из папье-маше с настоящими рогами оленя или козла заполняют этот андский городок вместе с «гуаричас», метельщиками-капаричес и сельскими оркестрами. Родившись как символический бунт крестьян против праздников помещиков, диаблада с 2009 года — нематериальное наследие Эквадора.",
-    "zh": "每年1月1日至6日，数千名戴着纸浆面具、插着真鹿角或山羊角的“魔鬼”涌入这座安第斯小镇，同行的还有“瓜里查”、扫帚手和乡村铜管乐队。它起源于农民对庄园主强加节庆的象征性反抗，2009年起列为厄瓜多尔非物质文化遗产。",
-    "hi": "1 से 6 जनवरी तक असली हिरण या बकरी के सींगों वाले काग़ज़ी मुखौटे पहने हज़ारों 'शैतान' इस एंडीज़ कस्बे में उतरते हैं, साथ में 'गुआरिचा', झाड़ू वाले कापारिचे और गाँव के बैंड। ज़मींदारों के थोपे उत्सवों के ख़िलाफ़ किसानों के प्रतीकात्मक विद्रोह से जन्मी यह परंपरा 2009 से इक्वाडोर की अमूर्त धरोहर है।",
-    "ar": "من 1 إلى 6 يناير يجتاح آلاف «الشياطين» بأقنعة من عجينة الورق تعلوها قرون أيائل أو ماعز حقيقية هذه البلدة الأنديزية، ترافقهم «الغواريتشا» وكنّاسو الكاباريتشي وفرق القرى. وُلدت كتمرد رمزي للفلاحين على احتفالات الملاك، وهي تراث غير مادي للإكوادور منذ 2009.",
-    "bn": "১ থেকে ৬ জানুয়ারি আসল হরিণ বা ছাগলের শিংওয়ালা কাগজের মুখোশ পরা হাজারো 'শয়তান' এই আন্দিজ শহরে নামে, সঙ্গে 'গুয়ারিচা', ঝাড়ুধারী কাপারিচে ও গ্রামের ব্যান্ড। জমিদারদের চাপানো উৎসবের বিরুদ্ধে কৃষকদের প্রতীকী বিদ্রোহ থেকে জন্ম নেওয়া এই উৎসব ২০০৯ থেকে ইকুয়েডরের অধরা ঐতিহ্য।"
+    "fr": "Du 1er au 6 janvier, les « partidas » de diables aux masques de papier mâché hérissés de grandes cornes envahissent ce bourg des Andes, accompagnées de guarichas, de capariches balayeurs, de couples « de línea » et de fanfares villageoises. Souvent racontée comme une révolte symbolique contre les abus des propriétaires terriens, la diablada est patrimoine culturel immatériel de l'Équateur depuis 2008.",
+    "en": "From 1 to 6 January, troupes ('partidas') of devils in papier-mâché masks bristling with huge horns take over this Andean town, along with guarichas, broom-wielding capariches, elegant 'línea' couples and village brass bands. Often told as a symbolic revolt against landowners' abuses, the Diablada has been part of Ecuador's intangible cultural heritage since 2008."
   },
   "translations_machine": [
     "es",
@@ -96,10 +88,96 @@
   ],
   "sources": [
     "https://www.eldiario.ec/ecuador/seis-dias-de-fiesta-en-pillaro-conoce-el-cronograma-completo-de-la-diablada-pillarena-2026-26122025/",
-    "https://www.extra.ec/noticia/ecuador/diablada-pillarena-razon-fiesta-dura-seis-dias-144248.html"
+    "https://www.extra.ec/noticia/ecuador/diablada-pillarena-razon-fiesta-dura-seis-dias-144248.html",
+    "https://www.metroecuador.com.ec/noticias/2026/12/29/diablada-pillarena-2027-horarios-recorrido-transporte-y-recomendaciones-para-disfrutar-de-la-fiesta/",
+    "https://www.extra.ec/noticia/ecuador/diablada-pillarena-2027-empieza-horarios-partidas-deben-turistas-172401.html",
+    "https://www.extra.ec/noticia/ecuador/diablada-pillarena-2027-fechas-operativo-policial-cambios-vias-172474.html",
+    "https://www.nuevamujer.com/ecuador/2026/12/30/lista-para-la-diablada-pillarena-estos-son-los-personajes-sus-vestimentas-y-el-significado-de-la-fiesta-ecuatoriana/",
+    "https://www.infobae.com/america/america-latina/2026/01/02/la-diablada-de-pillaro-la-fiesta-de-demonios-que-cada-enero-reinventa-la-identidad-andina-de-ecuador/",
+    "https://elmercurio.com.ec/tendencia/2026/12/28/cronograma-partidas-diablada-pillaro-2027/",
+    "https://www.youtube.com/watch?v=1kM3aIf0HNw",
+    "https://www.youtube.com/watch?v=jopI4VUynCo"
   ],
   "featured": false,
   "added": "2026-12-25",
-  "updated": "2026-12-25",
-  "by": "agent"
+  "updated": "2027-01-01",
+  "by": "agent",
+  "illustration": {
+    "file": "diablada-pillaro.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Diablada de Píllaro : un diable au masque cornu bondit, cape rouge déployée et fouet en main, en tête de sa partida qui déferle dans une rue du centre, sous les balcons pleins de spectateurs"
+    },
+    "palette": [
+      "#b71c1c",
+      "#1b1b1f",
+      "#e0a526",
+      "#2e6b4f",
+      "#5b8fc7"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Six jours durant, à 2 800 mètres dans les Andes, des centaines de diables cornus dansent au son des fanfares pour ouvrir l'année à Píllaro.",
+      "type": "fête populaire andine de début d'année, danse masquée en cortèges (les « partidas »)",
+      "lieu": {
+        "ville": "Píllaro (Santiago de Píllaro)",
+        "region": "Province de Tungurahua",
+        "pays": "Équateur",
+        "contexte": "Bourg andin à environ 2 800 m d'altitude, climat frais (autour de 13 °C en moyenne) ; en janvier, soleil vif et averses peuvent se succéder."
+      },
+      "dates": {
+        "texte": "Du vendredi 1er au mercredi 6 janvier 2027 ; édition suivante attendue du 1er au 6 janvier 2028 (programme à confirmer).",
+        "regle": "Dates fixes : chaque année du 1er au 6 janvier ; le programme des partidas est publié fin décembre."
+      },
+      "resume": "Chaque début d'année, les communautés et quartiers de Píllaro descendent au centre en « partidas », des troupes de danseurs menées par un cabecilla et accompagnées de leur fanfare. Autour du diable au masque cornu évoluent les guarichas moqueuses, les capariches qui balaient le chemin et les élégants couples « de línea ». Les récits d'origine divergent : protestation contre les abus des propriétaires terriens et les contraintes religieuses de l'époque coloniale, ou ruse de jeunes gens pour faire fuir des prétendants venus d'ailleurs. La Diablada est inscrite au patrimoine culturel immatériel de l'Équateur depuis la fin de 2008.",
+      "moment": "L'entrée d'une partida dans les rues du centre : une marée de diables en costume éclatant bondit, capes au vent et fouet levé, masques aux immenses cornes, devant la fanfare.",
+      "moments": [
+        {
+          "quand": "En amont",
+          "titre": "Les « repasos »",
+          "texte": "Avant janvier, les troupes répètent leurs pas dans les communautés ; c'est là aussi que la fête démarre les jours de défilé."
+        },
+        {
+          "quand": "1er janvier, vers 12 h 30-13 h",
+          "titre": "Les premières partidas",
+          "texte": "Cinq groupes entrent l'un après l'autre sur le circuit central (horaires d'entrée annoncés pour 2027 : de 12 h 30 à 13 h)."
+        },
+        {
+          "quand": "2 janvier, 11 h",
+          "titre": "La Diablada des enfants",
+          "texte": "Les plus jeunes défilent avant les partidas de l'après-midi."
+        },
+        {
+          "quand": "Chaque après-midi",
+          "titre": "Danse, halte et reprise",
+          "texte": "Les troupes tournent autour du parc central au son des sanjuanitos et des pasacalles, se reposent dans une « posada », puis repartent."
+        },
+        {
+          "quand": "6 janvier",
+          "titre": "La clôture",
+          "texte": "Un « Corso de la Alegría » est annoncé le matin (9 h-12 h), et les dernières partidas défilent l'après-midi."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Píllaro est dans la province de Tungurahua, près d'Ambato. Depuis Quito, les coopératives Píllaro et Santa Teresita prévoient des bus directs depuis le terminal Quitumbe (quais 26 et 27) à partir de 6 h. En 2027, la route d'entrée est à sens unique de 11 h à 17 h."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Arrivez en fin de matinée pour trouver une place avant l'entrée des partidas, vers 12 h 30-13 h. Le circuit passe notamment par les rues Bolívar, Rocafuerte, Montalvo, Sucre, Ortega et Rodríguez de Guzmán."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Ne coupez pas les danseurs et restez hors de leur passage : le fouet sert à ouvrir la voie. Demandez avant un portrait rapproché. Pas d'alcool sur le parcours, ni drapeaux de clubs ou de partis."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements confortables en couches, chaussures fermées antidérapantes, casquette, crème solaire, veste et imperméable ; gardez téléphone et argent bien à l'abri."
+        }
+      ],
+      "le_saviez_vous": "Selon un récit rapporté par l'Institut national du patrimoine culturel, des hommes de Tunguipamba venaient courtiser les jeunes filles de Chacata ; les habitants se seraient déguisés en diables pour les faire fuir."
+    }
+  }
 }

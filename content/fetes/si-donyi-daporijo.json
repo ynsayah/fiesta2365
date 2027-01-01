@@ -82,10 +82,96 @@
     "https://en.wikipedia.org/wiki/Si-Donyi_Festival",
     "https://arunachalgovernor.gov.in/pr/2026/260105_Governor_extends_Si-Donyi_Hilo_Festival_greetings.pdf",
     "https://utsav.gov.in/view-event/si-donyi-hilo-2026-1",
-    "https://www.indiatodayne.in/arunachal-pradesh/video/si-donyi-hilo-2026-celebrated-with-grandeur-as-arunachal-home-minister-calls-for-preservation-of-cultural-roots-1327473-2026-01-06"
+    "https://www.indiatodayne.in/arunachal-pradesh/video/si-donyi-hilo-2026-celebrated-with-grandeur-as-arunachal-home-minister-calls-for-preservation-of-cultural-roots-1327473-2026-01-06",
+    "https://arunachaltimes.in/index.php/2026/01/05/si-donyi-hilo-celebrations-begin/",
+    "https://arunachaltimes.in/index.php/2026/01/07/si-donyi-hilo-celebrated-with-traditional-fervour/",
+    "https://arunachaltimes.in/article/si-donyi-hilo-a-festival-far-more-ritualistic-than-we-assume",
+    "https://abotanitv.in/2025/01/07/celebrating-tradition-arunachals-tagin-community-marks-si-donyi-festival-with-grandeur/",
+    "https://arunachallivingheritage.com/blog-8",
+    "https://arunachaltourism.com/protected-area-permit/",
+    "https://www.youtube.com/watch?v=Kps11geo1oQ",
+    "https://www.youtube.com/watch?v=XxzSvRL2ceo"
   ],
   "featured": false,
   "added": "2027-01-01",
   "updated": "2027-01-01",
-  "by": "agent"
+  "by": "agent",
+  "illustration": {
+    "file": "si-donyi-daporijo.svg",
+    "added": "2027-01-01",
+    "alt": {
+      "fr": "Si-Donyi à Daporijo : la ronde des Tagin en rouge tourne autour de l'autel de bambou Sehtu orné de feuillages, dans le soleil d'hiver des collines de Haute-Subansiri"
+    },
+    "palette": [
+      "#a3232b",
+      "#e8b23a",
+      "#3f6b3a",
+      "#f3ede0",
+      "#5b86b0"
+    ]
+  },
+  "page": {
+    "fr": {
+      "accroche": "Dans les montagnes de l'Arunachal, le peuple tagin commence l'année en chantant pour la Terre et le Soleil, autour d'un autel de bambou.",
+      "type": "fête agraire et religieuse des Tagin (tradition Donyi-Polo)",
+      "lieu": {
+        "ville": "Daporijo",
+        "region": "District de Haute-Subansiri, Arunachal Pradesh",
+        "pays": "Inde",
+        "contexte": "Bourg de vallée au bord de la Subansiri, entouré de collines forestières de l'Himalaya oriental ; début janvier, saison sèche et fraîche, brumes matinales possibles."
+      },
+      "dates": {
+        "texte": "Du 4 au 6 janvier 2027 (jour principal : mercredi 6 janvier), puis du 4 au 6 janvier 2028.",
+        "regle": "Dates fixes chaque année ; des célébrations peuvent se prolonger après le 6 janvier."
+      },
+      "resume": "Si-Donyi honore Si, la Terre, et Donyi, le Soleil, pour demander la prospérité, de bonnes récoltes, la santé et la protection contre les esprits malveillants. Le prêtre, le Nibu, conduit les chants autour du Sehtu, une plateforme de bambou et de bois ornée de feuillages. Danses, jeux et soirées culturelles rassemblent la communauté à Daporijo, mais aussi à Itanagar et Naharlagun. Le sacrifice d'un mithun, bovin semi-domestique, clôt les rites principaux.",
+      "moment": "Les danseuses et danseurs tagin en rouge évoluent en ronde près du Sehtu de bambou, sur le terrain de fête cerné de collines.",
+      "moments": [
+        {
+          "quand": "4 janvier",
+          "titre": "L'arrivée des prêtres",
+          "texte": "Prêtres et troupes de danse ponung arrivent et les programmes culturels s'ouvrent."
+        },
+        {
+          "quand": "4 au 6 janvier",
+          "titre": "Les chants au Sehtu",
+          "texte": "Le Nibu psalmodie pour Si et Donyi autour de l'autel de bambou."
+        },
+        {
+          "quand": "Pendant la fête",
+          "titre": "L'Ette sur les joues",
+          "texte": "On s'enduit le visage d'une pâte faite de poudre de riz et de bière de riz, signe de bénédiction et de joie partagée."
+        },
+        {
+          "quand": "Pendant la fête",
+          "titre": "Danses et jeux",
+          "texte": "Danses collectives, dont la danse de guerre, danses féminines, jeux et sports animent le terrain."
+        },
+        {
+          "quand": "6 janvier",
+          "titre": "Le jour central",
+          "texte": "Rituel d'ouverture du grand prêtre, grand rassemblement dansé, et sacrifice du mithun qui marque la clôture rituelle."
+        }
+      ],
+      "pratique": [
+        {
+          "titre": "Y aller",
+          "texte": "Daporijo est à environ 265 km de l'aéroport d'Itanagar par une route de montagne. Permis obligatoire : eILP en ligne pour les Indiens ; permis PAP/RAP pour les étrangers, à demander via un opérateur agréé (règles à vérifier avant le départ)."
+        },
+        {
+          "titre": "Meilleur moment",
+          "texte": "Le 6 janvier, jour principal ; arrivez dès le 4 pour voir l'ouverture."
+        },
+        {
+          "titre": "Respect des usages",
+          "texte": "Les rites et le sacrifice ont une portée religieuse (le sacrifice peut heurter) : tenez-vous à distance, suivez le comité et demandez avant de filmer le prêtre ou les personnes. En 2026, le comité avait interdit la viande d'animaux sauvages et les alcools industriels, et déclaré le site sans drogue."
+        },
+        {
+          "titre": "Tenue",
+          "texte": "Vêtements chauds pour le matin et le soir, chaussures de marche ; laissez les parures traditionnelles à la communauté sauf invitation."
+        }
+      ],
+      "le_saviez_vous": "La fête sous sa forme collective est récente : elle a été conçue et célébrée pour la première fois en 1975, et son nom, Si-Donyi, a été proposé par Bingsa Kodak."
+    }
+  }
 }
